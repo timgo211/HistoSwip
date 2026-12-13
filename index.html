@@ -106,13 +106,40 @@
   </section>
 
   <!-- Onglet Carte (étape 2) -->
-  <section id="map-screen" class="screen soon" hidden>
-    <h2>Carte interactive</h2>
-    <p>La carte de France qui évolue de la Préhistoire à nos jours arrive à la prochaine étape.</p>
-    <button class="btn-primary" type="button" data-action="go-home">Reprendre les cartes</button>
+  <section id="map-screen" class="screen map-screen" hidden aria-labelledby="map-h">
+    <header class="map-head">
+      <h2 id="map-h" class="visually-hidden">Carte de France</h2>
+      <div class="ruler" aria-live="polite">
+        <p class="ruler-k">Chef de l'État</p>
+        <p class="ruler-name" id="ruler-name">…</p>
+        <p class="ruler-title" id="ruler-title"></p>
+      </div>
+      <p class="map-date"><span id="map-date">…</span> <span class="map-date-sub" id="map-date-sub"></span></p>
+    </header>
+    <div class="map-wrap">
+      <svg id="map-svg" role="img" aria-label="Carte de France à la date choisie. Touchez une zone pour afficher ses informations."></svg>
+      <p class="map-error" id="map-error" hidden>Impossible de charger la carte. Lancez l'app via un serveur web (voir README).</p>
+    </div>
+    <div class="map-controls">
+      <div class="seg" id="map-modes" role="group" aria-label="Pas du curseur">
+        <button type="button" data-mode="periode" aria-pressed="false">Période</button>
+        <button type="button" data-mode="siecle" aria-pressed="false">Siècle</button>
+        <button type="button" data-mode="regne" aria-pressed="true">Règne</button>
+      </div>
+      <div class="slider-row">
+        <button type="button" class="step" id="map-prev" aria-label="Précédent">‹</button>
+        <input type="range" id="map-range" min="0" max="1" value="0" step="1" aria-label="Date">
+        <button type="button" class="step" id="map-next" aria-label="Suivant">›</button>
+      </div>
+    </div>
+    <div class="map-tip" id="map-tip" role="region" aria-live="polite" aria-labelledby="map-tip-title" hidden>
+      <button type="button" class="map-tip-close" id="map-tip-close" aria-label="Fermer">×</button>
+      <div id="map-tip-body"></div>
+    </div>
+    <div class="map-legend" id="map-legend"></div>
+    <p class="map-snap" id="map-snap"></p>
   </section>
 
-  <!-- Onglet Régions (étape 3) -->
   <section id="regions-screen" class="screen soon" hidden>
     <h2>Histoire régionale</h2>
     <p>L'histoire des 13 régions et de leurs départements arrive bientôt.</p>
@@ -136,6 +163,7 @@
   </nav>
 
   <script src="icons.js"></script>
+  <script src="map.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

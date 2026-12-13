@@ -372,8 +372,15 @@
   document.querySelectorAll("#tabbar [data-tab]").forEach((b) => b.addEventListener("click", () => {
     const tab = b.dataset.tab;
     if (tab === "home") goHome();
-    else show(tab === "map" ? "map-screen" : "regions-screen");
+    else if (tab === "map") openMap();
+    else show("regions-screen");
   }));
+
+  /* ---------- Onglet Carte (logique dans map.js) ---------- */
+  function openMap() {
+    show("map-screen");
+    window.HistoMap.open(state.lastByTab.map, (v) => { state.lastByTab.map = v; save(); });
+  }
   document.querySelectorAll("[data-action=go-home]").forEach((b) => b.addEventListener("click", goHome));
 
   /* ---------- Démarrage ---------- */
