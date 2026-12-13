@@ -1,0 +1,2755 @@
+{
+ "_comment": "Onglet Régions. Généré par tools/build-regions.mjs à partir de tools/regions/. Une carte = un fait sourcé.",
+ "version": 1,
+ "groups": [
+  {
+   "id": "metropole",
+   "title": "Régions métropolitaines"
+  },
+  {
+   "id": "drom",
+   "title": "Outre-mer"
+  }
+ ],
+ "sources": {
+  "alalia": {
+   "label": "« Alalia (Aléria) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Alalia_(Al%C3%A9ria)"
+  },
+  "alesia": {
+   "label": "« Siège d'Alésia », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia"
+  },
+  "alienor": {
+   "label": "« Aliénor d'Aquitaine », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
+  },
+  "amiens": {
+   "label": "« Cathédrale Notre-Dame d'Amiens », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_d'Amiens"
+  },
+  "amoco": {
+   "label": "« Amoco Cadiz », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Naufrage_de_l'Amoco_Cadiz"
+  },
+  "anglocorse": {
+   "label": "« Royaume de Corse (1794-1796) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Royaume_de_Corse_(1794-1796)"
+  },
+  "anneBretagne": {
+   "label": "« Anne de Bretagne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Anne_de_Bretagne"
+  },
+  "apocalypse": {
+   "label": "« Tenture de l'Apocalypse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Tenture_de_l'Apocalypse"
+  },
+  "arcSenans": {
+   "label": "« Saline royale d'Arc-et-Senans », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Saline_royale_d'Arc-et-Senans"
+  },
+  "armistice": {
+   "label": "« Armistice du 11 novembre 1918 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+  },
+  "avaricum": {
+   "label": "« Siège d'Avaricum », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Avaricum"
+  },
+  "azincourt": {
+   "label": "« Bataille d'Azincourt », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d'Azincourt"
+  },
+  "bastille": {
+   "label": "« Prise de la Bastille », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille"
+  },
+  "bayeux": {
+   "label": "« Tapisserie de Bayeux », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux"
+  },
+  "beuvray": {
+   "label": "« Mont Beuvray », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Beuvray"
+  },
+  "beziers": {
+   "label": "« Siège de Béziers », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_B%C3%A9ziers"
+  },
+  "bonnetsRouges": {
+   "label": "« La Révolte des bonnets rouges », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges"
+  },
+  "bouvines": {
+   "label": "« Bataille de Bouvines », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines"
+  },
+  "calais1347": {
+   "label": "« Siège de Calais (1346-1347) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calais_(1346-1347)"
+  },
+  "canalMidi": {
+   "label": "« Canal du Midi », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Canal_du_Languedoc"
+  },
+  "cannes1946": {
+   "label": "« Festival de Cannes 1946 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Festival_de_Cannes_1946"
+  },
+  "canuts": {
+   "label": "« Révolte des canuts », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_canuts"
+  },
+  "carcassonne": {
+   "label": "« Cité de Carcassonne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Carcassonne"
+  },
+  "carnac": {
+   "label": "« Alignements de Carnac », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
+  },
+  "castillon": {
+   "label": "« Bataille de Castillon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Castillon"
+  },
+  "cezanne": {
+   "label": "« Montagne Sainte-Victoire (Cézanne) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Montagne_Sainte-Victoire_(C%C3%A9zanne)"
+  },
+  "chambord": {
+   "label": "« Château de Chambord », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Chateau_de_Chambord"
+  },
+  "chariot": {
+   "label": "« Opération Chariot », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Chariot"
+  },
+  "chartres": {
+   "label": "« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres"
+  },
+  "chateauDucs": {
+   "label": "« Château des ducs de Bretagne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Chateau_des_ducs_de_Bretagne"
+  },
+  "chauvet": {
+   "label": "« Grotte Chauvet », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet"
+  },
+  "chenonceau": {
+   "label": "« Château de Chenonceau », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Palais_de_Chenonceau"
+  },
+  "chronoBretagne": {
+   "label": "« Chronologie de la Bretagne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Chronologie_de_la_Bretagne"
+  },
+  "citeaux": {
+   "label": "« Abbaye de Cîteaux », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux"
+  },
+  "clermont1095": {
+   "label": "« Concile de Clermont », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Concile_de_Clermont"
+  },
+  "closLuce": {
+   "label": "« Château du Clos-Lucé », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos_Luc%C3%A9"
+  },
+  "clovis": {
+   "label": "« Baptême de Clovis », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis"
+  },
+  "cluny": {
+   "label": "« Abbaye de Cluny », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
+  },
+  "comteProvence": {
+   "label": "« Comté de Provence », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Provence"
+  },
+  "concorde": {
+   "label": "« Concorde (avion) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)"
+  },
+  "corse1768": {
+   "label": "« Traité de Versailles (1768) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1768)"
+  },
+  "cosquer": {
+   "label": "« Grotte Cosquer », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_Cosquer"
+  },
+  "courrieres": {
+   "label": "« Catastrophe de Courrières », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Catastrophe_de_Courri%C3%A8res"
+  },
+  "ctu": {
+   "label": "« Collectivité territoriale unique », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique"
+  },
+  "debarquement": {
+   "label": "« Débarquement de Normandie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
+  },
+  "drapOr": {
+   "label": "« Camp du Drap d'Or », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Camp_du_Drap_d'Or"
+  },
+  "dugoujon": {
+   "label": "« Maison du docteur Dugoujon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Maison_du_docteur_Dugoujon"
+  },
+  "dunkerque": {
+   "label": "« Évacuation de Dunkerque », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89vacuation_de_Dunkerque"
+  },
+  "edouardMichelin": {
+   "label": "« Édouard Michelin (1859-1940) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Michelin_(1859-1940)"
+  },
+  "expo1889": {
+   "label": "« Exposition universelle de 1889 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889"
+  },
+  "fontevraud": {
+   "label": "« Abbaye Notre-Dame de Fontevraud », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Fontevraud"
+  },
+  "francfort": {
+   "label": "« Traité de Francfort », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort"
+  },
+  "georgeSand": {
+   "label": "« Domaine de George Sand », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Domaine_de_George_Sand"
+  },
+  "gergovie": {
+   "label": "« Siège de Gergovie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie"
+  },
+  "gironde": {
+   "label": "« Gironde (Révolution française) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Gironde_(R%C3%A9volution_fran%C3%A7aise)"
+  },
+  "greveCarmaux": {
+   "label": "« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895"
+  },
+  "haussmannTransf": {
+   "label": "« Transformations de Paris sous le Second Empire », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire"
+  },
+  "histHavre": {
+   "label": "« Histoire du Havre », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Havre"
+  },
+  "impression": {
+   "label": "« Impression, soleil levant », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Impression,_soleil_levant"
+  },
+  "incendieRennes": {
+   "label": "« Incendie du palais du Parlement de Bretagne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Incendie_du_palais_du_Parlement_de_Bretagne"
+  },
+  "institEurStras": {
+   "label": "« Institutions européennes à Strasbourg », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Institutions_europ%C3%A9ennes_%C3%A0_Strasbourg"
+  },
+  "jacquesCoeur": {
+   "label": "« Jacques Cœur », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Jacques_Coeur"
+  },
+  "jeanne": {
+   "label": "« Jeanne d'Arc », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
+  },
+  "jo1924": {
+   "label": "« Jeux olympiques d'hiver de 1924 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1924"
+  },
+  "laRochelle": {
+   "label": "« Siège de La Rochelle (1627-1628) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_La_Rochelle_(1627-1628)"
+  },
+  "lascaux": {
+   "label": "« Grotte de Lascaux », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+  },
+  "libCorse": {
+   "label": "« Libération de la Corse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_la_Corse"
+  },
+  "liberationParis": {
+   "label": "« Libération de Paris », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris"
+  },
+  "lourdes": {
+   "label": "« Apparitions mariales de Lourdes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes"
+  },
+  "lutece": {
+   "label": "« Lutèce », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Lut%C3%A8ce"
+  },
+  "lyonAntique": {
+   "label": "« Lyon pendant l'Antiquité », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9"
+  },
+  "mairesBordeaux": {
+   "label": "« Liste des maires de Bordeaux », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bordeaux"
+  },
+  "mans1923": {
+   "label": "« 24 Heures du Mans 1923 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans_1923"
+  },
+  "marseillaise": {
+   "label": "« La Marseillaise », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Hymne_national_de_la_France"
+  },
+  "marseilleAntique": {
+   "label": "« Marseille antique », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Marseille_antique"
+  },
+  "martinTours": {
+   "label": "« Martin de Tours », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Martin_de_Tours"
+  },
+  "mineLimousin": {
+   "label": "« Industrie minière en Limousin », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Industrie_mini%C3%A8re_en_Limousin"
+  },
+  "montStMichel": {
+   "label": "« Abbaye du Mont-Saint-Michel », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_du_Mont-Saint-Michel"
+  },
+  "montsegur": {
+   "label": "« Siège de Montségur », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Monts%C3%A9gur"
+  },
+  "nancy1477": {
+   "label": "« Bataille de Nancy (1477) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Nancy_(1477)"
+  },
+  "nantes": {
+   "label": "« Édit de Nantes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
+  },
+  "napoleon": {
+   "label": "« Napoléon Ier », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+  },
+  "narbonnaise": {
+   "label": "« Gaule narbonnaise », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Gaule_narbonnaise"
+  },
+  "niceAnnex": {
+   "label": "« Annexion du comté de Nice à la France », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Annexion_du_comt%C3%A9_de_Nice_%C3%A0_la_France"
+  },
+  "nimegue": {
+   "label": "« Traités de Nimègue », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue"
+  },
+  "normandieReg": {
+   "label": "« Réunification de la Normandie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9unification_de_la_Normandie"
+  },
+  "notreDame": {
+   "label": "« Cathédrale Notre-Dame de Paris », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris"
+  },
+  "oradour": {
+   "label": "« Massacre d'Oradour-sur-Glane », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Massacre_d'Oradour-sur-Glane"
+  },
+  "orange": {
+   "label": "« Théâtre antique d'Orange », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_d'Orange"
+  },
+  "ordreLib": {
+   "label": "« Ordre de la Libération », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ordre_de_la_Lib%C3%A9ration"
+  },
+  "orleans": {
+   "label": "« Siège d'Orléans (1428-1429) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)"
+  },
+  "palaisPapes": {
+   "label": "« Palais des papes d'Avignon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Palais_des_papes_d'Avignon"
+  },
+  "paoli": {
+   "label": "« Pascal Paoli », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Pascal_Paoli"
+  },
+  "paquebotNormandie": {
+   "label": "« Normandie (paquebot) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Normandie_(paquebot)"
+  },
+  "paris451": {
+   "label": "« Siège de Paris (451) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Paris_(451)"
+  },
+  "pasteurDole": {
+   "label": "« Maison de Louis Pasteur à Dole », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Maison_de_Louis_Pasteur_%C3%A0_Dole"
+  },
+  "perret": {
+   "label": "« Centre-ville reconstruit du Havre », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Centre-ville_reconstruit_du_Havre"
+  },
+  "pilat": {
+   "label": "« Dune du Pilat », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Dune_du_Pilat"
+  },
+  "pointGras": {
+   "label": "« Point de vue du Gras », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras"
+  },
+  "poitiers": {
+   "label": "« Bataille de Poitiers (732) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)"
+  },
+  "ponteNovo": {
+   "label": "« Bataille de Ponte-Novo », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Ponte-Novo"
+  },
+  "provence1944": {
+   "label": "« Débarquement de Provence », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence"
+  },
+  "rance": {
+   "label": "« Usine marémotrice de la Rance », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance"
+  },
+  "rouen1204": {
+   "label": "« Siège de Rouen (1204) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)"
+  },
+  "sermentsStrasbourg": {
+   "label": "« Serments de Strasbourg », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Serments_de_Strasbourg"
+  },
+  "soissons486": {
+   "label": "« Bataille de Soissons (486) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Soissons_(486)"
+  },
+  "somme": {
+   "label": "« Bataille de la Somme », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+  },
+  "stBarth": {
+   "label": "« Massacre de la Saint-Barthélemy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
+  },
+  "stClair": {
+   "label": "« Traité de Saint-Clair-sur-Epte », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Clair-sur-Epte"
+  },
+  "stDenis": {
+   "label": "« Basilique Saint-Denis », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Denis"
+  },
+  "stanislas": {
+   "label": "« Stanislas Leszczynski », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Stanislas_Leszczynski"
+  },
+  "statuesCorse": {
+   "label": "« Statues-menhirs du groupe corse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Statues-menhirs_du_groupe_corse"
+  },
+  "struthof": {
+   "label": "« Camp de concentration de Natzweiler-Struthof », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof"
+  },
+  "tautavel": {
+   "label": "« Homme de Tautavel », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Homme_de_Tautavel"
+  },
+  "traiteNantes": {
+   "label": "« Traite négrière à Nantes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_%C3%A0_Nantes"
+  },
+  "turin": {
+   "label": "« Traité de Turin (1860) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Turin_(1860)"
+  },
+  "unionBretagne": {
+   "label": "« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Union_de_la_Bretagne_%C3%A0_la_France"
+  },
+  "univCorse": {
+   "label": "« Université de Corse-Pascal-Paoli », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Corse-Pascal-Paoli"
+  },
+  "valmy": {
+   "label": "« Bataille de Valmy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Valmy"
+  },
+  "vendee": {
+   "label": "« Guerre de Vendée », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e"
+  },
+  "venteBeaune": {
+   "label": "« Vente des hospices de Beaune », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Vente_des_hospices_de_Beaune"
+  },
+  "verdun1916": {
+   "label": "« Bataille de Verdun », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun"
+  },
+  "verneMaison": {
+   "label": "« Maison de Jules Verne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Maison_de_Jules_Verne"
+  },
+  "versailles": {
+   "label": "« Château de Versailles », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+  },
+  "vichy": {
+   "label": "« Régime de Vichy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_Vichy"
+  },
+  "vignerons": {
+   "label": "« Révolte des vignerons de 1907 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907"
+  }
+ },
+ "regions": [
+  {
+   "id": "ara",
+   "group": "metropole",
+   "name": "Auvergne-Rhône-Alpes",
+   "chefLieu": "Lyon",
+   "icon": "bison",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "ara-1",
+     "icon": "bison",
+     "date": "Vers 36 000 ans",
+     "title": "Les fresques de la grotte Chauvet",
+     "text": "En Ardèche, la grotte Chauvet abrite parmi les plus anciennes peintures connues : lions, rhinocéros, chevaux. Elle a été découverte en 1994.",
+     "source": "chauvet"
+    },
+    {
+     "type": "quiz",
+     "id": "ara-2",
+     "icon": "shield",
+     "question": "Où Vercingétorix tient-il tête à César en 52 av. J.-C., près de l'actuelle Clermont-Ferrand ?",
+     "choices": [
+      "Alésia",
+      "Gergovie",
+      "Bibracte",
+      "Avaricum"
+     ],
+     "answer": 1,
+     "explanation": "À Gergovie, sur le territoire des Arvernes, les légions de César échouent à prendre l'oppidum.",
+     "source": "gergovie"
+    },
+    {
+     "type": "recit",
+     "id": "ara-3",
+     "icon": "column",
+     "date": "43 av. J.-C.",
+     "title": "Lugdunum, capitale des Gaules",
+     "text": "Lugdunum est fondée en 43 av. J.-C. sur la colline de Fourvière, au confluent du Rhône et de la Saône. La ville devient la capitale des Trois Gaules.",
+     "source": "lyonAntique"
+    },
+    {
+     "type": "quiz",
+     "id": "ara-4",
+     "icon": "bell",
+     "question": "Quel pape appelle à la première croisade lors du concile de Clermont, en 1095 ?",
+     "choices": [
+      "Grégoire VII",
+      "Innocent III",
+      "Urbain II",
+      "Boniface VIII"
+     ],
+     "answer": 2,
+     "explanation": "Le concile de Clermont, réuni par Urbain II en 1095, aboutit à l'appel à la première croisade.",
+     "source": "clermont1095"
+    },
+    {
+     "type": "recit",
+     "id": "ara-5",
+     "icon": "banner",
+     "date": "1831",
+     "title": "La révolte des canuts",
+     "text": "En 1831, les canuts, ouvriers tisseurs de la soie de Lyon, se soulèvent pour obtenir un tarif minimum. Leur révolte est l'une des premières grandes insurrections ouvrières.",
+     "source": "canuts"
+    },
+    {
+     "type": "quiz",
+     "id": "ara-6",
+     "icon": "scroll",
+     "question": "En quelle année la Savoie est-elle rattachée à la France par le traité de Turin ?",
+     "choices": [
+      "1792",
+      "1815",
+      "1860",
+      "1871"
+     ],
+     "answer": 2,
+     "explanation": "Le traité de Turin de 1860, suivi d'un plébiscite, rattache la Savoie et le comté de Nice à la France.",
+     "source": "turin"
+    },
+    {
+     "type": "recit",
+     "id": "ara-7",
+     "icon": "train",
+     "date": "1889",
+     "title": "Michelin à Clermont-Ferrand",
+     "text": "En 1889, les frères Édouard et André Michelin transforment l'entreprise familiale de Clermont-Ferrand en Michelin et Cie. Édouard invente en 1891 un pneu démontable pour bicyclette.",
+     "source": "edouardMichelin"
+    },
+    {
+     "type": "quiz",
+     "id": "ara-8",
+     "icon": "sun",
+     "question": "Quelle station accueille en 1924 la compétition reconnue ensuite comme les premiers Jeux olympiques d'hiver ?",
+     "choices": [
+      "Grenoble",
+      "Albertville",
+      "Chamonix",
+      "Courchevel"
+     ],
+     "answer": 2,
+     "explanation": "La « Semaine internationale des sports d'hiver » de Chamonix (1924) a été requalifiée Jeux olympiques d'hiver par le CIO en 1925.",
+     "source": "jo1924"
+    },
+    {
+     "type": "recit",
+     "id": "ara-9",
+     "icon": "helmet",
+     "date": "1940-1944",
+     "title": "Vichy, capitale de l'État français",
+     "text": "Après la défaite de 1940, le gouvernement de Philippe Pétain s'installe à Vichy, dans l'Allier. Le régime de Vichy collabore avec l'occupant jusqu'en 1944.",
+     "source": "vichy"
+    },
+    {
+     "type": "quiz",
+     "id": "ara-10",
+     "icon": "dagger",
+     "question": "Où Jean Moulin est-il arrêté par la Gestapo le 21 juin 1943 ?",
+     "choices": [
+      "À Lyon, place Bellecour",
+      "À Caluire, chez le docteur Dugoujon",
+      "À Clermont-Ferrand",
+      "À Grenoble"
+     ],
+     "answer": 1,
+     "explanation": "Jean Moulin est arrêté lors d'une réunion clandestine dans la maison du docteur Dugoujon, à Caluire, près de Lyon.",
+     "source": "dugoujon"
+    }
+   ],
+   "depts": [
+    {
+     "code": "01",
+     "name": "Ain",
+     "cards": []
+    },
+    {
+     "code": "03",
+     "name": "Allier",
+     "cards": []
+    },
+    {
+     "code": "07",
+     "name": "Ardèche",
+     "cards": []
+    },
+    {
+     "code": "15",
+     "name": "Cantal",
+     "cards": []
+    },
+    {
+     "code": "26",
+     "name": "Drôme",
+     "cards": []
+    },
+    {
+     "code": "38",
+     "name": "Isère",
+     "cards": []
+    },
+    {
+     "code": "42",
+     "name": "Loire",
+     "cards": []
+    },
+    {
+     "code": "43",
+     "name": "Haute-Loire",
+     "cards": []
+    },
+    {
+     "code": "63",
+     "name": "Puy-de-Dôme",
+     "cards": []
+    },
+    {
+     "code": "69",
+     "name": "Rhône",
+     "cards": []
+    },
+    {
+     "code": "73",
+     "name": "Savoie",
+     "cards": []
+    },
+    {
+     "code": "74",
+     "name": "Haute-Savoie",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "bfc",
+   "group": "metropole",
+   "name": "Bourgogne-Franche-Comté",
+   "chefLieu": "Dijon",
+   "icon": "tower",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "bfc-1",
+     "icon": "shield",
+     "date": "52 av. J.-C.",
+     "title": "Le siège d'Alésia",
+     "text": "À Alise-Sainte-Reine, en Côte-d'Or, César assiège Vercingétorix dans l'oppidum d'Alésia. La reddition du chef arverne scelle la conquête de la Gaule.",
+     "source": "alesia"
+    },
+    {
+     "type": "quiz",
+     "id": "bfc-2",
+     "icon": "menhir",
+     "question": "Quel peuple gaulois avait pour capitale Bibracte, sur le mont Beuvray ?",
+     "choices": [
+      "Les Arvernes",
+      "Les Éduens",
+      "Les Séquanes",
+      "Les Lingons"
+     ],
+     "answer": 1,
+     "explanation": "Bibracte, sur le mont Beuvray, était l'oppidum principal des Éduens.",
+     "source": "beuvray"
+    },
+    {
+     "type": "recit",
+     "id": "bfc-3",
+     "icon": "bell",
+     "date": "909 ou 910",
+     "title": "La fondation de Cluny",
+     "text": "Guillaume, duc d'Aquitaine, fonde l'abbaye de Cluny en 909 ou 910. Son abbatiale fut le plus grand édifice religieux d'Occident jusqu'à la reconstruction de Saint-Pierre de Rome.",
+     "source": "cluny"
+    },
+    {
+     "type": "quiz",
+     "id": "bfc-4",
+     "icon": "book",
+     "question": "Quel ordre monastique naît à Cîteaux, en Côte-d'Or, en 1098 ?",
+     "choices": [
+      "Les Bénédictins de Cluny",
+      "Les Cisterciens",
+      "Les Chartreux",
+      "Les Dominicains"
+     ],
+     "answer": 1,
+     "explanation": "Robert de Molesme fonde Cîteaux en 1098 : c'est le berceau de l'ordre cistercien, que Bernard de Clairvaux fait rayonner.",
+     "source": "citeaux"
+    },
+    {
+     "type": "recit",
+     "id": "bfc-5",
+     "icon": "palace",
+     "date": "1443",
+     "title": "Les Hospices de Beaune",
+     "text": "En 1443, Nicolas Rolin, chancelier du duc de Bourgogne, et son épouse Guigone de Salins fondent les Hospices de Beaune. Leur vente de vins, née en 1859, est devenue célèbre.",
+     "source": "venteBeaune"
+    },
+    {
+     "type": "quiz",
+     "id": "bfc-6",
+     "icon": "sword",
+     "question": "Où meurt Charles le Téméraire, dernier grand duc de Bourgogne, en 1477 ?",
+     "choices": [
+      "Devant Nancy",
+      "À Dijon",
+      "À Grandson",
+      "À Bruges"
+     ],
+     "answer": 0,
+     "explanation": "Charles le Téméraire est tué à la bataille de Nancy, en janvier 1477, face au duc de Lorraine.",
+     "source": "nancy1477"
+    },
+    {
+     "type": "recit",
+     "id": "bfc-7",
+     "icon": "scroll",
+     "date": "1678",
+     "title": "La Franche-Comté devient française",
+     "text": "Conquise par Louis XIV, la Franche-Comté, possession espagnole, est cédée à la France par les traités de Nimègue en 1678.",
+     "source": "nimegue"
+    },
+    {
+     "type": "quiz",
+     "id": "bfc-8",
+     "icon": "column",
+     "question": "Quel architecte conçoit la saline royale d'Arc-et-Senans, dans le Doubs ?",
+     "choices": [
+      "Jacques-Ange Gabriel",
+      "Claude-Nicolas Ledoux",
+      "Jules Hardouin-Mansart",
+      "Victor Louis"
+     ],
+     "answer": 1,
+     "explanation": "La saline royale d'Arc-et-Senans est l'œuvre de Claude-Nicolas Ledoux, qui en fit le cœur d'une cité idéale.",
+     "source": "arcSenans"
+    },
+    {
+     "type": "recit",
+     "id": "bfc-9",
+     "icon": "sun",
+     "date": "Vers 1827",
+     "title": "Niépce invente la photographie",
+     "text": "À Saint-Loup-de-Varennes, en Saône-et-Loire, Nicéphore Niépce fixe une vue depuis sa fenêtre : le « Point de vue du Gras », considéré comme la plus ancienne photographie conservée.",
+     "source": "pointGras"
+    },
+    {
+     "type": "quiz",
+     "id": "bfc-10",
+     "icon": "quill",
+     "question": "Dans quelle ville du Jura naît Louis Pasteur en 1822 ?",
+     "choices": [
+      "Besançon",
+      "Dole",
+      "Lons-le-Saunier",
+      "Arbois"
+     ],
+     "answer": 1,
+     "explanation": "Louis Pasteur naît à Dole en 1822 ; sa maison natale est aujourd'hui un musée. Il grandit ensuite à Arbois.",
+     "source": "pasteurDole"
+    }
+   ],
+   "depts": [
+    {
+     "code": "21",
+     "name": "Côte-d'Or",
+     "cards": []
+    },
+    {
+     "code": "25",
+     "name": "Doubs",
+     "cards": []
+    },
+    {
+     "code": "39",
+     "name": "Jura",
+     "cards": []
+    },
+    {
+     "code": "58",
+     "name": "Nièvre",
+     "cards": []
+    },
+    {
+     "code": "70",
+     "name": "Haute-Saône",
+     "cards": []
+    },
+    {
+     "code": "71",
+     "name": "Saône-et-Loire",
+     "cards": []
+    },
+    {
+     "code": "89",
+     "name": "Yonne",
+     "cards": []
+    },
+    {
+     "code": "90",
+     "name": "Territoire de Belfort",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "bre",
+   "group": "metropole",
+   "name": "Bretagne",
+   "chefLieu": "Rennes",
+   "icon": "menhir",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "bre-1",
+     "icon": "menhir",
+     "date": "Néolithique",
+     "title": "Les alignements de Carnac",
+     "text": "À Carnac, dans le Morbihan, des milliers de menhirs sont alignés sur plusieurs kilomètres. Ils ont été dressés au Néolithique.",
+     "source": "carnac"
+    },
+    {
+     "type": "quiz",
+     "id": "bre-2",
+     "icon": "crown",
+     "question": "Quels rois de France Anne de Bretagne épouse-t-elle successivement ?",
+     "choices": [
+      "Louis XI puis Charles VIII",
+      "Charles VIII puis Louis XII",
+      "Louis XII puis François Ier",
+      "François Ier puis Henri II"
+     ],
+     "answer": 1,
+     "explanation": "Duchesse de Bretagne, Anne épouse Charles VIII en 1491, puis Louis XII en 1499.",
+     "source": "anneBretagne"
+    },
+    {
+     "type": "recit",
+     "id": "bre-3",
+     "icon": "scroll",
+     "date": "1532",
+     "title": "L'union de la Bretagne à la France",
+     "text": "En 1532, le duché de Bretagne est uni à la couronne de France. La province conserve des privilèges, notamment fiscaux, et son parlement.",
+     "source": "unionBretagne"
+    },
+    {
+     "type": "quiz",
+     "id": "bre-4",
+     "icon": "boat",
+     "question": "De quel port breton part Jacques Cartier pour explorer le Canada en 1534 ?",
+     "choices": [
+      "Brest",
+      "Lorient",
+      "Saint-Malo",
+      "Vannes"
+     ],
+     "answer": 2,
+     "explanation": "Le Malouin Jacques Cartier quitte Saint-Malo en 1534 pour son premier voyage vers le Canada.",
+     "source": "chronoBretagne"
+    },
+    {
+     "type": "recit",
+     "id": "bre-5",
+     "icon": "banner",
+     "date": "1675",
+     "title": "La révolte des Bonnets rouges",
+     "text": "En 1675, des paysans de Basse-Bretagne se soulèvent contre de nouvelles taxes, dont le papier timbré. La révolte est durement réprimée.",
+     "source": "bonnetsRouges"
+    },
+    {
+     "type": "quiz",
+     "id": "bre-6",
+     "icon": "island",
+     "question": "Quelle île bretonne est l'une des cinq communes Compagnons de la Libération ?",
+     "choices": [
+      "Belle-Île",
+      "Ouessant",
+      "Île-de-Sein",
+      "Île de Batz"
+     ],
+     "answer": 2,
+     "explanation": "Île-de-Sein figure avec Nantes, Grenoble, Paris et Vassieux-en-Vercors parmi les cinq communes Compagnons de la Libération.",
+     "source": "ordreLib"
+    },
+    {
+     "type": "recit",
+     "id": "bre-7",
+     "icon": "radio",
+     "date": "1966",
+     "title": "L'usine marémotrice de la Rance",
+     "text": "Inaugurée par le général de Gaulle et mise en service en 1966, l'usine de la Rance produit de l'électricité grâce aux marées. Elle fut la plus puissante du monde pendant 45 ans.",
+     "source": "rance"
+    },
+    {
+     "type": "quiz",
+     "id": "bre-8",
+     "icon": "boat",
+     "question": "Quel pétrolier provoque une immense marée noire sur les côtes du Finistère en 1978 ?",
+     "choices": [
+      "Torrey Canyon",
+      "Erika",
+      "Amoco Cadiz",
+      "Prestige"
+     ],
+     "answer": 2,
+     "explanation": "L'Amoco Cadiz s'échoue en 1978 au large de Portsall, dans le Finistère, et souille des centaines de kilomètres de côtes.",
+     "source": "amoco"
+    },
+    {
+     "type": "recit",
+     "id": "bre-9",
+     "icon": "palace",
+     "date": "1994",
+     "title": "L'incendie du parlement de Bretagne",
+     "text": "En 1994, après une manifestation de marins-pêcheurs à Rennes, le palais du Parlement de Bretagne est ravagé par un incendie, probablement causé par une fusée de détresse.",
+     "source": "incendieRennes"
+    },
+    {
+     "type": "quiz",
+     "id": "bre-10",
+     "icon": "tower",
+     "question": "Dans quelle ville, aujourd'hui en Pays de la Loire, se dresse le château des ducs de Bretagne ?",
+     "choices": [
+      "Angers",
+      "Nantes",
+      "Laval",
+      "Saint-Nazaire"
+     ],
+     "answer": 1,
+     "explanation": "Le château des ducs de Bretagne se trouve à Nantes, ancienne capitale ducale.",
+     "source": "chateauDucs"
+    }
+   ],
+   "depts": [
+    {
+     "code": "22",
+     "name": "Côtes-d'Armor",
+     "cards": []
+    },
+    {
+     "code": "29",
+     "name": "Finistère",
+     "cards": []
+    },
+    {
+     "code": "35",
+     "name": "Ille-et-Vilaine",
+     "cards": []
+    },
+    {
+     "code": "56",
+     "name": "Morbihan",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "cvl",
+   "group": "metropole",
+   "name": "Centre-Val de Loire",
+   "chefLieu": "Orléans",
+   "icon": "palace",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "cvl-1",
+     "icon": "shield",
+     "date": "52 av. J.-C.",
+     "title": "Le siège d'Avaricum",
+     "text": "César assiège Avaricum, l'actuelle Bourges, capitale des Bituriges. La prise de la ville est l'un des épisodes majeurs de la guerre des Gaules.",
+     "source": "avaricum"
+    },
+    {
+     "type": "quiz",
+     "id": "cvl-2",
+     "icon": "bell",
+     "question": "Quel évêque de Tours, au IVe siècle, devient l'un des saints les plus vénérés de Gaule ?",
+     "choices": [
+      "Saint Denis",
+      "Saint Martin",
+      "Saint Remi",
+      "Saint Germain"
+     ],
+     "answer": 1,
+     "explanation": "Martin de Tours, célèbre pour avoir partagé son manteau, fut évêque de Tours et un grand évangélisateur de la Gaule.",
+     "source": "martinTours"
+    },
+    {
+     "type": "recit",
+     "id": "cvl-3",
+     "icon": "tower",
+     "date": "XIIe-XIIIe siècles",
+     "title": "La cathédrale de Chartres",
+     "text": "Chef-d'œuvre gothique, la cathédrale Notre-Dame de Chartres est célèbre pour ses vitraux médiévaux, dont Notre-Dame de la Belle Verrière.",
+     "source": "chartres"
+    },
+    {
+     "type": "quiz",
+     "id": "cvl-4",
+     "icon": "banner",
+     "question": "Quelle ville Jeanne d'Arc fait-elle libérer du siège anglais en mai 1429 ?",
+     "choices": [
+      "Bourges",
+      "Orléans",
+      "Tours",
+      "Blois"
+     ],
+     "answer": 1,
+     "explanation": "Le siège d'Orléans est levé le 8 mai 1429 : c'est la première grande victoire de Jeanne d'Arc.",
+     "source": "orleans"
+    },
+    {
+     "type": "recit",
+     "id": "cvl-5",
+     "icon": "coin",
+     "date": "XVe siècle",
+     "title": "Jacques Cœur, l'argentier du roi",
+     "text": "Marchand de Bourges, Jacques Cœur devient l'argentier de Charles VII et l'un des hommes les plus riches du royaume, avant sa disgrâce.",
+     "source": "jacquesCoeur"
+    },
+    {
+     "type": "quiz",
+     "id": "cvl-6",
+     "icon": "quill",
+     "question": "Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ?",
+     "choices": [
+      "Au château de Blois",
+      "Au Clos-Lucé, à Amboise",
+      "À Chambord",
+      "À Chenonceau"
+     ],
+     "answer": 1,
+     "explanation": "Léonard de Vinci s'installe au Clos-Lucé, près du château d'Amboise, où il meurt en 1519.",
+     "source": "closLuce"
+    },
+    {
+     "type": "recit",
+     "id": "cvl-7",
+     "icon": "palace",
+     "date": "1519",
+     "title": "Chambord, le rêve de François Ier",
+     "text": "François Ier lance en 1519 la construction de Chambord, en Loir-et-Cher. Son célèbre escalier à double révolution est souvent rapproché des idées de Léonard de Vinci.",
+     "source": "chambord"
+    },
+    {
+     "type": "quiz",
+     "id": "cvl-8",
+     "icon": "palace",
+     "question": "Quel château de la Loire enjambe le Cher sur une galerie à arches ?",
+     "choices": [
+      "Amboise",
+      "Chenonceau",
+      "Cheverny",
+      "Villandry"
+     ],
+     "answer": 1,
+     "explanation": "Le château de Chenonceau, lié à Diane de Poitiers et Catherine de Médicis, s'étend au-dessus du Cher.",
+     "source": "chenonceau"
+    },
+    {
+     "type": "recit",
+     "id": "cvl-9",
+     "icon": "quill",
+     "date": "XIXe siècle",
+     "title": "George Sand à Nohant",
+     "text": "Dans l'Indre, la romancière George Sand vit et écrit dans sa maison de Nohant, où elle reçoit Chopin, Liszt ou Delacroix. Le domaine se visite aujourd'hui.",
+     "source": "georgeSand"
+    },
+    {
+     "type": "quiz",
+     "id": "cvl-10",
+     "icon": "crown",
+     "question": "Quel souverain est surnommé le « roi de Bourges » avant d'être sacré à Reims en 1429 ?",
+     "choices": [
+      "Louis XI",
+      "Charles VI",
+      "Charles VII",
+      "Louis XII"
+     ],
+     "answer": 2,
+     "explanation": "Privé de Paris pendant la guerre de Cent Ans, Charles VII règne depuis le Berry : on le surnomme le « roi de Bourges ».",
+     "source": "jacquesCoeur"
+    }
+   ],
+   "depts": [
+    {
+     "code": "18",
+     "name": "Cher",
+     "cards": []
+    },
+    {
+     "code": "28",
+     "name": "Eure-et-Loir",
+     "cards": []
+    },
+    {
+     "code": "36",
+     "name": "Indre",
+     "cards": []
+    },
+    {
+     "code": "37",
+     "name": "Indre-et-Loire",
+     "cards": []
+    },
+    {
+     "code": "41",
+     "name": "Loir-et-Cher",
+     "cards": []
+    },
+    {
+     "code": "45",
+     "name": "Loiret",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "cor",
+   "group": "metropole",
+   "name": "Corse",
+   "chefLieu": "Ajaccio",
+   "icon": "island",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "cor-1",
+     "icon": "menhir",
+     "date": "Âge du bronze",
+     "title": "Les statues-menhirs de Filitosa",
+     "text": "En Corse-du-Sud, le site de Filitosa rassemble des statues-menhirs sculptées de visages et d'armes, parmi les plus célèbres de l'île.",
+     "source": "statuesCorse"
+    },
+    {
+     "type": "quiz",
+     "id": "cor-2",
+     "icon": "boat",
+     "question": "Quels Grecs fondent Alalia (Aléria) vers 565 av. J.-C. ?",
+     "choices": [
+      "Les Athéniens",
+      "Les Phocéens",
+      "Les Spartiates",
+      "Les Corinthiens"
+     ],
+     "answer": 1,
+     "explanation": "Selon la tradition reprise par les historiens, Alalia est une colonie fondée par les Phocéens vers 565 av. J.-C.",
+     "source": "alalia"
+    },
+    {
+     "type": "recit",
+     "id": "cor-3",
+     "icon": "scroll",
+     "date": "1755",
+     "title": "Pascal Paoli et la Corse indépendante",
+     "text": "En 1755, Pascal Paoli prend la tête de la Corse révoltée contre Gênes et la dote d'une constitution. L'île est indépendante de fait jusqu'en 1769.",
+     "source": "paoli"
+    },
+    {
+     "type": "quiz",
+     "id": "cor-4",
+     "icon": "scroll",
+     "question": "Par quel traité de 1768 Gênes cède-t-elle l'administration de la Corse à la France ?",
+     "choices": [
+      "Traité d'Utrecht",
+      "Traité de Versailles",
+      "Traité de Paris",
+      "Traité d'Aix-la-Chapelle"
+     ],
+     "answer": 1,
+     "explanation": "Par le traité de Versailles de 1768, la république de Gênes cède à Louis XV l'administration de l'île.",
+     "source": "corse1768"
+    },
+    {
+     "type": "recit",
+     "id": "cor-5",
+     "icon": "sword",
+     "date": "1769",
+     "title": "La bataille de Ponte-Novo",
+     "text": "En 1769, les troupes de Paoli sont battues par l'armée française à Ponte-Novo. Paoli part en exil et la Corse passe sous l'autorité du roi de France.",
+     "source": "ponteNovo"
+    },
+    {
+     "type": "quiz",
+     "id": "cor-6",
+     "icon": "bicorne",
+     "question": "Quel futur empereur naît à Ajaccio en 1769 ?",
+     "choices": [
+      "Louis-Napoléon Bonaparte",
+      "Napoléon Bonaparte",
+      "Joseph Bonaparte",
+      "Lucien Bonaparte"
+     ],
+     "answer": 1,
+     "explanation": "Napoléon Bonaparte naît à Ajaccio le 15 août 1769, l'année de la conquête française de l'île.",
+     "source": "napoleon"
+    },
+    {
+     "type": "recit",
+     "id": "cor-7",
+     "icon": "crown",
+     "date": "1794-1796",
+     "title": "Le royaume anglo-corse",
+     "text": "De 1794 à 1796, la Corse forme un royaume sous la couronne britannique, avec l'appui de Paoli revenu d'exil, avant le retour des Français.",
+     "source": "anglocorse"
+    },
+    {
+     "type": "quiz",
+     "id": "cor-8",
+     "icon": "helmet",
+     "question": "Quand la Corse est-elle libérée, devenant le premier département français libéré ?",
+     "choices": [
+      "Juin 1944",
+      "Septembre-octobre 1943",
+      "Novembre 1942",
+      "Août 1944"
+     ],
+     "answer": 1,
+     "explanation": "La Corse est libérée en septembre-octobre 1943 par la Résistance et les troupes françaises venues d'Afrique du Nord.",
+     "source": "libCorse"
+    },
+    {
+     "type": "recit",
+     "id": "cor-9",
+     "icon": "school",
+     "date": "1763 puis 1975",
+     "title": "L'université de Corte",
+     "text": "Décidée par la consulta paoliste de 1763, une université fonctionne à Corte avant de fermer après Ponte-Novo. L'actuelle université de Corse-Pascal-Paoli a été créée en 1975.",
+     "source": "univCorse"
+    },
+    {
+     "type": "quiz",
+     "id": "cor-10",
+     "icon": "ballot",
+     "question": "Quel type de collectivité remplace en 2018 la région et les deux départements de Corse ?",
+     "choices": [
+      "Un territoire d'outre-mer",
+      "Une collectivité territoriale unique",
+      "Une métropole",
+      "Un district"
+     ],
+     "answer": 1,
+     "explanation": "Depuis 2018, la Collectivité de Corse est une collectivité territoriale unique qui exerce les compétences de la région et des départements.",
+     "source": "ctu"
+    }
+   ],
+   "depts": [
+    {
+     "code": "2A",
+     "name": "Corse-du-Sud",
+     "cards": []
+    },
+    {
+     "code": "2B",
+     "name": "Haute-Corse",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "ges",
+   "group": "metropole",
+   "name": "Grand Est",
+   "chefLieu": "Strasbourg",
+   "icon": "bell",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "ges-1",
+     "icon": "bell",
+     "date": "Fin du Ve siècle",
+     "title": "Le baptême de Clovis à Reims",
+     "text": "Le roi franc Clovis est baptisé à Reims par l'évêque Remi. Reims devient ensuite la ville du sacre des rois de France.",
+     "source": "clovis"
+    },
+    {
+     "type": "quiz",
+     "id": "ges-2",
+     "icon": "scroll",
+     "question": "Quel texte de 842, prononcé à Strasbourg, est l'un des plus anciens écrits en langue romane ?",
+     "choices": [
+      "La Cantilène de sainte Eulalie",
+      "Les Serments de Strasbourg",
+      "La Chanson de Roland",
+      "Le traité de Verdun"
+     ],
+     "answer": 1,
+     "explanation": "Les Serments de Strasbourg, échangés en 842 par Charles le Chauve et Louis le Germanique, sont rédigés en langue romane et en langue tudesque.",
+     "source": "sermentsStrasbourg"
+    },
+    {
+     "type": "recit",
+     "id": "ges-3",
+     "icon": "banner",
+     "date": "Vers 1412",
+     "title": "Jeanne d'Arc naît à Domrémy",
+     "text": "Jeanne d'Arc naît à Domrémy, dans l'actuel département des Vosges, aux confins de la Champagne et de la Lorraine.",
+     "source": "jeanne"
+    },
+    {
+     "type": "quiz",
+     "id": "ges-4",
+     "icon": "palace",
+     "question": "Quel duc de Lorraine, ancien roi de Pologne, donne son nom à la grande place de Nancy ?",
+     "choices": [
+      "René II",
+      "Charles IV",
+      "Stanislas Leszczynski",
+      "Léopold Ier"
+     ],
+     "answer": 2,
+     "explanation": "Stanislas Leszczynski, beau-père de Louis XV et dernier duc de Lorraine, fait aménager la place qui porte son nom.",
+     "source": "stanislas"
+    },
+    {
+     "type": "recit",
+     "id": "ges-5",
+     "icon": "cockade",
+     "date": "1792",
+     "title": "La Marseillaise naît à Strasbourg",
+     "text": "En avril 1792, Rouget de Lisle compose à Strasbourg un chant de guerre pour l'armée du Rhin. Repris par les fédérés marseillais, il devient La Marseillaise.",
+     "source": "marseillaise"
+    },
+    {
+     "type": "quiz",
+     "id": "ges-6",
+     "icon": "sword",
+     "question": "Dans quel département se déroule la bataille de Valmy, le 20 septembre 1792 ?",
+     "choices": [
+      "La Meuse",
+      "La Marne",
+      "Les Ardennes",
+      "La Moselle"
+     ],
+     "answer": 1,
+     "explanation": "La victoire de Valmy, dans la Marne, arrête l'invasion prussienne ; la République est proclamée le lendemain.",
+     "source": "valmy"
+    },
+    {
+     "type": "recit",
+     "id": "ges-7",
+     "icon": "chain",
+     "date": "1871",
+     "title": "L'annexion de l'Alsace-Moselle",
+     "text": "Par le traité de Francfort de 1871, l'Alsace et une partie de la Lorraine, dont la Moselle, sont annexées par l'Empire allemand jusqu'en 1918.",
+     "source": "francfort"
+    },
+    {
+     "type": "quiz",
+     "id": "ges-8",
+     "icon": "helmet",
+     "question": "Quelle bataille de 1916, dans la Meuse, dure près de dix mois ?",
+     "choices": [
+      "La bataille de la Somme",
+      "La bataille de Verdun",
+      "La bataille de la Marne",
+      "Le Chemin des Dames"
+     ],
+     "answer": 1,
+     "explanation": "La bataille de Verdun, de février à décembre 1916, est devenue le symbole de la Grande Guerre en France.",
+     "source": "verdun1916"
+    },
+    {
+     "type": "recit",
+     "id": "ges-9",
+     "icon": "skull",
+     "date": "1941-1944",
+     "title": "Le camp du Struthof",
+     "text": "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.",
+     "source": "struthof"
+    },
+    {
+     "type": "quiz",
+     "id": "ges-10",
+     "icon": "ballot",
+     "question": "Quelle institution de l'Union européenne siège officiellement à Strasbourg ?",
+     "choices": [
+      "La Commission européenne",
+      "Le Parlement européen",
+      "La Banque centrale européenne",
+      "La Cour de justice"
+     ],
+     "answer": 1,
+     "explanation": "Strasbourg est le siège officiel du Parlement européen, qui y tient ses sessions plénières.",
+     "source": "institEurStras"
+    }
+   ],
+   "depts": [
+    {
+     "code": "08",
+     "name": "Ardennes",
+     "cards": []
+    },
+    {
+     "code": "10",
+     "name": "Aube",
+     "cards": []
+    },
+    {
+     "code": "51",
+     "name": "Marne",
+     "cards": []
+    },
+    {
+     "code": "52",
+     "name": "Haute-Marne",
+     "cards": []
+    },
+    {
+     "code": "54",
+     "name": "Meurthe-et-Moselle",
+     "cards": []
+    },
+    {
+     "code": "55",
+     "name": "Meuse",
+     "cards": []
+    },
+    {
+     "code": "57",
+     "name": "Moselle",
+     "cards": []
+    },
+    {
+     "code": "67",
+     "name": "Bas-Rhin",
+     "cards": []
+    },
+    {
+     "code": "68",
+     "name": "Haut-Rhin",
+     "cards": []
+    },
+    {
+     "code": "88",
+     "name": "Vosges",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "hdf",
+   "group": "metropole",
+   "name": "Hauts-de-France",
+   "chefLieu": "Lille",
+   "icon": "sword",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "hdf-1",
+     "icon": "crown",
+     "date": "486",
+     "title": "Clovis victorieux à Soissons",
+     "text": "En 486, Clovis bat Syagrius, dernier représentant du pouvoir romain en Gaule du Nord, près de Soissons. Le royaume franc s'étend vers la Seine.",
+     "source": "soissons486"
+    },
+    {
+     "type": "quiz",
+     "id": "hdf-2",
+     "icon": "sword",
+     "question": "Près de quelle ville Philippe Auguste remporte-t-il la bataille de Bouvines en 1214 ?",
+     "choices": [
+      "Amiens",
+      "Lille",
+      "Arras",
+      "Calais"
+     ],
+     "answer": 1,
+     "explanation": "Bouvines se trouve entre Lille et Tournai. La victoire du 27 juillet 1214 renforce le pouvoir capétien.",
+     "source": "bouvines"
+    },
+    {
+     "type": "recit",
+     "id": "hdf-3",
+     "icon": "tower",
+     "date": "1220",
+     "title": "La cathédrale d'Amiens",
+     "text": "Commencée en 1220, la cathédrale Notre-Dame d'Amiens est la plus vaste de France par son volume intérieur. Elle est inscrite au patrimoine mondial depuis 1981.",
+     "source": "amiens"
+    },
+    {
+     "type": "quiz",
+     "id": "hdf-4",
+     "icon": "shield",
+     "question": "Quel roi d'Angleterre assiège Calais en 1346-1347, épisode des « bourgeois de Calais » ?",
+     "choices": [
+      "Henri V",
+      "Édouard III",
+      "Richard II",
+      "Henri II"
+     ],
+     "answer": 1,
+     "explanation": "Édouard III prend Calais après un long siège ; la ville reste anglaise jusqu'en 1558.",
+     "source": "calais1347"
+    },
+    {
+     "type": "recit",
+     "id": "hdf-5",
+     "icon": "sword",
+     "date": "1415",
+     "title": "Le désastre d'Azincourt",
+     "text": "Le 25 octobre 1415, en Pas-de-Calais, l'armée d'Henri V d'Angleterre écrase la chevalerie française, grâce notamment à ses archers.",
+     "source": "azincourt"
+    },
+    {
+     "type": "quiz",
+     "id": "hdf-6",
+     "icon": "crown",
+     "question": "Quels rois se rencontrent au camp du Drap d'Or en 1520, près de Calais ?",
+     "choices": [
+      "Louis XII et Henri VII",
+      "François Ier et Henri VIII",
+      "Henri II et Édouard VI",
+      "François Ier et Charles Quint"
+     ],
+     "answer": 1,
+     "explanation": "En 1520, François Ier reçoit Henri VIII d'Angleterre dans un camp d'un luxe inouï, entre Guînes et Ardres.",
+     "source": "drapOr"
+    },
+    {
+     "type": "recit",
+     "id": "hdf-7",
+     "icon": "skull",
+     "date": "10 mars 1906",
+     "title": "La catastrophe de Courrières",
+     "text": "Un coup de poussier ravage les galeries de la Compagnie des mines de Courrières : 1 099 morts officiels, la pire catastrophe minière de l'histoire européenne.",
+     "source": "courrieres"
+    },
+    {
+     "type": "quiz",
+     "id": "hdf-8",
+     "icon": "helmet",
+     "question": "Quelle offensive franco-britannique de 1916 se déroule en Picardie ?",
+     "choices": [
+      "La bataille de Verdun",
+      "La bataille de la Somme",
+      "La bataille de l'Aisne",
+      "La bataille d'Arras"
+     ],
+     "answer": 1,
+     "explanation": "La bataille de la Somme, lancée le 1er juillet 1916, est l'une des plus meurtrières de la Première Guerre mondiale.",
+     "source": "somme"
+    },
+    {
+     "type": "recit",
+     "id": "hdf-9",
+     "icon": "scroll",
+     "date": "11 novembre 1918",
+     "title": "L'armistice de Rethondes",
+     "text": "L'armistice qui met fin aux combats de la Grande Guerre est signé dans un wagon, en forêt de Compiègne, dans l'Oise.",
+     "source": "armistice"
+    },
+    {
+     "type": "quiz",
+     "id": "hdf-10",
+     "icon": "boat",
+     "question": "De quel port sont évacués plus de 300 000 soldats alliés en mai-juin 1940 ?",
+     "choices": [
+      "Calais",
+      "Boulogne-sur-Mer",
+      "Dunkerque",
+      "Le Havre"
+     ],
+     "answer": 2,
+     "explanation": "L'évacuation de Dunkerque (opération Dynamo) permet de rembarquer vers l'Angleterre l'essentiel du corps expéditionnaire britannique et des soldats français.",
+     "source": "dunkerque"
+    }
+   ],
+   "depts": [
+    {
+     "code": "02",
+     "name": "Aisne",
+     "cards": []
+    },
+    {
+     "code": "59",
+     "name": "Nord",
+     "cards": []
+    },
+    {
+     "code": "60",
+     "name": "Oise",
+     "cards": []
+    },
+    {
+     "code": "62",
+     "name": "Pas-de-Calais",
+     "cards": []
+    },
+    {
+     "code": "80",
+     "name": "Somme",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "idf",
+   "group": "metropole",
+   "name": "Île-de-France",
+   "chefLieu": "Paris",
+   "icon": "palace",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "idf-1",
+     "icon": "boat",
+     "date": "Antiquité",
+     "title": "Lutèce, la ville des Parisii",
+     "text": "Lutèce est la ville gallo-romaine qui précède Paris, sur l'île de la Cité et la rive gauche. Son nom vient des Parisii, peuple gaulois installé sur la Seine.",
+     "source": "lutece"
+    },
+    {
+     "type": "quiz",
+     "id": "idf-2",
+     "icon": "shield",
+     "question": "Quelle sainte, selon la tradition, encourage les Parisiens face à Attila en 451 ?",
+     "choices": [
+      "Sainte Clotilde",
+      "Sainte Geneviève",
+      "Sainte Radegonde",
+      "Sainte Jeanne"
+     ],
+     "answer": 1,
+     "explanation": "En 451, Geneviève exhorte les habitants à ne pas fuir devant les Huns ; elle devient la patronne de Paris.",
+     "source": "paris451"
+    },
+    {
+     "type": "recit",
+     "id": "idf-3",
+     "icon": "crown",
+     "date": "Moyen Âge",
+     "title": "Saint-Denis, nécropole des rois",
+     "text": "La basilique Saint-Denis abrite les tombeaux de la plupart des rois de France. Son chevet, reconstruit sous l'abbé Suger, marque les débuts de l'art gothique.",
+     "source": "stDenis"
+    },
+    {
+     "type": "quiz",
+     "id": "idf-4",
+     "icon": "tower",
+     "question": "En quelle année commence la construction de Notre-Dame de Paris ?",
+     "choices": [
+      "1063",
+      "1163",
+      "1263",
+      "1363"
+     ],
+     "answer": 1,
+     "explanation": "Le chantier de la cathédrale Notre-Dame de Paris est lancé en 1163 sous l'évêque Maurice de Sully.",
+     "source": "notreDame"
+    },
+    {
+     "type": "recit",
+     "id": "idf-5",
+     "icon": "dagger",
+     "date": "24 août 1572",
+     "title": "Le massacre de la Saint-Barthélemy",
+     "text": "À Paris, des milliers de protestants sont massacrés à partir de la nuit du 24 août 1572, quelques jours après le mariage d'Henri de Navarre et de Marguerite de Valois.",
+     "source": "stBarth"
+    },
+    {
+     "type": "quiz",
+     "id": "idf-6",
+     "icon": "palace",
+     "question": "En quelle année Louis XIV installe-t-il la cour à Versailles ?",
+     "choices": [
+      "1661",
+      "1682",
+      "1715",
+      "1643"
+     ],
+     "answer": 1,
+     "explanation": "En 1682, Versailles devient la résidence officielle du roi et le siège du gouvernement.",
+     "source": "versailles"
+    },
+    {
+     "type": "recit",
+     "id": "idf-7",
+     "icon": "cockade",
+     "date": "14 juillet 1789",
+     "title": "La prise de la Bastille",
+     "text": "Le peuple parisien s'empare de la forteresse de la Bastille, symbole de l'arbitraire royal. Le 14 juillet devient fête nationale en 1880.",
+     "source": "bastille"
+    },
+    {
+     "type": "quiz",
+     "id": "idf-8",
+     "icon": "column",
+     "question": "Quel préfet de la Seine transforme Paris sous Napoléon III ?",
+     "choices": [
+      "Rambuteau",
+      "Haussmann",
+      "Frochot",
+      "Poubelle"
+     ],
+     "answer": 1,
+     "explanation": "Le baron Haussmann perce de grands boulevards et modernise Paris sous le Second Empire.",
+     "source": "haussmannTransf"
+    },
+    {
+     "type": "recit",
+     "id": "idf-9",
+     "icon": "tower",
+     "date": "1889",
+     "title": "La tour Eiffel",
+     "text": "Construite par l'entreprise de Gustave Eiffel pour l'Exposition universelle de 1889, la tour célèbre le centenaire de la Révolution. Elle devait être provisoire.",
+     "source": "expo1889"
+    },
+    {
+     "type": "quiz",
+     "id": "idf-10",
+     "icon": "banner",
+     "question": "Quel jour Paris est-il libéré en 1944 ?",
+     "choices": [
+      "6 juin",
+      "15 août",
+      "25 août",
+      "11 novembre"
+     ],
+     "answer": 2,
+     "explanation": "Le 25 août 1944, la garnison allemande capitule ; le lendemain, de Gaulle descend les Champs-Élysées.",
+     "source": "liberationParis"
+    }
+   ],
+   "depts": [
+    {
+     "code": "75",
+     "name": "Paris",
+     "cards": []
+    },
+    {
+     "code": "77",
+     "name": "Seine-et-Marne",
+     "cards": []
+    },
+    {
+     "code": "78",
+     "name": "Yvelines",
+     "cards": []
+    },
+    {
+     "code": "91",
+     "name": "Essonne",
+     "cards": []
+    },
+    {
+     "code": "92",
+     "name": "Hauts-de-Seine",
+     "cards": []
+    },
+    {
+     "code": "93",
+     "name": "Seine-Saint-Denis",
+     "cards": []
+    },
+    {
+     "code": "94",
+     "name": "Val-de-Marne",
+     "cards": []
+    },
+    {
+     "code": "95",
+     "name": "Val-d'Oise",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "nor",
+   "group": "metropole",
+   "name": "Normandie",
+   "chefLieu": "Rouen",
+   "icon": "boat",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "nor-1",
+     "icon": "bell",
+     "date": "708",
+     "title": "Le Mont-Saint-Michel",
+     "text": "Selon la tradition, Aubert, évêque d'Avranches, fonde en 708 un sanctuaire dédié à l'archange Michel sur le mont. L'abbaye est inscrite au patrimoine mondial en 1979.",
+     "source": "montStMichel"
+    },
+    {
+     "type": "quiz",
+     "id": "nor-2",
+     "icon": "scroll",
+     "question": "Quel chef viking reçoit en 911 le territoire qui deviendra la Normandie ?",
+     "choices": [
+      "Ragnar",
+      "Rollon",
+      "Harald",
+      "Sigefroi"
+     ],
+     "answer": 1,
+     "explanation": "Par le traité de Saint-Clair-sur-Epte, Charles le Simple confie à Rollon la région de Rouen.",
+     "source": "stClair"
+    },
+    {
+     "type": "recit",
+     "id": "nor-3",
+     "icon": "sword",
+     "date": "1066",
+     "title": "Guillaume conquiert l'Angleterre",
+     "text": "Le duc Guillaume de Normandie traverse la Manche et remporte la bataille d'Hastings en 1066. La tapisserie de Bayeux raconte cette conquête.",
+     "source": "bayeux"
+    },
+    {
+     "type": "quiz",
+     "id": "nor-4",
+     "icon": "crown",
+     "question": "Quel roi de France prend Rouen et conquiert la Normandie en 1204 ?",
+     "choices": [
+      "Louis VII",
+      "Philippe Auguste",
+      "Louis IX",
+      "Philippe le Bel"
+     ],
+     "answer": 1,
+     "explanation": "Philippe Auguste prend Rouen en 1204 et enlève la Normandie à Jean sans Terre.",
+     "source": "rouen1204"
+    },
+    {
+     "type": "recit",
+     "id": "nor-5",
+     "icon": "banner",
+     "date": "30 mai 1431",
+     "title": "Jeanne d'Arc brûlée à Rouen",
+     "text": "Capturée puis jugée par un tribunal ecclésiastique favorable aux Anglais, Jeanne d'Arc est brûlée vive sur la place du Vieux-Marché de Rouen.",
+     "source": "jeanne"
+    },
+    {
+     "type": "quiz",
+     "id": "nor-6",
+     "icon": "boat",
+     "question": "Quel roi fonde le port du Havre, d'abord appelé Havre de Grâce ?",
+     "choices": [
+      "Louis XI",
+      "François Ier",
+      "Henri IV",
+      "Louis XIV"
+     ],
+     "answer": 1,
+     "explanation": "François Ier fait créer le port, utilisable dès 1518 ; la ville s'appelle d'abord Le Havre de Grâce.",
+     "source": "histHavre"
+    },
+    {
+     "type": "recit",
+     "id": "nor-7",
+     "icon": "sun",
+     "date": "1872",
+     "title": "Impression, soleil levant",
+     "text": "Claude Monet peint le port du Havre au lever du jour. Le titre de ce tableau, exposé en 1874, donne son nom à l'impressionnisme.",
+     "source": "impression"
+    },
+    {
+     "type": "quiz",
+     "id": "nor-8",
+     "icon": "helmet",
+     "question": "Quel jour a lieu le débarquement allié sur les plages normandes ?",
+     "choices": [
+      "6 juin 1944",
+      "15 août 1944",
+      "8 mai 1945",
+      "25 août 1944"
+     ],
+     "answer": 0,
+     "explanation": "Le 6 juin 1944, les Alliés débarquent sur les plages du Calvados et de la Manche.",
+     "source": "debarquement"
+    },
+    {
+     "type": "recit",
+     "id": "nor-9",
+     "icon": "column",
+     "date": "1945-1964",
+     "title": "Le Havre reconstruit par Perret",
+     "text": "Détruit en 1944, le centre du Havre est reconstruit sous la direction d'Auguste Perret. Il est inscrit au patrimoine mondial de l'UNESCO en 2005.",
+     "source": "perret"
+    },
+    {
+     "type": "quiz",
+     "id": "nor-10",
+     "icon": "ballot",
+     "question": "En quelle année la Basse-Normandie et la Haute-Normandie fusionnent-elles en une seule région ?",
+     "choices": [
+      "1982",
+      "2004",
+      "2016",
+      "2010"
+     ],
+     "answer": 2,
+     "explanation": "Depuis le 1er janvier 2016, la Normandie forme une seule région administrative.",
+     "source": "normandieReg"
+    }
+   ],
+   "depts": [
+    {
+     "code": "14",
+     "name": "Calvados",
+     "cards": []
+    },
+    {
+     "code": "27",
+     "name": "Eure",
+     "cards": []
+    },
+    {
+     "code": "50",
+     "name": "Manche",
+     "cards": []
+    },
+    {
+     "code": "61",
+     "name": "Orne",
+     "cards": []
+    },
+    {
+     "code": "76",
+     "name": "Seine-Maritime",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "naq",
+   "group": "metropole",
+   "name": "Nouvelle-Aquitaine",
+   "chefLieu": "Bordeaux",
+   "icon": "crown",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "naq-1",
+     "icon": "bison",
+     "date": "Vers 17 000 ans",
+     "title": "La grotte de Lascaux",
+     "text": "En Dordogne, la grotte de Lascaux est ornée de centaines de peintures et gravures d'animaux. Découverte en 1940, elle est fermée au public pour la protéger.",
+     "source": "lascaux"
+    },
+    {
+     "type": "quiz",
+     "id": "naq-2",
+     "icon": "sword",
+     "question": "Qui arrête une armée omeyyade près de Poitiers en 732 ?",
+     "choices": [
+      "Pépin le Bref",
+      "Charles Martel",
+      "Charlemagne",
+      "Clovis"
+     ],
+     "answer": 1,
+     "explanation": "Charles Martel, maire du palais, l'emporte sur les troupes d'Abd al-Rahman entre Tours et Poitiers.",
+     "source": "poitiers"
+    },
+    {
+     "type": "recit",
+     "id": "naq-3",
+     "icon": "crown",
+     "date": "XIIe siècle",
+     "title": "Aliénor d'Aquitaine",
+     "text": "Duchesse d'Aquitaine, Aliénor épouse le roi Louis VII, puis Henri Plantagenêt, futur roi d'Angleterre. Son héritage fait passer l'Aquitaine aux Anglais.",
+     "source": "alienor"
+    },
+    {
+     "type": "quiz",
+     "id": "naq-4",
+     "icon": "sword",
+     "question": "Quelle bataille de 1453, en Gironde, met fin à la guerre de Cent Ans ?",
+     "choices": [
+      "Crécy",
+      "Castillon",
+      "Poitiers",
+      "Formigny"
+     ],
+     "answer": 1,
+     "explanation": "La victoire française de Castillon, en juillet 1453, entraîne la chute de Bordeaux et la fin de la présence anglaise en Guyenne.",
+     "source": "castillon"
+    },
+    {
+     "type": "recit",
+     "id": "naq-5",
+     "icon": "quill",
+     "date": "XVIe siècle",
+     "title": "Montaigne, maire de Bordeaux",
+     "text": "L'auteur des Essais, Michel de Montaigne, est imposé par le roi comme maire de Bordeaux, contre sa volonté. Il quitte la fonction en 1585.",
+     "source": "mairesBordeaux"
+    },
+    {
+     "type": "quiz",
+     "id": "naq-6",
+     "icon": "shield",
+     "question": "Quel ministre dirige le siège de La Rochelle protestante en 1627-1628 ?",
+     "choices": [
+      "Mazarin",
+      "Richelieu",
+      "Colbert",
+      "Sully"
+     ],
+     "answer": 1,
+     "explanation": "Le cardinal de Richelieu fait bâtir une digue pour affamer la ville, qui capitule en 1628.",
+     "source": "laRochelle"
+    },
+    {
+     "type": "recit",
+     "id": "naq-7",
+     "icon": "coin",
+     "date": "1767",
+     "title": "Le kaolin de Saint-Yrieix",
+     "text": "En 1767, du kaolin est découvert à Marcognac, près de Saint-Yrieix-la-Perche. Ce gisement est à l'origine de la porcelaine de Limoges.",
+     "source": "mineLimousin"
+    },
+    {
+     "type": "quiz",
+     "id": "naq-8",
+     "icon": "cockade",
+     "question": "Sous quel nom désigne-t-on le groupe de révolutionnaires dont plusieurs meneurs étaient députés de la Gironde ?",
+     "choices": [
+      "Les Montagnards",
+      "Les Girondins",
+      "Les Feuillants",
+      "Les Cordeliers"
+     ],
+     "answer": 1,
+     "explanation": "Les Girondins, dont plusieurs chefs venaient de la Gironde, sont éliminés par les Montagnards en juin 1793.",
+     "source": "gironde"
+    },
+    {
+     "type": "recit",
+     "id": "naq-9",
+     "icon": "skull",
+     "date": "10 juin 1944",
+     "title": "Le massacre d'Oradour-sur-Glane",
+     "text": "En Haute-Vienne, des soldats de la division SS Das Reich massacrent la population d'Oradour-sur-Glane. Le village en ruine est conservé comme lieu de mémoire.",
+     "source": "oradour"
+    },
+    {
+     "type": "quiz",
+     "id": "naq-10",
+     "icon": "sun",
+     "question": "Quelle dune, sur le bassin d'Arcachon, est la plus haute d'Europe ?",
+     "choices": [
+      "La dune de Lege",
+      "La dune du Pilat",
+      "La dune de Merlimont",
+      "La dune Marchand"
+     ],
+     "answer": 1,
+     "explanation": "La dune du Pilat, en Gironde, est la plus haute dune d'Europe.",
+     "source": "pilat"
+    }
+   ],
+   "depts": [
+    {
+     "code": "16",
+     "name": "Charente",
+     "cards": []
+    },
+    {
+     "code": "17",
+     "name": "Charente-Maritime",
+     "cards": []
+    },
+    {
+     "code": "19",
+     "name": "Corrèze",
+     "cards": []
+    },
+    {
+     "code": "23",
+     "name": "Creuse",
+     "cards": []
+    },
+    {
+     "code": "24",
+     "name": "Dordogne",
+     "cards": []
+    },
+    {
+     "code": "33",
+     "name": "Gironde",
+     "cards": []
+    },
+    {
+     "code": "40",
+     "name": "Landes",
+     "cards": []
+    },
+    {
+     "code": "47",
+     "name": "Lot-et-Garonne",
+     "cards": []
+    },
+    {
+     "code": "64",
+     "name": "Pyrénées-Atlantiques",
+     "cards": []
+    },
+    {
+     "code": "79",
+     "name": "Deux-Sèvres",
+     "cards": []
+    },
+    {
+     "code": "86",
+     "name": "Vienne",
+     "cards": []
+    },
+    {
+     "code": "87",
+     "name": "Haute-Vienne",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "occ",
+   "group": "metropole",
+   "name": "Occitanie",
+   "chefLieu": "Toulouse",
+   "icon": "tower",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "occ-1",
+     "icon": "biface",
+     "date": "Vers 450 000 ans",
+     "title": "L'Homme de Tautavel",
+     "text": "Dans la caune de l'Arago, à Tautavel (Pyrénées-Orientales), un crâne humain daté d'environ 450 000 ans est mis au jour en 1971.",
+     "source": "tautavel"
+    },
+    {
+     "type": "quiz",
+     "id": "occ-2",
+     "icon": "column",
+     "question": "En quelle année est fondée Narbo Martius (Narbonne), chef-lieu de la Narbonnaise ?",
+     "choices": [
+      "218 av. J.-C.",
+      "118 av. J.-C.",
+      "52 av. J.-C.",
+      "27 av. J.-C."
+     ],
+     "answer": 1,
+     "explanation": "Narbo Martius, colonie de droit romain, est fondée en 118 av. J.-C. et devient le chef-lieu de la province.",
+     "source": "narbonnaise"
+    },
+    {
+     "type": "recit",
+     "id": "occ-3",
+     "icon": "tower",
+     "date": "Moyen Âge",
+     "title": "La cité de Carcassonne",
+     "text": "Double enceinte de remparts et de tours, la cité de Carcassonne a été restaurée au XIXe siècle par Viollet-le-Duc.",
+     "source": "carcassonne"
+    },
+    {
+     "type": "quiz",
+     "id": "occ-4",
+     "icon": "dagger",
+     "question": "Quelle ville est saccagée en 1209, au début de la croisade des albigeois ?",
+     "choices": [
+      "Toulouse",
+      "Béziers",
+      "Albi",
+      "Narbonne"
+     ],
+     "answer": 1,
+     "explanation": "Le 22 juillet 1209, les croisés prennent Béziers et en massacrent les habitants.",
+     "source": "beziers"
+    },
+    {
+     "type": "recit",
+     "id": "occ-5",
+     "icon": "skull",
+     "date": "1244",
+     "title": "La chute de Montségur",
+     "text": "En 1244, la forteresse ariégeoise de Montségur capitule après un long siège. Plus de deux cents cathares refusant d'abjurer sont brûlés.",
+     "source": "montsegur"
+    },
+    {
+     "type": "quiz",
+     "id": "occ-6",
+     "icon": "boat",
+     "question": "Qui conçoit le canal du Midi, construit de 1666 à 1681 ?",
+     "choices": [
+      "Vauban",
+      "Pierre-Paul Riquet",
+      "Colbert",
+      "Sébastien Le Prestre"
+     ],
+     "answer": 1,
+     "explanation": "Pierre-Paul Riquet conçoit le canal, qui relie la Garonne à la Méditerranée ; il meurt avant son achèvement.",
+     "source": "canalMidi"
+    },
+    {
+     "type": "recit",
+     "id": "occ-7",
+     "icon": "bell",
+     "date": "1858",
+     "title": "Les apparitions de Lourdes",
+     "text": "En 1858, Bernadette Soubirous affirme avoir vu la Vierge dans la grotte de Massabielle, à Lourdes. La ville devient un grand lieu de pèlerinage.",
+     "source": "lourdes"
+    },
+    {
+     "type": "quiz",
+     "id": "occ-8",
+     "icon": "ballot",
+     "question": "De quelle ville minière du Tarn Jean Jaurès est-il le député ?",
+     "choices": [
+      "Albi",
+      "Castres",
+      "Carmaux",
+      "Mazamet"
+     ],
+     "answer": 2,
+     "explanation": "Né à Castres, Jean Jaurès est élu député de Carmaux, où il soutient les grèves des mineurs (1892-1895).",
+     "source": "greveCarmaux"
+    },
+    {
+     "type": "recit",
+     "id": "occ-9",
+     "icon": "banner",
+     "date": "1907",
+     "title": "La révolte des vignerons",
+     "text": "En 1907, la crise du vin pousse les vignerons du Languedoc à de gigantesques manifestations, menées par Marcelin Albert.",
+     "source": "vignerons"
+    },
+    {
+     "type": "quiz",
+     "id": "occ-10",
+     "icon": "sun",
+     "question": "De quelle ville décolle en 1969 le prototype du Concorde pour son premier vol ?",
+     "choices": [
+      "Bordeaux",
+      "Paris",
+      "Toulouse",
+      "Marseille"
+     ],
+     "answer": 2,
+     "explanation": "Le Concorde 001, piloté par André Turcat, effectue son premier vol au-dessus de Toulouse en 1969.",
+     "source": "concorde"
+    }
+   ],
+   "depts": [
+    {
+     "code": "09",
+     "name": "Ariège",
+     "cards": []
+    },
+    {
+     "code": "11",
+     "name": "Aude",
+     "cards": []
+    },
+    {
+     "code": "12",
+     "name": "Aveyron",
+     "cards": []
+    },
+    {
+     "code": "30",
+     "name": "Gard",
+     "cards": []
+    },
+    {
+     "code": "31",
+     "name": "Haute-Garonne",
+     "cards": []
+    },
+    {
+     "code": "32",
+     "name": "Gers",
+     "cards": []
+    },
+    {
+     "code": "34",
+     "name": "Hérault",
+     "cards": []
+    },
+    {
+     "code": "46",
+     "name": "Lot",
+     "cards": []
+    },
+    {
+     "code": "48",
+     "name": "Lozère",
+     "cards": []
+    },
+    {
+     "code": "65",
+     "name": "Hautes-Pyrénées",
+     "cards": []
+    },
+    {
+     "code": "66",
+     "name": "Pyrénées-Orientales",
+     "cards": []
+    },
+    {
+     "code": "81",
+     "name": "Tarn",
+     "cards": []
+    },
+    {
+     "code": "82",
+     "name": "Tarn-et-Garonne",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "pdl",
+   "group": "metropole",
+   "name": "Pays de la Loire",
+   "chefLieu": "Nantes",
+   "icon": "palace",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "pdl-1",
+     "icon": "bell",
+     "date": "1101",
+     "title": "L'abbaye de Fontevraud",
+     "text": "Fondée en 1101 par Robert d'Arbrissel, l'abbaye de Fontevraud abrite les gisants d'Henri II, de Richard Cœur de Lion et d'Aliénor d'Aquitaine.",
+     "source": "fontevraud"
+    },
+    {
+     "type": "quiz",
+     "id": "pdl-2",
+     "icon": "scroll",
+     "question": "Quelle célèbre tapisserie médiévale est conservée au château d'Angers ?",
+     "choices": [
+      "La tapisserie de Bayeux",
+      "La tenture de l'Apocalypse",
+      "La Dame à la licorne",
+      "La tenture de Saint-Étienne"
+     ],
+     "answer": 1,
+     "explanation": "La tenture de l'Apocalypse, commandée par le duc Louis Ier d'Anjou au XIVe siècle, est exposée au château d'Angers.",
+     "source": "apocalypse"
+    },
+    {
+     "type": "recit",
+     "id": "pdl-3",
+     "icon": "scroll",
+     "date": "1598",
+     "title": "L'édit de Nantes",
+     "text": "En 1598, Henri IV signe à Nantes un édit qui accorde aux protestants la liberté de culte dans certains lieux et met fin aux guerres de Religion.",
+     "source": "nantes"
+    },
+    {
+     "type": "quiz",
+     "id": "pdl-4",
+     "icon": "banner",
+     "question": "Quel soulèvement contre la Révolution embrase l'ouest à partir de 1793 ?",
+     "choices": [
+      "La Fronde",
+      "La guerre de Vendée",
+      "La chouannerie normande",
+      "La révolte des canuts"
+     ],
+     "answer": 1,
+     "explanation": "La guerre de Vendée oppose à partir de 1793 les insurgés royalistes aux troupes républicaines.",
+     "source": "vendee"
+    },
+    {
+     "type": "recit",
+     "id": "pdl-5",
+     "icon": "book",
+     "date": "1828",
+     "title": "Jules Verne, enfant de Nantes",
+     "text": "Jules Verne naît à Nantes en 1828. L'auteur des Voyages extraordinaires a grandi au bord de la Loire, près du port.",
+     "source": "verneMaison"
+    },
+    {
+     "type": "quiz",
+     "id": "pdl-6",
+     "icon": "sun",
+     "question": "En quelle année se court la première édition des 24 Heures du Mans ?",
+     "choices": [
+      "1906",
+      "1923",
+      "1949",
+      "1955"
+     ],
+     "answer": 1,
+     "explanation": "La première édition des 24 Heures du Mans a lieu en 1923.",
+     "source": "mans1923"
+    },
+    {
+     "type": "recit",
+     "id": "pdl-7",
+     "icon": "boat",
+     "date": "1935",
+     "title": "Le paquebot Normandie",
+     "text": "Construit aux chantiers de Penhoët à Saint-Nazaire, le Normandie remporte le Ruban bleu lors de son voyage inaugural en 1935, seul paquebot français à l'obtenir.",
+     "source": "paquebotNormandie"
+    },
+    {
+     "type": "quiz",
+     "id": "pdl-8",
+     "icon": "helmet",
+     "question": "Quel port est visé par le raid commando britannique du 28 mars 1942 (opération Chariot) ?",
+     "choices": [
+      "Brest",
+      "Lorient",
+      "Saint-Nazaire",
+      "La Rochelle"
+     ],
+     "answer": 2,
+     "explanation": "Le destroyer HMS Campbeltown, bourré d'explosifs, est lancé contre la forme Joubert de Saint-Nazaire.",
+     "source": "chariot"
+    },
+    {
+     "type": "recit",
+     "id": "pdl-9",
+     "icon": "chain",
+     "date": "XVIIIe siècle",
+     "title": "Nantes et la traite négrière",
+     "text": "Nantes est le premier port négrier français : 1 744 expéditions de traite, soit 41 % du total national. Un mémorial de l'abolition de l'esclavage se dresse quai de la Fosse.",
+     "source": "traiteNantes"
+    },
+    {
+     "type": "quiz",
+     "id": "pdl-10",
+     "icon": "chain",
+     "question": "Sur quel quai de Nantes se trouve le Mémorial de l'abolition de l'esclavage ?",
+     "choices": [
+      "Quai de la Fosse",
+      "Quai des Chartrons",
+      "Quai de la Loire",
+      "Quai Saint-Pierre"
+     ],
+     "answer": 0,
+     "explanation": "Le Mémorial a été inauguré quai de la Fosse, d'où partaient de nombreux navires négriers.",
+     "source": "traiteNantes"
+    }
+   ],
+   "depts": [
+    {
+     "code": "44",
+     "name": "Loire-Atlantique",
+     "cards": []
+    },
+    {
+     "code": "49",
+     "name": "Maine-et-Loire",
+     "cards": []
+    },
+    {
+     "code": "53",
+     "name": "Mayenne",
+     "cards": []
+    },
+    {
+     "code": "72",
+     "name": "Sarthe",
+     "cards": []
+    },
+    {
+     "code": "85",
+     "name": "Vendée",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "pac",
+   "group": "metropole",
+   "name": "Provence-Alpes-Côte d'Azur",
+   "chefLieu": "Marseille",
+   "icon": "sun",
+   "cards": [
+    {
+     "type": "recit",
+     "id": "pac-1",
+     "icon": "bison",
+     "date": "Vers 27 000 et 19 000 ans",
+     "title": "La grotte Cosquer",
+     "text": "Près de Marseille, la grotte Cosquer s'ouvre à 37 mètres sous la mer. Son entrée, trouvée en 1985 par Henri Cosquer, cache des mains négatives et des animaux peints.",
+     "source": "cosquer"
+    },
+    {
+     "type": "quiz",
+     "id": "pac-2",
+     "icon": "boat",
+     "question": "Quels Grecs fondent Massalia, l'actuelle Marseille, vers 600 av. J.-C. ?",
+     "choices": [
+      "Les Athéniens",
+      "Les Phocéens",
+      "Les Crétois",
+      "Les Romains"
+     ],
+     "answer": 1,
+     "explanation": "Massalia est fondée vers 600 av. J.-C. par des marins grecs venus de Phocée, en Asie Mineure.",
+     "source": "marseilleAntique"
+    },
+    {
+     "type": "recit",
+     "id": "pac-3",
+     "icon": "column",
+     "date": "Ier siècle av. J.-C.",
+     "title": "Le théâtre antique d'Orange",
+     "text": "Bâti sous Auguste, le théâtre d'Orange a conservé son mur de scène, chose rare. Il est inscrit au patrimoine mondial depuis 1981.",
+     "source": "orange"
+    },
+    {
+     "type": "quiz",
+     "id": "pac-4",
+     "icon": "bell",
+     "question": "Quelle ville accueille les papes au XIVe siècle, qui y font bâtir un immense palais ?",
+     "choices": [
+      "Arles",
+      "Avignon",
+      "Aix-en-Provence",
+      "Carpentras"
+     ],
+     "answer": 1,
+     "explanation": "Au XIVe siècle, les papes résident à Avignon, où ils élèvent le palais des papes.",
+     "source": "palaisPapes"
+    },
+    {
+     "type": "recit",
+     "id": "pac-5",
+     "icon": "crown",
+     "date": "1481",
+     "title": "La Provence devient française",
+     "text": "À la mort de Charles III du Maine en 1481, le comté de Provence revient au roi Louis XI. Il est ensuite uni au royaume.",
+     "source": "comteProvence"
+    },
+    {
+     "type": "quiz",
+     "id": "pac-6",
+     "icon": "cockade",
+     "question": "Quels soldats popularisent en 1792 le chant qui deviendra La Marseillaise ?",
+     "choices": [
+      "Les gardes suisses",
+      "Les fédérés marseillais",
+      "Les sans-culottes parisiens",
+      "Les soldats de Valmy"
+     ],
+     "answer": 1,
+     "explanation": "Les fédérés de Marseille chantent l'hymne en montant à Paris, d'où son nom.",
+     "source": "marseillaise"
+    },
+    {
+     "type": "recit",
+     "id": "pac-7",
+     "icon": "ballot",
+     "date": "1860",
+     "title": "Nice choisit la France",
+     "text": "Après le traité de Turin, un plébiscite approuve en 1860 l'annexion du comté de Nice à la France. Le département des Alpes-Maritimes est recréé.",
+     "source": "niceAnnex"
+    },
+    {
+     "type": "quiz",
+     "id": "pac-8",
+     "icon": "sun",
+     "question": "Quelle montagne Paul Cézanne a-t-il peinte des dizaines de fois ?",
+     "choices": [
+      "Le mont Ventoux",
+      "La montagne Sainte-Victoire",
+      "Le massif de l'Estérel",
+      "Les Alpilles"
+     ],
+     "answer": 1,
+     "explanation": "Cézanne a représenté la montagne Sainte-Victoire, près d'Aix-en-Provence, dans de nombreux tableaux.",
+     "source": "cezanne"
+    },
+    {
+     "type": "recit",
+     "id": "pac-9",
+     "icon": "helmet",
+     "date": "15 août 1944",
+     "title": "Le débarquement de Provence",
+     "text": "Les Alliés, dont l'armée française de De Lattre, débarquent sur les côtes du Var. Toulon et Marseille sont libérées dès la fin août.",
+     "source": "provence1944"
+    },
+    {
+     "type": "quiz",
+     "id": "pac-10",
+     "icon": "radio",
+     "question": "En quelle année se tient la première édition effective du Festival de Cannes ?",
+     "choices": [
+      "1939",
+      "1946",
+      "1959",
+      "1968"
+     ],
+     "answer": 1,
+     "explanation": "Prévue en 1939 mais annulée par la guerre, la première édition a lieu du 20 septembre au 5 octobre 1946.",
+     "source": "cannes1946"
+    }
+   ],
+   "depts": [
+    {
+     "code": "04",
+     "name": "Alpes-de-Haute-Provence",
+     "cards": []
+    },
+    {
+     "code": "05",
+     "name": "Hautes-Alpes",
+     "cards": []
+    },
+    {
+     "code": "06",
+     "name": "Alpes-Maritimes",
+     "cards": []
+    },
+    {
+     "code": "13",
+     "name": "Bouches-du-Rhône",
+     "cards": []
+    },
+    {
+     "code": "83",
+     "name": "Var",
+     "cards": []
+    },
+    {
+     "code": "84",
+     "name": "Vaucluse",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "gp",
+   "group": "drom",
+   "name": "Guadeloupe",
+   "code": "971",
+   "chefLieu": "",
+   "icon": "island",
+   "cards": [],
+   "depts": []
+  },
+  {
+   "id": "mq",
+   "group": "drom",
+   "name": "Martinique",
+   "code": "972",
+   "chefLieu": "",
+   "icon": "island",
+   "cards": [],
+   "depts": []
+  },
+  {
+   "id": "gf",
+   "group": "drom",
+   "name": "Guyane",
+   "code": "973",
+   "chefLieu": "",
+   "icon": "island",
+   "cards": [],
+   "depts": []
+  },
+  {
+   "id": "re",
+   "group": "drom",
+   "name": "La Réunion",
+   "code": "974",
+   "chefLieu": "",
+   "icon": "island",
+   "cards": [],
+   "depts": []
+  },
+  {
+   "id": "yt",
+   "group": "drom",
+   "name": "Mayotte",
+   "code": "976",
+   "chefLieu": "",
+   "icon": "island",
+   "cards": [],
+   "depts": []
+  }
+ ]
+}

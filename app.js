@@ -66,9 +66,9 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "map-screen", "regions-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "map-screen", "regions-screen", "region-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
-  const TAB_OF = { home: "home", "sources-screen": "home", "map-screen": "map", "regions-screen": "regions" };
+  const TAB_OF = { home: "home", "sources-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions" };
   function show(id) {
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
     const tab = TAB_OF[id] || null;
@@ -114,9 +114,12 @@
   let session = null;
   let observer = null;
 
+  // ch : un chapitre de main.json ou un « deck » de l'onglet Régions
+  // ({ id, title, period, icon, cards, origin: "regions", onClose, onEnd }).
+  const isRegional = (ch) => ch.origin === "regions";
   function startChapter(ch, { restart = false } = {}) {
     let start = 0;
-    if (!restart && state.current && state.current.chapter === ch.id) start = state.current.index || 0;
+    if (!restart && !isRegional(ch) && state.current && state.current.chapter === ch.id) start = state.current.index || 0;
     if (!restart && start === 0) {
       // reprendre à la première carte non terminée
       const firstTodo = ch.cards.findIndex((c) => !state.done[c.id]);
@@ -125,7 +128,7 @@
     if (start >= ch.cards.length) start = 0;
 
     session = { ch, start, rendered: start, xp: 0, asked: 0, right: 0, seen: new Set() };
-    state.current = { chapter: ch.id, index: start };
+    if (!isRegional(ch)) state.current = { chapter: ch.id, index: start };
     save();
 
     $("#feed").innerHTML = "";
@@ -201,7 +204,7 @@
     const { ch } = session;
     return `<article class="card finish">
       ${icon(ch.icon)}
-      <h3>Chapitre terminé</h3>
+      <h3>${isRegional(ch) ? "Série terminée" : "Chapitre terminé"}</h3>
       <p>Vous avez parcouru « ${esc(ch.title)} ». Voyons votre bilan.</p>
       <button class="btn-primary" type="button" data-action="end">Voir mon bilan</button>
     </article>`;
@@ -258,7 +261,7 @@
         const card = entry.target.firstElementChild;
         if (card.classList.contains("finish")) { updateSessionBar(session.ch.cards.length); return; }
         const index = Number(card.dataset.index);
-        state.current = { chapter: session.ch.id, index };
+        if (!isRegional(session.ch)) state.current = { chapter: session.ch.id, index };
         updateSessionBar(index);
         // Un récit est terminé dès qu'il est vu ; ceux déjà dépassés aussi.
         let changed = false;
@@ -289,6 +292,7 @@
   /* ---------- Fin de session ---------- */
   function endSession() {
     const { ch } = session;
+    if (isRegional(ch)) { endRegional(ch); return; }
     const i = chapterIndex(ch.id);
     const following = CHAPTERS[i + 1] || null;
     state.current = following ? { chapter: following.id, index: 0 } : null;
@@ -302,7 +306,10 @@
     const pct = chapterPct(ch);
     $("#end-period").textContent = ch.title;
     $("#end-pct").textContent = pct + " %";
+    $("#end-global").previousElementSibling.textContent = "Histoire de France";
     $("#end-global").textContent = globalPct() + " %";
+    $("#home-btn").textContent = "Retour à l'accueil";
+    $("#home-btn").onclick = goHome;
     $("#end-bar").style.width = "0";
     $("#end-global-bar").style.width = "0";
 
@@ -315,6 +322,34 @@
     requestAnimationFrame(() => requestAnimationFrame(() => {
       $("#end-bar").style.width = pct + "%";
       $("#end-global-bar").style.width = globalPct() + "%";
+    }));
+  }
+
+  // Bilan d'un deck régional : même écran, progression du deck et de sa région.
+  function endRegional(ch) {
+    $("#end-icon").innerHTML = icon(ch.icon);
+    $("#end-chapter").textContent = `${ch.title} · ${ch.period}`;
+    $("#end-xp").textContent = fmt(session.xp);
+    $("#end-score").textContent = `${session.right}/${session.asked}`;
+    $("#end-streak").textContent = fmt(currentStreak());
+    const pct = Math.round((ch.cards.filter((c) => state.done[c.id]).length / ch.cards.length) * 100);
+    const scope = ch.scope(); // { label, pct } : progression de la région entière
+    $("#end-period").textContent = ch.title;
+    $("#end-pct").textContent = pct + " %";
+    $("#end-global").previousElementSibling.textContent = scope.label;
+    $("#end-global").textContent = scope.pct + " %";
+    $("#end-bar").style.width = "0";
+    $("#end-global-bar").style.width = "0";
+    const next = ch.next();
+    const nextBtn = $("#next-btn");
+    nextBtn.textContent = next ? `Continuer : ${next.title}` : `Retour : ${scope.back}`;
+    nextBtn.onclick = () => (next ? startChapter(next) : ch.onClose());
+    $("#home-btn").textContent = next ? `Retour : ${scope.back}` : "Toutes les régions";
+    $("#home-btn").onclick = next ? ch.onClose : ch.onList;
+    show("end-screen");
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      $("#end-bar").style.width = pct + "%";
+      $("#end-global-bar").style.width = scope.pct + "%";
     }));
   }
 
@@ -350,8 +385,8 @@
     const ch = CHAPTERS[chapterIndex(b.dataset.chapter)];
     startChapter(ch, { restart: chapterDone(ch) === ch.cards.length });
   });
-  $("#close-feed").addEventListener("click", goHome);
-  $("#home-btn").addEventListener("click", goHome);
+  $("#close-feed").addEventListener("click", () => (session && isRegional(session.ch) ? session.ch.onClose() : goHome()));
+  $("#home-btn").onclick = goHome;
   $("#open-sources").addEventListener("click", () => { renderSources(); show("sources-screen"); });
   $("#close-sources").addEventListener("click", goHome);
   $("#reset-btn").addEventListener("click", () => {
@@ -373,8 +408,19 @@
     const tab = b.dataset.tab;
     if (tab === "home") goHome();
     else if (tab === "map") openMap();
-    else show("regions-screen");
+    else openRegions();
   }));
+
+  /* ---------- Onglet Régions (logique dans regions.js) ---------- */
+  function openRegions() {
+    window.HistoRegions.open({
+      state: () => state,
+      save,
+      show,
+      startDeck: (deck, opts) => startChapter(deck, opts),
+      addSources: (src) => Object.assign(SOURCES, src),
+    });
+  }
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */
   function openMap() {

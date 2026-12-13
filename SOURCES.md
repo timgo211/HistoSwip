@@ -238,3 +238,415 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [« Liste des préfets de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_de_la_Haute-Garonne)
 - [« Liste des préfets de la Loire-Atlantique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_de_la_Loire-Atlantique)
 - [« Liste des préfets des Bouches-du-Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_des_Bouches-du-Rh%C3%B4ne)
+
+<!-- regions:start -->
+## Onglet Régions
+
+Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, puis départements. Chaque source est suivie des cartes qui l'utilisent.
+
+### Auvergne-Rhône-Alpes — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Grotte Chauvet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_Chauvet) — Les fresques de la grotte Chauvet
+- [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie) — Quiz : Où Vercingétorix tient-il tête à César en 52 av. J.-C., près de l'actuelle Clermont-Ferrand ?
+- [« Lyon pendant l'Antiquité », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9) — Lugdunum, capitale des Gaules
+- [« Concile de Clermont », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Concile_de_Clermont) — Quiz : Quel pape appelle à la première croisade lors du concile de Clermont, en 1095 ?
+- [« Révolte des canuts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volte_des_canuts) — La révolte des canuts
+- [« Traité de Turin (1860) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Turin_(1860)) — Quiz : En quelle année la Savoie est-elle rattachée à la France par le traité de Turin ?
+- [« Édouard Michelin (1859-1940) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89douard_Michelin_(1859-1940)) — Michelin à Clermont-Ferrand
+- [« Jeux olympiques d'hiver de 1924 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeux_olympiques_d'hiver_de_1924) — Quiz : Quelle station accueille en 1924 la compétition reconnue ensuite comme les premiers Jeux olympiques d'hiver ?
+- [« Régime de Vichy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9gime_de_Vichy) — Vichy, capitale de l'État français
+- [« Maison du docteur Dugoujon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_du_docteur_Dugoujon) — Quiz : Où Jean Moulin est-il arrêté par la Gestapo le 21 juin 1943 ?
+
+**Ain (01)** : à venir.
+
+**Allier (03)** : à venir.
+
+**Ardèche (07)** : à venir.
+
+**Cantal (15)** : à venir.
+
+**Drôme (26)** : à venir.
+
+**Isère (38)** : à venir.
+
+**Loire (42)** : à venir.
+
+**Haute-Loire (43)** : à venir.
+
+**Puy-de-Dôme (63)** : à venir.
+
+**Rhône (69)** : à venir.
+
+**Savoie (73)** : à venir.
+
+**Haute-Savoie (74)** : à venir.
+
+### Bourgogne-Franche-Comté — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia) — Le siège d'Alésia
+- [« Mont Beuvray », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mont_Beuvray) — Quiz : Quel peuple gaulois avait pour capitale Bibracte, sur le mont Beuvray ?
+- [« Abbaye de Cluny », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_de_Cluny) — La fondation de Cluny
+- [« Abbaye de Cîteaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux) — Quiz : Quel ordre monastique naît à Cîteaux, en Côte-d'Or, en 1098 ?
+- [« Vente des hospices de Beaune », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vente_des_hospices_de_Beaune) — Les Hospices de Beaune
+- [« Bataille de Nancy (1477) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Nancy_(1477)) — Quiz : Où meurt Charles le Téméraire, dernier grand duc de Bourgogne, en 1477 ?
+- [« Traités de Nimègue », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue) — La Franche-Comté devient française
+- [« Saline royale d'Arc-et-Senans », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Saline_royale_d'Arc-et-Senans) — Quiz : Quel architecte conçoit la saline royale d'Arc-et-Senans, dans le Doubs ?
+- [« Point de vue du Gras », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras) — Niépce invente la photographie
+- [« Maison de Louis Pasteur à Dole », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_de_Louis_Pasteur_%C3%A0_Dole) — Quiz : Dans quelle ville du Jura naît Louis Pasteur en 1822 ?
+
+**Côte-d'Or (21)** : à venir.
+
+**Doubs (25)** : à venir.
+
+**Jura (39)** : à venir.
+
+**Nièvre (58)** : à venir.
+
+**Haute-Saône (70)** : à venir.
+
+**Saône-et-Loire (71)** : à venir.
+
+**Yonne (89)** : à venir.
+
+**Territoire de Belfort (90)** : à venir.
+
+### Bretagne — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Alignements de Carnac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Alignements_de_Carnac) — Les alignements de Carnac
+- [« Anne de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Anne_de_Bretagne) — Quiz : Quels rois de France Anne de Bretagne épouse-t-elle successivement ?
+- [« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Union_de_la_Bretagne_%C3%A0_la_France) — L'union de la Bretagne à la France
+- [« Chronologie de la Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_la_Bretagne) — Quiz : De quel port breton part Jacques Cartier pour explorer le Canada en 1534 ?
+- [« La Révolte des bonnets rouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges) — La révolte des Bonnets rouges
+- [« Ordre de la Libération », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordre_de_la_Lib%C3%A9ration) — Quiz : Quelle île bretonne est l'une des cinq communes Compagnons de la Libération ?
+- [« Usine marémotrice de la Rance », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance) — L'usine marémotrice de la Rance
+- [« Amoco Cadiz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Naufrage_de_l'Amoco_Cadiz) — Quiz : Quel pétrolier provoque une immense marée noire sur les côtes du Finistère en 1978 ?
+- [« Incendie du palais du Parlement de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Incendie_du_palais_du_Parlement_de_Bretagne) — L'incendie du parlement de Bretagne
+- [« Château des ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_des_ducs_de_Bretagne) — Quiz : Dans quelle ville, aujourd'hui en Pays de la Loire, se dresse le château des ducs de Bretagne ?
+
+**Côtes-d'Armor (22)** : à venir.
+
+**Finistère (29)** : à venir.
+
+**Ille-et-Vilaine (35)** : à venir.
+
+**Morbihan (56)** : à venir.
+
+### Centre-Val de Loire — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Siège d'Avaricum », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Avaricum) — Le siège d'Avaricum
+- [« Martin de Tours », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Martin_de_Tours) — Quiz : Quel évêque de Tours, au IVe siècle, devient l'un des saints les plus vénérés de Gaule ?
+- [« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres) — La cathédrale de Chartres
+- [« Siège d'Orléans (1428-1429) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)) — Quiz : Quelle ville Jeanne d'Arc fait-elle libérer du siège anglais en mai 1429 ?
+- [« Jacques Cœur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Coeur) — Jacques Cœur, l'argentier du roi · Quiz : Quel souverain est surnommé le « roi de Bourges » avant d'être sacré à Reims en 1429 ?
+- [« Château du Clos-Lucé », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos_Luc%C3%A9) — Quiz : Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ?
+- [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_de_Chambord) — Chambord, le rêve de François Ier
+- [« Château de Chenonceau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_de_Chenonceau) — Quiz : Quel château de la Loire enjambe le Cher sur une galerie à arches ?
+- [« Domaine de George Sand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Domaine_de_George_Sand) — George Sand à Nohant
+
+**Cher (18)** : à venir.
+
+**Eure-et-Loir (28)** : à venir.
+
+**Indre (36)** : à venir.
+
+**Indre-et-Loire (37)** : à venir.
+
+**Loir-et-Cher (41)** : à venir.
+
+**Loiret (45)** : à venir.
+
+### Corse — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Statues-menhirs du groupe corse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Statues-menhirs_du_groupe_corse) — Les statues-menhirs de Filitosa
+- [« Alalia (Aléria) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Alalia_(Al%C3%A9ria)) — Quiz : Quels Grecs fondent Alalia (Aléria) vers 565 av. J.-C. ?
+- [« Pascal Paoli », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Pascal_Paoli) — Pascal Paoli et la Corse indépendante
+- [« Traité de Versailles (1768) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1768)) — Quiz : Par quel traité de 1768 Gênes cède-t-elle l'administration de la Corse à la France ?
+- [« Bataille de Ponte-Novo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Ponte-Novo) — La bataille de Ponte-Novo
+- [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) — Quiz : Quel futur empereur naît à Ajaccio en 1769 ?
+- [« Royaume de Corse (1794-1796) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Royaume_de_Corse_(1794-1796)) — Le royaume anglo-corse
+- [« Libération de la Corse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_la_Corse) — Quiz : Quand la Corse est-elle libérée, devenant le premier département français libéré ?
+- [« Université de Corse-Pascal-Paoli », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Corse-Pascal-Paoli) — L'université de Corte
+- [« Collectivité territoriale unique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique) — Quiz : Quel type de collectivité remplace en 2018 la région et les deux départements de Corse ?
+
+**Corse-du-Sud (2A)** : à venir.
+
+**Haute-Corse (2B)** : à venir.
+
+### Grand Est — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Baptême de Clovis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis) — Le baptême de Clovis à Reims
+- [« Serments de Strasbourg », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Serments_de_Strasbourg) — Quiz : Quel texte de 842, prononcé à Strasbourg, est l'un des plus anciens écrits en langue romane ?
+- [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc) — Jeanne d'Arc naît à Domrémy
+- [« Stanislas Leszczynski », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Stanislas_Leszczynski) — Quiz : Quel duc de Lorraine, ancien roi de Pologne, donne son nom à la grande place de Nancy ?
+- [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hymne_national_de_la_France) — La Marseillaise naît à Strasbourg
+- [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy) — Quiz : Dans quel département se déroule la bataille de Valmy, le 20 septembre 1792 ?
+- [« Traité de Francfort », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort) — L'annexion de l'Alsace-Moselle
+- [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun) — Quiz : Quelle bataille de 1916, dans la Meuse, dure près de dix mois ?
+- [« Camp de concentration de Natzweiler-Struthof », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof) — Le camp du Struthof
+- [« Institutions européennes à Strasbourg », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Institutions_europ%C3%A9ennes_%C3%A0_Strasbourg) — Quiz : Quelle institution de l'Union européenne siège officiellement à Strasbourg ?
+
+**Ardennes (08)** : à venir.
+
+**Aube (10)** : à venir.
+
+**Marne (51)** : à venir.
+
+**Haute-Marne (52)** : à venir.
+
+**Meurthe-et-Moselle (54)** : à venir.
+
+**Meuse (55)** : à venir.
+
+**Moselle (57)** : à venir.
+
+**Bas-Rhin (67)** : à venir.
+
+**Haut-Rhin (68)** : à venir.
+
+**Vosges (88)** : à venir.
+
+### Hauts-de-France — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Bataille de Soissons (486) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Soissons_(486)) — Clovis victorieux à Soissons
+- [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines) — Quiz : Près de quelle ville Philippe Auguste remporte-t-il la bataille de Bouvines en 1214 ?
+- [« Cathédrale Notre-Dame d'Amiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_d'Amiens) — La cathédrale d'Amiens
+- [« Siège de Calais (1346-1347) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calais_(1346-1347)) — Quiz : Quel roi d'Angleterre assiège Calais en 1346-1347, épisode des « bourgeois de Calais » ?
+- [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d'Azincourt) — Le désastre d'Azincourt
+- [« Camp du Drap d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Camp_du_Drap_d'Or) — Quiz : Quels rois se rencontrent au camp du Drap d'Or en 1520, près de Calais ?
+- [« Catastrophe de Courrières », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Catastrophe_de_Courri%C3%A8res) — La catastrophe de Courrières
+- [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme) — Quiz : Quelle offensive franco-britannique de 1916 se déroule en Picardie ?
+- [« Armistice du 11 novembre 1918 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918) — L'armistice de Rethondes
+- [« Évacuation de Dunkerque », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89vacuation_de_Dunkerque) — Quiz : De quel port sont évacués plus de 300 000 soldats alliés en mai-juin 1940 ?
+
+**Aisne (02)** : à venir.
+
+**Nord (59)** : à venir.
+
+**Oise (60)** : à venir.
+
+**Pas-de-Calais (62)** : à venir.
+
+**Somme (80)** : à venir.
+
+### Île-de-France — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Lutèce », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lut%C3%A8ce) — Lutèce, la ville des Parisii
+- [« Siège de Paris (451) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Paris_(451)) — Quiz : Quelle sainte, selon la tradition, encourage les Parisiens face à Attila en 451 ?
+- [« Basilique Saint-Denis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Basilique_Saint-Denis) — Saint-Denis, nécropole des rois
+- [« Cathédrale Notre-Dame de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris) — Quiz : En quelle année commence la construction de Notre-Dame de Paris ?
+- [« Massacre de la Saint-Barthélemy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy) — Le massacre de la Saint-Barthélemy
+- [« Château de Versailles », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles) — Quiz : En quelle année Louis XIV installe-t-il la cour à Versailles ?
+- [« Prise de la Bastille », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prise_de_la_Bastille) — La prise de la Bastille
+- [« Transformations de Paris sous le Second Empire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire) — Quiz : Quel préfet de la Seine transforme Paris sous Napoléon III ?
+- [« Exposition universelle de 1889 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889) — La tour Eiffel
+- [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris) — Quiz : Quel jour Paris est-il libéré en 1944 ?
+
+**Paris (75)** : à venir.
+
+**Seine-et-Marne (77)** : à venir.
+
+**Yvelines (78)** : à venir.
+
+**Essonne (91)** : à venir.
+
+**Hauts-de-Seine (92)** : à venir.
+
+**Seine-Saint-Denis (93)** : à venir.
+
+**Val-de-Marne (94)** : à venir.
+
+**Val-d'Oise (95)** : à venir.
+
+### Normandie — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Abbaye du Mont-Saint-Michel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_du_Mont-Saint-Michel) — Le Mont-Saint-Michel
+- [« Traité de Saint-Clair-sur-Epte », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Clair-sur-Epte) — Quiz : Quel chef viking reçoit en 911 le territoire qui deviendra la Normandie ?
+- [« Tapisserie de Bayeux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux) — Guillaume conquiert l'Angleterre
+- [« Siège de Rouen (1204) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)) — Quiz : Quel roi de France prend Rouen et conquiert la Normandie en 1204 ?
+- [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc) — Jeanne d'Arc brûlée à Rouen
+- [« Histoire du Havre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Havre) — Quiz : Quel roi fonde le port du Havre, d'abord appelé Havre de Grâce ?
+- [« Impression, soleil levant », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Impression,_soleil_levant) — Impression, soleil levant
+- [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie) — Quiz : Quel jour a lieu le débarquement allié sur les plages normandes ?
+- [« Centre-ville reconstruit du Havre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre-ville_reconstruit_du_Havre) — Le Havre reconstruit par Perret
+- [« Réunification de la Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9unification_de_la_Normandie) — Quiz : En quelle année la Basse-Normandie et la Haute-Normandie fusionnent-elles en une seule région ?
+
+**Calvados (14)** : à venir.
+
+**Eure (27)** : à venir.
+
+**Manche (50)** : à venir.
+
+**Orne (61)** : à venir.
+
+**Seine-Maritime (76)** : à venir.
+
+### Nouvelle-Aquitaine — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Grotte de Lascaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_de_Lascaux) — La grotte de Lascaux
+- [« Bataille de Poitiers (732) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)) — Quiz : Qui arrête une armée omeyyade près de Poitiers en 732 ?
+- [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) — Aliénor d'Aquitaine
+- [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon) — Quiz : Quelle bataille de 1453, en Gironde, met fin à la guerre de Cent Ans ?
+- [« Liste des maires de Bordeaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bordeaux) — Montaigne, maire de Bordeaux
+- [« Siège de La Rochelle (1627-1628) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_La_Rochelle_(1627-1628)) — Quiz : Quel ministre dirige le siège de La Rochelle protestante en 1627-1628 ?
+- [« Industrie minière en Limousin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Industrie_mini%C3%A8re_en_Limousin) — Le kaolin de Saint-Yrieix
+- [« Gironde (Révolution française) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gironde_(R%C3%A9volution_fran%C3%A7aise)) — Quiz : Sous quel nom désigne-t-on le groupe de révolutionnaires dont plusieurs meneurs étaient députés de la Gironde ?
+- [« Massacre d'Oradour-sur-Glane », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Massacre_d'Oradour-sur-Glane) — Le massacre d'Oradour-sur-Glane
+- [« Dune du Pilat », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Dune_du_Pilat) — Quiz : Quelle dune, sur le bassin d'Arcachon, est la plus haute d'Europe ?
+
+**Charente (16)** : à venir.
+
+**Charente-Maritime (17)** : à venir.
+
+**Corrèze (19)** : à venir.
+
+**Creuse (23)** : à venir.
+
+**Dordogne (24)** : à venir.
+
+**Gironde (33)** : à venir.
+
+**Landes (40)** : à venir.
+
+**Lot-et-Garonne (47)** : à venir.
+
+**Pyrénées-Atlantiques (64)** : à venir.
+
+**Deux-Sèvres (79)** : à venir.
+
+**Vienne (86)** : à venir.
+
+**Haute-Vienne (87)** : à venir.
+
+### Occitanie — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Homme de Tautavel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Tautavel) — L'Homme de Tautavel
+- [« Gaule narbonnaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gaule_narbonnaise) — Quiz : En quelle année est fondée Narbo Martius (Narbonne), chef-lieu de la Narbonnaise ?
+- [« Cité de Carcassonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Carcassonne) — La cité de Carcassonne
+- [« Siège de Béziers », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_B%C3%A9ziers) — Quiz : Quelle ville est saccagée en 1209, au début de la croisade des albigeois ?
+- [« Siège de Montségur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Monts%C3%A9gur) — La chute de Montségur
+- [« Canal du Midi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Canal_du_Languedoc) — Quiz : Qui conçoit le canal du Midi, construit de 1666 à 1681 ?
+- [« Apparitions mariales de Lourdes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes) — Les apparitions de Lourdes
+- [« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895) — Quiz : De quelle ville minière du Tarn Jean Jaurès est-il le député ?
+- [« Révolte des vignerons de 1907 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907) — La révolte des vignerons
+- [« Concorde (avion) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Concorde_(avion)) — Quiz : De quelle ville décolle en 1969 le prototype du Concorde pour son premier vol ?
+
+**Ariège (09)** : à venir.
+
+**Aude (11)** : à venir.
+
+**Aveyron (12)** : à venir.
+
+**Gard (30)** : à venir.
+
+**Haute-Garonne (31)** : à venir.
+
+**Gers (32)** : à venir.
+
+**Hérault (34)** : à venir.
+
+**Lot (46)** : à venir.
+
+**Lozère (48)** : à venir.
+
+**Hautes-Pyrénées (65)** : à venir.
+
+**Pyrénées-Orientales (66)** : à venir.
+
+**Tarn (81)** : à venir.
+
+**Tarn-et-Garonne (82)** : à venir.
+
+### Pays de la Loire — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Abbaye Notre-Dame de Fontevraud », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Fontevraud) — L'abbaye de Fontevraud
+- [« Tenture de l'Apocalypse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Tenture_de_l'Apocalypse) — Quiz : Quelle célèbre tapisserie médiévale est conservée au château d'Angers ?
+- [« Édit de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes) — L'édit de Nantes
+- [« Guerre de Vendée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e) — Quiz : Quel soulèvement contre la Révolution embrase l'ouest à partir de 1793 ?
+- [« Maison de Jules Verne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_de_Jules_Verne) — Jules Verne, enfant de Nantes
+- [« 24 Heures du Mans 1923 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/24_Heures_du_Mans_1923) — Quiz : En quelle année se court la première édition des 24 Heures du Mans ?
+- [« Normandie (paquebot) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Normandie_(paquebot)) — Le paquebot Normandie
+- [« Opération Chariot », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Op%C3%A9ration_Chariot) — Quiz : Quel port est visé par le raid commando britannique du 28 mars 1942 (opération Chariot) ?
+- [« Traite négrière à Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_%C3%A0_Nantes) — Nantes et la traite négrière · Quiz : Sur quel quai de Nantes se trouve le Mémorial de l'abolition de l'esclavage ?
+
+**Loire-Atlantique (44)** : à venir.
+
+**Maine-et-Loire (49)** : à venir.
+
+**Mayenne (53)** : à venir.
+
+**Sarthe (72)** : à venir.
+
+**Vendée (85)** : à venir.
+
+### Provence-Alpes-Côte d'Azur — 10 cartes
+
+**Vue d'ensemble** (10 cartes)
+
+- [« Grotte Cosquer », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_Cosquer) — La grotte Cosquer
+- [« Marseille antique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marseille_antique) — Quiz : Quels Grecs fondent Massalia, l'actuelle Marseille, vers 600 av. J.-C. ?
+- [« Théâtre antique d'Orange », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_d'Orange) — Le théâtre antique d'Orange
+- [« Palais des papes d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_papes_d'Avignon) — Quiz : Quelle ville accueille les papes au XIVe siècle, qui y font bâtir un immense palais ?
+- [« Comté de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Provence) — La Provence devient française
+- [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hymne_national_de_la_France) — Quiz : Quels soldats popularisent en 1792 le chant qui deviendra La Marseillaise ?
+- [« Annexion du comté de Nice à la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Annexion_du_comt%C3%A9_de_Nice_%C3%A0_la_France) — Nice choisit la France
+- [« Montagne Sainte-Victoire (Cézanne) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Montagne_Sainte-Victoire_(C%C3%A9zanne)) — Quiz : Quelle montagne Paul Cézanne a-t-il peinte des dizaines de fois ?
+- [« Débarquement de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence) — Le débarquement de Provence
+- [« Festival de Cannes 1946 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Festival_de_Cannes_1946) — Quiz : En quelle année se tient la première édition effective du Festival de Cannes ?
+
+**Alpes-de-Haute-Provence (04)** : à venir.
+
+**Hautes-Alpes (05)** : à venir.
+
+**Alpes-Maritimes (06)** : à venir.
+
+**Bouches-du-Rhône (13)** : à venir.
+
+**Var (83)** : à venir.
+
+**Vaucluse (84)** : à venir.
+
+### Guadeloupe (outre-mer) — 0 cartes
+
+_À venir._
+
+### Martinique (outre-mer) — 0 cartes
+
+_À venir._
+
+### Guyane (outre-mer) — 0 cartes
+
+_À venir._
+
+### La Réunion (outre-mer) — 0 cartes
+
+_À venir._
+
+### Mayotte (outre-mer) — 0 cartes
+
+_À venir._
+
+<!-- regions:end -->

@@ -1,0 +1,100 @@
+gergovie|Siège de Gergovie|Si%C3%A8ge_de_Gergovie
+clermont1095|Concile de Clermont|Concile_de_Clermont
+canuts|Révolte des canuts|R%C3%A9volte_des_canuts
+histClermont|Histoire de Clermont-Ferrand|Histoire_de_Clermont-Ferrand
+edouardMichelin|Édouard Michelin (1859-1940)|%C3%89douard_Michelin_(1859-1940)
+jo1924|Jeux olympiques d'hiver de 1924|Jeux_olympiques_d'hiver_de_1924
+vichy|Régime de Vichy|R%C3%A9gime_de_Vichy
+dugoujon|Maison du docteur Dugoujon|Maison_du_docteur_Dugoujon
+beuvray|Mont Beuvray|Mont_Beuvray
+eduens|Éduens|%C3%89duens
+cluny|Abbaye de Cluny|Abbaye_de_Cluny
+citeaux|Abbaye de Cîteaux|Abbaye_de_C%C3%AEteaux
+venteBeaune|Vente des hospices de Beaune|Vente_des_hospices_de_Beaune
+nancy1477|Bataille de Nancy (1477)|Bataille_de_Nancy_(1477)
+arcSenans|Saline royale d'Arc-et-Senans|Saline_royale_d'Arc-et-Senans
+pointGras|Point de vue du Gras|Point_de_vue_du_Gras
+pasteurDole|Maison de Louis Pasteur à Dole|Maison_de_Louis_Pasteur_%C3%A0_Dole
+anneBretagne|Anne de Bretagne|Anne_de_Bretagne
+chronoBretagne|Chronologie de la Bretagne|Chronologie_de_la_Bretagne
+bonnetsRouges|La Révolte des bonnets rouges|La_R%C3%A9volte_des_bonnets_rouges
+rance|Usine marémotrice de la Rance|Usine_mar%C3%A9motrice_de_la_Rance
+amoco|Amoco Cadiz|Naufrage_de_l'Amoco_Cadiz
+unionBretagne|Union du duché de Bretagne à la couronne de France|Union_de_la_Bretagne_%C3%A0_la_France
+incendieRennes|Incendie du palais du Parlement de Bretagne|Incendie_du_palais_du_Parlement_de_Bretagne
+chateauDucs|Château des ducs de Bretagne|Chateau_des_ducs_de_Bretagne
+avaricum|Siège d'Avaricum|Si%C3%A8ge_d'Avaricum
+sein|Île-de-Sein|S%C3%A9nan
+ordreLib|Ordre de la Libération|Ordre_de_la_Lib%C3%A9ration
+martinTours|Martin de Tours|Martin_de_Tours
+chartres|Cathédrale Notre-Dame de Chartres|Cath%C3%A9drale_Notre-Dame_de_Chartres
+jacquesCoeur|Jacques Cœur|Jacques_Coeur
+closLuce|Château du Clos-Lucé|Ch%C3%A2teau_du_Clos_Luc%C3%A9
+chenonceau|Château de Chenonceau|Palais_de_Chenonceau
+georgeSand|Domaine de George Sand|Domaine_de_George_Sand
+statuesCorse|Statues-menhirs du groupe corse|Statues-menhirs_du_groupe_corse
+alalia|Alalia (Aléria)|Alalia_(Al%C3%A9ria)
+ponteNovo|Bataille de Ponte-Novo|Bataille_de_Ponte-Novo
+anglocorse|Royaume de Corse (1794-1796)|Royaume_de_Corse_(1794-1796)
+libCorse|Libération de la Corse|Lib%C3%A9ration_de_la_Corse
+univCorse|Université de Corse-Pascal-Paoli|Universit%C3%A9_de_Corse-Pascal-Paoli
+ctu|Collectivité territoriale unique|Collectivit%C3%A9_territoriale_unique
+sermentsStrasbourg|Serments de Strasbourg|Serments_de_Strasbourg
+stanislas|Stanislas Leszczynski|Stanislas_Leszczynski
+marseillaise|La Marseillaise|Hymne_national_de_la_France
+valmy|Bataille de Valmy|Bataille_de_Valmy
+struthof|Camp de concentration de Natzweiler-Struthof|Camp_de_concentration_de_Natzweiler-Struthof
+institEurStras|Institutions européennes à Strasbourg|Institutions_europ%C3%A9ennes_%C3%A0_Strasbourg
+soissons486|Bataille de Soissons (486)|Bataille_de_Soissons_(486)
+amiens|Cathédrale Notre-Dame d'Amiens|Cath%C3%A9drale_Notre-Dame_d'Amiens
+calais1347|Siège de Calais (1346-1347)|Si%C3%A8ge_de_Calais_(1346-1347)
+azincourt|Bataille d'Azincourt|Bataille_d'Azincourt
+drapOr|Camp du Drap d'Or|Camp_du_Drap_d'Or
+courrieres|Catastrophe de Courrières|Catastrophe_de_Courri%C3%A8res
+somme|Bataille de la Somme|Bataille_de_la_Somme
+dunkerque|Évacuation de Dunkerque|%C3%89vacuation_de_Dunkerque
+lutece|Lutèce|Lut%C3%A8ce
+paris451|Siège de Paris (451)|Si%C3%A8ge_de_Paris_(451)
+stDenis|Basilique Saint-Denis|Basilique_Saint-Denis
+notreDame|Cathédrale Notre-Dame de Paris|Cath%C3%A9drale_Notre-Dame_de_Paris
+haussmannTransf|Transformations de Paris sous le Second Empire|Transformations_de_Paris_sous_le_Second_Empire
+expo1889|Exposition universelle de 1889|Exposition_universelle_de_1889
+montStMichel|Abbaye du Mont-Saint-Michel|Abbaye_du_Mont-Saint-Michel
+stClair|Traité de Saint-Clair-sur-Epte|Trait%C3%A9_de_Saint-Clair-sur-Epte
+bayeux|Tapisserie de Bayeux|Tapisserie_de_Bayeux
+histHavre|Histoire du Havre|Histoire_du_Havre
+impression|Impression, soleil levant|Impression,_soleil_levant
+perret|Centre-ville reconstruit du Havre|Centre-ville_reconstruit_du_Havre
+normandieReg|Réunification de la Normandie|R%C3%A9unification_de_la_Normandie
+alienor|Aliénor d'Aquitaine|Ali%C3%A9nor_d%27Aquitaine
+castillon|Bataille de Castillon|Bataille_de_Castillon
+mairesBordeaux|Liste des maires de Bordeaux|Liste_des_maires_de_Bordeaux
+laRochelle|Siège de La Rochelle (1627-1628)|Si%C3%A8ge_de_La_Rochelle_(1627-1628)
+mineLimousin|Industrie minière en Limousin|Industrie_mini%C3%A8re_en_Limousin
+gironde|Gironde (Révolution française)|Gironde_(R%C3%A9volution_fran%C3%A7aise)
+oradour|Massacre d'Oradour-sur-Glane|Massacre_d'Oradour-sur-Glane
+pilat|Dune du Pilat|Dune_du_Pilat
+tautavel|Homme de Tautavel|Homme_de_Tautavel
+carcassonne|Cité de Carcassonne|Ch%C3%A2teau_de_Carcassonne
+beziers|Siège de Béziers|Si%C3%A8ge_de_B%C3%A9ziers
+montsegur|Siège de Montségur|Si%C3%A8ge_de_Monts%C3%A9gur
+canalMidi|Canal du Midi|Canal_du_Languedoc
+lourdes|Apparitions mariales de Lourdes|Apparitions_mariales_de_Lourdes
+vignerons|Révolte des vignerons de 1907|R%C3%A9volte_des_vignerons_de_1907
+jauresMaison|Maison natale de Jean Jaurès|Maison_natale_de_Jean_Jaur%C3%A8s
+greveCarmaux|Grèves de Carmaux de 1892-1895|Gr%C3%A8ves_de_Carmaux_de_1892-1895
+concorde|Concorde (avion)|Concorde_(avion)
+fontevraud|Abbaye Notre-Dame de Fontevraud|Abbaye_Notre-Dame_de_Fontevraud
+apocalypse|Tenture de l'Apocalypse|Tenture_de_l'Apocalypse
+vendee|Guerre de Vendée|Guerre_de_Vend%C3%A9e
+verneMaison|Maison de Jules Verne|Maison_de_Jules_Verne
+chronoNantes|Chronologie de Nantes|Chronologie_de_Nantes
+narbonnaise|Gaule narbonnaise|Gaule_narbonnaise
+mans1923|24 Heures du Mans 1923|24_Heures_du_Mans_1923
+paquebotNormandie|Normandie (paquebot)|Normandie_(paquebot)
+chariot|Opération Chariot|Op%C3%A9ration_Chariot
+memorialNantes|Mémorial de l'abolition de l'esclavage|M%C3%A9morial_de_l'abolition_de_l'esclavage
+traiteNantes|Traite négrière à Nantes|Traite_n%C3%A9gri%C3%A8re_%C3%A0_Nantes
+cosquer|Grotte Cosquer|Grotte_Cosquer
+marseilleAntique|Marseille antique|Marseille_antique
+orange|Théâtre antique d'Orange|Th%C3%A9%C3%A2tre_antique_d'Orange

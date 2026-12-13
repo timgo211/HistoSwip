@@ -1,0 +1,138 @@
+/* HistoSwip — onglet Régions : liste des régions, puis départements, puis flux de cartes.
+   Le flux, l'XP et la série sont ceux de app.js (un seul compteur pour toute l'app).
+   La progression se lit dans state.done (une entrée par carte) ; state.lastByTab.regions
+   garde la dernière région ouverte pour y revenir. */
+window.HistoRegions = (() => {
+  "use strict";
+
+  const $ = (sel) => document.querySelector(sel);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  let data = null;
+  let loading = null;
+  let api = null;
+
+  const load = () => loading || (loading = fetch("data/regions.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => { data = d; api.addSources(d.sources); return d; }));
+
+  const done = (cards) => cards.filter((c) => api.state().done[c.id]).length;
+  const pctOf = (cards) => (cards.length ? Math.round((done(cards) / cards.length) * 100) : 0);
+  const allCards = (r) => r.cards.concat(...r.depts.map((d) => d.cards));
+  const regionById = (id) => data.regions.find((r) => r.id === id);
+  const countLabel = (n) => `${n} carte${n > 1 ? "s" : ""}`;
+
+  function remember(v) {
+    api.state().lastByTab.regions = v;
+    api.save();
+  }
+
+  /* ---------- Écran 1 : les régions ---------- */
+  function renderList() {
+    $("#regions-groups").innerHTML = data.groups.map((g) => {
+      const regs = data.regions.filter((r) => r.group === g.id);
+      return `<section class="reg-group" aria-labelledby="g-${g.id}">
+        <h3 id="g-${g.id}">${esc(g.title)}<small>${regs.length}</small></h3>
+        <ol class="chapter-list">${regs.map((r) => {
+          const cards = allCards(r);
+          const pct = pctOf(cards);
+          const empty = cards.length === 0;
+          const sub = empty ? "À venir" : [r.chefLieu && `Chef-lieu : ${r.chefLieu}`, r.depts.length && `${r.depts.length} départements`].filter(Boolean).join(" · ");
+          return `<li><button class="chapter ${pct === 100 ? "done" : ""}" type="button" data-region="${r.id}" ${empty ? "disabled" : ""}>
+            ${icon(r.icon)}
+            <span><span class="chapter-name">${esc(r.name)}</span><br><span class="chapter-period">${esc(sub)}</span></span>
+            <span class="chapter-pct">${empty ? "" : pct + " %"}</span>
+            <span class="progress thin"><span class="progress-fill" style="width:${pct}%;display:block"></span></span>
+          </button></li>`;
+        }).join("")}</ol>
+      </section>`;
+    }).join("");
+    api.show("regions-screen");
+  }
+
+  /* ---------- Écran 2 : une région et ses départements ---------- */
+  function renderRegion(id) {
+    const r = regionById(id);
+    if (!r) { renderList(); return; }
+    remember({ region: id });
+    $("#region-h").textContent = r.name;
+    const sub = [r.chefLieu && `Chef-lieu : ${r.chefLieu}`, `${r.depts.length} départements`, `${pctOf(allCards(r))} % de la région parcourue`].filter(Boolean);
+    $("#region-sub").textContent = sub.join(" · ");
+    const ov = $("#region-overview");
+    ov.disabled = r.cards.length === 0;
+    ov.textContent = pctOf(r.cards) > 0 && pctOf(r.cards) < 100 ? "Reprendre la vue d'ensemble" : "Vue d'ensemble régionale";
+    ov.onclick = () => startDeck(overviewDeck(r));
+    $("#region-overview-hint").textContent = r.cards.length ? `${countLabel(r.cards.length)} · ${pctOf(r.cards)} %` : "À venir";
+    $("#dept-list").innerHTML = r.depts.map((d) => {
+      const empty = d.cards.length === 0;
+      const pct = pctOf(d.cards);
+      return `<li><button class="chapter ${pct === 100 ? "done" : ""}" type="button" data-dept="${d.code}" ${empty ? "disabled" : ""}>
+        <span class="dept-code">${esc(d.code)}</span>
+        <span><span class="chapter-name">${esc(d.name)}</span><br><span class="chapter-period">${empty ? "À venir" : countLabel(d.cards.length)}</span></span>
+        <span class="chapter-pct">${empty ? "" : pct + " %"}</span>
+        <span class="progress thin"><span class="progress-fill" style="width:${pct}%;display:block"></span></span>
+      </button></li>`;
+    }).join("");
+    api.show("region-screen");
+  }
+
+  /* ---------- Écran 3 : flux (décks transmis à app.js) ---------- */
+  function baseDeck(r) {
+    return {
+      origin: "regions",
+      onClose: () => renderRegion(r.id),
+      onList: () => { remember(null); renderList(); },
+      scope: () => ({ label: r.name, pct: pctOf(allCards(r)), back: r.name }),
+    };
+  }
+  function overviewDeck(r) {
+    return Object.assign(baseDeck(r), {
+      id: "reg:" + r.id, title: `${r.name} · vue d'ensemble`, period: r.chefLieu ? `Chef-lieu : ${r.chefLieu}` : "Outre-mer",
+      icon: r.icon, cards: r.cards,
+      next: () => { const d = r.depts.find((x) => x.cards.length && pctOf(x.cards) < 100); return d ? deptDeck(r, d) : null; },
+    });
+  }
+  function deptDeck(r, d) {
+    return Object.assign(baseDeck(r), {
+      id: "dep:" + d.code, title: `${d.name} (${d.code})`, period: r.name, icon: r.icon, cards: d.cards,
+      next: () => {
+        const i = r.depts.indexOf(d);
+        const after = r.depts.slice(i + 1).concat(r.depts.slice(0, i));
+        const n = after.find((x) => x.cards.length && pctOf(x.cards) < 100);
+        if (n) return deptDeck(r, n);
+        return r.cards.length && pctOf(r.cards) < 100 ? overviewDeck(r) : null;
+      },
+    });
+  }
+  function startDeck(deck) {
+    api.startDeck(deck, { restart: pctOf(deck.cards) === 100 });
+  }
+
+  /* ---------- Entrée ---------- */
+  function open(appApi) {
+    api = appApi;
+    load().then(() => {
+      $("#regions-error").hidden = true;
+      const last = api.state().lastByTab.regions;
+      if (last && last.region && regionById(last.region)) renderRegion(last.region);
+      else renderList();
+    }).catch(() => {
+      loading = null;
+      $("#regions-error").hidden = false;
+      api.show("regions-screen");
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-region]");
+    if (b && !b.disabled) { renderRegion(b.dataset.region); return; }
+    const d = e.target.closest("[data-dept]");
+    if (d && !d.disabled) {
+      const r = regionById(api.state().lastByTab.regions.region);
+      startDeck(deptDeck(r, r.depts.find((x) => x.code === d.dataset.dept)));
+    }
+  });
+  $("#close-region").addEventListener("click", () => { remember(null); renderList(); });
+
+  return { open };
+})();

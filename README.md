@@ -26,7 +26,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 ## Fonctionnement
 
-- **Navigation** : barre d'onglets en bas (Accueil, Carte, Régions). L'onglet Régions arrive à l'étape suivante.
+- **Navigation** : barre d'onglets en bas (Accueil, Carte, Régions). Les trois onglets partagent le même XP et la même série.
 - **Flux** : défilement vertical carte par carte. Un quiz doit être répondu avant de voir la suite.
 - **XP** : +5 par carte terminée (récit lu ou quiz répondu), +10 de bonus par bonne réponse. Chaque carte ne rapporte qu'une fois.
 - **Série** : jours consécutifs avec au moins une carte terminée.
@@ -57,6 +57,25 @@ Carte de France en SVG, sans dépendance externe : elle fonctionne hors ligne ap
 
 Limites assumées : maille des départements actuels (les tracés sont approximatifs), territoire limité à la France métropolitaine actuelle (les conquêtes hors de ces limites ne sont pas dessinées), apanages royaux non détaillés, cases vides pour les préfets sans source fiable.
 
+## Onglet Régions
+
+Histoire des 13 régions métropolitaines et de leurs départements, plus un groupe Outre-mer à part.
+
+### Naviguer dans l'onglet Régions
+
+1. Touchez **Régions** dans la barre du bas : la liste des 13 régions s'affiche (chef-lieu, nombre de départements, pourcentage parcouru), puis le groupe **Outre-mer**. Une case hachurée « À venir » n'a pas encore de cartes.
+2. Touchez une région : **Vue d'ensemble régionale** lance la série de la région ; la liste dessous donne ses départements, chacun avec sa propre série.
+3. Le flux est celui de l'accueil : récits et quiz alternés, un quiz à répondre pour continuer, source sous chaque carte. **×** ramène à la région.
+4. En fin de série, le bilan affiche la progression de la série et de la région entière ; **Continuer** enchaîne sur le département suivant non terminé.
+5. La flèche **‹** revient à la liste des régions. En rouvrant l'onglet, vous retrouvez la dernière région ouverte.
+
+XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une seule fois par carte). La progression est enregistrée carte par carte dans `localStorage` : chaque région et chaque département gardent leur pourcentage après fermeture de l'app.
+
+### Données (`data/regions.json`)
+
+- Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`.
+- Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les cartes ont le même format que `data/main.json`.
+
 ## Tester
 
 Dans un navigateur, depuis le dossier du projet :
@@ -78,11 +97,13 @@ index.html            écrans : accueil, flux, fin de session, sources, onglets
 styles.css            styles (palette crème, accent ambre)
 app.js                logique : chargement, flux, XP, série, progression, sauvegarde
 map.js                onglet Carte : curseur, tracés, infobulles
+regions.js            onglet Régions : liste, région, départements
 data/main.json        contenu historique et sources
 data/map.json         carte : tracés clés, chefs d'État, fiefs, préfets, sources
 data/map-geo.json     contours des départements (topologie simplifiée)
-tools/                script de génération des contours
-SOURCES.md            récapitulatif des sources par période
+data/regions.json     onglet Régions : régions, départements, cartes, sources
+tools/                générateurs : contours, regions.json (+ lots dans tools/regions/)
+SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA
 sw.js                 service worker (hors ligne)
