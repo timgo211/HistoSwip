@@ -120,6 +120,10 @@
    "label": "« Chronologie de l'Hérault », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Chronologie_de_l%27H%C3%A9rault"
   },
+  "cClermont": {
+   "label": "« Chronologie de Clermont-Ferrand », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Chronologie_de_Clermont-Ferrand"
+  },
   "cadurques": {
    "label": "« Cadurques », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Cadurques"
@@ -171,6 +175,10 @@
   "chambois": {
    "label": "« Bataille de Chambois », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Chambois"
+  },
+  "chambon": {
+   "label": "« Lieu de mémoire du Chambon-sur-Lignon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Lieu_de_m%C3%A9moire_du_Chambon-sur-Lignon"
   },
   "chambord": {
    "label": "« Château de Chambord », Wikipédia (fr)",
@@ -268,6 +276,10 @@
    "label": "« Histoire du Calvados », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Calvados"
   },
+  "d15": {
+   "label": "« Cantal (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cantal_(d%C3%A9partement)"
+  },
   "d21": {
    "label": "« Côte-d'Or », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or"
@@ -328,6 +340,10 @@
    "label": "« Camp du Drap d'Or », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Camp_du_Drap_d'Or"
   },
+  "ducheBourbon": {
+   "label": "« Duché de Bourbon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_de_Bourbon"
+  },
   "dugoujon": {
    "label": "« Maison du docteur Dugoujon », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Maison_du_docteur_Dugoujon"
@@ -364,6 +380,10 @@
    "label": "« Domaine de George Sand », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Domaine_de_George_Sand"
   },
+  "gerbert": {
+   "label": "« Sylvestre II », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Gerbert_d%27Aurillac"
+  },
   "gergovie": {
    "label": "« Siège de Gergovie », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie"
@@ -376,6 +396,10 @@
    "label": "« Maison et jardins de Claude-Monet - Giverny », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Maison_et_jardins_de_Claude-Monet_-_Giverny"
   },
+  "glieres": {
+   "label": "« Plateau des Glières », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Plateau_des_Gli%C3%A8res"
+  },
   "greveCarmaux": {
    "label": "« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895"
@@ -383,6 +407,14 @@
   "guise1588": {
    "label": "« Assassinat d'Henri de Guise », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_de_Guise"
+  },
+  "h01": {
+   "label": "« Histoire de l'Ain », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Ain"
+  },
+  "h03": {
+   "label": "« Histoire de l'Allier », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Allier"
   },
   "h04": {
    "label": "« Histoire des Alpes-de-Haute-Provence », Wikipédia (fr)",
@@ -395,6 +427,10 @@
   "h06": {
    "label": "« Histoire des Alpes-Maritimes », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_des_Alpes-Maritimes"
+  },
+  "h07": {
+   "label": "« Histoire de l'Ardèche », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Ard%C3%A8che"
   },
   "h08": {
    "label": "« Histoire du département des Ardennes », Wikipédia (fr)",
@@ -440,6 +476,10 @@
    "label": "« Histoire du Doubs », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Doubs"
   },
+  "h26": {
+   "label": "« Histoire de la Drôme », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Dr%C3%B4me"
+  },
   "h27": {
    "label": "« Histoire de l'Eure », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l'Eure"
@@ -464,6 +504,10 @@
    "label": "« Histoire d'Indre-et-Loire », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_d%27Indre-et-Loire"
   },
+  "h38": {
+   "label": "« Histoire de l'Isère », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Is%C3%A8re"
+  },
   "h39": {
    "label": "« Histoire du département du Jura », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_du_Jura"
@@ -475,6 +519,10 @@
   "h41": {
    "label": "« Histoire de Loir-et-Cher », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Loir-et-Cher"
+  },
+  "h43": {
+   "label": "« Histoire de la Haute-Loire », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Loire"
   },
   "h44": {
    "label": "« Histoire de la Loire-Atlantique », Wikipédia (fr)",
@@ -548,6 +596,10 @@
    "label": "« Histoire du Haut-Rhin », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Haut-Rhin"
   },
+  "h69": {
+   "label": "« Histoire du Rhône », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne"
+  },
   "h70": {
    "label": "« Histoire de la Haute-Saône », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Sa%C3%B4ne"
@@ -555,6 +607,14 @@
   "h72": {
    "label": "« Histoire de la Sarthe », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Sarthe"
+  },
+  "h73": {
+   "label": "« Histoire de la Savoie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Savoie"
+  },
+  "h74": {
+   "label": "« Histoire de la Haute-Savoie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Savoie"
   },
   "h77": {
    "label": "« Histoire de Seine-et-Marne », Wikipédia (fr)",
@@ -884,6 +944,10 @@
    "label": "« Usine marémotrice de la Rance », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance"
   },
+  "revLoire": {
+   "label": "« Révolution française dans la Loire », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise_dans_la_Loire"
+  },
   "rouen1204": {
    "label": "« Siège de Rouen (1204) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)"
@@ -1162,62 +1226,938 @@
     {
      "code": "01",
      "name": "Ain",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d01-1",
+       "icon": "sword",
+       "date": "58 av. J.-C.",
+       "title": "Les Helvètes arrêtés",
+       "text": "En 58 av. J.-C., c'est dans le futur département de l'Ain que Jules César porte les premiers coups aux Helvètes.",
+       "source": "h01"
+      },
+      {
+       "type": "quiz",
+       "id": "d01-2",
+       "icon": "crown",
+       "question": "Par quel mariage Amédée V de Savoie reçoit-il la Bresse en 1272 ?",
+       "choices": [
+        "Avec Sibille de Bâgé",
+        "Avec Marguerite d'Autriche",
+        "Avec Béatrice de Provence",
+        "Avec Yolande de France"
+       ],
+       "answer": 0,
+       "explanation": "En 1272, Amédée V épouse Sibille de Bâgé et reçoit la Bresse, dont Bourg-en-Bresse devient rapidement la capitale.",
+       "source": "h01"
+      },
+      {
+       "type": "recit",
+       "id": "d01-3",
+       "icon": "bell",
+       "date": "1506",
+       "title": "L'église de Brou",
+       "text": "En 1506, Marguerite d'Autriche pose la première pierre de l'église de Brou.",
+       "source": "h01"
+      },
+      {
+       "type": "quiz",
+       "id": "d01-4",
+       "icon": "scroll",
+       "question": "Quel traité met fin en 1601 à la guerre entre Henri IV et le duc de Savoie ?",
+       "choices": [
+        "Le traité de Lyon",
+        "Le traité de Turin",
+        "Le traité de Vervins",
+        "Le traité du Cateau-Cambrésis"
+       ],
+       "answer": 0,
+       "explanation": "Le traité de Lyon, en 1601, négocié par René de Lucinge, met fin à la guerre entre Henri IV et Charles-Emmanuel Ier.",
+       "source": "h01"
+      },
+      {
+       "type": "quiz",
+       "id": "d01-5",
+       "icon": "crown",
+       "question": "À quel roi le comte d'Eu cède-t-il la Dombes en 1762 ?",
+       "choices": [
+        "Louis XIV",
+        "Louis XV",
+        "Louis XVI",
+        "Philippe d'Orléans"
+       ],
+       "answer": 1,
+       "explanation": "En 1762, le comte d'Eu, Louis Charles de Bourbon, cède la Dombes à Louis XV.",
+       "source": "h01"
+      },
+      {
+       "type": "recit",
+       "id": "d01-6",
+       "icon": "ballot",
+       "date": "1791",
+       "title": "De la Bresse à l'Ain",
+       "text": "Créé en 1790 sous le nom de Bresse, le département prend le nom d'Ain en 1791.",
+       "source": "h01"
+      }
+     ]
     },
     {
      "code": "03",
      "name": "Allier",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d03-1",
+       "icon": "crown",
+       "date": "1283",
+       "title": "Le sire de Bourbon",
+       "text": "En 1283, Robert de Clermont, sixième fils de Saint Louis, est reconnu sire de Bourbon.",
+       "source": "h03"
+      },
+      {
+       "type": "quiz",
+       "id": "d03-2",
+       "icon": "crown",
+       "question": "Quel roi érige le Bourbonnais en duché-pairie en 1327 ?",
+       "choices": [
+        "Philippe le Bel",
+        "Charles IV",
+        "Philippe VI",
+        "Jean le Bon"
+       ],
+       "answer": 1,
+       "explanation": "En 1327, le Bourbonnais est érigé en duché-pairie par le roi Charles IV.",
+       "source": "ducheBourbon"
+      },
+      {
+       "type": "recit",
+       "id": "d03-3",
+       "icon": "palace",
+       "date": "1505",
+       "title": "Un mariage à Moulins",
+       "text": "En 1505, Suzanne de Bourbon épouse à Moulins son cousin Charles de Bourbon-Montpensier.",
+       "source": "ducheBourbon"
+      },
+      {
+       "type": "quiz",
+       "id": "d03-4",
+       "icon": "crown",
+       "question": "En quelle année le duché de Bourbonnais est-il rattaché à la couronne ?",
+       "choices": [
+        "1483",
+        "1521",
+        "1531",
+        "1608"
+       ],
+       "answer": 2,
+       "explanation": "Le duché de Bourbonnais est rattaché à la couronne de France en 1531.",
+       "source": "ducheBourbon"
+      },
+      {
+       "type": "quiz",
+       "id": "d03-5",
+       "icon": "palace",
+       "question": "Où s'installe le gouvernement du maréchal Pétain en 1940 ?",
+       "choices": [
+        "À Moulins",
+        "À Vichy",
+        "À Clermont-Ferrand",
+        "À Montluçon"
+       ],
+       "answer": 1,
+       "explanation": "En 1940, le gouvernement du maréchal Pétain s'installe à Vichy ; en 1942, Vichy devient sous-préfecture à la place de Lapalisse.",
+       "source": "h03"
+      },
+      {
+       "type": "recit",
+       "id": "d03-6",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Du duché à l'Allier",
+       "text": "En 1790, le duché de Bourbonnais est remplacé par le département de l'Allier.",
+       "source": "ducheBourbon"
+      }
+     ]
     },
     {
      "code": "07",
      "name": "Ardèche",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d07-1",
+       "icon": "biface",
+       "date": "Vers 150 000 ans",
+       "title": "Les grottes de Soyons",
+       "text": "L'installation des hommes préhistoriques en Ardèche remonte à environ 150 000 ans, comme en témoignent les grottes moustériennes de Soyons.",
+       "source": "h07"
+      },
+      {
+       "type": "quiz",
+       "id": "d07-2",
+       "icon": "tower",
+       "question": "Qui assiège Privas en 1629 ?",
+       "choices": [
+        "Richelieu et Louis XIII",
+        "Henri IV",
+        "Le duc de Rohan",
+        "Lesdiguières"
+       ],
+       "answer": 0,
+       "explanation": "Le siège de Privas par Richelieu et Louis XIII a lieu en 1629.",
+       "source": "h07"
+      },
+      {
+       "type": "recit",
+       "id": "d07-3",
+       "icon": "banner",
+       "date": "1790-1792",
+       "title": "Les camps de Jalès",
+       "text": "De 1790 à 1792, plusieurs rassemblements ont lieu au sud du département, dans la plaine de Jalès.",
+       "source": "h07"
+      },
+      {
+       "type": "quiz",
+       "id": "d07-4",
+       "icon": "ballot",
+       "question": "Sous quel nom le département de l'Ardèche est-il d'abord créé ?",
+       "choices": [
+        "Département du Vivarais",
+        "Département des Sources de la Loire",
+        "Département du Coiron",
+        "Département de Privas"
+       ],
+       "answer": 1,
+       "explanation": "Le département est d'abord créé sous le nom de département des Sources de la Loire.",
+       "source": "h07"
+      },
+      {
+       "type": "quiz",
+       "id": "d07-5",
+       "icon": "helmet",
+       "question": "Combien de soldats ardéchois ne reviennent pas du front en 1918 ?",
+       "choices": [
+        "1 200",
+        "5 000",
+        "12 000",
+        "40 000"
+       ],
+       "answer": 2,
+       "explanation": "En 1918, 12 000 soldats ne reviennent pas du front.",
+       "source": "h07"
+      },
+      {
+       "type": "recit",
+       "id": "d07-6",
+       "icon": "coin",
+       "date": "1962",
+       "title": "L'industrie passe devant",
+       "text": "Depuis 1962, le nombre d'ouvriers de l'industrie en Ardèche dépasse celui des travailleurs de la terre.",
+       "source": "h07"
+      }
+     ]
     },
     {
      "code": "15",
      "name": "Cantal",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d15-1",
+       "icon": "book",
+       "date": "Xe siècle",
+       "title": "Un élève d'Aurillac",
+       "text": "Gerbert est admis vers l'âge de douze ans à l'abbaye d'Aurillac, un monastère bénédictin fondé par saint Géraud, où il étudie les arts libéraux.",
+       "source": "gerbert"
+      },
+      {
+       "type": "quiz",
+       "id": "d15-2",
+       "icon": "bell",
+       "question": "Quel nom prend Gerbert d'Aurillac en devenant pape en 999 ?",
+       "choices": [
+        "Léon IX",
+        "Sylvestre II",
+        "Grégoire V",
+        "Urbain II"
+       ],
+       "answer": 1,
+       "explanation": "Consacré le 2 avril 999, Gerbert prend le nom de Sylvestre II.",
+       "source": "gerbert"
+      },
+      {
+       "type": "quiz",
+       "id": "d15-3",
+       "icon": "bell",
+       "question": "Quel titre la page Wikipédia attribue-t-elle à Sylvestre II ?",
+       "choices": [
+        "Premier pape d'origine française",
+        "Premier pape d'Avignon",
+        "Dernier pape carolingien",
+        "Premier pape bénédictin"
+       ],
+       "answer": 0,
+       "explanation": "Il est le premier pape d'origine française ; il meurt à Rome le 12 mai 1003.",
+       "source": "gerbert"
+      },
+      {
+       "type": "recit",
+       "id": "d15-4",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Deux chefs-lieux en alternance",
+       "text": "À la création des départements, la Constituante met fin à l'alternance des chefs-lieux, sauf pour le Cantal, où elle la maintient entre Saint-Flour et Aurillac.",
+       "source": "d15"
+      },
+      {
+       "type": "quiz",
+       "id": "d15-5",
+       "icon": "ballot",
+       "question": "Quelle ville la loi du 19 messidor an II fixe-t-elle comme chef-lieu du Cantal ?",
+       "choices": [
+        "Saint-Flour",
+        "Aurillac",
+        "Mauriac",
+        "Murat"
+       ],
+       "answer": 1,
+       "explanation": "La loi du 19 messidor an II fixe le chef-lieu du Cantal à Aurillac.",
+       "source": "d15"
+      },
+      {
+       "type": "recit",
+       "id": "d15-6",
+       "icon": "ballot",
+       "date": "1836",
+       "title": "Le pic de population",
+       "text": "La population du Cantal culmine à 262 117 habitants en 1836.",
+       "source": "d15"
+      }
+     ]
     },
     {
      "code": "26",
      "name": "Drôme",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d26-1",
+       "icon": "crown",
+       "date": "15 octobre 879",
+       "title": "Boson à Mantaille",
+       "text": "Le 15 octobre 879, au château de Mantaille, Boson est proclamé roi.",
+       "source": "h26"
+      },
+      {
+       "type": "quiz",
+       "id": "d26-2",
+       "icon": "crown",
+       "question": "En quelle année le Dauphiné devient-il une province du royaume de France ?",
+       "choices": [
+        "1032",
+        "1349",
+        "1446",
+        "1548"
+       ],
+       "answer": 1,
+       "explanation": "En 1349, le Dauphiné devient une province intégrée au royaume de France.",
+       "source": "h26"
+      },
+      {
+       "type": "recit",
+       "id": "d26-3",
+       "icon": "crown",
+       "date": "1446",
+       "title": "Valentinois et Diois",
+       "text": "En 1446, le Valentinois et le Diois sont à leur tour intégrés au royaume de France.",
+       "source": "h26"
+      },
+      {
+       "type": "quiz",
+       "id": "d26-4",
+       "icon": "crown",
+       "question": "À qui Henri II offre-t-il le duché de Valentinois en 1548 ?",
+       "choices": [
+        "À Catherine de Médicis",
+        "À Diane de Poitiers",
+        "À Marguerite de Navarre",
+        "À Anne de Montmorency"
+       ],
+       "answer": 1,
+       "explanation": "En 1548, Henri II offre le duché à sa maîtresse Diane de Poitiers.",
+       "source": "h26"
+      },
+      {
+       "type": "quiz",
+       "id": "d26-5",
+       "icon": "crown",
+       "question": "À quel prince le Valentinois est-il donné en 1642 ?",
+       "choices": [
+        "Au prince de Monaco Honoré II",
+        "Au prince de Condé",
+        "Au duc de Savoie",
+        "Au prince d'Orange"
+       ],
+       "answer": 0,
+       "explanation": "En 1642, le Valentinois est donné au prince de Monaco Honoré II.",
+       "source": "h26"
+      },
+      {
+       "type": "recit",
+       "id": "d26-6",
+       "icon": "dagger",
+       "date": "26 mai 1755",
+       "title": "La mort de Mandrin",
+       "text": "Louis Mandrin meurt à Valence le 26 mai 1755.",
+       "source": "h26"
+      }
+     ]
     },
     {
      "code": "38",
      "name": "Isère",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d38-1",
+       "icon": "bell",
+       "date": "1084",
+       "title": "La Grande Chartreuse",
+       "text": "Le monastère de la Grande Chartreuse est fondé par saint Bruno en 1084.",
+       "source": "h38"
+      },
+      {
+       "type": "quiz",
+       "id": "d38-2",
+       "icon": "shield",
+       "question": "Qui s'empare de Grenoble en 1590 ?",
+       "choices": [
+        "Lesdiguières",
+        "Le baron des Adrets",
+        "Bayard",
+        "Montmorency"
+       ],
+       "answer": 0,
+       "explanation": "Lesdiguières s'empare de Grenoble en 1590.",
+       "source": "h38"
+      },
+      {
+       "type": "quiz",
+       "id": "d38-3",
+       "icon": "cockade",
+       "question": "Quel événement a lieu à Grenoble en juin 1788 ?",
+       "choices": [
+        "La journée des Tuiles",
+        "L'assemblée de Vizille",
+        "La prise de la Bastille",
+        "La Grande Peur"
+       ],
+       "answer": 0,
+       "explanation": "La journée des Tuiles a lieu à Grenoble en juin 1788.",
+       "source": "h38"
+      },
+      {
+       "type": "recit",
+       "id": "d38-4",
+       "icon": "radio",
+       "date": "1863",
+       "title": "La première conduite forcée",
+       "text": "En 1863 est installée à Uriage la première conduite forcée.",
+       "source": "h38"
+      },
+      {
+       "type": "quiz",
+       "id": "d38-5",
+       "icon": "radio",
+       "question": "Qui installe en 1886, à Froges, le premier four électrique ?",
+       "choices": [
+        "Aristide Bergès",
+        "Paul Héroult",
+        "Paul Merlin",
+        "Louis Néel"
+       ],
+       "answer": 1,
+       "explanation": "Paul Héroult installe en 1886 à Froges le premier four électrique.",
+       "source": "h38"
+      },
+      {
+       "type": "recit",
+       "id": "d38-6",
+       "icon": "radio",
+       "date": "1925",
+       "title": "L'exposition de la houille blanche",
+       "text": "En 1925, Grenoble organise l'exposition internationale de la houille blanche.",
+       "source": "h38"
+      }
+     ]
     },
     {
      "code": "42",
      "name": "Loire",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d42-1",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Rhône-et-Loire",
+       "text": "En 1790 est créé le département de Rhône-et-Loire, qui englobe le Forez.",
+       "source": "revLoire"
+      },
+      {
+       "type": "quiz",
+       "id": "d42-2",
+       "icon": "ballot",
+       "question": "En quelle année le département de la Loire est-il créé, par démembrement de Rhône-et-Loire ?",
+       "choices": [
+        "1790",
+        "1793",
+        "1800",
+        "1855"
+       ],
+       "answer": 1,
+       "explanation": "La création du département de la Loire a lieu en 1793 ; un décret de la Convention du 29 brumaire an II la confirme.",
+       "source": "revLoire"
+      },
+      {
+       "type": "quiz",
+       "id": "d42-3",
+       "icon": "cockade",
+       "question": "Quel député du Forez à la Convention est rappelé en 1794 par le Comité de salut public ?",
+       "choices": [
+        "Claude Javogues",
+        "Joseph Fouché",
+        "Collot d'Herbois",
+        "Couthon"
+       ],
+       "answer": 0,
+       "explanation": "En 1794, le Comité de salut public fait décréter le rappel de Claude Javogues.",
+       "source": "revLoire"
+      },
+      {
+       "type": "recit",
+       "id": "d42-4",
+       "icon": "bell",
+       "date": "1826",
+       "title": "La chapelle des martyrs",
+       "text": "En 1826, le maire de Feurs fait ériger la chapelle des martyrs, en mémoire des 80 morts du tribunal révolutionnaire.",
+       "source": "revLoire"
+      },
+      {
+       "type": "quiz",
+       "id": "d42-5",
+       "icon": "ballot",
+       "question": "Quelle ville devient chef-lieu de la Loire en 1855 ?",
+       "choices": [
+        "Montbrison",
+        "Feurs",
+        "Saint-Étienne",
+        "Roanne"
+       ],
+       "answer": 2,
+       "explanation": "Le chef-lieu de la Loire passe de Feurs à Montbrison, puis à Saint-Étienne à partir de 1855.",
+       "source": "h69"
+      },
+      {
+       "type": "recit",
+       "id": "d42-6",
+       "icon": "sword",
+       "date": "1799",
+       "title": "L'armurerie stéphanoise",
+       "text": "À partir de 1799, l'armurerie de Saint-Étienne développe ses débouchés.",
+       "source": "revLoire"
+      }
+     ]
     },
     {
      "code": "43",
      "name": "Haute-Loire",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d43-1",
+       "icon": "crown",
+       "date": "511",
+       "title": "Le Velay franc",
+       "text": "En 511, le Velay se trouve englobé dans les états du roi d'Austrasie.",
+       "source": "h43"
+      },
+      {
+       "type": "quiz",
+       "id": "d43-2",
+       "icon": "bell",
+       "question": "Quel évêque du Puy conduit la première croisade, en 1095 ?",
+       "choices": [
+        "Adhémar de Monteil",
+        "Pierre l'Ermite",
+        "Bernard de Clairvaux",
+        "Gerbert d'Aurillac"
+       ],
+       "answer": 0,
+       "explanation": "Adhémar de Monteil conduit la première croisade (1095).",
+       "source": "h43"
+      },
+      {
+       "type": "quiz",
+       "id": "d43-3",
+       "icon": "cockade",
+       "question": "À quel siège participe le 1er bataillon de volontaires de la Haute-Loire en 1793 ?",
+       "choices": [
+        "Le siège de Lyon",
+        "Le siège de Toulon",
+        "Le siège de Mayence",
+        "Le siège de Valenciennes"
+       ],
+       "answer": 1,
+       "explanation": "Le 1er bataillon de volontaires de la Haute-Loire participe au siège de Toulon (1793).",
+       "source": "h43"
+      },
+      {
+       "type": "recit",
+       "id": "d43-4",
+       "icon": "ballot",
+       "date": "1800",
+       "title": "Yssingeaux",
+       "text": "En 1800, la création des arrondissements entraîne le transfert d'un district à Yssingeaux.",
+       "source": "h43"
+      },
+      {
+       "type": "recit",
+       "id": "d43-5",
+       "icon": "scale",
+       "date": "Seconde Guerre mondiale",
+       "title": "La désobéissance du Plateau",
+       "text": "Le lieu de mémoire du Chambon-sur-Lignon rappelle la désobéissance civile collective des habitants du Plateau et le sauvetage des Juifs pendant la Seconde Guerre mondiale.",
+       "source": "chambon"
+      },
+      {
+       "type": "quiz",
+       "id": "d43-6",
+       "icon": "scale",
+       "question": "Combien de personnes du Chambon et du Plateau sont proclamées Justes par Yad Vashem, selon le lieu de mémoire ?",
+       "choices": [
+        "Neuf",
+        "Quatre-vingt-dix",
+        "Trois cents",
+        "Mille"
+       ],
+       "answer": 1,
+       "explanation": "Quatre-vingt-dix personnes sont proclamées Justes par Yad Vashem ; en 1990, Yad Vashem remet aux habitants un diplôme d'honneur.",
+       "source": "chambon"
+      }
+     ]
     },
     {
      "code": "63",
      "name": "Puy-de-Dôme",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d63-1",
+       "icon": "column",
+       "date": "Ier siècle av. J.-C.",
+       "title": "Augustonemetum",
+       "text": "La ville d'Augustonemetum, future Clermont, est fondée au Ier siècle av. J.-C. près de Nemossos.",
+       "source": "cClermont"
+      },
+      {
+       "type": "quiz",
+       "id": "d63-2",
+       "icon": "scroll",
+       "question": "En quelle année apparaît pour la première fois le nom de Clermont (Clarus Mons) ?",
+       "choices": [
+        "507",
+        "848",
+        "946",
+        "1095"
+       ],
+       "answer": 1,
+       "explanation": "La première mention du nom Clermont (Clarus Mons) date de 848.",
+       "source": "cClermont"
+      },
+      {
+       "type": "quiz",
+       "id": "d63-3",
+       "icon": "bell",
+       "question": "Quel événement de 1095 fait la célébrité du concile de Clermont ?",
+       "choices": [
+        "Le pape y lance la première croisade",
+        "La consécration de la cathédrale",
+        "Le sacre d'un roi de France",
+        "La condamnation des cathares"
+       ],
+       "answer": 0,
+       "explanation": "En 1095, au concile de Clermont, le pape prononce le discours qui marque le début de la première croisade.",
+       "source": "cClermont"
+      },
+      {
+       "type": "recit",
+       "id": "d63-4",
+       "icon": "book",
+       "date": "19 juin 1623",
+       "title": "Blaise Pascal",
+       "text": "Blaise Pascal naît à Clermont le 19 juin 1623.",
+       "source": "cClermont"
+      },
+      {
+       "type": "quiz",
+       "id": "d63-5",
+       "icon": "ballot",
+       "question": "Quelles villes fusionnent en 1731 ?",
+       "choices": [
+        "Clermont et Montferrand",
+        "Clermont et Riom",
+        "Riom et Thiers",
+        "Clermont et Chamalières"
+       ],
+       "answer": 0,
+       "explanation": "En 1731, les villes de Clermont et Montferrand fusionnent.",
+       "source": "cClermont"
+      },
+      {
+       "type": "recit",
+       "id": "d63-6",
+       "icon": "coin",
+       "date": "1889",
+       "title": "Michelin",
+       "text": "En 1889, Michelin commence ses activités à Clermont-Ferrand.",
+       "source": "cClermont"
+      }
+     ]
     },
     {
      "code": "69",
      "name": "Rhône",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d69-1",
+       "icon": "ballot",
+       "date": "1790-1793",
+       "title": "Rhône-et-Loire",
+       "text": "De 1790 à 1793, la quasi-totalité du département du Rhône actuel forme le département de Rhône-et-Loire.",
+       "source": "h69"
+      },
+      {
+       "type": "quiz",
+       "id": "d69-2",
+       "icon": "ballot",
+       "question": "À quelle date la Convention décide-t-elle la partition de Rhône-et-Loire ?",
+       "choices": [
+        "Le 14 juillet 1790",
+        "Le 19 novembre 1793",
+        "Le 9 thermidor an II",
+        "Le 17 février 1800"
+       ],
+       "answer": 1,
+       "explanation": "Le 19 novembre 1793, la Convention nationale décide la partition du département.",
+       "source": "h69"
+      },
+      {
+       "type": "quiz",
+       "id": "d69-3",
+       "icon": "banner",
+       "question": "En quelles années les ouvriers lyonnais se soulèvent-ils lors de la révolte des Canuts ?",
+       "choices": [
+        "1789 et 1793",
+        "1831 et 1834",
+        "1848 et 1851",
+        "1870 et 1871"
+       ],
+       "answer": 1,
+       "explanation": "La révolte des Canuts soulève les ouvriers lyonnais en 1831 et en 1834.",
+       "source": "h69"
+      },
+      {
+       "type": "recit",
+       "id": "d69-4",
+       "icon": "ballot",
+       "date": "1852",
+       "title": "Villeurbanne rejoint le Rhône",
+       "text": "En 1852, Napoléon III proclame le rattachement de Vénissieux, Bron, Vaulx-en-Velin et Villeurbanne au Rhône.",
+       "source": "h69"
+      },
+      {
+       "type": "quiz",
+       "id": "d69-5",
+       "icon": "ballot",
+       "question": "Combien de communes de l'Isère sont rattachées au Rhône en 1967 ?",
+       "choices": [
+        "6",
+        "23",
+        "40",
+        "59"
+       ],
+       "answer": 1,
+       "explanation": "En 1967, 6 communes de l'Ain et 23 communes de l'Isère sont rattachées au Rhône.",
+       "source": "h69"
+      },
+      {
+       "type": "recit",
+       "id": "d69-6",
+       "icon": "helmet",
+       "date": "1815-1818",
+       "title": "L'occupation autrichienne",
+       "text": "Après Waterloo, le Rhône est occupé par les troupes autrichiennes jusqu'en novembre 1818.",
+       "source": "h69"
+      }
+     ]
     },
     {
      "code": "73",
      "name": "Savoie",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d73-1",
+       "icon": "crown",
+       "date": "1416",
+       "title": "Le duché de Savoie",
+       "text": "En 1416, la Savoie obtient le statut de duché, avec Amédée VIII le Pacifique.",
+       "source": "h73"
+      },
+      {
+       "type": "quiz",
+       "id": "d73-2",
+       "icon": "book",
+       "question": "Quel édit de 1561 remplace le latin par le français dans les actes publics en Savoie ?",
+       "choices": [
+        "L'édit de Rivoli",
+        "L'ordonnance de Villers-Cotterêts",
+        "L'édit de Turin",
+        "L'édit de Chambéry"
+       ],
+       "answer": 0,
+       "explanation": "En 1561, l'édit de Rivoli remplace le latin par le français dans les actes publics en Savoie.",
+       "source": "h73"
+      },
+      {
+       "type": "quiz",
+       "id": "d73-3",
+       "icon": "palace",
+       "question": "Vers quelle ville la capitale des États de Savoie est-elle transférée en 1563 ?",
+       "choices": [
+        "Annecy",
+        "Turin",
+        "Nice",
+        "Genève"
+       ],
+       "answer": 1,
+       "explanation": "En 1563, la capitale est officiellement transférée de Chambéry à Turin.",
+       "source": "h73"
+      },
+      {
+       "type": "recit",
+       "id": "d73-4",
+       "icon": "cockade",
+       "date": "27 novembre 1792",
+       "title": "Le département du Mont-Blanc",
+       "text": "Le 27 novembre 1792 est créé le département du Mont-Blanc.",
+       "source": "h73"
+      },
+      {
+       "type": "quiz",
+       "id": "d73-5",
+       "icon": "scroll",
+       "question": "Quel traité, signé le 24 mars 1860, rattache la Savoie à la France ?",
+       "choices": [
+        "Le traité de Paris",
+        "Le traité de Turin",
+        "Le traité de Zurich",
+        "Le traité de Villafranca"
+       ],
+       "answer": 1,
+       "explanation": "Le traité de Turin, signé le 24 mars 1860, rattache la Savoie à la France.",
+       "source": "h73"
+      },
+      {
+       "type": "recit",
+       "id": "d73-6",
+       "icon": "ballot",
+       "date": "22 avril 1860",
+       "title": "Le plébiscite",
+       "text": "Le plébiscite sur le rattachement a lieu le 22 avril 1860 ; les résultats sont proclamés le 29 avril.",
+       "source": "h73"
+      }
+     ]
     },
     {
      "code": "74",
      "name": "Haute-Savoie",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d74-1",
+       "icon": "cockade",
+       "date": "1798-1815",
+       "title": "Le département du Léman",
+       "text": "De 1798 à 1815, une partie de l'actuelle Haute-Savoie relève du département du Léman, avec Genève.",
+       "source": "h74"
+      },
+      {
+       "type": "quiz",
+       "id": "d74-2",
+       "icon": "crown",
+       "question": "Qui choisit les noms des deux départements savoyards créés en 1860, selon la Gazette de Savoie ?",
+       "choices": [
+        "L'empereur lui-même",
+        "Le roi de Sardaigne",
+        "Le Sénat",
+        "Les conseils généraux"
+       ],
+       "answer": 0,
+       "explanation": "Selon la Gazette de Savoie du 22 juin 1860, « les noms des départements annexés ont été accordés par l'empereur lui-même ».",
+       "source": "h74"
+      },
+      {
+       "type": "recit",
+       "id": "d74-3",
+       "icon": "helmet",
+       "date": "1921",
+       "title": "Le prix de la Grande Guerre",
+       "text": "En 1921 est annoncé le chiffre de plus de vingt mille Haut-Savoyards morts pendant la Grande Guerre.",
+       "source": "h74"
+      },
+      {
+       "type": "quiz",
+       "id": "d74-4",
+       "icon": "banner",
+       "question": "Combien de maquisards compte environ le plateau des Glières en mars 1944 ?",
+       "choices": [
+        "45",
+        "450",
+        "3 000",
+        "10 000"
+       ],
+       "answer": 1,
+       "explanation": "Le maquis des Glières compte environ 450 maquisards en mars 1944.",
+       "source": "glieres"
+      },
+      {
+       "type": "quiz",
+       "id": "d74-5",
+       "icon": "banner",
+       "question": "Qui commande d'abord le maquis des Glières ?",
+       "choices": [
+        "Le lieutenant Tom Morel",
+        "Jean Moulin",
+        "Le colonel Romans-Petit",
+        "Le général Delestraint"
+       ],
+       "answer": 0,
+       "explanation": "Le maquis est organisé et commandé par le lieutenant Tom Morel, tué, puis par le capitaine Anjot, également tué.",
+       "source": "glieres"
+      },
+      {
+       "type": "recit",
+       "id": "d74-6",
+       "icon": "menhir",
+       "date": "1973",
+       "title": "Le monument des Glières",
+       "text": "Le monument du plateau des Glières est érigé en 1973 par le sculpteur Émile Gilioli et inauguré par André Malraux.",
+       "source": "glieres"
+      }
+     ]
     }
    ]
   },

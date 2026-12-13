@@ -244,7 +244,7 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 
 Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, puis départements. Chaque source est suivie des cartes qui l'utilisent.
 
-### Auvergne-Rhône-Alpes — 10 cartes
+### Auvergne-Rhône-Alpes — 82 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -259,29 +259,58 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Régime de Vichy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9gime_de_Vichy) — Vichy, capitale de l'État français
 - [« Maison du docteur Dugoujon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_du_docteur_Dugoujon) — Quiz : Où Jean Moulin est-il arrêté par la Gestapo le 21 juin 1943 ?
 
-**Ain (01)** : à venir.
+**Ain (01)** (6 cartes)
 
-**Allier (03)** : à venir.
+- [« Histoire de l'Ain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Ain) — Les Helvètes arrêtés · Quiz : Par quel mariage Amédée V de Savoie reçoit-il la Bresse en 1272 ? · L'église de Brou · Quiz : Quel traité met fin en 1601 à la guerre entre Henri IV et le duc de Savoie ? · Quiz : À quel roi le comte d'Eu cède-t-il la Dombes en 1762 ? · De la Bresse à l'Ain
 
-**Ardèche (07)** : à venir.
+**Allier (03)** (6 cartes)
 
-**Cantal (15)** : à venir.
+- [« Histoire de l'Allier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Allier) — Le sire de Bourbon · Quiz : Où s'installe le gouvernement du maréchal Pétain en 1940 ?
+- [« Duché de Bourbon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Duch%C3%A9_de_Bourbon) — Quiz : Quel roi érige le Bourbonnais en duché-pairie en 1327 ? · Un mariage à Moulins · Quiz : En quelle année le duché de Bourbonnais est-il rattaché à la couronne ? · Du duché à l'Allier
 
-**Drôme (26)** : à venir.
+**Ardèche (07)** (6 cartes)
 
-**Isère (38)** : à venir.
+- [« Histoire de l'Ardèche », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Ard%C3%A8che) — Les grottes de Soyons · Quiz : Qui assiège Privas en 1629 ? · Les camps de Jalès · Quiz : Sous quel nom le département de l'Ardèche est-il d'abord créé ? · Quiz : Combien de soldats ardéchois ne reviennent pas du front en 1918 ? · L'industrie passe devant
 
-**Loire (42)** : à venir.
+**Cantal (15)** (6 cartes)
 
-**Haute-Loire (43)** : à venir.
+- [« Sylvestre II », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gerbert_d%27Aurillac) — Un élève d'Aurillac · Quiz : Quel nom prend Gerbert d'Aurillac en devenant pape en 999 ? · Quiz : Quel titre la page Wikipédia attribue-t-elle à Sylvestre II ?
+- [« Cantal (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cantal_(d%C3%A9partement)) — Deux chefs-lieux en alternance · Quiz : Quelle ville la loi du 19 messidor an II fixe-t-elle comme chef-lieu du Cantal ? · Le pic de population
 
-**Puy-de-Dôme (63)** : à venir.
+**Drôme (26)** (6 cartes)
 
-**Rhône (69)** : à venir.
+- [« Histoire de la Drôme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Dr%C3%B4me) — Boson à Mantaille · Quiz : En quelle année le Dauphiné devient-il une province du royaume de France ? · Valentinois et Diois · Quiz : À qui Henri II offre-t-il le duché de Valentinois en 1548 ? · Quiz : À quel prince le Valentinois est-il donné en 1642 ? · La mort de Mandrin
 
-**Savoie (73)** : à venir.
+**Isère (38)** (6 cartes)
 
-**Haute-Savoie (74)** : à venir.
+- [« Histoire de l'Isère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Is%C3%A8re) — La Grande Chartreuse · Quiz : Qui s'empare de Grenoble en 1590 ? · Quiz : Quel événement a lieu à Grenoble en juin 1788 ? · La première conduite forcée · Quiz : Qui installe en 1886, à Froges, le premier four électrique ? · L'exposition de la houille blanche
+
+**Loire (42)** (6 cartes)
+
+- [« Révolution française dans la Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise_dans_la_Loire) — Rhône-et-Loire · Quiz : En quelle année le département de la Loire est-il créé, par démembrement de Rhône-et-Loire ? · Quiz : Quel député du Forez à la Convention est rappelé en 1794 par le Comité de salut public ? · La chapelle des martyrs · L'armurerie stéphanoise
+- [« Histoire du Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne) — Quiz : Quelle ville devient chef-lieu de la Loire en 1855 ?
+
+**Haute-Loire (43)** (6 cartes)
+
+- [« Histoire de la Haute-Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Loire) — Le Velay franc · Quiz : Quel évêque du Puy conduit la première croisade, en 1095 ? · Quiz : À quel siège participe le 1er bataillon de volontaires de la Haute-Loire en 1793 ? · Yssingeaux
+- [« Lieu de mémoire du Chambon-sur-Lignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lieu_de_m%C3%A9moire_du_Chambon-sur-Lignon) — La désobéissance du Plateau · Quiz : Combien de personnes du Chambon et du Plateau sont proclamées Justes par Yad Vashem, selon le lieu de mémoire ?
+
+**Puy-de-Dôme (63)** (6 cartes)
+
+- [« Chronologie de Clermont-Ferrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_Clermont-Ferrand) — Augustonemetum · Quiz : En quelle année apparaît pour la première fois le nom de Clermont (Clarus Mons) ? · Quiz : Quel événement de 1095 fait la célébrité du concile de Clermont ? · Blaise Pascal · Quiz : Quelles villes fusionnent en 1731 ? · Michelin
+
+**Rhône (69)** (6 cartes)
+
+- [« Histoire du Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne) — Rhône-et-Loire · Quiz : À quelle date la Convention décide-t-elle la partition de Rhône-et-Loire ? · Quiz : En quelles années les ouvriers lyonnais se soulèvent-ils lors de la révolte des Canuts ? · Villeurbanne rejoint le Rhône · Quiz : Combien de communes de l'Isère sont rattachées au Rhône en 1967 ? · L'occupation autrichienne
+
+**Savoie (73)** (6 cartes)
+
+- [« Histoire de la Savoie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Savoie) — Le duché de Savoie · Quiz : Quel édit de 1561 remplace le latin par le français dans les actes publics en Savoie ? · Quiz : Vers quelle ville la capitale des États de Savoie est-elle transférée en 1563 ? · Le département du Mont-Blanc · Quiz : Quel traité, signé le 24 mars 1860, rattache la Savoie à la France ? · Le plébiscite
+
+**Haute-Savoie (74)** (6 cartes)
+
+- [« Histoire de la Haute-Savoie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Savoie) — Le département du Léman · Quiz : Qui choisit les noms des deux départements savoyards créés en 1860, selon la Gazette de Savoie ? · Le prix de la Grande Guerre
+- [« Plateau des Glières », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Plateau_des_Gli%C3%A8res) — Quiz : Combien de maquisards compte environ le plateau des Glières en mars 1944 ? · Quiz : Qui commande d'abord le maquis des Glières ? · Le monument des Glières
 
 ### Bourgogne-Franche-Comté — 58 cartes
 
