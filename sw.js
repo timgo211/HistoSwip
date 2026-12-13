@@ -1,11 +1,11 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v1";
+const CACHE = "histoswip-v2";
 const ASSETS = [
   "./",
   "index.html",
   "styles.css",
   "app.js",
-  "data.js",
+  "data/main.json",
   "icons.js",
   "manifest.webmanifest",
   "icons/icon.svg",

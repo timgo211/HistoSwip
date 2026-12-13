@@ -105,8 +105,37 @@
     <div id="sources-list" class="sources-list"></div>
   </section>
 
+  <!-- Onglet Carte (étape 2) -->
+  <section id="map-screen" class="screen soon" hidden>
+    <h2>Carte interactive</h2>
+    <p>La carte de France qui évolue de la Préhistoire à nos jours arrive à la prochaine étape.</p>
+    <button class="btn-primary" type="button" data-action="go-home">Reprendre les cartes</button>
+  </section>
+
+  <!-- Onglet Régions (étape 3) -->
+  <section id="regions-screen" class="screen soon" hidden>
+    <h2>Histoire régionale</h2>
+    <p>L'histoire des 13 régions et de leurs départements arrive bientôt.</p>
+    <button class="btn-primary" type="button" data-action="go-home">Reprendre les cartes</button>
+  </section>
+
+  <!-- Barre d'onglets -->
+  <nav id="tabbar" class="tabbar" aria-label="Navigation principale" hidden>
+    <button type="button" data-tab="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M9 14 L12 11 L15 14"/></svg>
+      <span>Accueil</span>
+    </button>
+    <button type="button" data-tab="map">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6 L9 4 L15 6 L21 4 L21 18 L15 20 L9 18 L3 20Z M9 4 L9 18 M15 6 L15 20"/></svg>
+      <span>Carte</span>
+    </button>
+    <button type="button" data-tab="regions">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C12 21 5 14 5 9 A7 7 0 0 1 19 9 C19 14 12 21 12 21Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      <span>Régions</span>
+    </button>
+  </nav>
+
   <script src="icons.js"></script>
-  <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

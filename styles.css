@@ -82,7 +82,7 @@ button { font: inherit; color: inherit; }
 .ico .a { stroke: var(--accent); }
 
 /* ---------- Accueil ---------- */
-#home { padding: calc(28px + var(--safe-top)) 20px calc(24px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 20px; }
+#home { padding: calc(28px + var(--safe-top)) 20px calc(96px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 20px; }
 .home-head { padding-top: 12px; }
 .logo {
   margin: 0;
@@ -253,7 +253,7 @@ button { font: inherit; color: inherit; }
 .end-wrap .link-btn { align-self: center; }
 
 /* ---------- Sources ---------- */
-#sources-screen { padding: calc(12px + var(--safe-top)) 20px calc(24px + var(--safe-bottom)); }
+#sources-screen { padding: calc(12px + var(--safe-top)) 20px calc(96px + var(--safe-bottom)); }
 .sources-top { display: flex; align-items: center; gap: 8px; margin-left: -8px; }
 .sources-top h2 { margin: 0; font: 700 28px/1.1 var(--font-title); }
 .sources-intro { color: var(--ink-2); font-size: 15px; }
@@ -265,6 +265,29 @@ button { font: inherit; color: inherit; }
 }
 .sources-list li .used { display: block; color: var(--ink-3); font-size: 13px; margin-top: 2px; }
 .sources-list a { color: var(--ink); text-underline-offset: 3px; word-break: break-word; }
+
+/* ---------- Barre d'onglets ---------- */
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+  display: flex; justify-content: center;
+  background: var(--surface); border-top: 1px solid var(--border);
+  padding: 6px 8px calc(6px + var(--safe-bottom));
+}
+.tabbar button {
+  flex: 1; max-width: 160px;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  background: none; border: 0; padding: 6px 0; cursor: pointer;
+  font-size: 12px; color: var(--ink-3);
+}
+.tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tabbar button.active { color: var(--ink); font-weight: 600; }
+.tabbar button.active svg { stroke: var(--accent); stroke-width: 2.2; }
+.tabbar button:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; border-radius: 10px; }
+
+/* Écrans « bientôt » */
+.soon { padding: calc(48px + var(--safe-top)) 20px calc(96px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 12px; }
+.soon h2 { margin: 0; font: 700 30px/1.1 var(--font-title); }
+.soon p { margin: 0 0 12px; color: var(--ink-2); }
 
 @media (min-height: 760px) {
   .card-title { font-size: 28px; }
