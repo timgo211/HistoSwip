@@ -693,7 +693,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Haute-Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne) — La croisade prêchée à Limoges · Quiz : Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ? · Quiz : Qui met Limoges à sac en 1370 ? · La porcelaine de Limoges · Quiz : Quelle organisation syndicale est créée à Limoges en 1895 ? · Les grèves de Limoges
 
-### Occitanie — 10 cartes
+### Occitanie — 88 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -708,31 +708,64 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Révolte des vignerons de 1907 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907) — La révolte des vignerons
 - [« Concorde (avion) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Concorde_(avion)) — Quiz : De quelle ville décolle en 1969 le prototype du Concorde pour son premier vol ?
 
-**Ariège (09)** : à venir.
+**Ariège (09)** (6 cartes)
 
-**Aude (11)** : à venir.
+- [« Histoire de l'Ariège », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Ari%C3%A8ge) — Le bûcher de Montségur · Quiz : En quelle année est créé l'évêché de Pamiers ? · Quiz : Quel texte, voté le 27 mai 1827, déclenche la guerre des Demoiselles ? · Le choléra de 1854 · Quiz : Quelle mine ferme en 1929 ? · Rimont et Castelnau-Durban
 
-**Aveyron (12)** : à venir.
+**Aude (11)** (6 cartes)
 
-**Gard (30)** : à venir.
+- [« Histoire de l'Aude », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Aude) — Narbonne romaine · Quiz : À quelle date Carcassonne tombe-t-elle pendant la croisade contre les Albigeois ? · Quiz : Quelle forteresse cathare tombe en 1255, onze ans après Montségur ? · Le dernier bûcher · Quiz : Qui est défait à la bataille de Castelnaudary, en septembre 1632 ? · Une nouvelle frontière
 
-**Haute-Garonne (31)** : à venir.
+**Aveyron (12)** (6 cartes)
 
-**Gers (32)** : à venir.
+- [« Histoire de l'Aveyron », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Aveyron) — Les Rutènes · Quiz : Combien de prêtres aveyronnais restent jureurs après la Constitution civile du clergé ? · La Petite Église · Quiz : Quel procureur est assassiné en Aveyron en 1817 ? · Quiz : Qui crée en 1833 le centre houiller qui prendra son nom en 1880 ? · Saint-Antonin perdu
 
-**Hérault (34)** : à venir.
+**Gard (30)** (6 cartes)
 
-**Lot (46)** : à venir.
+- [« Histoire du Gard », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Gard) — Nîmes livrée à Pépin · Quiz : Quelle ville du Gard est érigée en duché en 1556 ? · Quiz : À quelle date l'édit de Nantes est-il révoqué ? · La guerre des Camisards · Quiz : Quel mouvement religieux est fondé à Congénies en mai 1788, une première en Europe continentale ? · Le phylloxéra à Pujaut
 
-**Lozère (48)** : à venir.
+**Haute-Garonne (31)** (6 cartes)
 
-**Hautes-Pyrénées (65)** : à venir.
+- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · Le futur Capitole · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ?
+- [« Histoire de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne) — Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ? · Onze bataillons
 
-**Pyrénées-Orientales (66)** : à venir.
+**Gers (32)** (6 cartes)
 
-**Tarn (81)** : à venir.
+- [« Armagnac (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armagnac_(province)) — Le comté d'Armagnac · Quiz : Quel comté Géraud III réunit-il à l'Armagnac vers 1140 ? · La mort de Jean V
+- [« Gers (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gers_(d%C3%A9partement)) — Quiz : Quel nom porte d'abord le département du Gers ? · Quiz : Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ? · Six districts
 
-**Tarn-et-Garonne (82)** : à venir.
+**Hérault (34)** (6 cartes)
+
+- [« Chronologie de l'Hérault », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_l%27H%C3%A9rault) — Saint-Guilhem-le-Désert · Quiz : Quel pape crée officiellement l'université de Montpellier, le 26 octobre 1289 ? · Quiz : Dans quelle ville naît Pierre-Paul Riquet, en 1609 ? · Molière à Pézenas · Quiz : Quel résistant naît à Béziers le 20 juin 1899 ? · La révolte des vignerons
+
+**Lot (46)** (6 cartes)
+
+- [« Cadurques », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cadurques) — Divona Cadurcorum
+- [« Siège d'Uxellodunum », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Uxellodunum) — Le siège d'Uxellodunum · Quiz : Comment les Romains obtiennent-ils la reddition d'Uxellodunum ? · Quiz : Quel châtiment César inflige-t-il aux défenseurs d'Uxellodunum ? · Quiz : Sur quel site situe-t-on aujourd'hui Uxellodunum ?
+- [« Lot (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lot_(d%C3%A9partement)) — Montauban quitte le Lot
+
+**Lozère (48)** (6 cartes)
+
+- [« Bête du Gévaudan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan) — La première victime · Quiz : Combien de personnes tuées les documents officiels attribuent-ils à la Bête du Gévaudan ? · Quiz : Qui abat l'animal à la Sogne d'Auvers, après quoi les attaques cessent ?
+- [« Histoire de la Lozère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Loz%C3%A8re) — Mende, capitale du Gévaudan · Quiz : Combien de bataillons de volontaires nationaux la Lozère fournit-elle de 1791 à 1793 ? · Le maquis d'Otto Kühne
+
+**Hautes-Pyrénées (65)** (6 cartes)
+
+- [« Histoire des Hautes-Pyrénées », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Hautes-Pyr%C3%A9n%C3%A9es) — Naissance de la Bigorre · Quiz : Quel roi unit la Bigorre au domaine royal à son avènement, en 1322 ? · Quiz : À qui la Bigorre est-elle cédée par le traité de Brétigny ? · La Bigorre aux Foix · Quiz : Que révèle la critique sur la « Charte d'Allaon » ? · Cinq bataillons
+
+**Pyrénées-Orientales (66)** (6 cartes)
+
+- [« Histoire des Pyrénées-Orientales », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Orientales) — L'Homme de Tautavel · Quiz : Quelle abbaye est fondée en 879 ? · Quiz : Quel royaume Jacques II établit-il en 1262 ? · Perpignan prise · Quiz : Que décide Louis XIV en 1660 pour le Roussillon ? · Le catalan interdit
+
+**Tarn (81)** (6 cartes)
+
+- [« Histoire du Tarn », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Tarn) — La nécropole de Gourjade · Quiz : Où est créé en 614 le premier monastère bénédictin de Gaule ? · Quiz : Quel concile de 1165 est la première joute théologique entre cathares et catholiques ? · Le siège de Lavaur · Quiz : En quelle année est créé l'évêché de Castres ? · Le Tarn partagé
+
+**Tarn-et-Garonne (82)** (6 cartes)
+
+- [« Histoire du Lot-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Lot-et-Garonne) — Un département impérial
+- [« Histoire du Tarn-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Tarn-et-Garonne) — Quiz : De quel département la ville de Montauban n'était-elle qu'une sous-préfecture avant 1808 ? · Quiz : Quel canton est pris au Lot-et-Garonne pour former le Tarn-et-Garonne ?
+- [« Siège de Montauban », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Montauban) — Le siège de Montauban · Quiz : Quel duc protestant défend Montauban en 1621 ? · Montauban se rend
 
 ### Pays de la Loire — 40 cartes
 

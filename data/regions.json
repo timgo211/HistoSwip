@@ -60,6 +60,10 @@
    "label": "« Saline royale d'Arc-et-Senans », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Saline_royale_d'Arc-et-Senans"
   },
+  "armagnac": {
+   "label": "« Armagnac (province) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Armagnac_(province)"
+  },
   "armistice": {
    "label": "« Armistice du 11 novembre 1918 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
@@ -84,6 +88,10 @@
    "label": "« Tapisserie de Bayeux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux"
   },
+  "beteGevaudan": {
+   "label": "« Bête du Gévaudan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan"
+  },
   "beuvray": {
    "label": "« Mont Beuvray », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Mont_Beuvray"
@@ -107,6 +115,14 @@
   "brest1944": {
    "label": "« Bataille de Brest (1944) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Brest_(1944)"
+  },
+  "c34": {
+   "label": "« Chronologie de l'Hérault », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Chronologie_de_l%27H%C3%A9rault"
+  },
+  "cadurques": {
+   "label": "« Cadurques », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cadurques"
   },
   "calais1347": {
    "label": "« Siège de Calais (1346-1347) », Wikipédia (fr)",
@@ -260,9 +276,17 @@
    "label": "« Finistère », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Finistere"
   },
+  "d32": {
+   "label": "« Gers (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Gers_(d%C3%A9partement)"
+  },
   "d33": {
    "label": "« Gironde (département) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Gironde_(d%C3%A9partement)"
+  },
+  "d46": {
+   "label": "« Lot (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Lot_(d%C3%A9partement)"
   },
   "d50": {
    "label": "« Manche (département) », Wikipédia (fr)",
@@ -376,9 +400,21 @@
    "label": "« Histoire du département des Ardennes », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Ardennes"
   },
+  "h09": {
+   "label": "« Histoire de l'Ariège », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Ari%C3%A8ge"
+  },
   "h10": {
    "label": "« Histoire de l'Aube », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Aube"
+  },
+  "h11": {
+   "label": "« Histoire de l'Aude », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Aude"
+  },
+  "h12": {
+   "label": "« Histoire de l'Aveyron », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Aveyron"
   },
   "h16": {
    "label": "« Histoire de la Charente », Wikipédia (fr)",
@@ -412,6 +448,14 @@
    "label": "« Histoire d'Eure-et-Loir », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_d%27Eure-et-Loir"
   },
+  "h30": {
+   "label": "« Histoire du Gard », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Gard"
+  },
+  "h31": {
+   "label": "« Histoire de la Haute-Garonne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne"
+  },
   "h36": {
    "label": "« Histoire de l'Indre », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Indre"
@@ -443,6 +487,10 @@
   "h47": {
    "label": "« Histoire du Lot-et-Garonne », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Lot-et-Garonne"
+  },
+  "h48": {
+   "label": "« Histoire de la Lozère », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Loz%C3%A8re"
   },
   "h49": {
    "label": "« Histoire de Maine-et-Loire », Wikipédia (fr)",
@@ -484,6 +532,14 @@
    "label": "« Histoire des Pyrénées-Atlantiques », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques"
   },
+  "h65": {
+   "label": "« Histoire des Hautes-Pyrénées », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Hautes-Pyr%C3%A9n%C3%A9es"
+  },
+  "h66": {
+   "label": "« Histoire des Pyrénées-Orientales », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Orientales"
+  },
   "h67": {
    "label": "« Histoire du Bas-Rhin », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Bas-Rhin"
@@ -511,6 +567,14 @@
   "h80": {
    "label": "« Histoire de la Somme », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Somme"
+  },
+  "h81": {
+   "label": "« Histoire du Tarn », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Tarn"
+  },
+  "h82": {
+   "label": "« Histoire du Tarn-et-Garonne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Tarn-et-Garonne"
   },
   "h83": {
    "label": "« Histoire du Var », Wikipédia (fr)",
@@ -575,6 +639,10 @@
   "hStMalo": {
    "label": "« Histoire de Saint-Malo », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Saint-Malo"
+  },
+  "hToulouse": {
+   "label": "« Histoire de Toulouse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Toulouse"
   },
   "haussmannTransf": {
    "label": "« Transformations de Paris sous le Second Empire », Wikipédia (fr)",
@@ -836,6 +904,10 @@
    "label": "« Siège de Lille (1667) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Lille_(1667)"
   },
+  "siegeMontauban": {
+   "label": "« Siège de Montauban », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Montauban"
+  },
   "soissons486": {
    "label": "« Bataille de Soissons (486) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Soissons_(486)"
@@ -907,6 +979,10 @@
   "univCorse": {
    "label": "« Université de Corse-Pascal-Paoli », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Corse-Pascal-Paoli"
+  },
+  "uxellodunum": {
+   "label": "« Siège d'Uxellodunum », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Uxellodunum"
   },
   "valencay": {
    "label": "« Château de Valençay », Wikipédia (fr)",
@@ -7273,67 +7349,1016 @@
     {
      "code": "09",
      "name": "Ariège",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d09-1",
+       "icon": "skull",
+       "date": "1244",
+       "title": "Le bûcher de Montségur",
+       "text": "En 1244, 205 cathares sont brûlés au pied du château de Montségur.",
+       "source": "h09"
+      },
+      {
+       "type": "quiz",
+       "id": "d09-2",
+       "icon": "bell",
+       "question": "En quelle année est créé l'évêché de Pamiers ?",
+       "choices": [
+        "1207",
+        "1244",
+        "1295",
+        "1398"
+       ],
+       "answer": 2,
+       "explanation": "L'évêché de Pamiers est créé en 1295.",
+       "source": "h09"
+      },
+      {
+       "type": "quiz",
+       "id": "d09-3",
+       "icon": "dagger",
+       "question": "Quel texte, voté le 27 mai 1827, déclenche la guerre des Demoiselles ?",
+       "choices": [
+        "Le Code civil",
+        "Le nouveau code forestier",
+        "La loi sur les mines",
+        "La loi sur la gabelle"
+       ],
+       "answer": 1,
+       "explanation": "Le vote du nouveau code forestier, le 27 mai 1827, déclenche la révolte : la guerre des Demoiselles (1829-1830), née dans le Castillonnais.",
+       "source": "h09"
+      },
+      {
+       "type": "recit",
+       "id": "d09-4",
+       "icon": "skull",
+       "date": "1854",
+       "title": "Le choléra de 1854",
+       "text": "En 1854, une épidémie de choléra fait 11 400 morts en Ariège, sur 267 500 habitants.",
+       "source": "h09"
+      },
+      {
+       "type": "quiz",
+       "id": "d09-5",
+       "icon": "coin",
+       "question": "Quelle mine ferme en 1929 ?",
+       "choices": [
+        "La mine de fer de Rancié",
+        "La mine d'or de Salsigne",
+        "La mine de charbon de Carmaux",
+        "La mine de talc de Luzenac"
+       ],
+       "answer": 0,
+       "explanation": "En 1929 ferme la mine de fer de Rancié.",
+       "source": "h09"
+      },
+      {
+       "type": "recit",
+       "id": "d09-6",
+       "icon": "banner",
+       "date": "21-22 août 1944",
+       "title": "Rimont et Castelnau-Durban",
+       "text": "Le 21 août 1944, une colonne allemande est attaquée à Rimont, ce qui entraîne des représailles ; le 22 août, la colonne est capturée près de Castelnau-Durban.",
+       "source": "h09"
+      }
+     ]
     },
     {
      "code": "11",
      "name": "Aude",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d11-1",
+       "icon": "column",
+       "date": "118 av. J.-C.",
+       "title": "Narbonne romaine",
+       "text": "Les Romains s'installent à Narbonne en 118 av. J.-C.",
+       "source": "h11"
+      },
+      {
+       "type": "quiz",
+       "id": "d11-2",
+       "icon": "tower",
+       "question": "À quelle date Carcassonne tombe-t-elle pendant la croisade contre les Albigeois ?",
+       "choices": [
+        "Le 22 juillet 1209",
+        "Le 15 août 1209",
+        "Le 25 juin 1218",
+        "En 1229"
+       ],
+       "answer": 1,
+       "explanation": "Carcassonne tombe le 15 août 1209.",
+       "source": "h11"
+      },
+      {
+       "type": "quiz",
+       "id": "d11-3",
+       "icon": "tower",
+       "question": "Quelle forteresse cathare tombe en 1255, onze ans après Montségur ?",
+       "choices": [
+        "Peyrepertuse",
+        "Quéribus",
+        "Puilaurens",
+        "Termes"
+       ],
+       "answer": 1,
+       "explanation": "Montségur et Quéribus tombent respectivement en 1244 et 1255.",
+       "source": "h11"
+      },
+      {
+       "type": "recit",
+       "id": "d11-4",
+       "icon": "skull",
+       "date": "24 août 1321",
+       "title": "Le dernier bûcher",
+       "text": "Le 24 août 1321, Guilhem Bélibaste est brûlé vif à Villerouge-Termenès.",
+       "source": "h11"
+      },
+      {
+       "type": "quiz",
+       "id": "d11-5",
+       "icon": "sword",
+       "question": "Qui est défait à la bataille de Castelnaudary, en septembre 1632 ?",
+       "choices": [
+        "Henri II de Montmorency",
+        "Gaston d'Orléans",
+        "Le duc de Rohan",
+        "Cinq-Mars"
+       ],
+       "answer": 0,
+       "explanation": "Henri II de Montmorency est défait à Castelnaudary en septembre 1632.",
+       "source": "h11"
+      },
+      {
+       "type": "recit",
+       "id": "d11-6",
+       "icon": "scroll",
+       "date": "1659",
+       "title": "Une nouvelle frontière",
+       "text": "En 1659, le traité des Pyrénées repousse la frontière vers le sud.",
+       "source": "h11"
+      }
+     ]
     },
     {
      "code": "12",
      "name": "Aveyron",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d12-1",
+       "icon": "shield",
+       "date": "IVe siècle av. J.-C.",
+       "title": "Les Rutènes",
+       "text": "Les Rutènes, peuple celte, sont probablement implantés en Rouergue dès le IVe siècle av. J.-C.",
+       "source": "h12"
+      },
+      {
+       "type": "quiz",
+       "id": "d12-2",
+       "icon": "bell",
+       "question": "Combien de prêtres aveyronnais restent jureurs après la Constitution civile du clergé ?",
+       "choices": [
+        "120 sur 1 011",
+        "500 sur 1 011",
+        "800 sur 1 011",
+        "Tous"
+       ],
+       "answer": 0,
+       "explanation": "Seul un quart des prêtres aveyronnais prête serment, et il ne reste que 120 jureurs sur 1 011 prêtres.",
+       "source": "h12"
+      },
+      {
+       "type": "recit",
+       "id": "d12-3",
+       "icon": "bell",
+       "date": "1801",
+       "title": "La Petite Église",
+       "text": "Le refus du Concordat de 1801 mène, en Aveyron, au schisme de la Petite Église.",
+       "source": "h12"
+      },
+      {
+       "type": "quiz",
+       "id": "d12-4",
+       "icon": "scale",
+       "question": "Quel procureur est assassiné en Aveyron en 1817 ?",
+       "choices": [
+        "Fualdès",
+        "Barrau",
+        "Decazes",
+        "Chastel"
+       ],
+       "answer": 0,
+       "explanation": "En 1817, le procureur Fualdès est assassiné.",
+       "source": "h12"
+      },
+      {
+       "type": "quiz",
+       "id": "d12-5",
+       "icon": "coin",
+       "question": "Qui crée en 1833 le centre houiller qui prendra son nom en 1880 ?",
+       "choices": [
+        "Élie Decazes",
+        "Hippolyte de Barrau",
+        "Jean Jaurès",
+        "Paul Ramadier"
+       ],
+       "answer": 0,
+       "explanation": "En 1833, Élie Decazes crée le centre d'exploitation houillère qui prend en 1880 le nom de Decazeville.",
+       "source": "h12"
+      },
+      {
+       "type": "recit",
+       "id": "d12-6",
+       "icon": "ballot",
+       "date": "1808",
+       "title": "Saint-Antonin perdu",
+       "text": "En 1808, le canton de Saint-Antonin-Noble-Val est détaché de l'Aveyron et rattaché au Tarn-et-Garonne.",
+       "source": "h12"
+      }
+     ]
     },
     {
      "code": "30",
      "name": "Gard",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d30-1",
+       "icon": "crown",
+       "date": "752",
+       "title": "Nîmes livrée à Pépin",
+       "text": "En 752, Ansemond livre Nîmes à Pépin le Bref.",
+       "source": "h30"
+      },
+      {
+       "type": "quiz",
+       "id": "d30-2",
+       "icon": "crown",
+       "question": "Quelle ville du Gard est érigée en duché en 1556 ?",
+       "choices": [
+        "Alès",
+        "Uzès",
+        "Beaucaire",
+        "Nîmes"
+       ],
+       "answer": 1,
+       "explanation": "Uzès est érigée en duché en 1556.",
+       "source": "h30"
+      },
+      {
+       "type": "quiz",
+       "id": "d30-3",
+       "icon": "scale",
+       "question": "À quelle date l'édit de Nantes est-il révoqué ?",
+       "choices": [
+        "Le 13 avril 1598",
+        "Le 18 octobre 1685",
+        "Le 24 août 1572",
+        "En 1702"
+       ],
+       "answer": 1,
+       "explanation": "La révocation de l'édit de Nantes date du 18 octobre 1685.",
+       "source": "h30"
+      },
+      {
+       "type": "recit",
+       "id": "d30-4",
+       "icon": "sword",
+       "date": "1702",
+       "title": "La guerre des Camisards",
+       "text": "En 1702 commence la guerre des Camisards.",
+       "source": "h30"
+      },
+      {
+       "type": "quiz",
+       "id": "d30-5",
+       "icon": "bell",
+       "question": "Quel mouvement religieux est fondé à Congénies en mai 1788, une première en Europe continentale ?",
+       "choices": [
+        "Les quakers",
+        "Les méthodistes",
+        "Les jansénistes",
+        "Les camisards"
+       ],
+       "answer": 0,
+       "explanation": "En mai 1788 est fondé à Congénies le premier mouvement quaker d'Europe continentale.",
+       "source": "h30"
+      },
+      {
+       "type": "recit",
+       "id": "d30-6",
+       "icon": "skull",
+       "date": "1863",
+       "title": "Le phylloxéra à Pujaut",
+       "text": "En 1863, Pujaut, dans le Gard, est le premier foyer européen du phylloxéra.",
+       "source": "h30"
+      }
+     ]
     },
     {
      "code": "31",
      "name": "Haute-Garonne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d31-1",
+       "icon": "crown",
+       "date": "9 juillet 455",
+       "title": "Un empereur proclamé à Toulouse",
+       "text": "Le 9 juillet 455, Avitus est proclamé empereur romain d'Occident à Tolosa.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "quiz",
+       "id": "d31-2",
+       "icon": "sword",
+       "question": "Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ?",
+       "choices": [
+        "Eudes",
+        "Charles Martel",
+        "Pépin le Bref",
+        "Hunald"
+       ],
+       "answer": 0,
+       "explanation": "En 721, le duc Eudes repousse l'armée arabe lors du siège de Toulouse.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "recit",
+       "id": "d31-3",
+       "icon": "palace",
+       "date": "1190",
+       "title": "Le futur Capitole",
+       "text": "En 1190 débute à Toulouse la construction du futur Capitole.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "quiz",
+       "id": "d31-4",
+       "icon": "crown",
+       "question": "Quand le domaine toulousain est-il intégré au domaine royal ?",
+       "choices": [
+        "1229",
+        "1249",
+        "1271",
+        "1361"
+       ],
+       "answer": 2,
+       "explanation": "En 1271, à la mort d'Alphonse de Poitiers et de Jeanne, le domaine toulousain est intégré au domaine royal.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "quiz",
+       "id": "d31-5",
+       "icon": "ballot",
+       "question": "Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ?",
+       "choices": [
+        "La Cerdagne",
+        "Le Val d'Aran",
+        "L'Andorre",
+        "La Navarre"
+       ],
+       "answer": 1,
+       "explanation": "De 1812 à 1814, le Val d'Aran est rattaché à la Haute-Garonne ; la chute de Napoléon le rend à l'Espagne.",
+       "source": "h31"
+      },
+      {
+       "type": "recit",
+       "id": "d31-6",
+       "icon": "cockade",
+       "date": "1791-1793",
+       "title": "Onze bataillons",
+       "text": "De 1791 à 1793, les huit districts de la Haute-Garonne fournissent onze bataillons de volontaires.",
+       "source": "h31"
+      }
+     ]
     },
     {
      "code": "32",
      "name": "Gers",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d32-1",
+       "icon": "crown",
+       "date": "960",
+       "title": "Le comté d'Armagnac",
+       "text": "En 960, l'Armagnac devient un comté particulier.",
+       "source": "armagnac"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-2",
+       "icon": "crown",
+       "question": "Quel comté Géraud III réunit-il à l'Armagnac vers 1140 ?",
+       "choices": [
+        "Le Fezensac",
+        "Le Béarn",
+        "La Bigorre",
+        "Le Comminges"
+       ],
+       "answer": 0,
+       "explanation": "Vers 1140, Géraud III réunit à l'Armagnac le comté de Fezensac.",
+       "source": "armagnac"
+      },
+      {
+       "type": "recit",
+       "id": "d32-3",
+       "icon": "skull",
+       "date": "1473",
+       "title": "La mort de Jean V",
+       "text": "En 1473 périt le comte Jean V d'Armagnac.",
+       "source": "armagnac"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-4",
+       "icon": "ballot",
+       "question": "Quel nom porte d'abord le département du Gers ?",
+       "choices": [
+        "Département de Gascogne",
+        "Département d'Armagnac",
+        "Département d'Auch",
+        "Département de la Baïse"
+       ],
+       "answer": 1,
+       "explanation": "Le Gers porte initialement le nom de département d'Armagnac.",
+       "source": "d32"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-5",
+       "icon": "ballot",
+       "question": "Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ?",
+       "choices": [
+        "Lectoure",
+        "Lavit",
+        "Nogaro",
+        "Condom"
+       ],
+       "answer": 1,
+       "explanation": "En 1808, le département est amputé du canton de Lavit, qui sert à créer le Tarn-et-Garonne.",
+       "source": "d32"
+      },
+      {
+       "type": "recit",
+       "id": "d32-6",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Six districts",
+       "text": "Le Gers est divisé en six districts : Auch, Condom, Lectoure, L'Isle-Jourdain, Mirande et Nogaro.",
+       "source": "d32"
+      }
+     ]
     },
     {
      "code": "34",
      "name": "Hérault",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d34-1",
+       "icon": "bell",
+       "date": "804",
+       "title": "Saint-Guilhem-le-Désert",
+       "text": "En 804 débute la construction de l'abbaye de Saint-Guilhem-le-Désert.",
+       "source": "c34"
+      },
+      {
+       "type": "quiz",
+       "id": "d34-2",
+       "icon": "book",
+       "question": "Quel pape crée officiellement l'université de Montpellier, le 26 octobre 1289 ?",
+       "choices": [
+        "Innocent III",
+        "Nicolas IV",
+        "Boniface VIII",
+        "Clément V"
+       ],
+       "answer": 1,
+       "explanation": "L'université de Montpellier est officiellement créée le 26 octobre 1289 par le pape Nicolas IV.",
+       "source": "c34"
+      },
+      {
+       "type": "quiz",
+       "id": "d34-3",
+       "icon": "boat",
+       "question": "Dans quelle ville naît Pierre-Paul Riquet, en 1609 ?",
+       "choices": [
+        "Montpellier",
+        "Sète",
+        "Béziers",
+        "Agde"
+       ],
+       "answer": 2,
+       "explanation": "Pierre-Paul Riquet naît à Béziers en 1609.",
+       "source": "c34"
+      },
+      {
+       "type": "recit",
+       "id": "d34-4",
+       "icon": "quill",
+       "date": "1646-1657",
+       "title": "Molière à Pézenas",
+       "text": "Entre 1646 et 1657, Molière séjourne à plusieurs reprises à Pézenas.",
+       "source": "c34"
+      },
+      {
+       "type": "quiz",
+       "id": "d34-5",
+       "icon": "banner",
+       "question": "Quel résistant naît à Béziers le 20 juin 1899 ?",
+       "choices": [
+        "Jean Moulin",
+        "Pierre Brossolette",
+        "Jean Cavaillès",
+        "Henri Frenay"
+       ],
+       "answer": 0,
+       "explanation": "Jean Moulin naît à Béziers le 20 juin 1899.",
+       "source": "c34"
+      },
+      {
+       "type": "recit",
+       "id": "d34-6",
+       "icon": "sun",
+       "date": "1907",
+       "title": "La révolte des vignerons",
+       "text": "En 1907 éclate la révolte des vignerons du Languedoc.",
+       "source": "c34"
+      }
+     ]
     },
     {
      "code": "46",
      "name": "Lot",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d46-1",
+       "icon": "column",
+       "date": "Époque gallo-romaine",
+       "title": "Divona Cadurcorum",
+       "text": "À l'époque gallo-romaine, la capitale des Cadurques est Divona Cadurcorum, l'actuelle Cahors.",
+       "source": "cadurques"
+      },
+      {
+       "type": "recit",
+       "id": "d46-2",
+       "icon": "sword",
+       "date": "51 av. J.-C.",
+       "title": "Le siège d'Uxellodunum",
+       "text": "En 51 av. J.-C., le Cadurque Lucterios et le Sénon Drappès se réfugient dans l'oppidum d'Uxellodunum, assiégé par les Romains.",
+       "source": "uxellodunum"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-3",
+       "icon": "sun",
+       "question": "Comment les Romains obtiennent-ils la reddition d'Uxellodunum ?",
+       "choices": [
+        "En coupant l'accès à la source",
+        "Par la famine d'un long blocus d'hiver",
+        "Par un incendie de la ville",
+        "Grâce à une trahison des Sénons"
+       ],
+       "answer": 0,
+       "explanation": "Les Romains coupent l'accès à la source au pied de l'oppidum ; la source se tarit et les assiégés se rendent.",
+       "source": "uxellodunum"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-4",
+       "icon": "dagger",
+       "question": "Quel châtiment César inflige-t-il aux défenseurs d'Uxellodunum ?",
+       "choices": [
+        "La mort",
+        "L'esclavage",
+        "Il leur fait trancher les mains",
+        "L'exil en Bretagne"
+       ],
+       "answer": 2,
+       "explanation": "César leur fait trancher les mains, en leur laissant la vie sauve, pour décourager toute rébellion.",
+       "source": "uxellodunum"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-5",
+       "icon": "menhir",
+       "question": "Sur quel site situe-t-on aujourd'hui Uxellodunum ?",
+       "choices": [
+        "Le Puy d'Issolud",
+        "Murcens",
+        "L'Impernal",
+        "Gergovie"
+       ],
+       "answer": 0,
+       "explanation": "Le site retenu pour Uxellodunum est le Puy d'Issolud.",
+       "source": "uxellodunum"
+      },
+      {
+       "type": "recit",
+       "id": "d46-6",
+       "icon": "ballot",
+       "date": "1808",
+       "title": "Montauban quitte le Lot",
+       "text": "En 1808, l'arrondissement de Montauban passe au Tarn-et-Garonne, lors de sa création.",
+       "source": "d46"
+      }
+     ]
     },
     {
      "code": "48",
      "name": "Lozère",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d48-1",
+       "icon": "skull",
+       "date": "30 juin 1764",
+       "title": "La première victime",
+       "text": "Le 30 juin 1764, Jeanne Boulet, âgée de quatorze ans, est tuée près de Langogne : c'est la première victime attribuée à la Bête du Gévaudan.",
+       "source": "beteGevaudan"
+      },
+      {
+       "type": "quiz",
+       "id": "d48-2",
+       "icon": "skull",
+       "question": "Combien de personnes tuées les documents officiels attribuent-ils à la Bête du Gévaudan ?",
+       "choices": [
+        "Une dizaine",
+        "Un peu plus de 80",
+        "Environ 300",
+        "Plus de 1 000"
+       ],
+       "answer": 1,
+       "explanation": "Les documents qualifiés d'officiels font état d'un peu plus de 80 personnes tuées.",
+       "source": "beteGevaudan"
+      },
+      {
+       "type": "quiz",
+       "id": "d48-3",
+       "icon": "sword",
+       "question": "Qui abat l'animal à la Sogne d'Auvers, après quoi les attaques cessent ?",
+       "choices": [
+        "François Antoine",
+        "Jean Chastel",
+        "Le capitaine Duhamel",
+        "Louis XV"
+       ],
+       "answer": 1,
+       "explanation": "Jean Chastel abat l'animal à la Sogne d'Auvers ; les attaques en Gévaudan cessent ensuite définitivement.",
+       "source": "beteGevaudan"
+      },
+      {
+       "type": "recit",
+       "id": "d48-4",
+       "icon": "bell",
+       "date": "Ancien Régime",
+       "title": "Mende, capitale du Gévaudan",
+       "text": "Mende, chef-lieu de la Lozère, est siège épiscopal et était la capitale du Gévaudan.",
+       "source": "h48"
+      },
+      {
+       "type": "quiz",
+       "id": "d48-5",
+       "icon": "cockade",
+       "question": "Combien de bataillons de volontaires nationaux la Lozère fournit-elle de 1791 à 1793 ?",
+       "choices": [
+        "2",
+        "5",
+        "10",
+        "11"
+       ],
+       "answer": 0,
+       "explanation": "De 1791 à 1793, les 7 districts du département fournissent 2 bataillons de volontaires nationaux.",
+       "source": "h48"
+      },
+      {
+       "type": "recit",
+       "id": "d48-6",
+       "icon": "banner",
+       "date": "1943-1944",
+       "title": "Le maquis d'Otto Kühne",
+       "text": "En 1943 et 1944, un maquis d'antifascistes allemands dirigé par Otto Kühne combat l'armée allemande en Lozère.",
+       "source": "h48"
+      }
+     ]
     },
     {
      "code": "65",
      "name": "Hautes-Pyrénées",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d65-1",
+       "icon": "crown",
+       "date": "Début du IXe siècle",
+       "title": "Naissance de la Bigorre",
+       "text": "Le comté de Bigorre est constitué au début du IXe siècle par le duc de Vasconie Loup Centule pour son fils Donat Loup.",
+       "source": "h65"
+      },
+      {
+       "type": "quiz",
+       "id": "d65-2",
+       "icon": "crown",
+       "question": "Quel roi unit la Bigorre au domaine royal à son avènement, en 1322 ?",
+       "choices": [
+        "Philippe le Bel",
+        "Charles IV",
+        "Philippe VI",
+        "Louis X"
+       ],
+       "answer": 1,
+       "explanation": "En 1322, Charles IV unit la Bigorre au domaine royal à son avènement.",
+       "source": "h65"
+      },
+      {
+       "type": "quiz",
+       "id": "d65-3",
+       "icon": "scroll",
+       "question": "À qui la Bigorre est-elle cédée par le traité de Brétigny ?",
+       "choices": [
+        "Au comte de Foix",
+        "À Édouard III d'Angleterre",
+        "Au roi d'Aragon",
+        "Au comte d'Armagnac"
+       ],
+       "answer": 1,
+       "explanation": "Le traité de Brétigny cède la Bigorre à Édouard III d'Angleterre ; Charles V la reconquiert entre 1369 et 1373.",
+       "source": "h65"
+      },
+      {
+       "type": "recit",
+       "id": "d65-4",
+       "icon": "crown",
+       "date": "1425",
+       "title": "La Bigorre aux Foix",
+       "text": "En 1425, le comté de Bigorre passe définitivement au comte de Foix.",
+       "source": "h65"
+      },
+      {
+       "type": "quiz",
+       "id": "d65-5",
+       "icon": "scroll",
+       "question": "Que révèle la critique sur la « Charte d'Allaon » ?",
+       "choices": [
+        "C'est un faux du XVIIe siècle",
+        "C'est l'acte fondateur de Tarbes",
+        "C'est un traité avec l'Aragon",
+        "C'est la charte des thermes"
+       ],
+       "answer": 0,
+       "explanation": "La Charte d'Allaon est en fait un faux du XVIIe siècle.",
+       "source": "h65"
+      },
+      {
+       "type": "recit",
+       "id": "d65-6",
+       "icon": "cockade",
+       "date": "1791-1793",
+       "title": "Cinq bataillons",
+       "text": "De 1791 à 1793, les cinq districts du département fournissent cinq bataillons de volontaires nationaux.",
+       "source": "h65"
+      }
+     ]
     },
     {
      "code": "66",
      "name": "Pyrénées-Orientales",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d66-1",
+       "icon": "biface",
+       "date": "−400 000",
+       "title": "L'Homme de Tautavel",
+       "text": "L'Homme de Tautavel, vers −400 000, est présenté comme le premier Européen.",
+       "source": "h66"
+      },
+      {
+       "type": "quiz",
+       "id": "d66-2",
+       "icon": "bell",
+       "question": "Quelle abbaye est fondée en 879 ?",
+       "choices": [
+        "Saint-Martin-du-Canigou",
+        "Saint-Michel de Cuxa",
+        "Sainte-Marie d'Arles-sur-Tech",
+        "Saint-Génis-des-Fontaines"
+       ],
+       "answer": 1,
+       "explanation": "L'abbaye Saint-Michel de Cuxa est fondée en 879.",
+       "source": "h66"
+      },
+      {
+       "type": "quiz",
+       "id": "d66-3",
+       "icon": "crown",
+       "question": "Quel royaume Jacques II établit-il en 1262 ?",
+       "choices": [
+        "Le royaume de Majorque",
+        "Le royaume de Navarre",
+        "Le royaume d'Aragon",
+        "Le royaume de Valence"
+       ],
+       "answer": 0,
+       "explanation": "Le royaume de Majorque est établi par Jacques II, fils de Jacques Ier d'Aragon, en 1262 ; il est annexé en 1344.",
+       "source": "h66"
+      },
+      {
+       "type": "recit",
+       "id": "d66-4",
+       "icon": "tower",
+       "date": "1642",
+       "title": "Perpignan prise",
+       "text": "En 1642, pendant la guerre de Trente Ans, Perpignan est assiégée et prise.",
+       "source": "h66"
+      },
+      {
+       "type": "quiz",
+       "id": "d66-5",
+       "icon": "scroll",
+       "question": "Que décide Louis XIV en 1660 pour le Roussillon ?",
+       "choices": [
+        "Il abolit les constitutions catalanes",
+        "Il crée l'université de Perpignan",
+        "Il rend Perpignan à l'Espagne",
+        "Il fonde Mont-Louis"
+       ],
+       "answer": 0,
+       "explanation": "En 1660, Louis XIV abolit les constitutions catalanes du Roussillon.",
+       "source": "h66"
+      },
+      {
+       "type": "recit",
+       "id": "d66-6",
+       "icon": "book",
+       "date": "2 avril 1700",
+       "title": "Le catalan interdit",
+       "text": "Par un décret du 2 avril 1700, Louis XIV interdit l'usage du catalan.",
+       "source": "h66"
+      }
+     ]
     },
     {
      "code": "81",
      "name": "Tarn",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d81-1",
+       "icon": "skull",
+       "date": "700-600 av. J.-C.",
+       "title": "La nécropole de Gourjade",
+       "text": "Entre 700 et 600 av. J.-C., la nécropole de Gourjade, près de Castres, compte 401 tombes.",
+       "source": "h81"
+      },
+      {
+       "type": "quiz",
+       "id": "d81-2",
+       "icon": "bell",
+       "question": "Où est créé en 614 le premier monastère bénédictin de Gaule ?",
+       "choices": [
+        "À Hauterive, près de Castres",
+        "À Albi",
+        "À Lavaur",
+        "À Gaillac"
+       ],
+       "answer": 0,
+       "explanation": "En 614 est créé le premier monastère bénédictin de Gaule à Hauterive, près de Castres.",
+       "source": "h81"
+      },
+      {
+       "type": "quiz",
+       "id": "d81-3",
+       "icon": "bell",
+       "question": "Quel concile de 1165 est la première joute théologique entre cathares et catholiques ?",
+       "choices": [
+        "Le concile de Lombers",
+        "Le concile de Latran",
+        "Le concile de Saint-Félix",
+        "Le concile de Toulouse"
+       ],
+       "answer": 0,
+       "explanation": "Le concile de Lombers, en 1165, est la première joute théologique entre cathares et catholiques.",
+       "source": "h81"
+      },
+      {
+       "type": "recit",
+       "id": "d81-4",
+       "icon": "tower",
+       "date": "1211",
+       "title": "Le siège de Lavaur",
+       "text": "En 1211, Simon de Montfort assiège Lavaur, qui tombe en mai.",
+       "source": "h81"
+      },
+      {
+       "type": "quiz",
+       "id": "d81-5",
+       "icon": "bell",
+       "question": "En quelle année est créé l'évêché de Castres ?",
+       "choices": [
+        "1165",
+        "1229",
+        "1317",
+        "1474"
+       ],
+       "answer": 2,
+       "explanation": "L'évêché de Castres est créé en 1317.",
+       "source": "h81"
+      },
+      {
+       "type": "recit",
+       "id": "d81-6",
+       "icon": "scroll",
+       "date": "1229",
+       "title": "Le Tarn partagé",
+       "text": "En 1229, le traité de Paris partage le territoire du Tarn entre le domaine royal et le comté de Toulouse.",
+       "source": "h81"
+      }
+     ]
     },
     {
      "code": "82",
      "name": "Tarn-et-Garonne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d82-1",
+       "icon": "ballot",
+       "date": "1808",
+       "title": "Un département impérial",
+       "text": "Le Tarn-et-Garonne est créé en 1808 par Napoléon Ier, avec Montauban pour chef-lieu.",
+       "source": "h47"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-2",
+       "icon": "ballot",
+       "question": "De quel département la ville de Montauban n'était-elle qu'une sous-préfecture avant 1808 ?",
+       "choices": [
+        "Le Lot",
+        "La Haute-Garonne",
+        "Le Gers",
+        "L'Aveyron"
+       ],
+       "answer": 0,
+       "explanation": "Avant la création du Tarn-et-Garonne, Montauban n'était plus qu'une sous-préfecture du Lot.",
+       "source": "h82"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-3",
+       "icon": "ballot",
+       "question": "Quel canton est pris au Lot-et-Garonne pour former le Tarn-et-Garonne ?",
+       "choices": [
+        "Valence",
+        "Lavit",
+        "Saint-Antonin",
+        "Moissac"
+       ],
+       "answer": 0,
+       "explanation": "Le canton de Valence est pris au Lot-et-Garonne, celui de Lavit au Gers et Saint-Antonin à l'Aveyron.",
+       "source": "h82"
+      },
+      {
+       "type": "recit",
+       "id": "d82-4",
+       "icon": "tower",
+       "date": "22 août - 9 novembre 1621",
+       "title": "Le siège de Montauban",
+       "text": "Du 22 août au 9 novembre 1621, l'armée de Louis XIII assiège Montauban, ville protestante.",
+       "source": "siegeMontauban"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-5",
+       "icon": "shield",
+       "question": "Quel duc protestant défend Montauban en 1621 ?",
+       "choices": [
+        "Le duc de Rohan",
+        "Le duc de La Force",
+        "Le duc de Luynes",
+        "Le duc de Mayenne"
+       ],
+       "answer": 1,
+       "explanation": "Jacques Nompar de Caumont, duc de La Force, défend la ville avec ses deux fils, tandis que Rohan harcèle l'armée royale de l'extérieur.",
+       "source": "siegeMontauban"
+      },
+      {
+       "type": "recit",
+       "id": "d82-6",
+       "icon": "scroll",
+       "date": "1629",
+       "title": "Montauban se rend",
+       "text": "Le roi lève le siège de 1621 sans prendre la ville. Montauban se rend au cardinal de Richelieu en 1629, après la paix d'Alès.",
+       "source": "siegeMontauban"
+      }
+     ]
     }
    ]
   },
