@@ -360,6 +360,26 @@
    "label": "« Exposition universelle de 1889 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889"
   },
+  "fmeFouillole": {
+   "label": "« Mémorial des fusillés de Fouillole », Fondation pour la mémoire de l'esclavage",
+   "url": "https://memoire-esclavage.org/memorial-des-fusilles-de-fouillole"
+  },
+  "fmeGf1848": {
+   "label": "« Le mémorial des libres et citoyens en 1848 », Fondation pour la mémoire de l'esclavage",
+   "url": "https://memoire-esclavage.org/le-memorial-des-libres-et-citoyens-en-1848"
+  },
+  "fmeGp1848": {
+   "label": "« Commémoration de l'abolition de l'esclavage en Guadeloupe », Fondation pour la mémoire de l'esclavage",
+   "url": "https://memoire-esclavage.org/commemoration-de-labolition-de-lesclavage-en-guadeloupe"
+  },
+  "fmeMq1848": {
+   "label": "« Martinique 22 mé : abolition de l'esclavage », Fondation pour la mémoire de l'esclavage",
+   "url": "https://memoire-esclavage.org/martinique-22-me-abolition-de-lesclavage"
+  },
+  "fmeSarda": {
+   "label": "« Stèle du débarquement de Sarda Garriga », Fondation pour la mémoire de l'esclavage",
+   "url": "https://memoire-esclavage.org/stele-du-debarquement-de-sarda-garriga"
+  },
   "fontevraud": {
    "label": "« Abbaye Notre-Dame de Fontevraud », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Fontevraud"
@@ -680,6 +700,10 @@
    "label": "« Histoire du Val-de-Marne », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Val-de-Marne"
   },
+  "hGp": {
+   "label": "« Histoire de la Guadeloupe », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Guadeloupe"
+  },
   "hLorient": {
    "label": "« Histoire de Lorient », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Lorient"
@@ -695,6 +719,10 @@
   "hParis": {
    "label": "« Histoire de Paris », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris"
+  },
+  "hRe": {
+   "label": "« Histoire de La Réunion », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_La_R%C3%A9union"
   },
   "hStMalo": {
    "label": "« Histoire de Saint-Malo », Wikipédia (fr)",
@@ -807,6 +835,14 @@
   "mineLimousin": {
    "label": "« Industrie minière en Limousin », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Industrie_mini%C3%A8re_en_Limousin"
+  },
+  "momMq": {
+   "label": "« Martinique », ministère des Outre-mer",
+   "url": "https://www.outre-mer.gouv.fr/territoires/martinique"
+  },
+  "momYt": {
+   "label": "« Mayotte », ministère des Outre-mer",
+   "url": "https://www.outre-mer.gouv.fr/territoires/mayotte"
   },
   "montStMichel": {
    "label": "« Abbaye du Mont-Saint-Michel », Wikipédia (fr)",
@@ -10356,54 +10392,493 @@
    ]
   },
   {
-   "id": "gp",
    "group": "drom",
+   "depts": [],
+   "id": "gp",
    "name": "Guadeloupe",
    "code": "971",
    "chefLieu": "",
+   "status": "Département et région d'outre-mer",
    "icon": "island",
-   "cards": [],
-   "depts": []
+   "cards": [
+    {
+     "type": "quiz",
+     "id": "gp-0",
+     "icon": "boat",
+     "question": "Quel navigateur débarque sur l'île principale de la Guadeloupe le 4 novembre 1493 et lui donne son nom ?",
+     "choices": [
+      "Christophe Colomb",
+      "Amerigo Vespucci",
+      "Jacques Cartier",
+      "Pierre Belain d'Esnambuc"
+     ],
+     "answer": 0,
+     "explanation": "Le 4 novembre 1493, Christophe Colomb débarque sur l'île principale et la nomme Guadalupe.",
+     "source": "hGp"
+    },
+    {
+     "type": "recit",
+     "id": "gp-1",
+     "icon": "scroll",
+     "date": "10 mai 1802",
+     "title": "La déclaration de Delgrès",
+     "text": "Le 10 mai 1802, Louis Delgrès publie une déclaration annonçant qu'il n'y aura pas de reddition ; les combats commencent le même jour.",
+     "source": "fmeFouillole"
+    },
+    {
+     "type": "quiz",
+     "id": "gp-2",
+     "icon": "tower",
+     "question": "Quel général assiège Delgrès au fort Saint-Charles à partir du 14 mai 1802 ?",
+     "choices": [
+      "Richepance",
+      "Leclerc",
+      "Rochambeau",
+      "Victor Hugues"
+     ],
+     "answer": 0,
+     "explanation": "Le 14 mai 1802, Richepance commence le siège du fort Saint-Charles, où Delgrès s'est retranché.",
+     "source": "fmeFouillole"
+    },
+    {
+     "type": "recit",
+     "id": "gp-3",
+     "icon": "skull",
+     "date": "Mai 1802",
+     "title": "Le sacrifice du Matouba",
+     "text": "Retranché sur les hauteurs du Matouba avec 300 combattants face à environ 1 800 soldats, Delgrès choisit de se faire sauter avec des barils de poudre plutôt que de se rendre.",
+     "source": "fmeFouillole"
+    },
+    {
+     "type": "quiz",
+     "id": "gp-4",
+     "icon": "skull",
+     "question": "Que se passe-t-il à Fouillole le 27 mai 1802 ?",
+     "choices": [
+      "Des prisonniers de la résistance sont fusillés",
+      "L'esclavage est aboli",
+      "Delgrès signe la paix",
+      "Richepance débarque"
+     ],
+     "answer": 0,
+     "explanation": "Le 27 mai 1802, les survivants des combats où Ignace est tué, au morne Baimbridge, sont fusillés à Fouillole.",
+     "source": "fmeFouillole"
+    },
+    {
+     "type": "recit",
+     "id": "gp-5",
+     "icon": "chain",
+     "date": "16 juin 1802",
+     "title": "Le rétablissement de l'esclavage",
+     "text": "Le 16 juin 1802, un arrêté de Richepance rétablit l'esclavage en Guadeloupe.",
+     "source": "fmeFouillole"
+    },
+    {
+     "type": "quiz",
+     "id": "gp-6",
+     "icon": "chain",
+     "question": "À quelle date l'esclavage est-il aboli en Guadeloupe, pour la seconde fois de son histoire ?",
+     "choices": [
+      "Le 27 avril 1848",
+      "Le 22 mai 1848",
+      "Le 27 mai 1848",
+      "Le 20 décembre 1848"
+     ],
+     "answer": 2,
+     "explanation": "Le 27 mai 1848, l'esclavage est aboli en Guadeloupe, pour la seconde fois de son histoire.",
+     "source": "fmeGp1848"
+    },
+    {
+     "type": "quiz",
+     "id": "gp-7",
+     "icon": "chain",
+     "question": "Combien de personnes sont libérées en Guadeloupe en mai 1848 ?",
+     "choices": [
+      "8 700",
+      "87 000",
+      "250 000",
+      "13 043"
+     ],
+     "answer": 1,
+     "explanation": "L'abolition du 27 mai 1848 libère 87 000 personnes en Guadeloupe.",
+     "source": "fmeGp1848"
+    },
+    {
+     "type": "recit",
+     "id": "gp-8",
+     "icon": "scale",
+     "date": "Mai 1848",
+     "title": "Une abolition avancée",
+     "text": "Le gouverneur Jean-François Layrle avance la date de l'abolition en Guadeloupe après l'insurrection du 22 mai 1848 en Martinique.",
+     "source": "fmeGp1848"
+    }
+   ]
   },
   {
-   "id": "mq",
    "group": "drom",
+   "depts": [],
+   "id": "mq",
    "name": "Martinique",
    "code": "972",
    "chefLieu": "",
+   "status": "Collectivité unique (art. 73)",
    "icon": "island",
-   "cards": [],
-   "depts": []
+   "cards": [
+    {
+     "type": "recit",
+     "id": "mq-1",
+     "icon": "boat",
+     "date": "Septembre 1635",
+     "title": "La colonie de Martinique",
+     "text": "La Martinique devient française en septembre 1635 avec Pierre Belain d'Esnambuc, qui fonde la colonie.",
+     "source": "momMq"
+    },
+    {
+     "type": "quiz",
+     "id": "mq-2",
+     "icon": "boat",
+     "question": "Qui fonde la colonie de Martinique en 1635 ?",
+     "choices": [
+      "Pierre Belain d'Esnambuc",
+      "Charles Liénard de L'Olive",
+      "Jean du Plessis",
+      "Victor Schœlcher"
+     ],
+     "answer": 0,
+     "explanation": "Pierre Belain d'Esnambuc fonde la colonie de Martinique en septembre 1635.",
+     "source": "momMq"
+    },
+    {
+     "type": "recit",
+     "id": "mq-3",
+     "icon": "chain",
+     "date": "22 mai 1848",
+     "title": "Le 22 mai",
+     "text": "Le 22 mai 1848, l'esclavage est aboli en Martinique ; la date est célébrée comme le symbole d'une révolte pour la liberté.",
+     "source": "fmeMq1848"
+    },
+    {
+     "type": "quiz",
+     "id": "mq-4",
+     "icon": "chain",
+     "question": "Quelle date est commémorée en Martinique pour l'abolition de l'esclavage ?",
+     "choices": [
+      "Le 27 avril",
+      "Le 22 mai",
+      "Le 10 juin",
+      "Le 20 décembre"
+     ],
+     "answer": 1,
+     "explanation": "Le 22 mai 1848, l'esclavage est aboli en Martinique, symbole d'une révolte pour la liberté.",
+     "source": "fmeMq1848"
+    },
+    {
+     "type": "quiz",
+     "id": "mq-5",
+     "icon": "ballot",
+     "question": "Par quoi les électeurs de Martinique décident-ils, le 24 janvier 2010, de faire évoluer leur statut ?",
+     "choices": [
+      "Une consultation locale",
+      "Un vote du Parlement",
+      "Un décret présidentiel",
+      "Une pétition"
+     ],
+     "answer": 0,
+     "explanation": "Par consultation locale le 24 janvier 2010, les électeurs de Martinique ont décidé de faire évoluer leur statut.",
+     "source": "momMq"
+    },
+    {
+     "type": "recit",
+     "id": "mq-6",
+     "icon": "scroll",
+     "date": "27 juillet 2011",
+     "title": "La loi de 2011",
+     "text": "La loi du 27 juillet 2011 prévoit les collectivités territoriales de Guyane et de Martinique, qui remplacent le conseil régional et le conseil général.",
+     "source": "ctu"
+    },
+    {
+     "type": "quiz",
+     "id": "mq-7",
+     "icon": "ballot",
+     "question": "Quand la collectivité territoriale de Martinique se met-elle en place ?",
+     "choices": [
+      "En mars 2011",
+      "En mars 2014",
+      "Avec les élections de décembre 2015",
+      "En 2021"
+     ],
+     "answer": 2,
+     "explanation": "Prévue pour mars 2014, la fusion des conseils est reportée et prend effet avec les élections régionales de décembre 2015.",
+     "source": "ctu"
+    }
+   ]
   },
   {
-   "id": "gf",
    "group": "drom",
+   "depts": [],
+   "id": "gf",
    "name": "Guyane",
    "code": "973",
    "chefLieu": "",
+   "status": "Collectivité unique",
    "icon": "island",
-   "cards": [],
-   "depts": []
+   "cards": [
+    {
+     "type": "recit",
+     "id": "gf-1",
+     "icon": "scroll",
+     "date": "27 avril 1848",
+     "title": "Le décret d'abolition",
+     "text": "Le décret d'abolition de l'esclavage du 27 avril 1848 conduit à l'abolition effective en Guyane le 10 août 1848.",
+     "source": "fmeGf1848"
+    },
+    {
+     "type": "quiz",
+     "id": "gf-2",
+     "icon": "chain",
+     "question": "À quelle date l'abolition devient-elle effective en Guyane ?",
+     "choices": [
+      "Le 27 avril 1848",
+      "Le 10 juin 1848",
+      "Le 10 août 1848",
+      "Le 20 décembre 1848"
+     ],
+     "answer": 2,
+     "explanation": "Le décret du 27 avril 1848 mène à l'abolition effective en Guyane le 10 août 1848.",
+     "source": "fmeGf1848"
+    },
+    {
+     "type": "quiz",
+     "id": "gf-3",
+     "icon": "scroll",
+     "question": "Pourquoi le 10 juin est-il le jour de commémoration de l'abolition en Guyane ?",
+     "choices": [
+      "C'est la date d'un décret du commissaire Pariset en 1848",
+      "C'est la date du décret de Paris",
+      "C'est la date de l'arrivée de Schœlcher",
+      "C'est la date de la départementalisation"
+     ],
+     "answer": 0,
+     "explanation": "Le 10 juin 1848 est la date d'un décret du commissaire Pariset ; le 10 juin est aujourd'hui le jour de commémoration.",
+     "source": "fmeGf1848"
+    },
+    {
+     "type": "recit",
+     "id": "gf-4",
+     "icon": "book",
+     "date": "10 juin 2017",
+     "title": "Le mémorial de Cayenne",
+     "text": "Inauguré le 10 juin 2017 dans le jardin botanique de Cayenne, le mémorial des libres et citoyens compte 42 totems.",
+     "source": "fmeGf1848"
+    },
+    {
+     "type": "quiz",
+     "id": "gf-5",
+     "icon": "book",
+     "question": "Combien de noms d'esclaves affranchis figurent sur le mémorial de Cayenne ?",
+     "choices": [
+      "1 848",
+      "13 043",
+      "87 000",
+      "130 000"
+     ],
+     "answer": 1,
+     "explanation": "Le mémorial porte 13 043 noms d'esclaves affranchis.",
+     "source": "fmeGf1848"
+    },
+    {
+     "type": "recit",
+     "id": "gf-6",
+     "icon": "ballot",
+     "date": "Décembre 2015",
+     "title": "Une collectivité unique",
+     "text": "Avec les élections de décembre 2015, le conseil régional et le conseil général de Guyane fusionnent en une collectivité unique.",
+     "source": "ctu"
+    }
+   ]
   },
   {
-   "id": "re",
    "group": "drom",
+   "depts": [],
+   "id": "re",
    "name": "La Réunion",
    "code": "974",
    "chefLieu": "",
+   "status": "Département et région d'outre-mer",
    "icon": "island",
-   "cards": [],
-   "depts": []
+   "cards": [
+    {
+     "type": "recit",
+     "id": "re-1",
+     "icon": "boat",
+     "date": "1649",
+     "title": "L'Isle Bourbon",
+     "text": "En 1649, Roger Le Bourg reprend possession de l'île, à La Possession, et la nomme officiellement « Isle Bourbon ». Elle reste inhabitée.",
+     "source": "hRe"
+    },
+    {
+     "type": "quiz",
+     "id": "re-2",
+     "icon": "boat",
+     "question": "Où débarquent, le 10 novembre 1663, les premiers occupants permanents de l'île ?",
+     "choices": [
+      "À Saint-Paul",
+      "À Saint-Denis",
+      "À Saint-Pierre",
+      "À La Possession"
+     ],
+     "answer": 0,
+     "explanation": "Le 10 novembre 1663, le Saint-Charles débarque Louis Payen et des serviteurs malgaches à Saint-Paul : l'île est désormais occupée en permanence.",
+     "source": "hRe"
+    },
+    {
+     "type": "quiz",
+     "id": "re-3",
+     "icon": "cockade",
+     "question": "Quel nom l'île reçoit-elle par un décret de la Convention, le 19 mars 1793 ?",
+     "choices": [
+      "Île Bonaparte",
+      "Île de la Réunion",
+      "Île de France",
+      "Mascarin"
+     ],
+     "answer": 1,
+     "explanation": "Le 19 mars 1793, un décret de la Convention renomme l'île « île de la Réunion » ; en 1806, Decaen la renomme « île Bonaparte ».",
+     "source": "hRe"
+    },
+    {
+     "type": "recit",
+     "id": "re-4",
+     "icon": "boat",
+     "date": "14 octobre 1848",
+     "title": "Sarda Garriga au Barachois",
+     "text": "Le commissaire Sarda Garriga débarque le 14 octobre 1848 au Barachois, à Saint-Denis. Le décret d'abolition est promulgué le 19 octobre.",
+     "source": "fmeSarda"
+    },
+    {
+     "type": "quiz",
+     "id": "re-5",
+     "icon": "chain",
+     "question": "À quelle date l'émancipation des esclaves est-elle proclamée à La Réunion ?",
+     "choices": [
+      "Le 27 avril 1848",
+      "Le 19 octobre 1848",
+      "Le 20 décembre 1848",
+      "Le 19 mars 1946"
+     ],
+     "answer": 2,
+     "explanation": "Promulgué le 19 octobre, le décret fixe l'émancipation au 20 décembre 1848, date à laquelle Sarda Garriga proclame la libération des esclaves.",
+     "source": "fmeSarda"
+    },
+    {
+     "type": "recit",
+     "id": "re-6",
+     "icon": "boat",
+     "date": "Après 1848",
+     "title": "L'engagisme",
+     "text": "Après l'abolition, plus de 100 000 travailleurs engagés venus de Madagascar, d'Afrique, d'Inde et de Chine sont amenés pour remplacer les esclaves libérés dans les plantations.",
+     "source": "hRe"
+    },
+    {
+     "type": "quiz",
+     "id": "re-7",
+     "icon": "ballot",
+     "question": "Quand La Réunion devient-elle un département d'outre-mer ?",
+     "choices": [
+      "Le 19 mars 1946",
+      "Le 4 octobre 1958",
+      "Le 31 mars 2011",
+      "En décembre 2015"
+     ],
+     "answer": 0,
+     "explanation": "La loi de départementalisation est votée le 19 mars 1946 : La Réunion devient un département français d'outre-mer.",
+     "source": "hRe"
+    }
+   ]
   },
   {
-   "id": "yt",
    "group": "drom",
+   "depts": [],
+   "id": "yt",
    "name": "Mayotte",
    "code": "976",
    "chefLieu": "",
+   "status": "Département depuis 2011",
    "icon": "island",
-   "cards": [],
-   "depts": []
+   "cards": [
+    {
+     "type": "recit",
+     "id": "yt-1",
+     "icon": "scroll",
+     "date": "Avril 1841",
+     "title": "La vente de Mayotte",
+     "text": "En avril 1841, le sultan Andriantsoly, qui règne sur Mayotte, décide de vendre l'île à la France.",
+     "source": "momYt"
+    },
+    {
+     "type": "quiz",
+     "id": "yt-2",
+     "icon": "ballot",
+     "question": "Lors du référendum du 22 décembre 1974 sur l'indépendance des Comores, que choisit Mayotte ?",
+     "choices": [
+      "De rester française, à plus de 63 %",
+      "L'indépendance, à plus de 90 %",
+      "Le rattachement à Madagascar",
+      "L'abstention massive"
+     ],
+     "answer": 0,
+     "explanation": "Le référendum soutient l'indépendance à plus de 90 % dans l'archipel, sauf à Mayotte, où plus de 63 % votent pour rester française.",
+     "source": "momYt"
+    },
+    {
+     "type": "recit",
+     "id": "yt-3",
+     "icon": "ballot",
+     "date": "Février 1976",
+     "title": "La confirmation de 1976",
+     "text": "Un second référendum, en février 1976, confirme le choix de Mayotte avec plus de 99 % des voix.",
+     "source": "momYt"
+    },
+    {
+     "type": "quiz",
+     "id": "yt-4",
+     "icon": "ballot",
+     "question": "Quelle part des Mahorais vote pour la départementalisation en mars 2009 ?",
+     "choices": [
+      "Plus de 55 %",
+      "Plus de 75 %",
+      "Plus de 95 %",
+      "Exactement 100 %"
+     ],
+     "answer": 2,
+     "explanation": "Le référendum de mars 2009 est approuvé par plus de 95 % des Mahorais.",
+     "source": "momYt"
+    },
+    {
+     "type": "quiz",
+     "id": "yt-5",
+     "icon": "ballot",
+     "question": "Quand Mayotte devient-elle officiellement le 101e département français ?",
+     "choices": [
+      "Le 19 mars 1946",
+      "Le 22 décembre 1974",
+      "Le 31 mars 2011",
+      "Le 1er janvier 2016"
+     ],
+     "answer": 2,
+     "explanation": "Le 31 mars 2011, Mayotte devient officiellement le 101e département français.",
+     "source": "momYt"
+    },
+    {
+     "type": "recit",
+     "id": "yt-6",
+     "icon": "island",
+     "date": "Aujourd'hui",
+     "title": "L'île aux parfums",
+     "text": "Surnommée l'île aux parfums, Mayotte compte 256 000 habitants selon le ministère des Outre-mer.",
+     "source": "momYt"
+    }
+   ]
   }
  ]
 }

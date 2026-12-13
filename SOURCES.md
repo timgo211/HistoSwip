@@ -875,24 +875,40 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire du Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse) — Le Mourre de Pradel · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ? · La voie Domitienne
 
-### Guadeloupe (outre-mer) — 0 cartes
+### Guadeloupe (outre-mer) — 9 cartes
 
-_À venir._
+**Vue d'ensemble** (9 cartes)
 
-### Martinique (outre-mer) — 0 cartes
+- [« Histoire de la Guadeloupe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Guadeloupe) — Quiz : Quel navigateur débarque sur l'île principale de la Guadeloupe le 4 novembre 1493 et lui donne son nom ?
+- [« Mémorial des fusillés de Fouillole », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/memorial-des-fusilles-de-fouillole) — La déclaration de Delgrès · Quiz : Quel général assiège Delgrès au fort Saint-Charles à partir du 14 mai 1802 ? · Le sacrifice du Matouba · Quiz : Que se passe-t-il à Fouillole le 27 mai 1802 ? · Le rétablissement de l'esclavage
+- [« Commémoration de l'abolition de l'esclavage en Guadeloupe », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/commemoration-de-labolition-de-lesclavage-en-guadeloupe) — Quiz : À quelle date l'esclavage est-il aboli en Guadeloupe, pour la seconde fois de son histoire ? · Quiz : Combien de personnes sont libérées en Guadeloupe en mai 1848 ? · Une abolition avancée
 
-_À venir._
+### Martinique (outre-mer) — 7 cartes
 
-### Guyane (outre-mer) — 0 cartes
+**Vue d'ensemble** (7 cartes)
 
-_À venir._
+- [« Martinique », ministère des Outre-mer](https://www.outre-mer.gouv.fr/territoires/martinique) — La colonie de Martinique · Quiz : Qui fonde la colonie de Martinique en 1635 ? · Quiz : Par quoi les électeurs de Martinique décident-ils, le 24 janvier 2010, de faire évoluer leur statut ?
+- [« Martinique 22 mé : abolition de l'esclavage », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/martinique-22-me-abolition-de-lesclavage) — Le 22 mai · Quiz : Quelle date est commémorée en Martinique pour l'abolition de l'esclavage ?
+- [« Collectivité territoriale unique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique) — La loi de 2011 · Quiz : Quand la collectivité territoriale de Martinique se met-elle en place ?
 
-### La Réunion (outre-mer) — 0 cartes
+### Guyane (outre-mer) — 6 cartes
 
-_À venir._
+**Vue d'ensemble** (6 cartes)
 
-### Mayotte (outre-mer) — 0 cartes
+- [« Le mémorial des libres et citoyens en 1848 », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/le-memorial-des-libres-et-citoyens-en-1848) — Le décret d'abolition · Quiz : À quelle date l'abolition devient-elle effective en Guyane ? · Quiz : Pourquoi le 10 juin est-il le jour de commémoration de l'abolition en Guyane ? · Le mémorial de Cayenne · Quiz : Combien de noms d'esclaves affranchis figurent sur le mémorial de Cayenne ?
+- [« Collectivité territoriale unique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique) — Une collectivité unique
 
-_À venir._
+### La Réunion (outre-mer) — 7 cartes
+
+**Vue d'ensemble** (7 cartes)
+
+- [« Histoire de La Réunion », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_La_R%C3%A9union) — L'Isle Bourbon · Quiz : Où débarquent, le 10 novembre 1663, les premiers occupants permanents de l'île ? · Quiz : Quel nom l'île reçoit-elle par un décret de la Convention, le 19 mars 1793 ? · L'engagisme · Quiz : Quand La Réunion devient-elle un département d'outre-mer ?
+- [« Stèle du débarquement de Sarda Garriga », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/stele-du-debarquement-de-sarda-garriga) — Sarda Garriga au Barachois · Quiz : À quelle date l'émancipation des esclaves est-elle proclamée à La Réunion ?
+
+### Mayotte (outre-mer) — 6 cartes
+
+**Vue d'ensemble** (6 cartes)
+
+- [« Mayotte », ministère des Outre-mer](https://www.outre-mer.gouv.fr/territoires/mayotte) — La vente de Mayotte · Quiz : Lors du référendum du 22 décembre 1974 sur l'indépendance des Comores, que choisit Mayotte ? · La confirmation de 1976 · Quiz : Quelle part des Mahorais vote pour la départementalisation en mars 2009 ? · Quiz : Quand Mayotte devient-elle officiellement le 101e département français ? · L'île aux parfums
 
 <!-- regions:end -->
