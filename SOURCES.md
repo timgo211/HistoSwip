@@ -283,7 +283,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Haute-Savoie (74)** : à venir.
 
-### Bourgogne-Franche-Comté — 10 cartes
+### Bourgogne-Franche-Comté — 58 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -298,21 +298,38 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Point de vue du Gras », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras) — Niépce invente la photographie
 - [« Maison de Louis Pasteur à Dole », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_de_Louis_Pasteur_%C3%A0_Dole) — Quiz : Dans quelle ville du Jura naît Louis Pasteur en 1822 ?
 
-**Côte-d'Or (21)** : à venir.
+**Côte-d'Or (21)** (6 cartes)
 
-**Doubs (25)** : à venir.
+- [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or) — Une côte sur les cartes · Quiz : Quelle ville est la préfecture de la Côte-d'Or ? · L'occupation autrichienne · Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? · La Cité de la gastronomie · Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ?
 
-**Jura (39)** : à venir.
+**Doubs (25)** (6 cartes)
 
-**Nièvre (58)** : à venir.
+- [« Histoire du Doubs », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Doubs) — Ferréol et Ferjeux · Quiz : En quelle année le comté de Bourgogne est-il définitivement rattaché au royaume de France ? · La république de Mandeure · Quiz : Quelle principauté est rattachée au Doubs en 1816 ?
+- [« Citadelle de Besançon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Citadelle_de_Besan%C3%A7on) — La citadelle de Besançon · Quiz : Combien de résistants sont fusillés à la citadelle de Besançon entre 1941 et 1944 ?
 
-**Haute-Saône (70)** : à venir.
+**Jura (39)** (6 cartes)
 
-**Saône-et-Loire (71)** : à venir.
+- [« Histoire du département du Jura », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_du_Jura) — Le département du Jura · Quiz : Quel diocèse est créé en 1742 dans le Jura ? · La guerre de Dix Ans · Quiz : Quel Jurassien est président de la République de 1879 à 1887 ? · L'éboulement du mont Rivel · Quiz : Quel barrage est mis en eau dans le Jura en 1968 ?
 
-**Yonne (89)** : à venir.
+**Nièvre (58)** (6 cartes)
 
-**Territoire de Belfort (90)** : à venir.
+- [« Histoire de la Nièvre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Ni%C3%A8vre) — Nevers en révolte · Quiz : En quelle année le comté de Nevers est-il érigé en duché ? · Les Gonzague à Nevers · Quiz : À qui Charles de Gonzague vend-il le territoire de la Nièvre en 1659 ? · Le pape traverse la Nièvre · Quiz : Que découvrent les troupes allemandes à La Charité-sur-Loire le 19 juin 1940 ?
+
+**Haute-Saône (70)** (6 cartes)
+
+- [« Histoire de la Haute-Saône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Sa%C3%B4ne) — Le bailliage d'Amont · Quiz : Pendant quelle guerre le village de Pierrecourt est-il réduit en cendres, en 1637 ? · Les puits de Ronchamp · Quiz : Quelle profondeur le puits Arthur-de-Buyer, à Ronchamp, atteint-il en 1900 ? · La Planche des Belles Filles · Quiz : Quel traité de 1704 tranche une première fois la question des « terres de surséance » ?
+
+**Saône-et-Loire (71)** (6 cartes)
+
+- [« Saône-et-Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Sa%C3%B4ne-et-Loire) — Augustodunum, la colline d'Auguste · Quiz : Quel peuple gaulois, installé vers 500 av. J.-C., se joint à la révolte de 52 av. J.-C. ? · L'abbaye de Tournus · Quiz : Quelle abbaye de Saône-et-Loire est la « première fille de Cîteaux » ? · L'occupation autrichienne · Quiz : Quelle est la préfecture de la Saône-et-Loire ?
+
+**Yonne (89)** (6 cartes)
+
+- [« Histoire de l'Yonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Yonne) — La fondation de Vézelay · Quiz : Quel moine né à Serbonnes, dans l'Yonne, tue le roi Henri III en 1589 ? · Robert le Pieux en Bourgogne · Quiz : Quel pape s'installe à Sens pendant dix-huit mois, chassé de Rome par Frédéric Barberousse ? · Tonnerre dans la tourmente · Quiz : Quels diocèses la province ecclésiastique de Sens perd-elle en 1622 ?
+
+**Territoire de Belfort (90)** (6 cartes)
+
+- [« Histoire du Territoire de Belfort », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Territoire_de_Belfort) — Belfort devient française · Quiz : Combien de jours Belfort résiste-t-elle lors du siège de 1813-1814 ? · Denfert-Rochereau tient Belfort · Quiz : Combien de jours dure la résistance de Belfort en 1870-1871 ? · Le départ des Allemands · Quiz : Quand le Territoire de Belfort devient-il un département à part entière ?
 
 ### Bretagne — 37 cartes
 
@@ -425,7 +442,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Siège de Calvi (1794) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi) — Quiz : Quel futur amiral britannique perd un œil au siège de Calvi, le 12 juillet 1794 ? · Calvi capitule
 - [« Corse (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Corse_(d%C3%A9partement)) — Quiz : En quels deux départements la Corse est-elle divisée en 1793 ?
 
-### Grand Est — 10 cartes
+### Grand Est — 70 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -440,25 +457,48 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Camp de concentration de Natzweiler-Struthof », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof) — Le camp du Struthof
 - [« Institutions européennes à Strasbourg », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Institutions_europ%C3%A9ennes_%C3%A0_Strasbourg) — Quiz : Quelle institution de l'Union européenne siège officiellement à Strasbourg ?
 
-**Ardennes (08)** : à venir.
+**Ardennes (08)** (6 cartes)
 
-**Aube (10)** : à venir.
+- [« Histoire du département des Ardennes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Ardennes) — Widukind à Attigny · Quiz : Quel traité de 843 partage l'empire carolingien entre les petits-fils de Charlemagne ? · La paix d'Arras · Quiz : Quel prince remporte la victoire de Rocroi en 1643, à l'avènement de Louis XIV ? · Naissance des départements · Quiz : Quels arrondissements ardennais le gouvernement Poincaré supprime-t-il en 1926 ?
 
-**Marne (51)** : à venir.
+**Aube (10)** (6 cartes)
 
-**Haute-Marne (52)** : à venir.
+- [« Histoire de l'Aube », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Aube) — Le comté de Champagne · Quiz : En quelle année le rattachement de la Champagne au royaume devient-il définitif ? · L'Aube et le champagne · Quiz : En quelle année un décret autorise-t-il pour la première fois l'Aube à produire du champagne ? · Le massacre de Buchères · Quiz : Par les troupes de quel général Troyes est-elle délivrée le 26 août 1944 ?
 
-**Meurthe-et-Moselle (54)** : à venir.
+**Marne (51)** (6 cartes)
 
-**Meuse (55)** : à venir.
+- [« Histoire de la Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Marne) — La Champagne à la couronne · Quiz : Qui est le premier préfet de la Marne, resté 38 ans en poste ? · Face à Attila · Quiz : Quelles troupes occupent la Marne après 1815, jusqu'en novembre 1818 ? · La campagne de France · Quiz : Sur 24 556 hectares de « zone rouge » dans la Marne, combien peuvent être remis en culture en 1921 ?
 
-**Moselle (57)** : à venir.
+**Haute-Marne (52)** (6 cartes)
 
-**Bas-Rhin (67)** : à venir.
+- [« Histoire de la Haute-Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Marne) — Saint-Dizier assiégée · Quiz : Quel philosophe est associé au château de Cirey, en Haute-Marne ? · La part barroise devient française · Quiz : Quelle part de la fonte et du fer français la Haute-Marne produit-elle vers 1847 ? · La division Leclerc libère le département · Quiz : De quel royaume mérovingien relève le nord du territoire de 575 à 751 ?
 
-**Haut-Rhin (68)** : à venir.
+**Meurthe-et-Moselle (54)** (6 cartes)
 
-**Vosges (88)** : à venir.
+- [« Histoire de Meurthe-et-Moselle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Meurthe-et-Moselle) — La fondation de Nancy · Quiz : Qui reçoit le duché de Lorraine en 1048 ? · La ville-neuve de Nancy · Quiz : Qui devient duc de Lorraine après l'abdication de François II, fin 1625 ? · Un département né de l'annexion · Quiz : À quoi correspond la limite entre Meurthe-et-Moselle et Moselle de 1871 à 1919 ?
+
+**Meuse (55)** (6 cartes)
+
+- [« Histoire de la Meuse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Meuse) — Les Magdaléniens de Saint-Mihiel · Désobuser la zone rouge · Quiz : Quel service est créé en 1919 pour reboiser la zone rouge de la Meuse ? · La loi sur les expropriations · Quiz : Quelle commune quitte la Meuse en 1997 pour la Meurthe-et-Moselle ?
+- [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun) — Quiz : En quelle année a lieu la bataille de Verdun ?
+
+**Moselle (57)** (6 cartes)
+
+- [« Histoire de la Moselle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Moselle) — Une « Lorraine allemande » ? · Quiz : Quel comte est l'un des premiers préfets de la Moselle, de 1805 à 1814 ? · Le retour à la France · Quiz : Que subit la Moselle entre 1940 et 1945 ? · L'évacuation des villages frontaliers · Quiz : Que vote le département de la Moselle le 9 mai 2019 ?
+
+**Bas-Rhin (67)** (6 cartes)
+
+- [« Histoire du Bas-Rhin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Bas-Rhin) — De la Basse-Alsace au Bas-Rhin · Quiz : En 1806, quelle part des Bas-Rhinois est germanophone ? · Le comté de Sarrewerden · Quiz : Combien de communes le traité de Paris de 1815 enlève-t-il au Bas-Rhin ? · Le Bas-Rhin allemand
+- [« Histoire de Meurthe-et-Moselle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Meurthe-et-Moselle) — Quiz : Quels départements le régime nazi annexe-t-il de fait entre 1940 et 1944 ?
+
+**Haut-Rhin (68)** (6 cartes)
+
+- [« Histoire du Haut-Rhin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Haut-Rhin) — Mulhouse choisit la France · Quiz : Quel département le Haut-Rhin absorbe-t-il entièrement en 1800 ? · Des frontières qui bougent · Quiz : Dans quelle région le Haut-Rhin est-il inclus en 1956 ?
+- [« Retable d'Issenheim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Retable_d%27Issenheim) — Le retable d'Issenheim · Quiz : Où le retable d'Issenheim est-il conservé aujourd'hui ?
+
+**Vosges (88)** (6 cartes)
+
+- [« Histoire du département des Vosges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Vosges) — La Lorraine rejoint le royaume · Quiz : Quelle place parisienne prend en 1848 le nom de « place des Vosges » ? · L'occupation autrichienne · Quiz : Quel arrondissement vosgien est amputé en 1871 par le traité de Francfort ? · Les volontaires vosgiens · Quiz : Quelle superficie le département des Vosges compte-t-il en 1877 ?
 
 ### Hauts-de-France — 44 cartes
 
