@@ -28,6 +28,10 @@
    "label": "« Aliénor d'Aquitaine », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
   },
+  "amboise1560": {
+   "label": "« Conjuration d'Amboise », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Conjuration_d%27Amboise"
+  },
   "amiens": {
    "label": "« Cathédrale Notre-Dame d'Amiens », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_d'Amiens"
@@ -48,6 +52,10 @@
    "label": "« Tenture de l'Apocalypse », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Tenture_de_l'Apocalypse"
   },
+  "aragon": {
+   "label": "« Escalier du roi d'Aragon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Escalier_du_roi_d%27Aragon"
+  },
   "arcSenans": {
    "label": "« Saline royale d'Arc-et-Senans », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Saline_royale_d'Arc-et-Senans"
@@ -63,6 +71,10 @@
   "azincourt": {
    "label": "« Bataille d'Azincourt », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_d'Azincourt"
+  },
+  "bagneBrest": {
+   "label": "« Bagne de Brest », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bagne_de_brest"
   },
   "bastille": {
    "label": "« Prise de la Bastille », Wikipédia (fr)",
@@ -84,13 +96,25 @@
    "label": "« La Révolte des bonnets rouges », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges"
   },
+  "bourgesCath": {
+   "label": "« Cathédrale Saint-Étienne de Bourges », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-%C3%89tienne_de_Bourges"
+  },
   "bouvines": {
    "label": "« Bataille de Bouvines », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines"
   },
+  "brest1944": {
+   "label": "« Bataille de Brest (1944) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Brest_(1944)"
+  },
   "calais1347": {
    "label": "« Siège de Calais (1346-1347) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calais_(1346-1347)"
+  },
+  "calvi1794": {
+   "label": "« Siège de Calvi (1794) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi"
   },
   "canalMidi": {
    "label": "« Canal du Midi », Wikipédia (fr)",
@@ -123,6 +147,10 @@
   "chGaillard": {
    "label": "« Château-Gaillard (Les Andelys) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_(Les_Andelys)"
+  },
+  "chabotterie": {
+   "label": "« Bataille de La Chabotterie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_La_Chabotterie"
   },
   "chambois": {
    "label": "« Bataille de Chambois », Wikipédia (fr)",
@@ -160,6 +188,10 @@
    "label": "« Chronologie de la Bretagne », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Chronologie_de_la_Bretagne"
   },
+  "citadelleBastia": {
+   "label": "« Citadelle de Bastia », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Bastia"
+  },
   "citeaux": {
    "label": "« Abbaye de Cîteaux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux"
@@ -192,6 +224,10 @@
    "label": "« Traité de Versailles (1768) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1768)"
   },
+  "corseDep": {
+   "label": "« Corse (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Corse_(d%C3%A9partement)"
+  },
   "cosquer": {
    "label": "« Grotte Cosquer », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Grotte_Cosquer"
@@ -211,6 +247,10 @@
   "d14": {
    "label": "« Histoire du Calvados », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Calvados"
+  },
+  "d29": {
+   "label": "« Finistère », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Finistere"
   },
   "d50": {
    "label": "« Manche (département) », Wikipédia (fr)",
@@ -268,6 +308,10 @@
    "label": "« Abbaye Notre-Dame de Fontevraud », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Fontevraud"
   },
+  "fougeres1488": {
+   "label": "« Siège de Fougères (1488) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Foug%C3%A8res_(1488)"
+  },
   "francfort": {
    "label": "« Traité de Francfort », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort"
@@ -296,9 +340,53 @@
    "label": "« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895"
   },
+  "guise1588": {
+   "label": "« Assassinat d'Henri de Guise », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_de_Guise"
+  },
   "h27": {
    "label": "« Histoire de l'Eure », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l'Eure"
+  },
+  "h28": {
+   "label": "« Histoire d'Eure-et-Loir », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_d%27Eure-et-Loir"
+  },
+  "h36": {
+   "label": "« Histoire de l'Indre », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Indre"
+  },
+  "h37": {
+   "label": "« Histoire d'Indre-et-Loire », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_d%27Indre-et-Loire"
+  },
+  "h41": {
+   "label": "« Histoire de Loir-et-Cher », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Loir-et-Cher"
+  },
+  "h44": {
+   "label": "« Histoire de la Loire-Atlantique », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Loire-Atlantique"
+  },
+  "h45": {
+   "label": "« Histoire du Loiret », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Loiret"
+  },
+  "h49": {
+   "label": "« Histoire de Maine-et-Loire », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Maine-et-Loire"
+  },
+  "h53": {
+   "label": "« Histoire de la Mayenne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Mayenne"
+  },
+  "h56": {
+   "label": "« Histoire du Morbihan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Morbihan"
+  },
+  "h72": {
+   "label": "« Histoire de la Sarthe », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Sarthe"
   },
   "h77": {
    "label": "« Histoire de Seine-et-Marne », Wikipédia (fr)",
@@ -312,6 +400,10 @@
    "label": "« Histoire de la Somme », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Somme"
   },
+  "h85": {
+   "label": "« Histoire de la Vendée », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Vend%C3%A9e"
+  },
   "h92": {
    "label": "« Histoire des Hauts-de-Seine », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_des_Hauts-de-Seine"
@@ -324,13 +416,25 @@
    "label": "« Histoire du Val-de-Marne », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Val-de-Marne"
   },
+  "hLorient": {
+   "label": "« Histoire de Lorient », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Lorient"
+  },
   "hNPdC": {
    "label": "« Histoire du Nord-Pas-de-Calais », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Nord-Pas-de-Calais"
   },
+  "hNantes": {
+   "label": "« Histoire de Nantes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Nantes"
+  },
   "hParis": {
    "label": "« Histoire de Paris », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris"
+  },
+  "hStMalo": {
+   "label": "« Histoire de Saint-Malo », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Saint-Malo"
   },
   "haussmannTransf": {
    "label": "« Transformations de Paris sous le Second Empire », Wikipédia (fr)",
@@ -339,6 +443,10 @@
   "histHavre": {
    "label": "« Histoire du Havre », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Havre"
+  },
+  "hunaudieres": {
+   "label": "« Hunaudières », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Hunaudi%C3%A8res"
   },
   "impression": {
    "label": "« Impression, soleil levant », Wikipédia (fr)",
@@ -355,6 +463,10 @@
   "jacquesCoeur": {
    "label": "« Jacques Cœur », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Coeur"
+  },
+  "jeanChouan": {
+   "label": "« Jean Chouan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Jean_Cottereau"
   },
   "jeanne": {
    "label": "« Jeanne d'Arc », Wikipédia (fr)",
@@ -396,6 +508,14 @@
    "label": "« Liste des maires de Bordeaux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bordeaux"
   },
+  "maisonBonaparte": {
+   "label": "« Musée de la Maison Bonaparte », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Maison_Bonaparte"
+  },
+  "mans1871": {
+   "label": "« Bataille du Mans (1871) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_du_Mans_(1871)"
+  },
   "mans1923": {
    "label": "« 24 Heures du Mans 1923 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans_1923"
@@ -423,6 +543,14 @@
   "montsegur": {
    "label": "« Siège de Montségur », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Monts%C3%A9gur"
+  },
+  "motteBroons": {
+   "label": "« Château de la Motte-Broons », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Motte-Broons"
+  },
+  "museeClemenceau": {
+   "label": "« Musée national Clemenceau-de-Lattre », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Clemenceau-de-Lattre"
   },
   "nancy1477": {
    "label": "« Bataille de Nancy (1477) », Wikipédia (fr)",
@@ -500,6 +628,10 @@
    "label": "« Dune du Pilat », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Dune_du_Pilat"
   },
+  "pleumeur": {
+   "label": "« Centre de télécommunication par satellite de Pleumeur-Bodou », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Centre_de_t%C3%A9l%C3%A9communication_par_satellite_de_Pleumeur-Bodou"
+  },
   "pointGras": {
    "label": "« Point de vue du Gras », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras"
@@ -508,9 +640,21 @@
    "label": "« Bataille de Poitiers (732) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)"
   },
+  "pontAven": {
+   "label": "« École de Pont-Aven », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89cole_de_Pont-Aven"
+  },
   "ponteNovo": {
    "label": "« Bataille de Ponte-Novo », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Ponte-Novo"
+  },
+  "pontmain": {
+   "label": "« Apparition mariale de Pontmain », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Apparition_mariale_de_Pontmain"
+  },
+  "pragmatique": {
+   "label": "« Pragmatique Sanction de Bourges », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Pragmatique_Sanction_de_Bourges"
   },
   "pref95": {
    "label": "« Hôtel de préfecture du Val-d'Oise », Wikipédia (fr)",
@@ -519,6 +663,10 @@
   "provence1944": {
    "label": "« Débarquement de Provence », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence"
+  },
+  "quiberon": {
+   "label": "« Expédition de Quiberon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_de_Quiberon"
   },
   "rance": {
    "label": "« Usine marémotrice de la Rance », Wikipédia (fr)",
@@ -531,6 +679,10 @@
   "royaumont": {
    "label": "« Abbaye de Royaumont », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Royaumont"
+  },
+  "saumur1940": {
+   "label": "« Combats de Saumur », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Combats_de_Saumur"
   },
   "sermentsStrasbourg": {
    "label": "« Serments de Strasbourg », Wikipédia (fr)",
@@ -552,6 +704,10 @@
    "label": "« Massacre de la Saint-Barthélemy », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
   },
+  "stBrieuc": {
+   "label": "« Saint-Brieuc », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/St-Brieuc"
+  },
   "stClair": {
    "label": "« Traité de Saint-Clair-sur-Epte », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Clair-sur-Epte"
@@ -568,6 +724,10 @@
    "label": "« Statues-menhirs du groupe corse », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Statues-menhirs_du_groupe_corse"
   },
+  "statuesMenhirs": {
+   "label": "« Statues-menhirs du groupe corse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Statues-menhirs_du_groupe_corse"
+  },
   "struthof": {
    "label": "« Camp de concentration de Natzweiler-Struthof », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof"
@@ -580,9 +740,17 @@
    "label": "« Thérèse de Lisieux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_de_Lisieux"
   },
+  "tombeauChateaubriand": {
+   "label": "« Tombeau de Chateaubriand », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Tombeau_de_Chateaubriand"
+  },
   "traiteNantes": {
    "label": "« Traite négrière à Nantes », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_%C3%A0_Nantes"
+  },
+  "trente": {
+   "label": "« Combat des Trente », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Combat_des_Trente"
   },
   "turin": {
    "label": "« Traité de Turin (1860) », Wikipédia (fr)",
@@ -595,6 +763,10 @@
   "univCorse": {
    "label": "« Université de Corse-Pascal-Paoli », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Corse-Pascal-Paoli"
+  },
+  "valencay": {
+   "label": "« Château de Valençay », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Chateau_de_Valencay"
   },
   "valmy": {
    "label": "« Bataille de Valmy », Wikipédia (fr)",
@@ -1132,22 +1304,359 @@
     {
      "code": "22",
      "name": "Côtes-d'Armor",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d22-1",
+       "icon": "sword",
+       "date": "Vers 1320",
+       "title": "Du Guesclin naît à Broons",
+       "text": "Le futur connétable de France Bertrand du Guesclin naît vers 1320 au château de la Motte-Broons.",
+       "source": "motteBroons"
+      },
+      {
+       "type": "quiz",
+       "id": "d22-2",
+       "icon": "tower",
+       "question": "En quelle année le château natal de Du Guesclin est-il détruit ?",
+       "choices": [
+        "1488",
+        "1532",
+        "1616",
+        "1789"
+       ],
+       "answer": 2,
+       "explanation": "Après un ordre réitéré par Marie de Médicis en 1614, le château de la Motte-Broons est détruit en 1616 ; il n'en reste aucune trace.",
+       "source": "motteBroons"
+      },
+      {
+       "type": "recit",
+       "id": "d22-3",
+       "icon": "bell",
+       "date": "Ve siècle",
+       "title": "Le monastère de Brioc",
+       "text": "Selon la tradition, le moine Brioc aurait fondé vers 480 un monastère à l'origine de Saint-Brieuc ; ces dates restent peu fiables.",
+       "source": "stBrieuc"
+      },
+      {
+       "type": "quiz",
+       "id": "d22-4",
+       "icon": "ballot",
+       "question": "De quel département Saint-Brieuc devient-il le chef-lieu en 1790 ?",
+       "choices": [
+        "Ille-et-Vilaine",
+        "Côtes-du-Nord",
+        "Finistère",
+        "Morbihan"
+       ],
+       "answer": 1,
+       "explanation": "En 1790, Saint-Brieuc devient le chef-lieu des Côtes-du-Nord, aujourd'hui Côtes-d'Armor.",
+       "source": "stBrieuc"
+      },
+      {
+       "type": "quiz",
+       "id": "d22-5",
+       "icon": "sword",
+       "question": "Quelle première se déroule à Saint-Brieuc en 1592 ?",
+       "choices": [
+        "La première bataille rangée des guerres de la Ligue",
+        "Le premier procès de sorcellerie breton",
+        "La première foire aux chevaux",
+        "Le premier parlement de Bretagne"
+       ],
+       "answer": 0,
+       "explanation": "En 1592, Saint-Brieuc devient le lieu de la première bataille rangée des guerres de la Ligue.",
+       "source": "stBrieuc"
+      },
+      {
+       "type": "recit",
+       "id": "d22-6",
+       "icon": "radio",
+       "date": "1962",
+       "title": "Le radôme de Pleumeur-Bodou",
+       "text": "En 1962, le centre de Pleumeur-Bodou et son radôme réalisent la première transmission télévisée en mondovision via le satellite Telstar.",
+       "source": "pleumeur"
+      },
+      {
+       "type": "quiz",
+       "id": "d22-7",
+       "icon": "radio",
+       "question": "Que devient le site de Pleumeur-Bodou après sa fermeture progressive (1999-2003) ?",
+       "choices": [
+        "Une base militaire",
+        "Un musée, la Cité des Télécoms",
+        "Un observatoire",
+        "Une centrale solaire"
+       ],
+       "answer": 1,
+       "explanation": "Le radôme et l'antenne cornet sont classés monuments historiques en 2000 ; le site est transformé en musée, la Cité des Télécoms.",
+       "source": "pleumeur"
+      }
+     ]
     },
     {
      "code": "29",
      "name": "Finistère",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d29-1",
+       "icon": "chain",
+       "date": "1749-1858",
+       "title": "Le bagne de Brest",
+       "text": "Le bagne de Brest fonctionne de 1749 à 1858. Il pouvait loger 3 700 forçats et en a accueilli près de 60 000 en un siècle.",
+       "source": "bagneBrest"
+      },
+      {
+       "type": "quiz",
+       "id": "d29-2",
+       "icon": "chain",
+       "question": "Où sont envoyés les forçats après la fermeture du bagne de Brest, en 1858 ?",
+       "choices": [
+        "À Toulon",
+        "Dans les colonies pénitentiaires, notamment Cayenne",
+        "À Belle-Île",
+        "En Nouvelle-Calédonie uniquement"
+       ],
+       "answer": 1,
+       "explanation": "Le bagne ferme le 1er septembre 1858 ; les forçats sont désormais envoyés dans les colonies pénitentiaires, en particulier à Cayenne.",
+       "source": "bagneBrest"
+      },
+      {
+       "type": "recit",
+       "id": "d29-3",
+       "icon": "sun",
+       "date": "1886",
+       "title": "Gauguin à Pont-Aven",
+       "text": "Paul Gauguin arrive à Pont-Aven en 1886. Le village devient le foyer de l'École de Pont-Aven, avec Émile Bernard et Paul Sérusier.",
+       "source": "pontAven"
+      },
+      {
+       "type": "quiz",
+       "id": "d29-4",
+       "icon": "sun",
+       "question": "Quel peintre Gauguin rencontre-t-il à la pension Gloanec, à Pont-Aven ?",
+       "choices": [
+        "Claude Monet",
+        "Émile Bernard",
+        "Vincent van Gogh",
+        "Paul Cézanne"
+       ],
+       "answer": 1,
+       "explanation": "La pension Gloanec est l'endroit où se rencontrent Paul Gauguin et Émile Bernard.",
+       "source": "pontAven"
+      },
+      {
+       "type": "recit",
+       "id": "d29-5",
+       "icon": "boat",
+       "date": "1917-1918",
+       "title": "Le port des Américains",
+       "text": "Brest est en 1917 et 1918 le principal port d'entrée des troupes américaines en France.",
+       "source": "d29"
+      },
+      {
+       "type": "quiz",
+       "id": "d29-6",
+       "icon": "helmet",
+       "question": "Quel général allemand commande la garnison de Brest assiégée par les Américains en 1944 ?",
+       "choices": [
+        "Rommel",
+        "Ramcke",
+        "von Choltitz",
+        "von Rundstedt"
+       ],
+       "answer": 1,
+       "explanation": "Le général parachutiste Hermann-Bernhard Ramcke défend Brest ; à la reddition, la ville est rasée.",
+       "source": "brest1944"
+      },
+      {
+       "type": "quiz",
+       "id": "d29-7",
+       "icon": "ballot",
+       "question": "Quelle ville est choisie comme chef-lieu du Finistère, face à Landerneau et Carhaix ?",
+       "choices": [
+        "Brest",
+        "Morlaix",
+        "Quimper",
+        "Quimperlé"
+       ],
+       "answer": 2,
+       "explanation": "Quimper est le chef-lieu du Finistère, choisie face à Landerneau et Carhaix.",
+       "source": "d29"
+      }
+     ]
     },
     {
      "code": "35",
      "name": "Ille-et-Vilaine",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d35-1",
+       "icon": "tower",
+       "date": "Juillet 1488",
+       "title": "Le siège de Fougères",
+       "text": "Du 12 au 19 juillet 1488, l'armée du roi de France commandée par Louis II de La Trémoille assiège Fougères, clé des marches de Bretagne.",
+       "source": "fougeres1488"
+      },
+      {
+       "type": "quiz",
+       "id": "d35-2",
+       "icon": "sword",
+       "question": "À quelle bataille participe ensuite la garnison de Fougères, en 1488 ?",
+       "choices": [
+        "Saint-Aubin-du-Cormier",
+        "Auray",
+        "Castillon",
+        "Formigny"
+       ],
+       "answer": 0,
+       "explanation": "Fougères se rend avec une capitulation honorable ; sa garnison rejoint l'armée ducale et combat à Saint-Aubin-du-Cormier.",
+       "source": "fougeres1488"
+      },
+      {
+       "type": "recit",
+       "id": "d35-3",
+       "icon": "boat",
+       "date": "Les corsaires malouins",
+       "title": "La cité des corsaires",
+       "text": "En temps de guerre, les corsaires malouins sont autorisés à harceler les marines ennemies. Duguay-Trouin, puis Surcouf, en sont les plus célèbres.",
+       "source": "hStMalo"
+      },
+      {
+       "type": "quiz",
+       "id": "d35-4",
+       "icon": "quill",
+       "question": "Où se trouve le tombeau de Chateaubriand, né à Saint-Malo ?",
+       "choices": [
+        "Au Panthéon",
+        "Sur l'îlot du Grand Bé",
+        "À Combourg",
+        "Au Père-Lachaise"
+       ],
+       "answer": 1,
+       "explanation": "Selon son vœu, Chateaubriand est enterré sur l'îlot du Grand Bé, accessible à marée basse depuis Saint-Malo.",
+       "source": "tombeauChateaubriand"
+      },
+      {
+       "type": "recit",
+       "id": "d35-5",
+       "icon": "helmet",
+       "date": "1944",
+       "title": "Saint-Malo dévastée",
+       "text": "En 1944, Saint-Malo est presque entièrement dévastée par les bombardements américains et les incendies qui suivent.",
+       "source": "hStMalo"
+      },
+      {
+       "type": "quiz",
+       "id": "d35-6",
+       "icon": "palace",
+       "question": "Sur quelle période Saint-Malo est-elle reconstruite ?",
+       "choices": [
+        "1945-1950",
+        "1947-1960",
+        "1955-1975",
+        "1960-1980"
+       ],
+       "answer": 1,
+       "explanation": "La ville est reconstruite presque à l'identique sur treize ans, de 1947 à 1960.",
+       "source": "hStMalo"
+      }
+     ]
     },
     {
      "code": "56",
      "name": "Morbihan",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d56-1",
+       "icon": "sword",
+       "date": "Mars 1351",
+       "title": "Le combat des Trente",
+       "text": "En mars 1351, sur la lande de Mi-Voie, entre Josselin et Ploërmel, trente chevaliers de Beaumanoir affrontent trente hommes de Bemborough, capitaine anglais de Ploërmel.",
+       "source": "trente"
+      },
+      {
+       "type": "quiz",
+       "id": "d56-2",
+       "icon": "shield",
+       "question": "Quel camp l'emporte au combat des Trente ?",
+       "choices": [
+        "Les partisans de Jean de Montfort",
+        "Les partisans de Charles de Blois",
+        "Les Anglais de Bemborough",
+        "Aucun, le combat est interrompu"
+       ],
+       "answer": 1,
+       "explanation": "Épisode de la guerre de Succession de Bretagne, le combat est gagné par les partisans de Charles de Blois, menés par Beaumanoir.",
+       "source": "trente"
+      },
+      {
+       "type": "recit",
+       "id": "d56-3",
+       "icon": "boat",
+       "date": "1666",
+       "title": "La naissance de Lorient",
+       "text": "Lorient est fondée en 1666 pour fournir une base à la Compagnie française des Indes orientales.",
+       "source": "hLorient"
+      },
+      {
+       "type": "quiz",
+       "id": "d56-4",
+       "icon": "boat",
+       "question": "Quelle ville du Morbihan accueille, à Keroman, la plus grande base de sous-marins de l'époque ?",
+       "choices": [
+        "Vannes",
+        "Lorient",
+        "Auray",
+        "Quiberon"
+       ],
+       "answer": 1,
+       "explanation": "La base sous-marine de Keroman, à Lorient, est la plus grande de l'époque ; la ville est presque totalement détruite par les bombardements alliés.",
+       "source": "hLorient"
+      },
+      {
+       "type": "recit",
+       "id": "d56-5",
+       "icon": "cockade",
+       "date": "Juin-juillet 1795",
+       "title": "L'expédition de Quiberon",
+       "text": "Le 27 juin 1795, des émigrés royalistes transportés par la flotte britannique débarquent à Carnac. Ils sont défaits le 21 juillet.",
+       "source": "quiberon"
+      },
+      {
+       "type": "quiz",
+       "id": "d56-6",
+       "icon": "bicorne",
+       "question": "Quel général républicain écrase l'expédition de Quiberon ?",
+       "choices": [
+        "Kléber",
+        "Hoche",
+        "Marceau",
+        "Bonaparte"
+       ],
+       "answer": 1,
+       "explanation": "Lazare Hoche encercle les royalistes et prend le fort de Penthièvre ; 748 prisonniers sont ensuite exécutés.",
+       "source": "quiberon"
+      },
+      {
+       "type": "quiz",
+       "id": "d56-7",
+       "icon": "cockade",
+       "question": "Où se réunissent en 1790 les députés de 150 000 gardes nationaux bretons ?",
+       "choices": [
+        "Vannes",
+        "Pontivy",
+        "Rennes",
+        "Lorient"
+       ],
+       "answer": 1,
+       "explanation": "En 1790, 150 députés représentant 150 000 gardes nationaux se réunissent à Pontivy pour prêter serment.",
+       "source": "h56"
+      }
+     ]
     }
    ]
   },
@@ -1283,32 +1792,470 @@
     {
      "code": "18",
      "name": "Cher",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d18-1",
+       "icon": "bell",
+       "date": "1195",
+       "title": "La cathédrale de Bourges",
+       "text": "La construction de la cathédrale Saint-Étienne de Bourges commence dès 1195. C'est le premier édifice gothique construit au sud de la Loire.",
+       "source": "bourgesCath"
+      },
+      {
+       "type": "quiz",
+       "id": "d18-2",
+       "icon": "book",
+       "question": "En quelle année la cathédrale de Bourges est-elle inscrite au patrimoine mondial ?",
+       "choices": [
+        "1979",
+        "1985",
+        "1992",
+        "2005"
+       ],
+       "answer": 2,
+       "explanation": "La cathédrale est inscrite en décembre 1992 sur la liste du patrimoine mondial de l'Unesco.",
+       "source": "bourgesCath"
+      },
+      {
+       "type": "recit",
+       "id": "d18-3",
+       "icon": "sun",
+       "date": "XIIIe-XVIIe siècles",
+       "title": "Les vitraux de Bourges",
+       "text": "Les vitraux de la cathédrale de Bourges, du XIIIe au XVIIe siècle, permettent de suivre l'évolution de cet art.",
+       "source": "bourgesCath"
+      },
+      {
+       "type": "quiz",
+       "id": "d18-4",
+       "icon": "scroll",
+       "question": "Quel roi promulgue la Pragmatique Sanction de Bourges ?",
+       "choices": [
+        "Charles V",
+        "Charles VII",
+        "Louis XI",
+        "François Ier"
+       ],
+       "answer": 1,
+       "explanation": "Par la Pragmatique Sanction de Bourges, Charles VII s'affirme comme gardien des droits de l'Église de France.",
+       "source": "pragmatique"
+      },
+      {
+       "type": "recit",
+       "id": "d18-5",
+       "icon": "bell",
+       "date": "Règne de Charles VII",
+       "title": "Le premier pas du gallicanisme",
+       "text": "La Pragmatique Sanction de Bourges rétablit la libre élection des évêques et des abbés. C'est le premier pas vers le gallicanisme.",
+       "source": "pragmatique"
+      },
+      {
+       "type": "quiz",
+       "id": "d18-6",
+       "icon": "crown",
+       "question": "Quel roi abolit la Pragmatique Sanction en 1461 ?",
+       "choices": [
+        "Charles VIII",
+        "Louis XI",
+        "Louis XII",
+        "François Ier"
+       ],
+       "answer": 1,
+       "explanation": "Louis XI l'abolit en 1461 et 1467, après l'avoir rétablie en 1464.",
+       "source": "pragmatique"
+      }
+     ]
     },
     {
      "code": "28",
      "name": "Eure-et-Loir",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d28-1",
+       "icon": "bell",
+       "date": "876",
+       "title": "Le voile de la Vierge",
+       "text": "En 876, Charles le Chauve fait don à Chartres de la relique du voile de la Vierge.",
+       "source": "h28"
+      },
+      {
+       "type": "quiz",
+       "id": "d28-2",
+       "icon": "sword",
+       "question": "Où se déroule en 1429 la « journée des Harengs » ?",
+       "choices": [
+        "À Orléans",
+        "À Rouvray-Saint-Denis",
+        "À Patay",
+        "À Chartres"
+       ],
+       "answer": 1,
+       "explanation": "La bataille des Harengs a lieu en 1429 à Rouvray-Saint-Denis, en Eure-et-Loir.",
+       "source": "h28"
+      },
+      {
+       "type": "recit",
+       "id": "d28-3",
+       "icon": "sword",
+       "date": "1562-1587",
+       "title": "Les guerres de Religion",
+       "text": "Les guerres de Religion ensanglantent l'Eure-et-Loir : bataille de Dreux en 1562, bataille d'Auneau en 1587.",
+       "source": "h28"
+      },
+      {
+       "type": "quiz",
+       "id": "d28-4",
+       "icon": "helmet",
+       "question": "Quelles batailles de 1870 se livrent en Eure-et-Loir ?",
+       "choices": [
+        "Sedan et Gravelotte",
+        "Châteaudun et Loigny",
+        "Coulmiers et Beaune-la-Rolande",
+        "Bapaume et Saint-Quentin"
+       ],
+       "answer": 1,
+       "explanation": "Le département est le théâtre des batailles de Châteaudun et de Loigny, en 1870.",
+       "source": "h28"
+      },
+      {
+       "type": "recit",
+       "id": "d28-5",
+       "icon": "helmet",
+       "date": "1944",
+       "title": "Chartres bombardée",
+       "text": "En 1944, la ville de Chartres est partiellement détruite par un bombardement.",
+       "source": "h28"
+      },
+      {
+       "type": "quiz",
+       "id": "d28-6",
+       "icon": "ballot",
+       "question": "Quelle personnalité liée à l'Eure-et-Loir devient président de la République en 1920 ?",
+       "choices": [
+        "Raymond Poincaré",
+        "Paul Deschanel",
+        "Alexandre Millerand",
+        "Gaston Doumergue"
+       ],
+       "answer": 1,
+       "explanation": "Parmi les personnalités du département figure Paul Deschanel, président de la République en 1920.",
+       "source": "h28"
+      }
+     ]
     },
     {
      "code": "36",
      "name": "Indre",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d36-1",
+       "icon": "palace",
+       "date": "1803",
+       "title": "Talleyrand à Valençay",
+       "text": "En 1803, Talleyrand devient propriétaire du château de Valençay, obéissant à Bonaparte, qui contribue à l'achat.",
+       "source": "valencay"
+      },
+      {
+       "type": "quiz",
+       "id": "d36-2",
+       "icon": "crown",
+       "question": "Quel souverain étranger est assigné à résidence à Valençay à partir de 1808 ?",
+       "choices": [
+        "Ferdinand VII d'Espagne",
+        "Pie VII",
+        "Frédéric-Guillaume III",
+        "Charles IV d'Espagne"
+       ],
+       "answer": 0,
+       "explanation": "À partir de 1808, Ferdinand VII d'Espagne, son frère et son oncle sont assignés à résidence à Valençay.",
+       "source": "valencay"
+      },
+      {
+       "type": "recit",
+       "id": "d36-3",
+       "icon": "radio",
+       "date": "1918",
+       "title": "Des pilotes américains",
+       "text": "En 1918, trois cents pilotes américains sortent de l'école d'aviation américaine de Châteauroux.",
+       "source": "h36"
+      },
+      {
+       "type": "quiz",
+       "id": "d36-4",
+       "icon": "scroll",
+       "question": "Quel traité, signé au château, rend sa couronne à Ferdinand VII ?",
+       "choices": [
+        "Le traité de Bayonne",
+        "Le traité de Valençay",
+        "Le traité de Fontainebleau",
+        "Le traité de Paris"
+       ],
+       "answer": 1,
+       "explanation": "Le traité de Valençay, signé au château, rend à Ferdinand VII la couronne d'Espagne.",
+       "source": "valencay"
+      },
+      {
+       "type": "recit",
+       "id": "d36-5",
+       "icon": "radio",
+       "date": "1936",
+       "title": "Dassault à Châteauroux",
+       "text": "En 1936, Marcel Dassault crée son usine aéronautique à Châteauroux.",
+       "source": "h36"
+      },
+      {
+       "type": "quiz",
+       "id": "d36-6",
+       "icon": "helmet",
+       "question": "À qui la France confie-t-elle en 1951 le site de La Martinerie, à Châteauroux ?",
+       "choices": [
+        "À l'armée britannique",
+        "À l'armée américaine, pour une base de l'OTAN",
+        "À l'armée de l'air française",
+        "À l'aéropostale"
+       ],
+       "answer": 1,
+       "explanation": "En 1951, la France donne le site à l'armée américaine pour une base de l'OTAN ; l'armée française le reprend en 1967.",
+       "source": "h36"
+      }
+     ]
     },
     {
      "code": "37",
      "name": "Indre-et-Loire",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d37-1",
+       "icon": "dagger",
+       "date": "Mars 1560",
+       "title": "La conjuration d'Amboise",
+       "text": "En mars 1560, des conjurés menés par La Renaudie tentent d'enlever le jeune roi François II à Amboise.",
+       "source": "amboise1560"
+      },
+      {
+       "type": "quiz",
+       "id": "d37-2",
+       "icon": "crown",
+       "question": "À l'influence de quelle famille les conjurés d'Amboise veulent-ils soustraire François II ?",
+       "choices": [
+        "Les Bourbons",
+        "Les Guise",
+        "Les Montmorency",
+        "Les Médicis"
+       ],
+       "answer": 1,
+       "explanation": "Le but est de soustraire le roi à l'influence des Guise ; la répression fait entre 1 200 et 1 500 morts.",
+       "source": "amboise1560"
+      },
+      {
+       "type": "recit",
+       "id": "d37-3",
+       "icon": "crown",
+       "date": "1259",
+       "title": "La Touraine au roi",
+       "text": "La Touraine est rattachée au domaine royal en 1259.",
+       "source": "h37"
+      },
+      {
+       "type": "quiz",
+       "id": "d37-4",
+       "icon": "column",
+       "question": "Quel était le nom de Tours sous l'Empire romain ?",
+       "choices": [
+        "Lugdunum",
+        "Caesarodunum",
+        "Condate",
+        "Avaricum"
+       ],
+       "answer": 1,
+       "explanation": "Tours s'appelait Caesarodunum ; la Touraine doit son nom au peuple gaulois des Turones.",
+       "source": "h37"
+      },
+      {
+       "type": "recit",
+       "id": "d37-5",
+       "icon": "palace",
+       "date": "Vers 1450",
+       "title": "L'âge d'or de la Touraine",
+       "text": "Vers 1450 commence l'âge d'or de la Touraine, sous l'impulsion de Louis XI. Tours atteint environ 20 000 habitants.",
+       "source": "h37"
+      },
+      {
+       "type": "quiz",
+       "id": "d37-6",
+       "icon": "palace",
+       "question": "Quel palais tourangeau est abandonné à la mort de son bâtisseur, en 1642 ?",
+       "choices": [
+        "Le palais de Richelieu",
+        "Le château de Villandry",
+        "Le château d'Azay-le-Rideau",
+        "Le château d'Ussé"
+       ],
+       "answer": 0,
+       "explanation": "Le palais de Richelieu est abandonné à la mort du cardinal, en 1642.",
+       "source": "h37"
+      }
+     ]
     },
     {
      "code": "41",
      "name": "Loir-et-Cher",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d41-1",
+       "icon": "crown",
+       "date": "958",
+       "title": "Thibaud le Tricheur",
+       "text": "Le comte de Blois Thibaud le Tricheur déclare son indépendance en 958.",
+       "source": "h41"
+      },
+      {
+       "type": "quiz",
+       "id": "d41-2",
+       "icon": "ballot",
+       "question": "Dans quelle ville se réunissent les États généraux de 1576 ?",
+       "choices": [
+        "Paris",
+        "Blois",
+        "Orléans",
+        "Tours"
+       ],
+       "answer": 1,
+       "explanation": "Les États généraux se réunissent en 1576 à Blois, ville royale.",
+       "source": "h41"
+      },
+      {
+       "type": "recit",
+       "id": "d41-3",
+       "icon": "dagger",
+       "date": "1588",
+       "title": "L'assassinat du duc de Guise",
+       "text": "Lors des États généraux de 1588-1589, Henri de Guise est assassiné au château de Blois sur l'ordre d'Henri III.",
+       "source": "guise1588"
+      },
+      {
+       "type": "quiz",
+       "id": "d41-4",
+       "icon": "palace",
+       "question": "Qui décide en 1635 d'agrandir le château de Blois ?",
+       "choices": [
+        "François Ier",
+        "Gaston d'Orléans",
+        "Louis XIV",
+        "Catherine de Médicis"
+       ],
+       "answer": 1,
+       "explanation": "Gaston décide, en 1635, de l'agrandissement du château.",
+       "source": "h41"
+      },
+      {
+       "type": "recit",
+       "id": "d41-5",
+       "icon": "train",
+       "date": "1846",
+       "title": "Le train arrive à Blois",
+       "text": "Le chemin de fer arrive à Blois en 1846. Dix ans plus tard, en juin 1856, la Loire connaît sa pire crue depuis la Révolution.",
+       "source": "h41"
+      },
+      {
+       "type": "quiz",
+       "id": "d41-6",
+       "icon": "radio",
+       "question": "Quelle centrale nucléaire s'installe en Loir-et-Cher en 1963 ?",
+       "choices": [
+        "Chinon",
+        "Saint-Laurent-des-Eaux",
+        "Dampierre",
+        "Belleville"
+       ],
+       "answer": 1,
+       "explanation": "En 1963, le nucléaire s'installe à la centrale de Saint-Laurent-des-Eaux.",
+       "source": "h41"
+      }
+     ]
     },
     {
      "code": "45",
      "name": "Loiret",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d45-1",
+       "icon": "crown",
+       "date": "6 juin 848",
+       "title": "Charles le Chauve sacré à Orléans",
+       "text": "Le 6 juin 848, l'évêque d'Orléans Agius organise le sacre de Charles II, dit le Chauve.",
+       "source": "h45"
+      },
+      {
+       "type": "quiz",
+       "id": "d45-2",
+       "icon": "crown",
+       "question": "Quel fils d'Hugues Capet est sacré à Orléans le 25 décembre 987 ?",
+       "choices": [
+        "Henri Ier",
+        "Robert le Pieux",
+        "Philippe Ier",
+        "Louis VI"
+       ],
+       "answer": 1,
+       "explanation": "Le 25 décembre 987, Robert le Pieux, fils d'Hugues Capet, est sacré à Orléans.",
+       "source": "h45"
+      },
+      {
+       "type": "recit",
+       "id": "d45-3",
+       "icon": "crown",
+       "date": "3 août 1108",
+       "title": "Le dernier sacre d'Orléans",
+       "text": "Louis VI est le dernier roi sacré à Orléans, le 3 août 1108.",
+       "source": "h45"
+      },
+      {
+       "type": "quiz",
+       "id": "d45-4",
+       "icon": "scale",
+       "question": "Quel mariage un concile réuni à Beaugency annule-t-il en 1152 ?",
+       "choices": [
+        "Celui de Louis VII et d'Aliénor",
+        "Celui de Philippe Auguste et d'Ingeburge",
+        "Celui de Louis XII et de Jeanne de France",
+        "Celui d'Henri IV et de Marguerite"
+       ],
+       "answer": 0,
+       "explanation": "Un concile réuni à Beaugency en 1152 annule le mariage de Louis VII et d'Aliénor d'Aquitaine.",
+       "source": "h45"
+      },
+      {
+       "type": "recit",
+       "id": "d45-5",
+       "icon": "book",
+       "date": "1306",
+       "title": "L'université d'Orléans",
+       "text": "Par une bulle du 27 janvier 1306, le pape Clément V reconnaît officiellement l'université d'Orléans.",
+       "source": "h45"
+      },
+      {
+       "type": "quiz",
+       "id": "d45-6",
+       "icon": "sword",
+       "question": "Qui Jeanne d'Arc bat-elle à Patay, le 18 juin 1429 ?",
+       "choices": [
+        "Bedford",
+        "Talbot",
+        "Salisbury",
+        "Warwick"
+       ],
+       "answer": 1,
+       "explanation": "À Patay, le 18 juin 1429, Jeanne d'Arc prend le dessus sur Talbot.",
+       "source": "h45"
+      }
+     ]
     }
    ]
   },
@@ -1444,12 +2391,173 @@
     {
      "code": "2A",
      "name": "Corse-du-Sud",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d2A-1",
+       "icon": "bicorne",
+       "date": "Ajaccio",
+       "title": "La maison natale de Napoléon",
+       "text": "La maison Bonaparte, à Ajaccio, est celle où naquit Napoléon. Le prince Victor Napoléon l'a donnée à l'État en 1923.",
+       "source": "maisonBonaparte"
+      },
+      {
+       "type": "quiz",
+       "id": "d2A-2",
+       "icon": "palace",
+       "question": "En quelle année la maison Bonaparte devient-elle un musée national ?",
+       "choices": [
+        "1923",
+        "1945",
+        "1967",
+        "1989"
+       ],
+       "answer": 2,
+       "explanation": "La maison Bonaparte devient en 1967 un musée national rattaché à celui du château de Malmaison.",
+       "source": "maisonBonaparte"
+      },
+      {
+       "type": "recit",
+       "id": "d2A-3",
+       "icon": "tower",
+       "date": "Bonifacio",
+       "title": "L'escalier du roi d'Aragon",
+       "text": "Taillé dans la falaise de Bonifacio, l'escalier du roi d'Aragon compte 187 marches. La légende dit qu'il aurait été creusé en une nuit par les Espagnols.",
+       "source": "aragon"
+      },
+      {
+       "type": "quiz",
+       "id": "d2A-4",
+       "icon": "tower",
+       "question": "À quoi servait réellement l'escalier du roi d'Aragon ?",
+       "choices": [
+        "À un assaut espagnol",
+        "À accéder à une source d'eau potable",
+        "À évacuer la ville",
+        "À relier deux forts"
+       ],
+       "answer": 1,
+       "explanation": "Réalisé par des moines franciscains, il permettait d'accéder à la source d'eau potable de la grotte Saint-Barthélemy.",
+       "source": "aragon"
+      },
+      {
+       "type": "recit",
+       "id": "d2A-5",
+       "icon": "menhir",
+       "date": "IIIe-IIe millénaires av. J.-C.",
+       "title": "Les statues-menhirs de Filitosa",
+       "text": "À partir des années 1950, Roger Grosjean étudie les statues-menhirs de Corse, dont celles de Filitosa, réemployées dans le monument central du site.",
+       "source": "statuesMenhirs"
+      },
+      {
+       "type": "quiz",
+       "id": "d2A-6",
+       "icon": "menhir",
+       "question": "Combien compte-t-on environ de statues-menhirs en Corse ?",
+       "choices": [
+        "Une dizaine",
+        "Une centaine",
+        "Un millier",
+        "Dix mille"
+       ],
+       "answer": 1,
+       "explanation": "On compte une centaine de statues-menhirs en Corse : 96 statues-menhirs et 14 menhirs-stèles.",
+       "source": "statuesMenhirs"
+      },
+      {
+       "type": "quiz",
+       "id": "d2A-7",
+       "icon": "ballot",
+       "question": "Depuis quand la Corse est-elle divisée en Corse-du-Sud et Haute-Corse ?",
+       "choices": [
+        "1er janvier 1790",
+        "1er janvier 1811",
+        "1er janvier 1976",
+        "1er janvier 2018"
+       ],
+       "answer": 2,
+       "explanation": "En application de la loi du 15 mai 1975, la Corse est divisée en Haute-Corse et Corse-du-Sud au 1er janvier 1976.",
+       "source": "corseDep"
+      }
+     ]
     },
     {
      "code": "2B",
      "name": "Haute-Corse",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d2B-1",
+       "icon": "tower",
+       "date": "Années 1380",
+       "title": "La citadelle de Bastia",
+       "text": "Dans les années 1380, le gouverneur génois Leonello Lomellini décide de construire un nouveau fort : l'origine de la citadelle de Bastia.",
+       "source": "citadelleBastia"
+      },
+      {
+       "type": "quiz",
+       "id": "d2B-2",
+       "icon": "crown",
+       "question": "Où résident les gouverneurs génois quand le fort de Bastia est construit ?",
+       "choices": [
+        "Ajaccio",
+        "Biguglia",
+        "Corte",
+        "Calvi"
+       ],
+       "answer": 1,
+       "explanation": "La capitale de la Corse est alors Biguglia, où résident les gouverneurs.",
+       "source": "citadelleBastia"
+      },
+      {
+       "type": "recit",
+       "id": "d2B-3",
+       "icon": "palace",
+       "date": "1448",
+       "title": "Le palais des Gouverneurs",
+       "text": "Le bâtiment actuel du palais des Gouverneurs, au cœur de la citadelle de Bastia, est construit à partir de 1448.",
+       "source": "citadelleBastia"
+      },
+      {
+       "type": "quiz",
+       "id": "d2B-4",
+       "icon": "boat",
+       "question": "Quel futur amiral britannique perd un œil au siège de Calvi, le 12 juillet 1794 ?",
+       "choices": [
+        "Nelson",
+        "Collingwood",
+        "Jervis",
+        "Hood"
+       ],
+       "answer": 0,
+       "explanation": "Le 12 juillet 1794, Horatio Nelson perd son œil lors d'un assaut contre Calvi.",
+       "source": "calvi1794"
+      },
+      {
+       "type": "recit",
+       "id": "d2B-5",
+       "icon": "banner",
+       "date": "10 août 1794",
+       "title": "Calvi capitule",
+       "text": "Assiégée par les Britanniques et leurs alliés paolistes, la garnison française de Calvi, commandée par Raphaël de Casabianca, se retire avec les honneurs le 10 août 1794.",
+       "source": "calvi1794"
+      },
+      {
+       "type": "quiz",
+       "id": "d2B-6",
+       "icon": "ballot",
+       "question": "En quels deux départements la Corse est-elle divisée en 1793 ?",
+       "choices": [
+        "Golo et Liamone",
+        "Haute-Corse et Corse-du-Sud",
+        "Bastia et Ajaccio",
+        "Cismonte et Pumonte"
+       ],
+       "answer": 0,
+       "explanation": "En 1793, la Corse est divisée en Golo et Liamone ; un département unique est rétabli en 1811.",
+       "source": "corseDep"
+      }
+     ]
     }
    ]
   },
@@ -4100,27 +5208,392 @@
     {
      "code": "44",
      "name": "Loire-Atlantique",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d44-1",
+       "icon": "column",
+       "date": "IIe siècle",
+       "title": "Condevicnum, ville des Namnètes",
+       "text": "Le géographe Ptolémée nomme le chef-lieu des Namnètes Condevicnum : c'est l'ancêtre de Nantes.",
+       "source": "hNantes"
+      },
+      {
+       "type": "quiz",
+       "id": "d44-2",
+       "icon": "scroll",
+       "question": "Quel roi promulgue à Nantes, en 1598, l'édit qui porte le nom de la ville ?",
+       "choices": [
+        "Henri III",
+        "Henri IV",
+        "Louis XIII",
+        "Charles IX"
+       ],
+       "answer": 1,
+       "explanation": "Après la reddition de la ville, Henri IV y promulgue l'édit de Nantes en 1598.",
+       "source": "hNantes"
+      },
+      {
+       "type": "recit",
+       "id": "d44-3",
+       "icon": "bicorne",
+       "date": "2 décembre 1851",
+       "title": "Un département conservateur",
+       "text": "Le coup d'État du 2 décembre 1851 est largement soutenu en Loire-Inférieure, département catholique, conservateur et monarchiste.",
+       "source": "h44"
+      },
+      {
+       "type": "quiz",
+       "id": "d44-4",
+       "icon": "boat",
+       "question": "Vers quelle ville le chef-lieu d'arrondissement de Savenay est-il transféré en 1868 ?",
+       "choices": [
+        "Saint-Nazaire",
+        "Châteaubriant",
+        "Ancenis",
+        "Paimbœuf"
+       ],
+       "answer": 0,
+       "explanation": "En 1868, le chef-lieu de l'arrondissement de Savenay est transféré à Saint-Nazaire.",
+       "source": "h44"
+      },
+      {
+       "type": "recit",
+       "id": "d44-5",
+       "icon": "ballot",
+       "date": "1972",
+       "title": "Le vœu breton",
+       "text": "En 1972, le conseil général de Loire-Atlantique vote son vœu d'être rattaché à la Bretagne. Le département reste pourtant dans les Pays de la Loire.",
+       "source": "h44"
+      },
+      {
+       "type": "quiz",
+       "id": "d44-6",
+       "icon": "ballot",
+       "question": "Quelle part des habitants se dit favorable au rattachement à la Bretagne dans un sondage de 1999 ?",
+       "choices": [
+        "21 %",
+        "45 %",
+        "68 %",
+        "90 %"
+       ],
+       "answer": 2,
+       "explanation": "Selon un sondage de 1999, 68 % des habitants sont favorables au rattachement de la Loire-Atlantique à la Bretagne.",
+       "source": "h44"
+      }
+     ]
     },
     {
      "code": "49",
      "name": "Maine-et-Loire",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d49-1",
+       "icon": "scale",
+       "date": "Janvier 1794",
+       "title": "La commission Parein",
+       "text": "En janvier 1794, des militaires forment en Maine-et-Loire la commission Parein, qui condamne à mort 2 000 personnes en quelques semaines.",
+       "source": "h49"
+      },
+      {
+       "type": "quiz",
+       "id": "d49-2",
+       "icon": "ballot",
+       "question": "Qui devient en 1802 le premier préfet de Maine-et-Loire ?",
+       "choices": [
+        "Pierre Montault-Désilles",
+        "Joseph Fouché",
+        "Antoine Thibaudeau",
+        "Gilles Blondé de Bagneux"
+       ],
+       "answer": 0,
+       "explanation": "En 1802, le Loudunais Pierre Montault-Désilles devient premier préfet ; son frère Charles devient évêque d'Angers.",
+       "source": "h49"
+      },
+      {
+       "type": "recit",
+       "id": "d49-3",
+       "icon": "helmet",
+       "date": "Juin 1940",
+       "title": "Les Cadets de Saumur",
+       "text": "En juin 1940, les élèves-officiers de l'école de cavalerie de Saumur, les « Cadets », défendent les ponts de la Loire face aux Allemands.",
+       "source": "saumur1940"
+      },
+      {
+       "type": "quiz",
+       "id": "d49-4",
+       "icon": "helmet",
+       "question": "Quel colonel commande l'école de cavalerie de Saumur lors des combats de juin 1940 ?",
+       "choices": [
+        "Le colonel de Gaulle",
+        "Le colonel Michon",
+        "Le colonel Rémy",
+        "Le colonel Fabien"
+       ],
+       "answer": 1,
+       "explanation": "L'école est commandée par le colonel Michon ; un hommage est rendu chaque 20 juin.",
+       "source": "saumur1940"
+      },
+      {
+       "type": "recit",
+       "id": "d49-5",
+       "icon": "scroll",
+       "date": "1790",
+       "title": "Le Sud-Saumurois détaché",
+       "text": "En 1790, lors de la création des départements, le Sud-Saumurois est rattaché au département de la Vienne.",
+       "source": "h49"
+      },
+      {
+       "type": "quiz",
+       "id": "d49-6",
+       "icon": "helmet",
+       "question": "Comment se terminent les combats de Saumur de juin 1940 ?",
+       "choices": [
+        "Les Allemands s'emparent des ponts",
+        "Les Cadets repoussent les Allemands",
+        "Un armistice local est signé",
+        "Les ponts sont abandonnés sans combat"
+       ],
+       "answer": 0,
+       "explanation": "Les Allemands finissent par s'emparer des ponts ; les pertes françaises s'élèvent à 250 tués ou blessés.",
+       "source": "saumur1940"
+      }
+     ]
     },
     {
      "code": "53",
      "name": "Mayenne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d53-1",
+       "icon": "shield",
+       "date": "52 av. J.-C.",
+       "title": "Les Aulerques et Vercingétorix",
+       "text": "Lors du soulèvement de 52 av. J.-C., les Aulerques, peuple du territoire de l'actuelle Mayenne, répondent à l'appel de Vercingétorix.",
+       "source": "h53"
+      },
+      {
+       "type": "quiz",
+       "id": "d53-2",
+       "icon": "crown",
+       "question": "Quel duc s'empare du Mans en 1063, avant de faire capituler le château de Mayenne par un incendie ?",
+       "choices": [
+        "Geoffroy Martel",
+        "Guillaume de Normandie",
+        "Foulques Nerra",
+        "Robert le Fort"
+       ],
+       "answer": 1,
+       "explanation": "En 1063, Guillaume s'empare du Mans ; un incendie fait ensuite capituler le château de Mayenne.",
+       "source": "h53"
+      },
+      {
+       "type": "recit",
+       "id": "d53-3",
+       "icon": "crown",
+       "date": "1429",
+       "title": "Le comté de Laval",
+       "text": "En 1429, le comté de Laval est créé.",
+       "source": "h53"
+      },
+      {
+       "type": "quiz",
+       "id": "d53-4",
+       "icon": "banner",
+       "question": "Quel chef, né près de Laval, donne son nom à la chouannerie ?",
+       "choices": [
+        "Cadoudal",
+        "Jean Cottereau, dit Jean Chouan",
+        "Charette",
+        "Stofflet"
+       ],
+       "answer": 1,
+       "explanation": "Choisi pour chef par la première bande réunie dans la forêt du Pertre, Jean Cottereau dit Jean Chouan donne son nom à la guerre et à ses soldats.",
+       "source": "jeanChouan"
+      },
+      {
+       "type": "recit",
+       "id": "d53-5",
+       "icon": "banner",
+       "date": "1794",
+       "title": "La mort de Jean Chouan",
+       "text": "Baptisé en 1757 à Saint-Berthevin, près de Laval, Jean Chouan meurt en juillet 1794 à Olivet.",
+       "source": "jeanChouan"
+      },
+      {
+       "type": "quiz",
+       "id": "d53-6",
+       "icon": "bell",
+       "question": "Dans quel village de la Mayenne quatre voyants disent-ils voir la Vierge pendant la guerre de 1870-1871 ?",
+       "choices": [
+        "Lourdes",
+        "Pontmain",
+        "La Salette",
+        "Pellevoisin"
+       ],
+       "answer": 1,
+       "explanation": "À Pontmain, Eugène et Joseph Barbedette, Françoise Richer et Jeanne-Marie Lebossé sont les voyants reconnus ; l'évêque de Laval reconnaît l'apparition un an après.",
+       "source": "pontmain"
+      }
+     ]
     },
     {
      "code": "72",
      "name": "Sarthe",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d72-1",
+       "icon": "biface",
+       "date": "Vers 400 000 av. J.-C.",
+       "title": "Les premiers Sarthois",
+       "text": "Les premières occupations humaines connues de la Sarthe, près de Sablé-sur-Sarthe, remontent à environ 400 000 ans av. J.-C.",
+       "source": "h72"
+      },
+      {
+       "type": "quiz",
+       "id": "d72-2",
+       "icon": "menhir",
+       "question": "Quel dolmen sarthois servait de sépulture à la fin du IVe millénaire av. J.-C. ?",
+       "choices": [
+        "Le dolmen de Bagneux",
+        "Le dolmen d'Amenon",
+        "La Roche-aux-Fées",
+        "Le dolmen de Gavrinis"
+       ],
+       "answer": 1,
+       "explanation": "Fouillé dans les années 1970 à Saint-Germain-d'Arcé, le dolmen d'Amenon a servi de sépulture à la fin du IVe millénaire av. J.-C.",
+       "source": "h72"
+      },
+      {
+       "type": "recit",
+       "id": "d72-3",
+       "icon": "radio",
+       "date": "1908",
+       "title": "Wilbur Wright au Mans",
+       "text": "En 1908, l'Américain Wilbur Wright fait voler son avion sur le champ de courses des Hunaudières, près du Mans.",
+       "source": "hunaudieres"
+      },
+      {
+       "type": "quiz",
+       "id": "d72-4",
+       "icon": "radio",
+       "question": "Quelle célèbre ligne droite des 24 Heures du Mans porte le nom du lieu où vola Wilbur Wright ?",
+       "choices": [
+        "Mulsanne",
+        "Les Hunaudières",
+        "Arnage",
+        "Tertre Rouge"
+       ],
+       "answer": 1,
+       "explanation": "Les Hunaudières sont la longue et mythique ligne droite du circuit des 24 Heures du Mans.",
+       "source": "hunaudieres"
+      },
+      {
+       "type": "recit",
+       "id": "d72-5",
+       "icon": "helmet",
+       "date": "1871",
+       "title": "La bataille du Mans",
+       "text": "En 1871, la seconde armée de la Loire est battue au Mans par la IIe armée du prince Frédéric-Charles de Prusse : une défaite décisive.",
+       "source": "mans1871"
+      },
+      {
+       "type": "quiz",
+       "id": "d72-6",
+       "icon": "bicorne",
+       "question": "Quel général commande l'armée de la Loire à la bataille du Mans ?",
+       "choices": [
+        "Bazaine",
+        "Chanzy",
+        "Mac Mahon",
+        "Faidherbe"
+       ],
+       "answer": 1,
+       "explanation": "Le général Chanzy a pris le commandement de l'armée de la Loire, battue au Mans.",
+       "source": "mans1871"
+      }
+     ]
     },
     {
      "code": "85",
      "name": "Vendée",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d85-1",
+       "icon": "bell",
+       "date": "1716",
+       "title": "Montfort meurt à Saint-Laurent-sur-Sèvre",
+       "text": "Le missionnaire Montfort meurt en 1716 au cours de l'une de ses missions, à Saint-Laurent-sur-Sèvre.",
+       "source": "h85"
+      },
+      {
+       "type": "quiz",
+       "id": "d85-2",
+       "icon": "scroll",
+       "question": "Quelle paix Charette et Sapinaud signent-ils le 17 février 1795 ?",
+       "choices": [
+        "La paix de Saint-Florent",
+        "La paix de La Jaunaye",
+        "La paix de Nantes",
+        "La paix de Montaigu"
+       ],
+       "answer": 1,
+       "explanation": "La paix est signée le 17 février 1795 à La Jaunaye, près de Nantes, par Charette et Sapinaud.",
+       "source": "h85"
+      },
+      {
+       "type": "recit",
+       "id": "d85-3",
+       "icon": "banner",
+       "date": "23 mars 1796",
+       "title": "Charette capturé",
+       "text": "À l'aube du 23 mars 1796, à La Chabotterie, le chef vendéen Charette est pris par les troupes de l'adjudant-général Travot.",
+       "source": "chabotterie"
+      },
+      {
+       "type": "quiz",
+       "id": "d85-4",
+       "icon": "dagger",
+       "question": "Sur quelle place de Nantes Charette est-il fusillé en 1796 ?",
+       "choices": [
+        "Place du Bouffay",
+        "Place Viarme",
+        "Place Royale",
+        "Place Graslin"
+       ],
+       "answer": 1,
+       "explanation": "Jugé le 29 mars 1796, Charette est fusillé sur la place Viarme, à Nantes.",
+       "source": "chabotterie"
+      },
+      {
+       "type": "recit",
+       "id": "d85-5",
+       "icon": "palace",
+       "date": "Mouilleron-en-Pareds",
+       "title": "Un village, deux grands hommes",
+       "text": "Le musée national Clemenceau-de-Lattre, à Mouilleron-en-Pareds, honore deux natifs du village : Georges Clemenceau et le maréchal de Lattre de Tassigny.",
+       "source": "museeClemenceau"
+      },
+      {
+       "type": "quiz",
+       "id": "d85-6",
+       "icon": "helmet",
+       "question": "Quels deux grands personnages sont nés à Mouilleron-en-Pareds ?",
+       "choices": [
+        "Clemenceau et de Lattre de Tassigny",
+        "Foch et Joffre",
+        "Charette et Cathelineau",
+        "Clemenceau et Jaurès"
+       ],
+       "answer": 0,
+       "explanation": "Georges Clemenceau et Jean de Lattre de Tassigny sont tous deux natifs de Mouilleron-en-Pareds.",
+       "source": "museeClemenceau"
+      }
+     ]
     }
    ]
   },

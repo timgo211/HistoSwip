@@ -314,7 +314,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Territoire de Belfort (90)** : à venir.
 
-### Bretagne — 10 cartes
+### Bretagne — 37 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -329,15 +329,33 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Incendie du palais du Parlement de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Incendie_du_palais_du_Parlement_de_Bretagne) — L'incendie du parlement de Bretagne
 - [« Château des ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_des_ducs_de_Bretagne) — Quiz : Dans quelle ville, aujourd'hui en Pays de la Loire, se dresse le château des ducs de Bretagne ?
 
-**Côtes-d'Armor (22)** : à venir.
+**Côtes-d'Armor (22)** (7 cartes)
 
-**Finistère (29)** : à venir.
+- [« Château de la Motte-Broons », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Motte-Broons) — Du Guesclin naît à Broons · Quiz : En quelle année le château natal de Du Guesclin est-il détruit ?
+- [« Saint-Brieuc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/St-Brieuc) — Le monastère de Brioc · Quiz : De quel département Saint-Brieuc devient-il le chef-lieu en 1790 ? · Quiz : Quelle première se déroule à Saint-Brieuc en 1592 ?
+- [« Centre de télécommunication par satellite de Pleumeur-Bodou », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre_de_t%C3%A9l%C3%A9communication_par_satellite_de_Pleumeur-Bodou) — Le radôme de Pleumeur-Bodou · Quiz : Que devient le site de Pleumeur-Bodou après sa fermeture progressive (1999-2003) ?
 
-**Ille-et-Vilaine (35)** : à venir.
+**Finistère (29)** (7 cartes)
 
-**Morbihan (56)** : à venir.
+- [« Bagne de Brest », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bagne_de_brest) — Le bagne de Brest · Quiz : Où sont envoyés les forçats après la fermeture du bagne de Brest, en 1858 ?
+- [« École de Pont-Aven », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89cole_de_Pont-Aven) — Gauguin à Pont-Aven · Quiz : Quel peintre Gauguin rencontre-t-il à la pension Gloanec, à Pont-Aven ?
+- [« Finistère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Finistere) — Le port des Américains · Quiz : Quelle ville est choisie comme chef-lieu du Finistère, face à Landerneau et Carhaix ?
+- [« Bataille de Brest (1944) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Brest_(1944)) — Quiz : Quel général allemand commande la garnison de Brest assiégée par les Américains en 1944 ?
 
-### Centre-Val de Loire — 10 cartes
+**Ille-et-Vilaine (35)** (6 cartes)
+
+- [« Siège de Fougères (1488) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Foug%C3%A8res_(1488)) — Le siège de Fougères · Quiz : À quelle bataille participe ensuite la garnison de Fougères, en 1488 ?
+- [« Histoire de Saint-Malo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Saint-Malo) — La cité des corsaires · Saint-Malo dévastée · Quiz : Sur quelle période Saint-Malo est-elle reconstruite ?
+- [« Tombeau de Chateaubriand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Tombeau_de_Chateaubriand) — Quiz : Où se trouve le tombeau de Chateaubriand, né à Saint-Malo ?
+
+**Morbihan (56)** (7 cartes)
+
+- [« Combat des Trente », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Combat_des_Trente) — Le combat des Trente · Quiz : Quel camp l'emporte au combat des Trente ?
+- [« Histoire de Lorient », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Lorient) — La naissance de Lorient · Quiz : Quelle ville du Morbihan accueille, à Keroman, la plus grande base de sous-marins de l'époque ?
+- [« Expédition de Quiberon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Exp%C3%A9dition_de_Quiberon) — L'expédition de Quiberon · Quiz : Quel général républicain écrase l'expédition de Quiberon ?
+- [« Histoire du Morbihan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Morbihan) — Quiz : Où se réunissent en 1790 les députés de 150 000 gardes nationaux bretons ?
+
+### Centre-Val de Loire — 46 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -351,19 +369,35 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Château de Chenonceau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_de_Chenonceau) — Quiz : Quel château de la Loire enjambe le Cher sur une galerie à arches ?
 - [« Domaine de George Sand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Domaine_de_George_Sand) — George Sand à Nohant
 
-**Cher (18)** : à venir.
+**Cher (18)** (6 cartes)
 
-**Eure-et-Loir (28)** : à venir.
+- [« Cathédrale Saint-Étienne de Bourges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-%C3%89tienne_de_Bourges) — La cathédrale de Bourges · Quiz : En quelle année la cathédrale de Bourges est-elle inscrite au patrimoine mondial ? · Les vitraux de Bourges
+- [« Pragmatique Sanction de Bourges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Pragmatique_Sanction_de_Bourges) — Quiz : Quel roi promulgue la Pragmatique Sanction de Bourges ? · Le premier pas du gallicanisme · Quiz : Quel roi abolit la Pragmatique Sanction en 1461 ?
 
-**Indre (36)** : à venir.
+**Eure-et-Loir (28)** (6 cartes)
 
-**Indre-et-Loire (37)** : à venir.
+- [« Histoire d'Eure-et-Loir », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_d%27Eure-et-Loir) — Le voile de la Vierge · Quiz : Où se déroule en 1429 la « journée des Harengs » ? · Les guerres de Religion · Quiz : Quelles batailles de 1870 se livrent en Eure-et-Loir ? · Chartres bombardée · Quiz : Quelle personnalité liée à l'Eure-et-Loir devient président de la République en 1920 ?
 
-**Loir-et-Cher (41)** : à venir.
+**Indre (36)** (6 cartes)
 
-**Loiret (45)** : à venir.
+- [« Château de Valençay », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_de_Valencay) — Talleyrand à Valençay · Quiz : Quel souverain étranger est assigné à résidence à Valençay à partir de 1808 ? · Quiz : Quel traité, signé au château, rend sa couronne à Ferdinand VII ?
+- [« Histoire de l'Indre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Indre) — Des pilotes américains · Dassault à Châteauroux · Quiz : À qui la France confie-t-elle en 1951 le site de La Martinerie, à Châteauroux ?
 
-### Corse — 10 cartes
+**Indre-et-Loire (37)** (6 cartes)
+
+- [« Conjuration d'Amboise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Conjuration_d%27Amboise) — La conjuration d'Amboise · Quiz : À l'influence de quelle famille les conjurés d'Amboise veulent-ils soustraire François II ?
+- [« Histoire d'Indre-et-Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_d%27Indre-et-Loire) — La Touraine au roi · Quiz : Quel était le nom de Tours sous l'Empire romain ? · L'âge d'or de la Touraine · Quiz : Quel palais tourangeau est abandonné à la mort de son bâtisseur, en 1642 ?
+
+**Loir-et-Cher (41)** (6 cartes)
+
+- [« Histoire de Loir-et-Cher », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Loir-et-Cher) — Thibaud le Tricheur · Quiz : Dans quelle ville se réunissent les États généraux de 1576 ? · Quiz : Qui décide en 1635 d'agrandir le château de Blois ? · Le train arrive à Blois · Quiz : Quelle centrale nucléaire s'installe en Loir-et-Cher en 1963 ?
+- [« Assassinat d'Henri de Guise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_de_Guise) — L'assassinat du duc de Guise
+
+**Loiret (45)** (6 cartes)
+
+- [« Histoire du Loiret », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Loiret) — Charles le Chauve sacré à Orléans · Quiz : Quel fils d'Hugues Capet est sacré à Orléans le 25 décembre 987 ? · Le dernier sacre d'Orléans · Quiz : Quel mariage un concile réuni à Beaugency annule-t-il en 1152 ? · L'université d'Orléans · Quiz : Qui Jeanne d'Arc bat-elle à Patay, le 18 juin 1429 ?
+
+### Corse — 23 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -378,9 +412,18 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Université de Corse-Pascal-Paoli », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Corse-Pascal-Paoli) — L'université de Corte
 - [« Collectivité territoriale unique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique) — Quiz : Quel type de collectivité remplace en 2018 la région et les deux départements de Corse ?
 
-**Corse-du-Sud (2A)** : à venir.
+**Corse-du-Sud (2A)** (7 cartes)
 
-**Haute-Corse (2B)** : à venir.
+- [« Musée de la Maison Bonaparte », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Maison_Bonaparte) — La maison natale de Napoléon · Quiz : En quelle année la maison Bonaparte devient-elle un musée national ?
+- [« Escalier du roi d'Aragon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Escalier_du_roi_d%27Aragon) — L'escalier du roi d'Aragon · Quiz : À quoi servait réellement l'escalier du roi d'Aragon ?
+- [« Statues-menhirs du groupe corse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Statues-menhirs_du_groupe_corse) — Les statues-menhirs de Filitosa · Quiz : Combien compte-t-on environ de statues-menhirs en Corse ?
+- [« Corse (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Corse_(d%C3%A9partement)) — Quiz : Depuis quand la Corse est-elle divisée en Corse-du-Sud et Haute-Corse ?
+
+**Haute-Corse (2B)** (6 cartes)
+
+- [« Citadelle de Bastia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Citadelle_de_Bastia) — La citadelle de Bastia · Quiz : Où résident les gouverneurs génois quand le fort de Bastia est construit ? · Le palais des Gouverneurs
+- [« Siège de Calvi (1794) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi) — Quiz : Quel futur amiral britannique perd un œil au siège de Calvi, le 12 juillet 1794 ? · Calvi capitule
+- [« Corse (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Corse_(d%C3%A9partement)) — Quiz : En quels deux départements la Corse est-elle divisée en 1793 ?
 
 ### Grand Est — 10 cartes
 
@@ -629,7 +672,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Tarn-et-Garonne (82)** : à venir.
 
-### Pays de la Loire — 10 cartes
+### Pays de la Loire — 40 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -643,15 +686,33 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Opération Chariot », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Op%C3%A9ration_Chariot) — Quiz : Quel port est visé par le raid commando britannique du 28 mars 1942 (opération Chariot) ?
 - [« Traite négrière à Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_%C3%A0_Nantes) — Nantes et la traite négrière · Quiz : Sur quel quai de Nantes se trouve le Mémorial de l'abolition de l'esclavage ?
 
-**Loire-Atlantique (44)** : à venir.
+**Loire-Atlantique (44)** (6 cartes)
 
-**Maine-et-Loire (49)** : à venir.
+- [« Histoire de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Nantes) — Condevicnum, ville des Namnètes · Quiz : Quel roi promulgue à Nantes, en 1598, l'édit qui porte le nom de la ville ?
+- [« Histoire de la Loire-Atlantique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Loire-Atlantique) — Un département conservateur · Quiz : Vers quelle ville le chef-lieu d'arrondissement de Savenay est-il transféré en 1868 ? · Le vœu breton · Quiz : Quelle part des habitants se dit favorable au rattachement à la Bretagne dans un sondage de 1999 ?
 
-**Mayenne (53)** : à venir.
+**Maine-et-Loire (49)** (6 cartes)
 
-**Sarthe (72)** : à venir.
+- [« Histoire de Maine-et-Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Maine-et-Loire) — La commission Parein · Quiz : Qui devient en 1802 le premier préfet de Maine-et-Loire ? · Le Sud-Saumurois détaché
+- [« Combats de Saumur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Combats_de_Saumur) — Les Cadets de Saumur · Quiz : Quel colonel commande l'école de cavalerie de Saumur lors des combats de juin 1940 ? · Quiz : Comment se terminent les combats de Saumur de juin 1940 ?
 
-**Vendée (85)** : à venir.
+**Mayenne (53)** (6 cartes)
+
+- [« Histoire de la Mayenne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Mayenne) — Les Aulerques et Vercingétorix · Quiz : Quel duc s'empare du Mans en 1063, avant de faire capituler le château de Mayenne par un incendie ? · Le comté de Laval
+- [« Jean Chouan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Cottereau) — Quiz : Quel chef, né près de Laval, donne son nom à la chouannerie ? · La mort de Jean Chouan
+- [« Apparition mariale de Pontmain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Apparition_mariale_de_Pontmain) — Quiz : Dans quel village de la Mayenne quatre voyants disent-ils voir la Vierge pendant la guerre de 1870-1871 ?
+
+**Sarthe (72)** (6 cartes)
+
+- [« Histoire de la Sarthe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Sarthe) — Les premiers Sarthois · Quiz : Quel dolmen sarthois servait de sépulture à la fin du IVe millénaire av. J.-C. ?
+- [« Hunaudières », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hunaudi%C3%A8res) — Wilbur Wright au Mans · Quiz : Quelle célèbre ligne droite des 24 Heures du Mans porte le nom du lieu où vola Wilbur Wright ?
+- [« Bataille du Mans (1871) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_du_Mans_(1871)) — La bataille du Mans · Quiz : Quel général commande l'armée de la Loire à la bataille du Mans ?
+
+**Vendée (85)** (6 cartes)
+
+- [« Histoire de la Vendée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Vend%C3%A9e) — Montfort meurt à Saint-Laurent-sur-Sèvre · Quiz : Quelle paix Charette et Sapinaud signent-ils le 17 février 1795 ?
+- [« Bataille de La Chabotterie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_La_Chabotterie) — Charette capturé · Quiz : Sur quelle place de Nantes Charette est-il fusillé en 1796 ?
+- [« Musée national Clemenceau-de-Lattre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Clemenceau-de-Lattre) — Un village, deux grands hommes · Quiz : Quels deux grands personnages sont nés à Mouilleron-en-Pareds ?
 
 ### Provence-Alpes-Côte d'Azur — 10 cartes
 
