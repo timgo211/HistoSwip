@@ -192,6 +192,10 @@
    "label": "« Citadelle de Bastia », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Bastia"
   },
+  "citadelleBesancon": {
+   "label": "« Citadelle de Besançon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Besan%C3%A7on"
+  },
   "citeaux": {
    "label": "« Abbaye de Cîteaux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux"
@@ -248,6 +252,10 @@
    "label": "« Histoire du Calvados », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Calvados"
   },
+  "d21": {
+   "label": "« Côte-d'Or », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or"
+  },
   "d29": {
    "label": "« Finistère », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Finistere"
@@ -267,6 +275,10 @@
   "d61": {
    "label": "« Orne (département) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Orne_(d%C3%A9partement)"
+  },
+  "d71": {
+   "label": "« Saône-et-Loire », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Sa%C3%B4ne-et-Loire"
   },
   "d76": {
    "label": "« Seine-Maritime », Wikipédia (fr)",
@@ -344,6 +356,18 @@
    "label": "« Assassinat d'Henri de Guise », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_de_Guise"
   },
+  "h08": {
+   "label": "« Histoire du département des Ardennes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Ardennes"
+  },
+  "h10": {
+   "label": "« Histoire de l'Aube », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Aube"
+  },
+  "h25": {
+   "label": "« Histoire du Doubs », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Doubs"
+  },
   "h27": {
    "label": "« Histoire de l'Eure », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l'Eure"
@@ -359,6 +383,10 @@
   "h37": {
    "label": "« Histoire d'Indre-et-Loire », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_d%27Indre-et-Loire"
+  },
+  "h39": {
+   "label": "« Histoire du département du Jura », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_du_Jura"
   },
   "h41": {
    "label": "« Histoire de Loir-et-Cher », Wikipédia (fr)",
@@ -376,13 +404,49 @@
    "label": "« Histoire de Maine-et-Loire », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Maine-et-Loire"
   },
+  "h51": {
+   "label": "« Histoire de la Marne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Marne"
+  },
+  "h52": {
+   "label": "« Histoire de la Haute-Marne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Marne"
+  },
   "h53": {
    "label": "« Histoire de la Mayenne », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Mayenne"
   },
+  "h54": {
+   "label": "« Histoire de Meurthe-et-Moselle », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Meurthe-et-Moselle"
+  },
+  "h55": {
+   "label": "« Histoire de la Meuse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Meuse"
+  },
   "h56": {
    "label": "« Histoire du Morbihan », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Morbihan"
+  },
+  "h57": {
+   "label": "« Histoire de la Moselle », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Moselle"
+  },
+  "h58": {
+   "label": "« Histoire de la Nièvre », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Ni%C3%A8vre"
+  },
+  "h67": {
+   "label": "« Histoire du Bas-Rhin », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Bas-Rhin"
+  },
+  "h68": {
+   "label": "« Histoire du Haut-Rhin », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Haut-Rhin"
+  },
+  "h70": {
+   "label": "« Histoire de la Haute-Saône », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Sa%C3%B4ne"
   },
   "h72": {
    "label": "« Histoire de la Sarthe », Wikipédia (fr)",
@@ -403,6 +467,18 @@
   "h85": {
    "label": "« Histoire de la Vendée », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Vend%C3%A9e"
+  },
+  "h88": {
+   "label": "« Histoire du département des Vosges », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Vosges"
+  },
+  "h89": {
+   "label": "« Histoire de l'Yonne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Yonne"
+  },
+  "h90": {
+   "label": "« Histoire du Territoire de Belfort », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Territoire_de_Belfort"
   },
   "h92": {
    "label": "« Histoire des Hauts-de-Seine », Wikipédia (fr)",
@@ -459,6 +535,10 @@
   "institEurStras": {
    "label": "« Institutions européennes à Strasbourg », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Institutions_europ%C3%A9ennes_%C3%A0_Strasbourg"
+  },
+  "issenheim": {
+   "label": "« Retable d'Issenheim », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Retable_d%27Issenheim"
   },
   "jacquesCoeur": {
    "label": "« Jacques Cœur », Wikipédia (fr)",
@@ -1133,42 +1213,626 @@
     {
      "code": "21",
      "name": "Côte-d'Or",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d21-1",
+       "icon": "scroll",
+       "date": "1584",
+       "title": "Une côte sur les cartes",
+       "text": "La « côte » qui donne son nom au département est figurée par les géographes sur les cartes depuis 1584.",
+       "source": "d21"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-2",
+       "icon": "ballot",
+       "question": "Quelle ville est la préfecture de la Côte-d'Or ?",
+       "choices": [
+        "Beaune",
+        "Dijon",
+        "Montbard",
+        "Semur-en-Auxois"
+       ],
+       "answer": 1,
+       "explanation": "La préfecture de la Côte-d'Or est Dijon.",
+       "source": "d21"
+      },
+      {
+       "type": "recit",
+       "id": "d21-3",
+       "icon": "helmet",
+       "date": "1815-1818",
+       "title": "L'occupation autrichienne",
+       "text": "Après la victoire des coalisés à Waterloo, le 18 juin 1815, la Côte-d'Or est occupée par les troupes autrichiennes jusqu'en novembre 1818.",
+       "source": "d21"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-4",
+       "icon": "ballot",
+       "question": "Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ?",
+       "choices": [
+        "Beaune",
+        "Montbard",
+        "Dijon",
+        "Châtillon-sur-Seine"
+       ],
+       "answer": 1,
+       "explanation": "Le 10 septembre 1926, deux arrondissements sont supprimés au bénéfice de Montbard.",
+       "source": "d21"
+      },
+      {
+       "type": "recit",
+       "id": "d21-5",
+       "icon": "coin",
+       "date": "Mai 2022",
+       "title": "La Cité de la gastronomie",
+       "text": "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.",
+       "source": "d21"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-6",
+       "icon": "coin",
+       "question": "Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ?",
+       "choices": [
+        "Liernais",
+        "Vézelay",
+        "Nuits-Saint-Georges",
+        "Auxonne"
+       ],
+       "answer": 0,
+       "explanation": "En 2010, le centre géographique de la zone euro se situe près de la commune de Liernais.",
+       "source": "d21"
+      }
+     ]
     },
     {
      "code": "25",
      "name": "Doubs",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d25-1",
+       "icon": "bell",
+       "date": "212",
+       "title": "Ferréol et Ferjeux",
+       "text": "Les saints Ferréol et Ferjeux, évangélisateurs de la région de Besançon, sont martyrisés en 212.",
+       "source": "h25"
+      },
+      {
+       "type": "quiz",
+       "id": "d25-2",
+       "icon": "scroll",
+       "question": "En quelle année le comté de Bourgogne est-il définitivement rattaché au royaume de France ?",
+       "choices": [
+        "1477",
+        "1601",
+        "1678",
+        "1793"
+       ],
+       "answer": 2,
+       "explanation": "En 1678, le Comté est définitivement rattaché au royaume de France.",
+       "source": "h25"
+      },
+      {
+       "type": "recit",
+       "id": "d25-3",
+       "icon": "tower",
+       "date": "1668-1683",
+       "title": "La citadelle de Besançon",
+       "text": "Dessinée par Vauban en mars 1668, la citadelle de Besançon voit ses principaux travaux s'achever en 1683.",
+       "source": "citadelleBesancon"
+      },
+      {
+       "type": "quiz",
+       "id": "d25-4",
+       "icon": "skull",
+       "question": "Combien de résistants sont fusillés à la citadelle de Besançon entre 1941 et 1944 ?",
+       "choices": [
+        "Une dizaine",
+        "Cent",
+        "Mille",
+        "Cinq mille"
+       ],
+       "answer": 1,
+       "explanation": "Cent résistants condamnés à mort sont fusillés à la citadelle entre le 28 avril 1941 et le 18 août 1944.",
+       "source": "citadelleBesancon"
+      },
+      {
+       "type": "recit",
+       "id": "d25-5",
+       "icon": "ballot",
+       "date": "1793",
+       "title": "La république de Mandeure",
+       "text": "En 1793, la république de Mandeure est rattachée au département du Doubs.",
+       "source": "h25"
+      },
+      {
+       "type": "quiz",
+       "id": "d25-6",
+       "icon": "crown",
+       "question": "Quelle principauté est rattachée au Doubs en 1816 ?",
+       "choices": [
+        "Neuchâtel",
+        "Montbéliard",
+        "Porrentruy",
+        "Salm"
+       ],
+       "answer": 1,
+       "explanation": "La principauté de Montbéliard est rattachée au Doubs en 1816.",
+       "source": "h25"
+      }
+     ]
     },
     {
      "code": "39",
      "name": "Jura",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d39-1",
+       "icon": "ballot",
+       "date": "4 mars 1790",
+       "title": "Le département du Jura",
+       "text": "Le département du Jura est créé à la Révolution française, le 4 mars 1790.",
+       "source": "h39"
+      },
+      {
+       "type": "quiz",
+       "id": "d39-2",
+       "icon": "bell",
+       "question": "Quel diocèse est créé en 1742 dans le Jura ?",
+       "choices": [
+        "Lons-le-Saunier",
+        "Saint-Claude",
+        "Dole",
+        "Poligny"
+       ],
+       "answer": 1,
+       "explanation": "Le diocèse de Saint-Claude est créé en 1742.",
+       "source": "h39"
+      },
+      {
+       "type": "recit",
+       "id": "d39-3",
+       "icon": "skull",
+       "date": "1636-1644",
+       "title": "La guerre de Dix Ans",
+       "text": "La guerre de Dix Ans dévaste la région entre 1636 et 1644, avant le rattachement de la Franche-Comté à la France en 1678.",
+       "source": "h39"
+      },
+      {
+       "type": "quiz",
+       "id": "d39-4",
+       "icon": "ballot",
+       "question": "Quel Jurassien est président de la République de 1879 à 1887 ?",
+       "choices": [
+        "Jules Grévy",
+        "Sadi Carnot",
+        "Félix Faure",
+        "Émile Loubet"
+       ],
+       "answer": 0,
+       "explanation": "Jules Grévy est président de la République de 1879 à 1887.",
+       "source": "h39"
+      },
+      {
+       "type": "recit",
+       "id": "d39-5",
+       "icon": "skull",
+       "date": "Juillet 1964",
+       "title": "L'éboulement du mont Rivel",
+       "text": "En juillet 1964, un éboulement dans une mine du mont Rivel, à Champagnole, emprisonne 14 mineurs.",
+       "source": "h39"
+      },
+      {
+       "type": "quiz",
+       "id": "d39-6",
+       "icon": "radio",
+       "question": "Quel barrage est mis en eau dans le Jura en 1968 ?",
+       "choices": [
+        "Génissiat",
+        "Vouglans",
+        "Serre-Ponçon",
+        "Tignes"
+       ],
+       "answer": 1,
+       "explanation": "Le barrage de Vouglans est mis en eau en 1968.",
+       "source": "h39"
+      }
+     ]
     },
     {
      "code": "58",
      "name": "Nièvre",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d58-1",
+       "icon": "shield",
+       "date": "52 av. J.-C.",
+       "title": "Nevers en révolte",
+       "text": "En 52 av. J.-C., Nevers, alors cité gauloise, est à l'origine de la révolte des Gaules contre César.",
+       "source": "h58"
+      },
+      {
+       "type": "quiz",
+       "id": "d58-2",
+       "icon": "crown",
+       "question": "En quelle année le comté de Nevers est-il érigé en duché ?",
+       "choices": [
+        "1505",
+        "1538",
+        "1565",
+        "1659"
+       ],
+       "answer": 1,
+       "explanation": "Le comté appartient à la famille de Clèves en 1505 ; il est érigé en duché en 1538.",
+       "source": "h58"
+      },
+      {
+       "type": "recit",
+       "id": "d58-3",
+       "icon": "crown",
+       "date": "1565",
+       "title": "Les Gonzague à Nevers",
+       "text": "En 1565, le duché de Nevers est vendu aux Gonzague. Il est le théâtre des guerres de Religion de 1560 à 1592.",
+       "source": "h58"
+      },
+      {
+       "type": "quiz",
+       "id": "d58-4",
+       "icon": "crown",
+       "question": "À qui Charles de Gonzague vend-il le territoire de la Nièvre en 1659 ?",
+       "choices": [
+        "À Colbert",
+        "Au cardinal Mazarin",
+        "À Louis XIV",
+        "Au prince de Condé"
+       ],
+       "answer": 1,
+       "explanation": "En 1659, Charles de Gonzague vend le territoire de la Nièvre au cardinal Mazarin.",
+       "source": "h58"
+      },
+      {
+       "type": "recit",
+       "id": "d58-5",
+       "icon": "bell",
+       "date": "19 juin 1812",
+       "title": "Le pape traverse la Nièvre",
+       "text": "Le 19 juin 1812, le pape Pie VII, prisonnier de Napoléon, passe dans le département de la Nièvre.",
+       "source": "h58"
+      },
+      {
+       "type": "quiz",
+       "id": "d58-6",
+       "icon": "train",
+       "question": "Que découvrent les troupes allemandes à La Charité-sur-Loire le 19 juin 1940 ?",
+       "choices": [
+        "Un dépôt d'or",
+        "Un train d'archives secrètes abandonné",
+        "Des tableaux du Louvre",
+        "Un poste radio clandestin"
+       ],
+       "answer": 1,
+       "explanation": "Le 19 juin 1940, les Allemands découvrent à La Charité-sur-Loire un train abandonné chargé d'archives secrètes.",
+       "source": "h58"
+      }
+     ]
     },
     {
      "code": "70",
      "name": "Haute-Saône",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d70-1",
+       "icon": "scale",
+       "date": "1333",
+       "title": "Le bailliage d'Amont",
+       "text": "En 1333, Philippe VI de France crée le bailliage d'Amont, dont Vesoul est le centre.",
+       "source": "h70"
+      },
+      {
+       "type": "quiz",
+       "id": "d70-2",
+       "icon": "skull",
+       "question": "Pendant quelle guerre le village de Pierrecourt est-il réduit en cendres, en 1637 ?",
+       "choices": [
+        "La guerre de Cent Ans",
+        "La guerre de Dix Ans",
+        "La guerre de Succession d'Espagne",
+        "La Fronde"
+       ],
+       "answer": 1,
+       "explanation": "Pierrecourt est complètement réduit en cendres en 1637, pendant la guerre de Dix Ans.",
+       "source": "h70"
+      },
+      {
+       "type": "recit",
+       "id": "d70-3",
+       "icon": "coin",
+       "date": "1810",
+       "title": "Les puits de Ronchamp",
+       "text": "En 1810 est creusé à Ronchamp le puits Saint-Louis, premier véritable puits d'extraction du bassin houiller.",
+       "source": "h70"
+      },
+      {
+       "type": "quiz",
+       "id": "d70-4",
+       "icon": "coin",
+       "question": "Quelle profondeur le puits Arthur-de-Buyer, à Ronchamp, atteint-il en 1900 ?",
+       "choices": [
+        "210 m",
+        "694 m",
+        "1 010 m",
+        "2 000 m"
+       ],
+       "answer": 2,
+       "explanation": "Après le puits du Magny (694 m) en 1878, le puits Arthur-de-Buyer atteint 1 010 mètres en 1900.",
+       "source": "h70"
+      },
+      {
+       "type": "recit",
+       "id": "d70-5",
+       "icon": "helmet",
+       "date": "Septembre 1944",
+       "title": "La Planche des Belles Filles",
+       "text": "En septembre 1944, un millier de maquisards se réfugient dans la forêt de la Planche des Belles Filles ; un assaut général est lancé le 19 septembre.",
+       "source": "h70"
+      },
+      {
+       "type": "quiz",
+       "id": "d70-6",
+       "icon": "scroll",
+       "question": "Quel traité de 1704 tranche une première fois la question des « terres de surséance » ?",
+       "choices": [
+        "Le traité d'Utrecht",
+        "Le traité de Besançon",
+        "Le traité de Ryswick",
+        "Le traité de Nimègue"
+       ],
+       "answer": 1,
+       "explanation": "La question est tranchée une première fois au traité de Besançon de 1704, et définitivement réglée à la création des départements en 1790.",
+       "source": "h70"
+      }
+     ]
     },
     {
      "code": "71",
      "name": "Saône-et-Loire",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d71-1",
+       "icon": "column",
+       "date": "Vers 16 av. J.-C.",
+       "title": "Augustodunum, la colline d'Auguste",
+       "text": "La ville d'Autun, Augustodunum, est créée vers 16 av. J.-C. sur le territoire des Éduens.",
+       "source": "d71"
+      },
+      {
+       "type": "quiz",
+       "id": "d71-2",
+       "icon": "shield",
+       "question": "Quel peuple gaulois, installé vers 500 av. J.-C., se joint à la révolte de 52 av. J.-C. ?",
+       "choices": [
+        "Les Arvernes",
+        "Les Éduens",
+        "Les Sénons",
+        "Les Lingons"
+       ],
+       "answer": 1,
+       "explanation": "Les Éduens, installés vers 500 av. J.-C., se joignent à la révolte gauloise en 52 av. J.-C.",
+       "source": "d71"
+      },
+      {
+       "type": "recit",
+       "id": "d71-3",
+       "icon": "bell",
+       "date": "875",
+       "title": "L'abbaye de Tournus",
+       "text": "L'abbaye Saint-Philibert de Tournus est fondée en 875.",
+       "source": "d71"
+      },
+      {
+       "type": "quiz",
+       "id": "d71-4",
+       "icon": "bell",
+       "question": "Quelle abbaye de Saône-et-Loire est la « première fille de Cîteaux » ?",
+       "choices": [
+        "Cluny",
+        "La Ferté",
+        "Tournus",
+        "Paray-le-Monial"
+       ],
+       "answer": 1,
+       "explanation": "L'abbaye de La Ferté, fondée en 1113, est la « première fille de Cîteaux ».",
+       "source": "d71"
+      },
+      {
+       "type": "recit",
+       "id": "d71-5",
+       "icon": "helmet",
+       "date": "1814",
+       "title": "L'occupation autrichienne",
+       "text": "Le département est occupé à deux reprises par les troupes autrichiennes, d'abord de janvier à mars 1814.",
+       "source": "d71"
+      },
+      {
+       "type": "quiz",
+       "id": "d71-6",
+       "icon": "ballot",
+       "question": "Quelle est la préfecture de la Saône-et-Loire ?",
+       "choices": [
+        "Chalon-sur-Saône",
+        "Mâcon",
+        "Autun",
+        "Le Creusot"
+       ],
+       "answer": 1,
+       "explanation": "La préfecture de la Saône-et-Loire est Mâcon.",
+       "source": "d71"
+      }
+     ]
     },
     {
      "code": "89",
      "name": "Yonne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d89-1",
+       "icon": "bell",
+       "date": "858",
+       "title": "La fondation de Vézelay",
+       "text": "En 858, le puissant Girart de Roussillon et son épouse Berthe fondent l'abbaye de Vézelay.",
+       "source": "h89"
+      },
+      {
+       "type": "quiz",
+       "id": "d89-2",
+       "icon": "dagger",
+       "question": "Quel moine né à Serbonnes, dans l'Yonne, tue le roi Henri III en 1589 ?",
+       "choices": [
+        "Ravaillac",
+        "Jacques Clément",
+        "Jean Châtel",
+        "Poltrot de Méré"
+       ],
+       "answer": 1,
+       "explanation": "En 1589, le moine dominicain Jacques Clément, né à Serbonnes, tue le roi Henri III.",
+       "source": "h89"
+      },
+      {
+       "type": "recit",
+       "id": "d89-3",
+       "icon": "crown",
+       "date": "1005-1015",
+       "title": "Robert le Pieux en Bourgogne",
+       "text": "Robert II le Pieux prend Avallon puis Auxerre en 1005 ; il ne s'empare de Sens qu'en 1015.",
+       "source": "h89"
+      },
+      {
+       "type": "quiz",
+       "id": "d89-4",
+       "icon": "bell",
+       "question": "Quel pape s'installe à Sens pendant dix-huit mois, chassé de Rome par Frédéric Barberousse ?",
+       "choices": [
+        "Urbain II",
+        "Alexandre III",
+        "Innocent III",
+        "Grégoire VII"
+       ],
+       "answer": 1,
+       "explanation": "En 1163, le pape Alexandre III s'installe à Sens pour dix-huit mois après avoir été chassé de Rome par Frédéric Barberousse.",
+       "source": "h89"
+      },
+      {
+       "type": "recit",
+       "id": "d89-5",
+       "icon": "sword",
+       "date": "1359-1414",
+       "title": "Tonnerre dans la tourmente",
+       "text": "En 1359, les troubles de la guerre de Cent Ans gagnent Tonnerre avec Édouard III ; en 1414, la ville est assiégée par le duc de Bourgogne.",
+       "source": "h89"
+      },
+      {
+       "type": "quiz",
+       "id": "d89-6",
+       "icon": "bell",
+       "question": "Quels diocèses la province ecclésiastique de Sens perd-elle en 1622 ?",
+       "choices": [
+        "Auxerre et Troyes",
+        "Paris et Orléans",
+        "Chartres et Meaux",
+        "Nevers et Autun"
+       ],
+       "answer": 1,
+       "explanation": "En 1622, la province ecclésiastique de Sens perd l'évêché de Paris et le diocèse d'Orléans.",
+       "source": "h89"
+      }
+     ]
     },
     {
      "code": "90",
      "name": "Territoire de Belfort",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d90-1",
+       "icon": "tower",
+       "date": "1636-1648",
+       "title": "Belfort devient française",
+       "text": "En juin 1636, la ville de Belfort est prise par les Français. La conquête est ratifiée par le traité de Westphalie de 1648.",
+       "source": "h90"
+      },
+      {
+       "type": "quiz",
+       "id": "d90-2",
+       "icon": "tower",
+       "question": "Combien de jours Belfort résiste-t-elle lors du siège de 1813-1814 ?",
+       "choices": [
+        "40",
+        "103",
+        "113",
+        "200"
+       ],
+       "answer": 2,
+       "explanation": "En 1813-1814, la ville résiste pendant 113 jours dans des conditions très éprouvantes.",
+       "source": "h90"
+      },
+      {
+       "type": "recit",
+       "id": "d90-3",
+       "icon": "helmet",
+       "date": "1870-1871",
+       "title": "Denfert-Rochereau tient Belfort",
+       "text": "Pendant la guerre de 1870, la garnison de 15 000 hommes du colonel Denfert-Rochereau tient tête à 40 000 Prussiens.",
+       "source": "h90"
+      },
+      {
+       "type": "quiz",
+       "id": "d90-4",
+       "icon": "helmet",
+       "question": "Combien de jours dure la résistance de Belfort en 1870-1871 ?",
+       "choices": [
+        "53",
+        "103",
+        "113",
+        "150"
+       ],
+       "answer": 1,
+       "explanation": "La garnison de Denfert-Rochereau tient tête aux Prussiens durant 103 jours.",
+       "source": "h90"
+      },
+      {
+       "type": "recit",
+       "id": "d90-5",
+       "icon": "scroll",
+       "date": "1873",
+       "title": "Le départ des Allemands",
+       "text": "Restée française après la guerre, Belfort voit les troupes allemandes quitter la ville en 1873.",
+       "source": "h90"
+      },
+      {
+       "type": "quiz",
+       "id": "d90-6",
+       "icon": "ballot",
+       "question": "Quand le Territoire de Belfort devient-il un département à part entière ?",
+       "choices": [
+        "1871",
+        "1919",
+        "1922",
+        "1946"
+       ],
+       "answer": 2,
+       "explanation": "Après 1918, il n'est pas réintégré dans le Haut-Rhin et ne devient département à part entière qu'en 1922.",
+       "source": "h90"
+      }
+     ]
     }
    ]
   },
@@ -2693,52 +3357,782 @@
     {
      "code": "08",
      "name": "Ardennes",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d08-1",
+       "icon": "bell",
+       "date": "785",
+       "title": "Widukind à Attigny",
+       "text": "Selon la tradition, c'est à Attigny, dans les Ardennes, que le chef saxon Widukind aurait été converti au christianisme par Charlemagne, en 785.",
+       "source": "h08"
+      },
+      {
+       "type": "quiz",
+       "id": "d08-2",
+       "icon": "scroll",
+       "question": "Quel traité de 843 partage l'empire carolingien entre les petits-fils de Charlemagne ?",
+       "choices": [
+        "Le traité de Verdun",
+        "Le traité de Meerssen",
+        "Le traité de Ribemont",
+        "Le serment de Strasbourg"
+       ],
+       "answer": 0,
+       "explanation": "Le traité de Verdun, en 843, partage l'empire carolingien entre les trois petits-fils de Charlemagne.",
+       "source": "h08"
+      },
+      {
+       "type": "recit",
+       "id": "d08-3",
+       "icon": "scroll",
+       "date": "1435",
+       "title": "La paix d'Arras",
+       "text": "Par le traité d'Arras de 1435, Philippe le Bon fait la paix avec Charles VII, mettant fin à une période où les terres ardennaises étaient disputées.",
+       "source": "h08"
+      },
+      {
+       "type": "quiz",
+       "id": "d08-4",
+       "icon": "sword",
+       "question": "Quel prince remporte la victoire de Rocroi en 1643, à l'avènement de Louis XIV ?",
+       "choices": [
+        "Turenne",
+        "Le prince de Condé",
+        "Vauban",
+        "Mazarin"
+       ],
+       "answer": 1,
+       "explanation": "L'avènement de Louis XIV, en 1643, est marqué par la victoire de Rocroi, remportée par le prince de Condé.",
+       "source": "h08"
+      },
+      {
+       "type": "recit",
+       "id": "d08-5",
+       "icon": "ballot",
+       "date": "22 décembre 1789",
+       "title": "Naissance des départements",
+       "text": "Le 22 décembre 1789 est voté le décret créant les départements, dont celui des Ardennes.",
+       "source": "h08"
+      },
+      {
+       "type": "quiz",
+       "id": "d08-6",
+       "icon": "ballot",
+       "question": "Quels arrondissements ardennais le gouvernement Poincaré supprime-t-il en 1926 ?",
+       "choices": [
+        "Rethel et Vouziers",
+        "Rocroi et Sedan",
+        "Charleville et Mézières",
+        "Givet et Sedan"
+       ],
+       "answer": 1,
+       "explanation": "En 1926, le gouvernement de Raymond Poincaré supprime les arrondissements de Rocroi et de Sedan.",
+       "source": "h08"
+      }
+     ]
     },
     {
      "code": "10",
      "name": "Aube",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d10-1",
+       "icon": "crown",
+       "date": "967",
+       "title": "Le comté de Champagne",
+       "text": "Le territoire de l'Aube est englobé dans le comté de Champagne lors de sa création, en 967.",
+       "source": "h10"
+      },
+      {
+       "type": "quiz",
+       "id": "d10-2",
+       "icon": "crown",
+       "question": "En quelle année le rattachement de la Champagne au royaume devient-il définitif ?",
+       "choices": [
+        "1284",
+        "1361",
+        "1477",
+        "1525"
+       ],
+       "answer": 1,
+       "explanation": "Le rattachement de la Champagne au royaume de France ne devient définitif qu'en 1361.",
+       "source": "h10"
+      },
+      {
+       "type": "recit",
+       "id": "d10-3",
+       "icon": "coin",
+       "date": "1911-1919",
+       "title": "L'Aube et le champagne",
+       "text": "En 1911, l'exclusion de l'Aube du marché du champagne provoque des émeutes. En 1919, un décret autorise pour la première fois le département à produire du champagne.",
+       "source": "h10"
+      },
+      {
+       "type": "quiz",
+       "id": "d10-4",
+       "icon": "coin",
+       "question": "En quelle année un décret autorise-t-il pour la première fois l'Aube à produire du champagne ?",
+       "choices": [
+        "1889",
+        "1911",
+        "1919",
+        "1936"
+       ],
+       "answer": 2,
+       "explanation": "En 1919, un décret autorise pour la première fois le département de l'Aube à produire du champagne.",
+       "source": "h10"
+      },
+      {
+       "type": "recit",
+       "id": "d10-5",
+       "icon": "skull",
+       "date": "24 août 1944",
+       "title": "Le massacre de Buchères",
+       "text": "Le 24 août 1944, lors de représailles allemandes, 67 habitants de Buchères sont massacrés et le village est presque entièrement rasé.",
+       "source": "h10"
+      },
+      {
+       "type": "quiz",
+       "id": "d10-6",
+       "icon": "helmet",
+       "question": "Par les troupes de quel général Troyes est-elle délivrée le 26 août 1944 ?",
+       "choices": [
+        "Leclerc",
+        "Patton",
+        "de Lattre",
+        "Montgomery"
+       ],
+       "answer": 1,
+       "explanation": "Le 26 août 1944, Troyes est délivrée par les troupes du général Patton.",
+       "source": "h10"
+      }
+     ]
     },
     {
      "code": "51",
      "name": "Marne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d51-1",
+       "icon": "crown",
+       "date": "1284",
+       "title": "La Champagne à la couronne",
+       "text": "En 1284, Jeanne, héritière du comté de Champagne, épouse Philippe le Bel : la Champagne est rattachée à la couronne de France.",
+       "source": "h51"
+      },
+      {
+       "type": "quiz",
+       "id": "d51-2",
+       "icon": "ballot",
+       "question": "Qui est le premier préfet de la Marne, resté 38 ans en poste ?",
+       "choices": [
+        "Bourgeois de Jessaint",
+        "Laumond",
+        "Thibaudeau",
+        "Vaublanc"
+       ],
+       "answer": 0,
+       "explanation": "Bourgeois de Jessaint devient le premier préfet de la Marne et occupe le poste pendant 38 ans.",
+       "source": "h51"
+      },
+      {
+       "type": "recit",
+       "id": "d51-3",
+       "icon": "shield",
+       "date": "Milieu du Ve siècle",
+       "title": "Face à Attila",
+       "text": "Vers le milieu du Ve siècle, Attila menace la région : Francs, Wisigoths et légions d'Aetius s'unissent pour la défendre.",
+       "source": "h51"
+      },
+      {
+       "type": "quiz",
+       "id": "d51-4",
+       "icon": "helmet",
+       "question": "Quelles troupes occupent la Marne après 1815, jusqu'en novembre 1818 ?",
+       "choices": [
+        "Prussiennes",
+        "Autrichiennes",
+        "Russes",
+        "Britanniques"
+       ],
+       "answer": 1,
+       "explanation": "Le département est occupé par les troupes autrichiennes jusqu'en novembre 1818.",
+       "source": "h51"
+      },
+      {
+       "type": "recit",
+       "id": "d51-5",
+       "icon": "bicorne",
+       "date": "1814",
+       "title": "La campagne de France",
+       "text": "En 1814, la Marne est l'un des théâtres de la campagne de France de Napoléon.",
+       "source": "h51"
+      },
+      {
+       "type": "quiz",
+       "id": "d51-6",
+       "icon": "skull",
+       "question": "Sur 24 556 hectares de « zone rouge » dans la Marne, combien peuvent être remis en culture en 1921 ?",
+       "choices": [
+        "Environ 2 185",
+        "Environ 12 000",
+        "Environ 20 000",
+        "La totalité"
+       ],
+       "answer": 0,
+       "explanation": "Selon le préfet, sur 24 556 hectares de zone rouge dans la Marne, seuls 2 185 pouvaient être remis en culture en 1921.",
+       "source": "h51"
+      }
+     ]
     },
     {
      "code": "52",
      "name": "Haute-Marne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d52-1",
+       "icon": "tower",
+       "date": "1544",
+       "title": "Saint-Dizier assiégée",
+       "text": "En 1544, l'empereur Charles Quint met le siège devant Saint-Dizier.",
+       "source": "h52"
+      },
+      {
+       "type": "quiz",
+       "id": "d52-2",
+       "icon": "quill",
+       "question": "Quel philosophe est associé au château de Cirey, en Haute-Marne ?",
+       "choices": [
+        "Rousseau",
+        "Voltaire",
+        "Diderot",
+        "Montesquieu"
+       ],
+       "answer": 1,
+       "explanation": "Voltaire (1694-1778) figure parmi les personnalités du département, au château de Cirey.",
+       "source": "h52"
+      },
+      {
+       "type": "recit",
+       "id": "d52-3",
+       "icon": "crown",
+       "date": "1766",
+       "title": "La part barroise devient française",
+       "text": "La partie barroise du territoire est rattachée à la France à la mort du duc Stanislas, en 1766.",
+       "source": "h52"
+      },
+      {
+       "type": "quiz",
+       "id": "d52-4",
+       "icon": "coin",
+       "question": "Quelle part de la fonte et du fer français la Haute-Marne produit-elle vers 1847 ?",
+       "choices": [
+        "5 %",
+        "20 %",
+        "50 %",
+        "75 %"
+       ],
+       "answer": 1,
+       "explanation": "La Haute-Marne concentre alors 20 % de la fonte et du fer français, avec 112 usines en 1847.",
+       "source": "h52"
+      },
+      {
+       "type": "recit",
+       "id": "d52-5",
+       "icon": "helmet",
+       "date": "Août-septembre 1944",
+       "title": "La division Leclerc libère le département",
+       "text": "Entre fin août et début septembre 1944, la division du général Leclerc libère la Haute-Marne.",
+       "source": "h52"
+      },
+      {
+       "type": "quiz",
+       "id": "d52-6",
+       "icon": "crown",
+       "question": "De quel royaume mérovingien relève le nord du territoire de 575 à 751 ?",
+       "choices": [
+        "La Neustrie",
+        "L'Austrasie",
+        "La Burgondie",
+        "L'Aquitaine"
+       ],
+       "answer": 1,
+       "explanation": "La partie nord du territoire relève de l'Austrasie de 575 à 751.",
+       "source": "h52"
+      }
+     ]
     },
     {
      "code": "54",
      "name": "Meurthe-et-Moselle",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d54-1",
+       "icon": "tower",
+       "date": "Vers 1069",
+       "title": "La fondation de Nancy",
+       "text": "Nancy est fondée ex nihilo vers 1069, peu après que Gérard Ier de Lorraine a reçu le duché de Lorraine, en 1048.",
+       "source": "h54"
+      },
+      {
+       "type": "quiz",
+       "id": "d54-2",
+       "icon": "crown",
+       "question": "Qui reçoit le duché de Lorraine en 1048 ?",
+       "choices": [
+        "Charles III",
+        "Gérard Ier de Lorraine",
+        "René II",
+        "Stanislas"
+       ],
+       "answer": 1,
+       "explanation": "En 1048, le fils d'un comte de Metz, Gérard Ier de Lorraine, se voit attribuer le duché de Lorraine.",
+       "source": "h54"
+      },
+      {
+       "type": "recit",
+       "id": "d54-3",
+       "icon": "palace",
+       "date": "1596",
+       "title": "La ville-neuve de Nancy",
+       "text": "Sous le duc Charles III (1545-1608), la ville-neuve de Nancy est créée par Hieronimo Citoni en 1596.",
+       "source": "h54"
+      },
+      {
+       "type": "quiz",
+       "id": "d54-4",
+       "icon": "crown",
+       "question": "Qui devient duc de Lorraine après l'abdication de François II, fin 1625 ?",
+       "choices": [
+        "Charles IV",
+        "Léopold Ier",
+        "Henri II",
+        "Charles V"
+       ],
+       "answer": 0,
+       "explanation": "François II abdique fin novembre 1625 et Charles IV devient duc de Lorraine. Le siège de Nancy commence en septembre 1633.",
+       "source": "h54"
+      },
+      {
+       "type": "recit",
+       "id": "d54-5",
+       "icon": "ballot",
+       "date": "7 septembre 1871",
+       "title": "Un département né de l'annexion",
+       "text": "Le département de Meurthe-et-Moselle est créé le 7 septembre 1871, avec les parties de la Meurthe et de la Moselle restées françaises.",
+       "source": "h54"
+      },
+      {
+       "type": "quiz",
+       "id": "d54-6",
+       "icon": "scroll",
+       "question": "À quoi correspond la limite entre Meurthe-et-Moselle et Moselle de 1871 à 1919 ?",
+       "choices": [
+        "À une ancienne frontière ducale",
+        "À la frontière franco-allemande",
+        "Au cours de la Moselle",
+        "À une ligne de chemin de fer"
+       ],
+       "answer": 1,
+       "explanation": "Cette limite correspond précisément à la frontière franco-allemande entre 1871 et 1919.",
+       "source": "h54"
+      }
+     ]
     },
     {
      "code": "55",
      "name": "Meuse",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d55-1",
+       "icon": "bison",
+       "date": "Vers 12 000 ans avant notre ère",
+       "title": "Les Magdaléniens de Saint-Mihiel",
+       "text": "Le Magdalénien supérieur, il y a environ 12 000 ans avant notre ère, a été reconnu à Saint-Mihiel, dans la Meuse.",
+       "source": "h55"
+      },
+      {
+       "type": "quiz",
+       "id": "d55-2",
+       "icon": "helmet",
+       "question": "En quelle année a lieu la bataille de Verdun ?",
+       "choices": [
+        "1914",
+        "1916",
+        "1917",
+        "1918"
+       ],
+       "answer": 1,
+       "explanation": "La bataille de Verdun se déroule en 1916.",
+       "source": "verdun1916"
+      },
+      {
+       "type": "recit",
+       "id": "d55-3",
+       "icon": "skull",
+       "date": "1919-1926",
+       "title": "Désobuser la zone rouge",
+       "text": "Entre 1919 et 1926, plus de 200 000 obus allemands à gaz toxiques sont retirés des terres meusiennes de la zone rouge.",
+       "source": "h55"
+      },
+      {
+       "type": "quiz",
+       "id": "d55-4",
+       "icon": "sun",
+       "question": "Quel service est créé en 1919 pour reboiser la zone rouge de la Meuse ?",
+       "choices": [
+        "Un service spécial de reconstitution forestière",
+        "L'Office national des forêts",
+        "Le génie militaire",
+        "La Croix-Rouge"
+       ],
+       "answer": 0,
+       "explanation": "Un service spécial de reconstitution forestière est créé en 1919.",
+       "source": "h55"
+      },
+      {
+       "type": "recit",
+       "id": "d55-5",
+       "icon": "scroll",
+       "date": "24 avril 1923",
+       "title": "La loi sur les expropriations",
+       "text": "La loi du 24 avril 1923 impose une révision du parcellaire à exproprier dans la zone rouge de la Meuse.",
+       "source": "h55"
+      },
+      {
+       "type": "quiz",
+       "id": "d55-6",
+       "icon": "ballot",
+       "question": "Quelle commune quitte la Meuse en 1997 pour la Meurthe-et-Moselle ?",
+       "choices": [
+        "Longuyon",
+        "Han-devant-Pierrepont",
+        "Étain",
+        "Spincourt"
+       ],
+       "answer": 1,
+       "explanation": "Han-devant-Pierrepont est détachée de la Meuse en 1997 et rattachée à la Meurthe-et-Moselle.",
+       "source": "h55"
+      }
+     ]
     },
     {
      "code": "57",
      "name": "Moselle",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d57-1",
+       "icon": "scroll",
+       "date": "1790",
+       "title": "Une « Lorraine allemande » ?",
+       "text": "En 1790, lors du découpage de l'ancien duché de Lorraine, des députés lorrains proposent un département de « Lorraine allemande ».",
+       "source": "h57"
+      },
+      {
+       "type": "quiz",
+       "id": "d57-2",
+       "icon": "ballot",
+       "question": "Quel comte est l'un des premiers préfets de la Moselle, de 1805 à 1814 ?",
+       "choices": [
+        "Vaublanc",
+        "Jessaint",
+        "Laumond",
+        "Chaptal"
+       ],
+       "answer": 0,
+       "explanation": "L'un des premiers préfets de la Moselle est le comte de Vaublanc, de 1805 à 1814.",
+       "source": "h57"
+      },
+      {
+       "type": "recit",
+       "id": "d57-3",
+       "icon": "scroll",
+       "date": "1919",
+       "title": "Le retour à la France",
+       "text": "En 1919, le traité de Versailles rend à la France les territoires lorrains perdus au traité de Francfort.",
+       "source": "h57"
+      },
+      {
+       "type": "quiz",
+       "id": "d57-4",
+       "icon": "helmet",
+       "question": "Que subit la Moselle entre 1940 et 1945 ?",
+       "choices": [
+        "Une occupation italienne",
+        "Une annexion de fait au Reich allemand",
+        "Une neutralisation",
+        "Une administration américaine"
+       ],
+       "answer": 1,
+       "explanation": "La Moselle est annexée de facto au Reich allemand entre 1940 et 1945.",
+       "source": "h57"
+      },
+      {
+       "type": "recit",
+       "id": "d57-5",
+       "icon": "helmet",
+       "date": "1er septembre 1939",
+       "title": "L'évacuation des villages frontaliers",
+       "text": "Dès le 1er septembre 1939, l'ordre d'évacuation est donné aux villages frontaliers de la Moselle, comme Oberdorff.",
+       "source": "h57"
+      },
+      {
+       "type": "quiz",
+       "id": "d57-6",
+       "icon": "ballot",
+       "question": "Que vote le département de la Moselle le 9 mai 2019 ?",
+       "choices": [
+        "Sa fusion avec la Meurthe-et-Moselle",
+        "Une demande de différenciation territoriale",
+        "Son rattachement à l'Alsace",
+        "Un référendum d'indépendance"
+       ],
+       "answer": 1,
+       "explanation": "Le 9 mai 2019, le département vote une demande de différenciation territoriale.",
+       "source": "h57"
+      }
+     ]
     },
     {
      "code": "67",
      "name": "Bas-Rhin",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d67-1",
+       "icon": "scroll",
+       "date": "1790",
+       "title": "De la Basse-Alsace au Bas-Rhin",
+       "text": "Le département du Bas-Rhin est créé en 1790 à partir du territoire de la Basse-Alsace.",
+       "source": "h67"
+      },
+      {
+       "type": "quiz",
+       "id": "d67-2",
+       "icon": "book",
+       "question": "En 1806, quelle part des Bas-Rhinois est germanophone ?",
+       "choices": [
+        "Environ un quart",
+        "Environ la moitié",
+        "Plus de 95 %",
+        "Moins de 10 %"
+       ],
+       "answer": 2,
+       "explanation": "En 1806, 493 432 Bas-Rhinois sur 509 926 sont germanophones, soit plus de 95 %.",
+       "source": "h67"
+      },
+      {
+       "type": "recit",
+       "id": "d67-3",
+       "icon": "crown",
+       "date": "1793",
+       "title": "Le comté de Sarrewerden",
+       "text": "En 1793, le comté de Sarrewerden est rattaché au Bas-Rhin ; un décret du 14 mars 1793 y réunit aussi 32 communes.",
+       "source": "h67"
+      },
+      {
+       "type": "quiz",
+       "id": "d67-4",
+       "icon": "scroll",
+       "question": "Combien de communes le traité de Paris de 1815 enlève-t-il au Bas-Rhin ?",
+       "choices": [
+        "7",
+        "23",
+        "70",
+        "120"
+       ],
+       "answer": 2,
+       "explanation": "Après la perte de 23 communes de l'arrondissement de Wissembourg en 1814, le traité de 1815 enlève 70 communes au département.",
+       "source": "h67"
+      },
+      {
+       "type": "recit",
+       "id": "d67-5",
+       "icon": "scroll",
+       "date": "Traité de Francfort",
+       "title": "Le Bas-Rhin allemand",
+       "text": "Le traité de Francfort, qui suit la guerre de 1870, attribue la totalité du département du Bas-Rhin à l'Empire allemand.",
+       "source": "h67"
+      },
+      {
+       "type": "quiz",
+       "id": "d67-6",
+       "icon": "helmet",
+       "question": "Quels départements le régime nazi annexe-t-il de fait entre 1940 et 1944 ?",
+       "choices": [
+        "Moselle, Bas-Rhin et Haut-Rhin",
+        "Nord et Pas-de-Calais",
+        "Meuse et Vosges",
+        "Savoie et Alpes-Maritimes"
+       ],
+       "answer": 0,
+       "explanation": "La Moselle, le Bas-Rhin et le Haut-Rhin sont annexés de fait par le régime nazi entre 1940 et 1944.",
+       "source": "h54"
+      }
+     ]
     },
     {
      "code": "68",
      "name": "Haut-Rhin",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d68-1",
+       "icon": "ballot",
+       "date": "1798",
+       "title": "Mulhouse choisit la France",
+       "text": "En 1798, Mulhouse, alors alliée à la Confédération suisse, vote sa réunion à la France.",
+       "source": "h68"
+      },
+      {
+       "type": "quiz",
+       "id": "d68-2",
+       "icon": "scroll",
+       "question": "Quel département le Haut-Rhin absorbe-t-il entièrement en 1800 ?",
+       "choices": [
+        "Le Mont-Terrible",
+        "Le Doubs",
+        "Les Vosges",
+        "Le Léman"
+       ],
+       "answer": 0,
+       "explanation": "En 1800, le Haut-Rhin absorbe entièrement le département du Mont-Terrible, supprimé par la loi du 28 pluviôse an VIII.",
+       "source": "h68"
+      },
+      {
+       "type": "recit",
+       "id": "d68-3",
+       "icon": "book",
+       "date": "1512-1516",
+       "title": "Le retable d'Issenheim",
+       "text": "Pour la commanderie des Antonins d'Issenheim, Matthias Grünewald peint entre 1512 et 1516 les panneaux d'un retable dont Nicolas de Haguenau a sculpté la partie centrale.",
+       "source": "issenheim"
+      },
+      {
+       "type": "quiz",
+       "id": "d68-4",
+       "icon": "palace",
+       "question": "Où le retable d'Issenheim est-il conservé aujourd'hui ?",
+       "choices": [
+        "À la cathédrale de Strasbourg",
+        "Au musée Unterlinden de Colmar",
+        "Au Louvre",
+        "À Mulhouse"
+       ],
+       "answer": 1,
+       "explanation": "Le retable est aujourd'hui exposé à Colmar, au musée Unterlinden.",
+       "source": "issenheim"
+      },
+      {
+       "type": "recit",
+       "id": "d68-5",
+       "icon": "scroll",
+       "date": "1814-1816",
+       "title": "Des frontières qui bougent",
+       "text": "En 1814, le Haut-Rhin perd les territoires de l'ancien Mont-Terrible ; en 1816, les cantons de Montbéliard et d'Audincourt sont rattachés au Doubs.",
+       "source": "h68"
+      },
+      {
+       "type": "quiz",
+       "id": "d68-6",
+       "icon": "ballot",
+       "question": "Dans quelle région le Haut-Rhin est-il inclus en 1956 ?",
+       "choices": [
+        "Lorraine",
+        "Alsace",
+        "Franche-Comté",
+        "Grand Est"
+       ],
+       "answer": 1,
+       "explanation": "En 1956, le département est inclus dans la région Alsace nouvellement créée.",
+       "source": "h68"
+      }
+     ]
     },
     {
      "code": "88",
      "name": "Vosges",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d88-1",
+       "icon": "crown",
+       "date": "1766",
+       "title": "La Lorraine rejoint le royaume",
+       "text": "En 1766, à la mort de son dernier duc, la Lorraine et avec elle le territoire des Vosges sont intégrés au royaume de France.",
+       "source": "h88"
+      },
+      {
+       "type": "quiz",
+       "id": "d88-2",
+       "icon": "palace",
+       "question": "Quelle place parisienne prend en 1848 le nom de « place des Vosges » ?",
+       "choices": [
+        "La place Dauphine",
+        "L'ancienne place Royale",
+        "La place Vendôme",
+        "La place des Victoires"
+       ],
+       "answer": 1,
+       "explanation": "En 1848, l'ancienne place Royale de Paris reçoit le nom de place des Vosges.",
+       "source": "h88"
+      },
+      {
+       "type": "recit",
+       "id": "d88-3",
+       "icon": "helmet",
+       "date": "1815-1818",
+       "title": "L'occupation autrichienne",
+       "text": "Après Waterloo, le département des Vosges est occupé par les troupes autrichiennes de juin 1815 à novembre 1818.",
+       "source": "h88"
+      },
+      {
+       "type": "quiz",
+       "id": "d88-4",
+       "icon": "scroll",
+       "question": "Quel arrondissement vosgien est amputé en 1871 par le traité de Francfort ?",
+       "choices": [
+        "Épinal",
+        "Saint-Dié",
+        "Remiremont",
+        "Neufchâteau"
+       ],
+       "answer": 1,
+       "explanation": "Le département est amputé d'une partie de l'arrondissement de Saint-Dié en 1871 par le traité de Francfort.",
+       "source": "h88"
+      },
+      {
+       "type": "recit",
+       "id": "d88-5",
+       "icon": "cockade",
+       "date": "1791-1793",
+       "title": "Les volontaires vosgiens",
+       "text": "De 1791 à 1793, les neuf districts du département des Vosges fournissent 16 bataillons de volontaires nationaux.",
+       "source": "h88"
+      },
+      {
+       "type": "quiz",
+       "id": "d88-6",
+       "icon": "book",
+       "question": "Quelle superficie le département des Vosges compte-t-il en 1877 ?",
+       "choices": [
+        "Environ 300 000 ha",
+        "Environ 587 000 ha",
+        "Environ 900 000 ha",
+        "Environ 1,2 million d'ha"
+       ],
+       "answer": 1,
+       "explanation": "En 1877, le département a une superficie de 587 656 ha.",
+       "source": "h88"
+      }
+     ]
     }
    ]
   },
