@@ -1,0 +1,357 @@
+/* HistoSwip — logique de l'application */
+(() => {
+  "use strict";
+
+  const STORE_KEY = "histoswip:v1";
+  const XP_CARD = 5;      // carte terminée (récit lu ou quiz répondu)
+  const XP_CORRECT = 10;  // bonus bonne réponse
+
+  const $ = (sel) => document.querySelector(sel);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (n) => n.toLocaleString("fr-FR");
+
+  /* ---------- État persistant ---------- */
+  const defaults = () => ({ xp: 0, streak: 0, lastDay: null, done: {}, answers: {}, current: null });
+  let state = load();
+
+  function load() {
+    try {
+      return Object.assign(defaults(), JSON.parse(localStorage.getItem(STORE_KEY)) || {});
+    } catch {
+      return defaults();
+    }
+  }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch { /* stockage indisponible */ }
+  }
+
+  /* ---------- Dates et série ---------- */
+  const dayKey = (d = new Date()) =>
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const yesterdayKey = () => { const d = new Date(); d.setDate(d.getDate() - 1); return dayKey(d); };
+
+  function currentStreak() {
+    if (state.lastDay === dayKey() || state.lastDay === yesterdayKey()) return state.streak;
+    return 0;
+  }
+  function touchStreak() {
+    const today = dayKey();
+    if (state.lastDay === today) return;
+    state.streak = state.lastDay === yesterdayKey() ? state.streak + 1 : 1;
+    state.lastDay = today;
+  }
+
+  /* ---------- Progression ---------- */
+  const chapterIndex = (id) => CHAPTERS.findIndex((c) => c.id === id);
+  const chapterDone = (ch) => ch.cards.filter((c) => state.done[c.id]).length;
+  const chapterPct = (ch) => Math.round((chapterDone(ch) / ch.cards.length) * 100);
+  const totalCards = CHAPTERS.reduce((n, c) => n + c.cards.length, 0);
+  const globalPct = () => Math.round((Object.keys(state.done).length / totalCards) * 100);
+
+  function nextChapter() {
+    if (state.current) {
+      const ch = CHAPTERS[chapterIndex(state.current.chapter)];
+      if (ch && chapterDone(ch) < ch.cards.length) return ch;
+    }
+    return CHAPTERS.find((c) => chapterDone(c) < c.cards.length) || null;
+  }
+
+  /* ---------- Navigation entre écrans ---------- */
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen"];
+  function show(id) {
+    screens.forEach((s) => { $("#" + s).hidden = s !== id; });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- Accueil ---------- */
+  function renderHome() {
+    const streak = currentStreak();
+    $("#streak").textContent = fmt(streak);
+    $("#streak-unit").textContent = streak > 1 ? "jours" : "jour";
+    $("#xp-total").textContent = fmt(state.xp);
+
+    const next = nextChapter();
+    const started = Object.keys(state.done).length > 0;
+    const btn = $("#start-btn");
+    if (!next) {
+      btn.textContent = "Revoir la Préhistoire";
+      $("#start-hint").textContent = "Vous avez parcouru toutes les périodes. Bravo !";
+    } else {
+      btn.textContent = started ? "Continuer" : "Commencer";
+      $("#start-hint").textContent = `${started ? "Reprendre" : "Premier chapitre"} : ${next.title}`;
+    }
+
+    $("#chapter-list").innerHTML = CHAPTERS.map((ch) => {
+      const pct = chapterPct(ch);
+      return `<li><button class="chapter ${pct === 100 ? "done" : ""}" type="button" data-chapter="${ch.id}">
+        ${icon(ch.icon)}
+        <span><span class="chapter-name">${esc(ch.title)}</span><br><span class="chapter-period">${esc(ch.period)}</span></span>
+        <span class="chapter-pct">${pct} %</span>
+        <span class="progress thin"><span class="progress-fill" style="width:${pct}%;display:block"></span></span>
+      </button></li>`;
+    }).join("");
+  }
+
+  /* ---------- Session (flux de cartes) ---------- */
+  let session = null;
+  let observer = null;
+
+  function startChapter(ch, { restart = false } = {}) {
+    let start = 0;
+    if (!restart && state.current && state.current.chapter === ch.id) start = state.current.index || 0;
+    if (!restart && start === 0) {
+      // reprendre à la première carte non terminée
+      const firstTodo = ch.cards.findIndex((c) => !state.done[c.id]);
+      start = firstTodo === -1 ? 0 : firstTodo;
+    }
+    if (start >= ch.cards.length) start = 0;
+
+    session = { ch, start, rendered: start, xp: 0, asked: 0, right: 0, seen: new Set() };
+    state.current = { chapter: ch.id, index: start };
+    save();
+
+    $("#feed").innerHTML = "";
+    $("#session-xp").textContent = "0";
+    setupObserver();
+    appendUntilQuiz();
+    updateSessionBar(start);
+    show("feed-screen");
+    $("#feed").scrollTop = 0;
+    $("#feed").focus({ preventScroll: true });
+  }
+
+  // Ajoute des cartes jusqu'au prochain quiz non répondu (inclus) : on ne peut pas
+  // sauter un quiz, comme sur Duolingo. À la fin du chapitre, ajoute la carte de fin.
+  function appendUntilQuiz() {
+    const { ch } = session;
+    while (session.rendered < ch.cards.length) {
+      const card = ch.cards[session.rendered];
+      appendSlide(renderCard(card, session.rendered));
+      session.rendered += 1;
+      if (card.type === "quiz") return;
+    }
+    appendSlide(renderFinish());
+    session.rendered += 1;
+  }
+
+  function appendSlide(html) {
+    const feed = $("#feed");
+    const wrap = document.createElement("div");
+    wrap.className = "slide";
+    wrap.innerHTML = html;
+    feed.appendChild(wrap);
+    const card = wrap.firstElementChild;
+    if (card.dataset.index !== undefined) observer.observe(wrap);
+    if (card.classList.contains("finish")) {
+      wrap.querySelector("[data-action=end]").addEventListener("click", endSession);
+      observer.observe(wrap);
+    }
+    card.querySelectorAll(".choice").forEach((b) => b.addEventListener("click", onAnswer));
+  }
+
+  function sourceHtml(src) {
+    return `<div class="card-source">Source : <a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.label)}</a></div>`;
+  }
+
+  function renderCard(card, index) {
+    const first = index === session.start;
+    if (card.type === "recit") {
+      return `<article class="card recit" data-index="${index}" data-id="${card.id}">
+        <span class="card-kind">Récit</span>
+        <div class="card-illu">${icon(card.icon)}</div>
+        <p class="card-date">${esc(card.date)}</p>
+        <h3 class="card-title">${esc(card.title)}</h3>
+        <p class="card-text">${esc(card.text)}</p>
+        ${sourceHtml(card.source)}
+        ${first ? `<div class="swipe-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14 L12 8 L18 14"/></svg>Glissez vers le haut</div>` : ""}
+      </article>`;
+    }
+    const letters = ["A", "B", "C", "D"];
+    return `<article class="card quiz" data-index="${index}" data-id="${card.id}">
+      <span class="card-kind quiz">Quiz</span>
+      <div class="card-illu quiz-illu">${icon(card.icon)}</div>
+      <h3 class="quiz-q">${esc(card.question)}</h3>
+      <div class="choices" role="group" aria-label="Réponses">
+        ${card.choices.map((c, i) => `<button class="choice" type="button" data-choice="${i}"><span class="letter">${letters[i]}</span><span>${esc(c)}</span></button>`).join("")}
+      </div>
+      <div class="feedback-slot"></div>
+    </article>`;
+  }
+
+  function renderFinish() {
+    const { ch } = session;
+    return `<article class="card finish">
+      ${icon(ch.icon)}
+      <h3>Chapitre terminé</h3>
+      <p>Vous avez parcouru « ${esc(ch.title)} ». Voyons votre bilan.</p>
+      <button class="btn-primary" type="button" data-action="end">Voir mon bilan</button>
+    </article>`;
+  }
+
+  function onAnswer(e) {
+    const btn = e.currentTarget;
+    const article = btn.closest(".card");
+    const index = Number(article.dataset.index);
+    const card = session.ch.cards[index];
+    const chosen = Number(btn.dataset.choice);
+    const ok = chosen === card.answer;
+
+    article.querySelectorAll(".choice").forEach((b) => {
+      const i = Number(b.dataset.choice);
+      b.disabled = true;
+      if (i === card.answer) b.classList.add("correct");
+      else if (i === chosen) b.classList.add("wrong");
+      else b.classList.add("dim");
+    });
+
+    article.querySelector(".feedback-slot").innerHTML = `<div class="feedback">
+      <p class="feedback-verdict">${ok ? "Bonne réponse" : "Pas tout à fait"}</p>
+      <p class="feedback-text">${esc(card.explanation)}</p>
+    </div>${sourceHtml(card.source)}`;
+
+    session.asked += 1;
+    if (ok) session.right += 1;
+    state.answers[card.id] = ok;
+    const firstTime = !state.done[card.id];
+    complete(card, XP_CARD + (ok ? XP_CORRECT : 0), firstTime);
+
+    appendUntilQuiz();
+    if (navigator.vibrate) navigator.vibrate(ok ? 15 : [20, 60, 20]);
+  }
+
+  // Marque une carte comme terminée et crédite l'XP (une seule fois par carte).
+  function complete(card, xp, firstTime = !state.done[card.id]) {
+    if (!firstTime) return;
+    state.done[card.id] = true;
+    state.xp += xp;
+    session.xp += xp;
+    touchStreak();
+    save();
+    $("#session-xp").textContent = fmt(session.xp);
+    toast(`+${xp} XP`);
+  }
+
+  function setupObserver() {
+    if (observer) observer.disconnect();
+    observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.6) return;
+        const card = entry.target.firstElementChild;
+        if (card.classList.contains("finish")) { updateSessionBar(session.ch.cards.length); return; }
+        const index = Number(card.dataset.index);
+        state.current = { chapter: session.ch.id, index };
+        updateSessionBar(index);
+        // Un récit est terminé dès qu'il est vu ; ceux déjà dépassés aussi.
+        let changed = false;
+        for (let i = session.start; i <= index; i++) {
+          const c = session.ch.cards[i];
+          if (c.type === "recit" && !state.done[c.id]) { complete(c, XP_CARD); changed = true; }
+        }
+        if (!changed) save();
+      });
+    }, { root: $("#feed"), threshold: [0.6] });
+  }
+
+  function updateSessionBar(index) {
+    const pct = Math.round((index / session.ch.cards.length) * 100);
+    $("#session-bar").style.width = pct + "%";
+    $("#session-bar").parentElement.setAttribute("aria-valuenow", pct);
+  }
+
+  let toastTimer = null;
+  function toast(text) {
+    const t = $("#toast");
+    t.textContent = text;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("show"), 900);
+  }
+
+  /* ---------- Fin de session ---------- */
+  function endSession() {
+    const { ch } = session;
+    const i = chapterIndex(ch.id);
+    const following = CHAPTERS[i + 1] || null;
+    state.current = following ? { chapter: following.id, index: 0 } : null;
+    save();
+
+    $("#end-icon").innerHTML = icon(ch.icon);
+    $("#end-chapter").textContent = `${ch.title} · ${ch.period}`;
+    $("#end-xp").textContent = fmt(session.xp);
+    $("#end-score").textContent = `${session.right}/${session.asked}`;
+    $("#end-streak").textContent = fmt(currentStreak());
+    const pct = chapterPct(ch);
+    $("#end-period").textContent = ch.title;
+    $("#end-pct").textContent = pct + " %";
+    $("#end-global").textContent = globalPct() + " %";
+    $("#end-bar").style.width = "0";
+    $("#end-global-bar").style.width = "0";
+
+    const next = following && chapterDone(following) < following.cards.length ? following : nextChapter();
+    const nextBtn = $("#next-btn");
+    nextBtn.textContent = next ? `Continuer : ${next.title}` : "Retour à l'accueil";
+    nextBtn.onclick = () => (next ? startChapter(next) : goHome());
+
+    show("end-screen");
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      $("#end-bar").style.width = pct + "%";
+      $("#end-global-bar").style.width = globalPct() + "%";
+    }));
+  }
+
+  function goHome() {
+    renderHome();
+    show("home");
+  }
+
+  /* ---------- Sources ---------- */
+  function renderSources() {
+    $("#sources-list").innerHTML = CHAPTERS.map((ch) => {
+      const bySource = new Map();
+      ch.cards.forEach((c) => {
+        const key = c.source.url;
+        if (!bySource.has(key)) bySource.set(key, { src: c.source, uses: [] });
+        bySource.get(key).uses.push(c.type === "recit" ? c.title : "Quiz : " + c.question);
+      });
+      return `<h3>${esc(ch.title)}<small>${esc(ch.period)}</small></h3><ul>${[...bySource.values()].map(({ src, uses }) =>
+        `<li><a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.label)}</a><span class="used">${uses.map(esc).join(" · ")}</span></li>`
+      ).join("")}</ul>`;
+    }).join("");
+  }
+
+  /* ---------- Événements ---------- */
+  $("#start-btn").addEventListener("click", () => {
+    const next = nextChapter();
+    if (next) startChapter(next);
+    else startChapter(CHAPTERS[0], { restart: true });
+  });
+  $("#chapter-list").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-chapter]");
+    if (!b) return;
+    const ch = CHAPTERS[chapterIndex(b.dataset.chapter)];
+    startChapter(ch, { restart: chapterDone(ch) === ch.cards.length });
+  });
+  $("#close-feed").addEventListener("click", goHome);
+  $("#home-btn").addEventListener("click", goHome);
+  $("#open-sources").addEventListener("click", () => { renderSources(); show("sources-screen"); });
+  $("#close-sources").addEventListener("click", goHome);
+  $("#reset-btn").addEventListener("click", () => {
+    if (!confirm("Effacer votre XP, votre série et votre progression ?")) return;
+    state = defaults();
+    save();
+    renderHome();
+  });
+
+  // Clavier (ordinateur) : flèches / espace pour passer d'une carte à l'autre.
+  $("#feed").addEventListener("keydown", (e) => {
+    const feed = $("#feed");
+    if (["ArrowDown", "PageDown", " "].includes(e.key)) { e.preventDefault(); feed.scrollBy({ top: feed.clientHeight }); }
+    if (["ArrowUp", "PageUp"].includes(e.key)) { e.preventDefault(); feed.scrollBy({ top: -feed.clientHeight }); }
+  });
+
+  renderHome();
+
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  }
+})();
