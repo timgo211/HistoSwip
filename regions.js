@@ -37,7 +37,7 @@ window.HistoRegions = (() => {
           const cards = allCards(r);
           const pct = pctOf(cards);
           const empty = cards.length === 0;
-          const sub = empty ? "À venir" : [r.chefLieu && `Chef-lieu : ${r.chefLieu}`, r.depts.length && `${r.depts.length} départements`].filter(Boolean).join(" · ");
+          const sub = empty ? "À venir" : [r.code && r.code, r.status || (r.chefLieu && `Chef-lieu : ${r.chefLieu}`), r.depts.length && `${r.depts.length} départements`].filter(Boolean).join(" · ");
           return `<li><button class="chapter ${pct === 100 ? "done" : ""}" type="button" data-region="${r.id}" ${empty ? "disabled" : ""}>
             ${icon(r.icon)}
             <span><span class="chapter-name">${esc(r.name)}</span><br><span class="chapter-period">${esc(sub)}</span></span>
@@ -56,13 +56,15 @@ window.HistoRegions = (() => {
     if (!r) { renderList(); return; }
     remember({ region: id });
     $("#region-h").textContent = r.name;
-    const sub = [r.chefLieu && `Chef-lieu : ${r.chefLieu}`, `${r.depts.length} départements`, `${pctOf(allCards(r))} % de la région parcourue`].filter(Boolean);
+    const sub = [r.chefLieu && `Chef-lieu : ${r.chefLieu}`, r.status, r.depts.length && `${r.depts.length} départements`, `${pctOf(allCards(r))} % parcouru`].filter(Boolean);
     $("#region-sub").textContent = sub.join(" · ");
     const ov = $("#region-overview");
     ov.disabled = r.cards.length === 0;
-    ov.textContent = pctOf(r.cards) > 0 && pctOf(r.cards) < 100 ? "Reprendre la vue d'ensemble" : "Vue d'ensemble régionale";
+    const started = pctOf(r.cards) > 0 && pctOf(r.cards) < 100;
+    ov.textContent = r.group === "drom" ? (started ? "Reprendre" : "Commencer") : started ? "Reprendre la vue d'ensemble" : "Vue d'ensemble régionale";
     ov.onclick = () => startDeck(overviewDeck(r));
     $("#region-overview-hint").textContent = r.cards.length ? `${countLabel(r.cards.length)} · ${pctOf(r.cards)} %` : "À venir";
+    $("#dept-h3").hidden = $("#dept-list").hidden = r.depts.length === 0;
     $("#dept-list").innerHTML = r.depts.map((d) => {
       const empty = d.cards.length === 0;
       const pct = pctOf(d.cards);
@@ -87,7 +89,7 @@ window.HistoRegions = (() => {
   }
   function overviewDeck(r) {
     return Object.assign(baseDeck(r), {
-      id: "reg:" + r.id, title: `${r.name} · vue d'ensemble`, period: r.chefLieu ? `Chef-lieu : ${r.chefLieu}` : "Outre-mer",
+      id: "reg:" + r.id, title: r.group === "drom" ? `${r.name} (${r.code})` : `${r.name} · vue d'ensemble`, period: r.chefLieu ? `Chef-lieu : ${r.chefLieu}` : "Outre-mer",
       icon: r.icon, cards: r.cards,
       next: () => { const d = r.depts.find((x) => x.cards.length && pctOf(x.cards) < 100); return d ? deptDeck(r, d) : null; },
     });

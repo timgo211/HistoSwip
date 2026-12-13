@@ -68,13 +68,14 @@ Histoire des 13 régions métropolitaines et de leurs départements, plus un gro
 3. Le flux est celui de l'accueil : récits et quiz alternés, un quiz à répondre pour continuer, source sous chaque carte. **×** ramène à la région.
 4. En fin de série, le bilan affiche la progression de la série et de la région entière ; **Continuer** enchaîne sur le département suivant non terminé.
 5. La flèche **‹** revient à la liste des régions. En rouvrant l'onglet, vous retrouvez la dernière région ouverte.
+6. Le groupe **Outre-mer** (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) affiche le statut de chaque territoire ; **Commencer** lance sa série.
 
 XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une seule fois par carte). La progression est enregistrée carte par carte dans `localStorage` : chaque région et chaque département gardent leur pourcentage après fermeture de l'app.
 
 ### Données (`data/regions.json`)
 
 - Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`.
-- Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les cartes ont le même format que `data/main.json`.
+- Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les territoires d'outre-mer ont en plus `code` et `status`, et pas de départements. Les cartes ont le même format que `data/main.json`.
 
 ## Tester
 
