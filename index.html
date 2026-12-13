@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HistoSwip — l'Histoire de France, une carte à la fois</title>
+  <meta name="description" content="HistoSwip : apprenez l'Histoire de France de la Préhistoire à nos jours, en récits courts et en quiz sourcés.">
+  <meta name="theme-color" content="#F6F1E7">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accueil -->
+  <main id="home" class="screen">
+    <header class="home-head">
+      <h1 class="logo">Histo<span>Swip</span></h1>
+      <p class="tagline">L'Histoire de France, une carte à la fois.</p>
+    </header>
+
+    <section class="stats" aria-label="Vos statistiques">
+      <div class="stat">
+        <span class="stat-label">Série</span>
+        <span class="stat-value"><span id="streak">0</span> <small id="streak-unit">jour</small></span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">XP total</span>
+        <span class="stat-value"><span id="xp-total">0</span> <small>XP</small></span>
+      </div>
+    </section>
+
+    <button id="start-btn" class="btn-primary" type="button">Commencer</button>
+    <p id="start-hint" class="start-hint"></p>
+
+    <section class="periods" aria-labelledby="periods-title">
+      <h2 id="periods-title">Progression par période</h2>
+      <ol id="chapter-list" class="chapter-list"></ol>
+    </section>
+
+    <footer class="home-foot">
+      <button id="open-sources" class="link-btn" type="button">Voir toutes les sources</button>
+      <button id="reset-btn" class="link-btn muted" type="button">Réinitialiser ma progression</button>
+    </footer>
+  </main>
+
+  <!-- Flux de cartes -->
+  <section id="feed-screen" class="screen" hidden>
+    <div class="feed-top">
+      <button id="close-feed" class="icon-btn" type="button" aria-label="Retour à l'accueil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+      </button>
+      <div class="progress" role="progressbar" aria-label="Progression de la session" aria-valuemin="0" aria-valuemax="100">
+        <div id="session-bar" class="progress-fill"></div>
+      </div>
+      <span class="feed-xp"><span id="session-xp">0</span> XP</span>
+    </div>
+    <div id="feed" class="feed" tabindex="0" aria-live="polite"></div>
+    <div id="toast" class="toast" aria-hidden="true"></div>
+  </section>
+
+  <!-- Fin de session -->
+  <section id="end-screen" class="screen" hidden>
+    <div class="end-wrap">
+      <div id="end-icon" class="end-icon"></div>
+      <h2 class="end-title">Session terminée</h2>
+      <p id="end-chapter" class="end-chapter"></p>
+      <div class="end-stats">
+        <div class="stat">
+          <span class="stat-label">XP gagnés</span>
+          <span class="stat-value accent">+<span id="end-xp">0</span></span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Bonnes réponses</span>
+          <span class="stat-value"><span id="end-score">0/0</span></span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Série</span>
+          <span class="stat-value"><span id="end-streak">0</span> <small>j</small></span>
+        </div>
+      </div>
+      <div class="end-progress">
+        <div class="row"><span id="end-period"></span><span id="end-pct" class="mono"></span></div>
+        <div class="progress"><div id="end-bar" class="progress-fill"></div></div>
+        <div class="row muted"><span>Histoire de France</span><span id="end-global" class="mono"></span></div>
+        <div class="progress thin"><div id="end-global-bar" class="progress-fill"></div></div>
+      </div>
+      <button id="next-btn" class="btn-primary" type="button">Continuer</button>
+      <button id="home-btn" class="link-btn" type="button">Retour à l'accueil</button>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section id="sources-screen" class="screen" hidden>
+    <div class="sources-top">
+      <button id="close-sources" class="icon-btn" type="button" aria-label="Retour">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <h2>Sources</h2>
+    </div>
+    <p class="sources-intro">Chaque carte renvoie à une source consultable en ligne : articles de Wikipédia en français et textes officiels. Les liens s'ouvrent dans un nouvel onglet.</p>
+    <div id="sources-list" class="sources-list"></div>
+  </section>
+
+  <script src="icons.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
