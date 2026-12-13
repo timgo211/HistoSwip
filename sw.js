@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v2";
+const CACHE = "histoswip-v3";
 const ASSETS = [
   "./",
   "index.html",
@@ -45,8 +45,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  // cache: "no-cache" force la revalidation auprès du serveur : sans cela, le
+  // cache HTTP du navigateur (10 min sur GitHub Pages) pouvait servir un
+  // ancien app.js avec un nouvel index.html après une mise à jour.
   event.respondWith(
-    fetch(request)
+    fetch(request, { cache: "no-cache" })
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();
