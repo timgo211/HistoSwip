@@ -140,10 +140,28 @@
     <p class="map-snap" id="map-snap"></p>
   </section>
 
-  <section id="regions-screen" class="screen soon" hidden>
-    <h2>Histoire régionale</h2>
-    <p>L'histoire des 13 régions et de leurs départements arrive bientôt.</p>
-    <button class="btn-primary" type="button" data-action="go-home">Reprendre les cartes</button>
+  <!-- Onglet Régions (étape 3) : liste des régions, puis départements -->
+  <section id="regions-screen" class="screen regions-screen" hidden aria-labelledby="regions-h">
+    <header class="reg-head">
+      <h2 id="regions-h">Histoire régionale</h2>
+      <p class="reg-intro">Choisissez une région, puis sa vue d'ensemble ou l'un de ses départements. XP et série sont communs à toute l'app.</p>
+    </header>
+    <p class="map-error" id="regions-error" hidden>Impossible de charger les régions. Lancez l'app via un serveur web (voir README).</p>
+    <div id="regions-groups"></div>
+  </section>
+
+  <section id="region-screen" class="screen regions-screen" hidden aria-labelledby="region-h">
+    <div class="sources-top">
+      <button id="close-region" class="icon-btn" type="button" aria-label="Retour aux régions">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <h2 id="region-h"></h2>
+    </div>
+    <p id="region-sub" class="reg-intro"></p>
+    <button id="region-overview" class="btn-primary" type="button">Vue d'ensemble régionale</button>
+    <p id="region-overview-hint" class="start-hint"></p>
+    <h3 class="reg-h3">Départements</h3>
+    <ol id="dept-list" class="chapter-list"></ol>
   </section>
 
   <!-- Barre d'onglets -->
@@ -164,6 +182,7 @@
 
   <script src="icons.js"></script>
   <script src="map.js"></script>
+  <script src="regions.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
