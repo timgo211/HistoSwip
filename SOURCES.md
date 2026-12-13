@@ -1,5 +1,88 @@
 # Sources de HistoSwip
 
+## Récapitulatif global
+
+Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les sources par onglet : l'accueil par période, la carte par période, les régions par région puis département.
+
+| Onglet | Cartes | dont quiz | Sources distinctes |
+|---|---:|---:|---:|
+| Accueil (15 périodes) | 128 | 84 | 73 |
+| Carte (infobulles, pas de cartes de quiz) | — | — | 75 |
+| Régions : vues d'ensemble des 13 régions | 130 | — | — |
+| Régions : 94 départements renseignés sur 96 | 578 | — | — |
+| Régions : outre-mer (5 territoires) | 35 | — | — |
+| **Régions, total** | **743** | **381** | **279** |
+| **Total des cartes** | **871** | **465** | |
+
+### Accueil, par période
+
+| Période | Dates | Cartes | Quiz |
+|---|---|---:|---:|
+| Préhistoire | Jusqu'au IIIe millénaire av. J.-C. | 7 | 4 |
+| Gaule et Rome | Ier siècle av. J.-C. – Ve siècle | 8 | 5 |
+| Les rois francs | Ve – IXe siècle | 10 | 7 |
+| Les premiers Capétiens | 987 – 1328 | 10 | 7 |
+| La guerre de Cent Ans | 1337 – 1453 | 10 | 7 |
+| La Renaissance | 1494 – 1559 | 10 | 7 |
+| Les guerres de Religion | 1562 – 1610 | 10 | 7 |
+| Le Grand Siècle | 1643 – 1715 | 9 | 6 |
+| Le siècle des Lumières | 1715 – 1789 | 8 | 5 |
+| La Révolution | 1789 – 1799 | 8 | 5 |
+| Napoléon | 1799 – 1815 | 8 | 5 |
+| Le XIXe siècle | 1815 – 1914 | 8 | 5 |
+| La Grande Guerre | 1914 – 1918 | 7 | 5 |
+| La Seconde Guerre mondiale | 1939 – 1945 | 8 | 5 |
+| La Ve République | Depuis 1958 | 7 | 4 |
+
+### Régions, par région
+
+Les cartes des régions ne sont pas classées par période : seuls les récits portent une date, pas les quiz. Le détail par source figure dans la section « Onglet Régions » plus bas.
+
+| Région | Vue d'ensemble | Départements | Cartes départements | Quiz (total) |
+|---|---:|---:|---:|---:|
+| Auvergne-Rhône-Alpes | 10 | 12 | 72 | 41 |
+| Bourgogne-Franche-Comté | 10 | 8 | 48 | 29 |
+| Bretagne | 10 | 4 | 27 | 20 |
+| Centre-Val de Loire | 10 | 6 | 36 | 23 |
+| Corse | 10 | 2 | 13 | 12 |
+| Grand Est | 10 | 10 | 60 | 35 |
+| Hauts-de-France | 10 | 5 | 34 | 24 |
+| Île-de-France | 10 | 8 | 50 | 31 |
+| Normandie | 10 | 5 | 34 | 24 |
+| Nouvelle-Aquitaine | 10 | 12 (dont 1 vide) | 66 | 38 |
+| Occitanie | 10 | 13 | 78 | 44 |
+| Pays de la Loire | 10 | 5 | 30 | 20 |
+| Provence-Alpes-Côte d'Azur | 10 | 6 (dont 1 vide) | 30 | 21 |
+| Guadeloupe (outre-mer) | 9 | — | — | 5 |
+| Martinique (outre-mer) | 7 | — | — | 4 |
+| Guyane (outre-mer) | 6 | — | — | 3 |
+| La Réunion (outre-mer) | 7 | — | — | 4 |
+| Mayotte (outre-mer) | 6 | — | — | 3 |
+
+## Cases vides (limites assumées)
+
+Aucune de ces cases n'a été comblée par approximation. Elles restent vides dans l'app.
+
+- **Onglet Régions, départements sans carte** (affichés « À venir ») :
+  - Deux-Sèvres (79) : la page « Histoire des Deux-Sèvres » n'a aucun fait daté ;
+  - Bouches-du-Rhône (13) : la page d'histoire est introuvable, et la page générale n'a pas pu être lue.
+- **Outre-mer** :
+  - chef-lieu non affiché pour les cinq territoires, faute de source lue ;
+  - pas de carte sur la départementalisation de 1946 pour la Guyane et la Martinique ;
+  - pas de carte sur l'éruption de la montagne Pelée (1902) ;
+  - pas de carte sur la première abolition (1794) en Guadeloupe.
+- **Onglet Carte, premiers préfets de 1800** :
+  - vides : Rhône, Nord, Seine-Inférieure, Bouches-du-Rhône ;
+  - partiels (nom connu, date exacte non confirmée) : Côte-d'Or, Ille-et-Vilaine, Liamone, Seine, Loire-Inférieure.
+- **Onglet Carte, premiers préfets de région** :
+  - vides : Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Corse, Grand Est, Normandie, Occitanie, Pays de la Loire ;
+  - déduits d'une liste (en poste à une date donnée) : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
+  - partiel : Île-de-France.
+- **Onglet Carte, préfets actuels** : non inclus, faute de pouvoir les vérifier.
+- **Faits écartés pour discordance entre sources** : Clairvaux (1114 ou 1115), Labienus (53 av. J.-C.), Empire allemand (« 18 juin 1871 »), chiffre de la traite à Nantes (1 427 ou 1 744), explosion d'Amiens (1944), saint Martin (346), bilan de la Bête du Gévaudan (« 88 à 124 » ou « un peu plus de 80 » : seul le second est retenu), réunion de l'Armagnac à la couronne (1481 ou 1589).
+
+## Accueil, sources par période
+
 Récapitulatif généré à partir de `data/main.json`, par période. Chaque carte de l’app affiche aussi sa source.
 
 ## Préhistoire (Jusqu'au IIIe millénaire av. J.-C.)

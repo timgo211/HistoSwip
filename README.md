@@ -4,7 +4,10 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 ## Contenu
 
-- 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique. Plus de la moitié des quiz portent sur le Moyen Âge et l'Ancien Régime.
+- **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
+- **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
+- **Régions** : 13 régions (10 cartes chacune), 94 départements sur 96 (6 cartes chacun) et 5 territoires d'outre-mer, soit 743 cartes, dont 381 quiz.
+- Au total, 871 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
 ### Format des données (`data/main.json`)
@@ -77,19 +80,58 @@ XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une
 - Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`.
 - Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les territoires d'outre-mer ont en plus `code` et `status`, et pas de départements. Les cartes ont le même format que `data/main.json`.
 
-## Tester
+## Installer en local
 
-Dans un navigateur, depuis le dossier du projet :
+Prérequis : Python 3, ou tout autre serveur de fichiers statiques. Node.js n'est utile que pour régénérer les données.
 
 ```sh
+git clone https://github.com/timgo211/HistoSwip.git
+cd HistoSwip
 python3 -m http.server 8000
 ```
 
-puis ouvrez http://localhost:8000 (en mode « appareil mobile » dans les outils de développement pour l'affichage téléphone). Le contenu étant chargé depuis `data/main.json`, l'app doit être servie par un serveur web : ouvrir `index.html` directement ne fonctionne plus.
+Ouvrez ensuite http://localhost:8000. Pour voir l'affichage téléphone, passez en mode « appareil mobile » dans les outils de développement. Les données sont chargées depuis `data/*.json` : il faut donc un serveur web, car ouvrir `index.html` directement ne fonctionne pas.
 
-## Installer sur Android
+Pour régénérer l'onglet Régions après avoir modifié un lot dans `tools/regions/` :
 
-L'installation d'une PWA demande une adresse en HTTPS. Le plus simple : activer GitHub Pages sur ce dépôt (Settings → Pages → branche `main`, dossier `/`), puis ouvrir l'adresse dans Chrome sur le téléphone et choisir « Installer l'application » (ou menu ⋮ → « Ajouter à l'écran d'accueil »). Après la première visite, l'application fonctionne hors ligne.
+```sh
+node tools/build-regions.mjs
+```
+
+Après toute modification d'un fichier de l'app, augmentez le numéro de cache dans `sw.js` (`histoswip-vN`). Sinon, les appareils déjà installés garderont l'ancienne version hors ligne.
+
+## Publier sur GitHub Pages
+
+1. Sur GitHub, ouvrez **Settings → Pages**.
+2. Choisissez **Deploy from a branch**, la branche `main` et le dossier `/ (root)`, puis enregistrez.
+3. Une à deux minutes plus tard, l'app est en ligne à l'adresse https://timgo211.github.io/HistoSwip/. Chaque fusion sur `main` republie le site.
+
+Aucune étape de compilation n'est nécessaire : le dépôt est servi tel quel.
+
+## Installer sur Android (PWA)
+
+1. Sur le téléphone, ouvrez https://timgo211.github.io/HistoSwip/ dans **Chrome**.
+2. Touchez **Installer l'application** dans la bannière, ou le menu **⋮** puis **Installer l'application** (ou **Ajouter à l'écran d'accueil**).
+3. L'icône HistoSwip apparaît sur l'écran d'accueil. L'app s'ouvre en plein écran, sans barre d'adresse.
+4. Après la première ouverture en ligne, les trois onglets fonctionnent hors ligne : contenu, carte, régions et sources sont mis en cache par le service worker.
+
+La progression (XP, série, cartes terminées, dernière région ouverte) est stockée sur l'appareil, dans `localStorage`. Désinstaller l'app ou effacer les données du site la remet à zéro.
+
+## Tester
+
+Les tests de bout en bout utilisent Playwright, avec un Pixel 7 émulé. Ils vérifient :
+- les trois onglets ;
+- un compteur d'XP et une série uniques ;
+- la progression conservée après fermeture et réouverture ;
+- le fonctionnement hors ligne des trois onglets ;
+- l'absence d'erreur d'installabilité PWA dans Chrome.
+
+Le serveur local doit tourner (voir plus haut). Ensuite :
+
+```sh
+npm install playwright   # une fois
+node tests/qa.js         # ou HISTOSWIP_URL=http://localhost:8765/ node tests/qa.js
+```
 
 ## Structure
 
@@ -104,6 +146,7 @@ data/map.json         carte : tracés clés, chefs d'État, fiefs, préfets, sou
 data/map-geo.json     contours des départements (topologie simplifiée)
 data/regions.json     onglet Régions : régions, départements, cartes, sources
 tools/                générateurs : contours, regions.json (+ lots dans tools/regions/)
+tests/qa.js           test de bout en bout (Playwright)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA
