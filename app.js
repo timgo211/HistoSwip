@@ -10,8 +10,15 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = (n) => n.toLocaleString("fr-FR");
 
+  /* ---------- Contenu (chargé depuis data/main.json) ---------- */
+  let CHAPTERS = [];
+  let SOURCES = {};
+  let totalCards = 0;
+
   /* ---------- État persistant ---------- */
-  const defaults = () => ({ xp: 0, streak: 0, lastDay: null, done: {}, answers: {}, current: null });
+  // current = dernière carte vue dans l'onglet principal ; lastByTab est prévu
+  // pour les onglets Carte et Régions (une entrée par onglet).
+  const defaults = () => ({ xp: 0, streak: 0, lastDay: null, done: {}, answers: {}, current: null, lastByTab: {} });
   let state = load();
 
   function load() {
@@ -45,8 +52,10 @@
   const chapterIndex = (id) => CHAPTERS.findIndex((c) => c.id === id);
   const chapterDone = (ch) => ch.cards.filter((c) => state.done[c.id]).length;
   const chapterPct = (ch) => Math.round((chapterDone(ch) / ch.cards.length) * 100);
-  const totalCards = CHAPTERS.reduce((n, c) => n + c.cards.length, 0);
-  const globalPct = () => Math.round((Object.keys(state.done).length / totalCards) * 100);
+  const globalPct = () => {
+    const done = CHAPTERS.reduce((n, ch) => n + chapterDone(ch), 0);
+    return Math.round((done / totalCards) * 100);
+  };
 
   function nextChapter() {
     if (state.current) {
@@ -57,9 +66,18 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "map-screen", "regions-screen"];
+  // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
+  const TAB_OF = { home: "home", "sources-screen": "home", "map-screen": "map", "regions-screen": "regions" };
   function show(id) {
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
+    const tab = TAB_OF[id] || null;
+    $("#tabbar").hidden = !tab;
+    document.querySelectorAll("#tabbar [data-tab]").forEach((b) => {
+      const on = b.dataset.tab === tab;
+      b.classList.toggle("active", on);
+      if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    });
     window.scrollTo(0, 0);
   }
 
@@ -149,7 +167,8 @@
     card.querySelectorAll(".choice").forEach((b) => b.addEventListener("click", onAnswer));
   }
 
-  function sourceHtml(src) {
+  function sourceHtml(key) {
+    const src = SOURCES[key] || { label: key, url: "#" };
     return `<div class="card-source">Source : <a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.label)}</a></div>`;
   }
 
@@ -309,8 +328,8 @@
     $("#sources-list").innerHTML = CHAPTERS.map((ch) => {
       const bySource = new Map();
       ch.cards.forEach((c) => {
-        const key = c.source.url;
-        if (!bySource.has(key)) bySource.set(key, { src: c.source, uses: [] });
+        const key = c.source;
+        if (!bySource.has(key)) bySource.set(key, { src: SOURCES[key], uses: [] });
         bySource.get(key).uses.push(c.type === "recit" ? c.title : "Quiz : " + c.question);
       });
       return `<h3>${esc(ch.title)}<small>${esc(ch.period)}</small></h3><ul>${[...bySource.values()].map(({ src, uses }) =>
@@ -349,7 +368,27 @@
     if (["ArrowUp", "PageUp"].includes(e.key)) { e.preventDefault(); feed.scrollBy({ top: -feed.clientHeight }); }
   });
 
-  renderHome();
+  // Barre d'onglets
+  document.querySelectorAll("#tabbar [data-tab]").forEach((b) => b.addEventListener("click", () => {
+    const tab = b.dataset.tab;
+    if (tab === "home") goHome();
+    else show(tab === "map" ? "map-screen" : "regions-screen");
+  }));
+  document.querySelectorAll("[data-action=go-home]").forEach((b) => b.addEventListener("click", goHome));
+
+  /* ---------- Démarrage ---------- */
+  fetch("data/main.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((data) => {
+      CHAPTERS = data.chapters;
+      SOURCES = data.sources;
+      totalCards = CHAPTERS.reduce((n, c) => n + c.cards.length, 0);
+      goHome();
+    })
+    .catch(() => {
+      $("#start-hint").textContent = "Impossible de charger le contenu. Lancez l'app via un serveur web (voir README).";
+      $("#start-btn").disabled = true;
+    });
 
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));

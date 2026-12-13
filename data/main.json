@@ -1,0 +1,2076 @@
+{
+  "_comment": "HistoSwip — contenu principal. Chaque carte référence une clé de « sources ». Voir README pour le format.",
+  "version": 2,
+  "sources": {
+    "chauvet": {
+      "label": "« Grotte Chauvet », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet"
+    },
+    "lascaux": {
+      "label": "« Grotte de Lascaux », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+    },
+    "carnac": {
+      "label": "« Alignements de Carnac », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
+    },
+    "alesia": {
+      "label": "« Siège d'Alésia », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia"
+    },
+    "vercingetorix": {
+      "label": "« Vercingétorix », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
+    },
+    "lyonAntique": {
+      "label": "« Lyon pendant l'Antiquité », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9"
+    },
+    "gauleRomaine": {
+      "label": "« Gaule romaine », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Gaule_romaine"
+    },
+    "clovis": {
+      "label": "« Baptême de Clovis », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis"
+    },
+    "poitiers": {
+      "label": "« Bataille de Poitiers (732) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)"
+    },
+    "charlemagne": {
+      "label": "« Charlemagne », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Charles_Ier_(roi_de_France)"
+    },
+    "verdun843": {
+      "label": "« Traité de Verdun », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun"
+    },
+    "huguesCapet": {
+      "label": "« Hugues Capet », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Hugues_Capet"
+    },
+    "capetiens": {
+      "label": "« Capétiens », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Cap%C3%A9tien"
+    },
+    "bouvines": {
+      "label": "« Bataille de Bouvines », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines"
+    },
+    "louisIX": {
+      "label": "« Louis IX », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Louis_IX_(Saint_Louis)"
+    },
+    "centAns": {
+      "label": "« Guerre de Cent Ans », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans"
+    },
+    "orleans": {
+      "label": "« Siège d'Orléans (1428-1429) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)"
+    },
+    "jeanne": {
+      "label": "« Jeanne d'Arc », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
+    },
+    "peste": {
+      "label": "« Peste noire », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Peste_noire"
+    },
+    "marignan": {
+      "label": "« Bataille de Marignan », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marignan"
+    },
+    "villers": {
+      "label": "« Ordonnance de Villers-Cotterêts », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts"
+    },
+    "leonard": {
+      "label": "« Léonard de Vinci », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+    },
+    "stBarth": {
+      "label": "« Massacre de la Saint-Barthélemy », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
+    },
+    "nantes": {
+      "label": "« Édit de Nantes », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
+    },
+    "henriIV": {
+      "label": "« Assassinat d'Henri IV », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV"
+    },
+    "louisXIV": {
+      "label": "« Louis XIV », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Roi-Soleil"
+    },
+    "regnes": {
+      "label": "« Liste des règnes français par durée », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Liste_des_r%C3%A8gnes_fran%C3%A7ais_par_dur%C3%A9e"
+    },
+    "versailles": {
+      "label": "« Château de Versailles », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+    },
+    "revocation": {
+      "label": "« Révocation de l'édit de Nantes », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l'%C3%A9dit_de_Nantes"
+    },
+    "bastille": {
+      "label": "« Prise de la Bastille », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille"
+    },
+    "aout1789": {
+      "label": "« Décrets des 4, 6, 7, 8 et 11 août 1789 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9crets_des_4,_6,_7,_8_et_11_ao%C3%BBt_1789"
+    },
+    "ddhc": {
+      "label": "Déclaration des droits de l'homme et du citoyen de 1789, Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+    },
+    "procesLouisXVI": {
+      "label": "« Procès de Louis XVI », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Louis_XVI"
+    },
+    "sacre": {
+      "label": "« Le Sacre de Napoléon », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on"
+    },
+    "codeCivil": {
+      "label": "« Code civil (France) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Code_civil_(France)"
+    },
+    "waterloo": {
+      "label": "« Bataille de Waterloo », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+    },
+    "napoleon": {
+      "label": "« Napoléon Ier », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+    },
+    "troisGlorieuses": {
+      "label": "« Trois Glorieuses », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Trois_Glorieuses"
+    },
+    "abolition1848": {
+      "label": "« Décret d'abolition de l'esclavage du 27 avril 1848 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9cret_d'abolition_de_l'esclavage_du_27_avril_1848"
+    },
+    "ferry": {
+      "label": "« Lois Jules Ferry », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Loi_Jules_Ferry_(obligatoire_et_la%C3%AFque)"
+    },
+    "loi1905": {
+      "label": "« Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l%27%C3%89tat"
+    },
+    "verdun1916": {
+      "label": "« Bataille de Verdun », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun"
+    },
+    "armistice": {
+      "label": "« Armistice du 11 novembre 1918 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+    },
+    "appel": {
+      "label": "« Appel du 18 Juin », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+    },
+    "debarquement": {
+      "label": "« Débarquement de Normandie », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
+    },
+    "liberationParis": {
+      "label": "« Libération de Paris », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris"
+    },
+    "ordonnance1944": {
+      "label": "« Ordonnance portant organisation des pouvoirs publics en France après la Libération », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Ordonnance_portant_organisation_des_pouvoirs_publics_en_France_apr%C3%A8s_la_Lib%C3%A9ration"
+    },
+    "municipales1945": {
+      "label": "« Élections municipales françaises de 1945 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lections_municipales_fran%C3%A7aises_de_1945"
+    },
+    "constitution1958": {
+      "label": "« Constitution française du 4 octobre 1958 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Constitution_du_4_octobre_1958"
+    },
+    "abolitionPeine": {
+      "label": "« Abolition de la peine de mort en France », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
+    },
+    "euroFrance": {
+      "label": "« Euro en France », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Euro_en_France"
+    },
+    "guerreGaules": {
+      "label": "« Commentaires sur la guerre des Gaules », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Commentaires_sur_la_guerre_des_Gaules"
+    },
+    "clovisRoi": {
+      "label": "« Clovis Ier », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Clovis_1er"
+    },
+    "carolingiens": {
+      "label": "« Carolingiens », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Carolingien"
+    },
+    "rouen1204": {
+      "label": "« Siège de Rouen (1204) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)"
+    },
+    "philippeIV": {
+      "label": "« Philippe IV le Bel », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel"
+    },
+    "blanche": {
+      "label": "« Blanche de Castille », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Blanche_de_Castille"
+    },
+    "chambord": {
+      "label": "« Château de Chambord », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Chateau_de_Chambord"
+    },
+    "francoisIer": {
+      "label": "« François Ier (roi de France) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)"
+    },
+    "henriII": {
+      "label": "« Henri II (roi de France) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Henri_II_(roi_de_France)"
+    },
+    "guerresReligion": {
+      "label": "« Guerres de Religion (France) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Guerres_de_Religion_(France)"
+    },
+    "henriIVroi": {
+      "label": "« Henri IV (roi de France) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)"
+    },
+    "louisXV": {
+      "label": "« Louis XV », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Louis_XV_de_France"
+    },
+    "encyclopedie": {
+      "label": "« Encyclopédie », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die"
+    },
+    "septAns": {
+      "label": "« Guerre de Sept Ans », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Guerre_de_Sept_Ans"
+    },
+    "formationTerritoriale": {
+      "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+    },
+    "revolution": {
+      "label": "« Révolution française », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise"
+    },
+    "presidentielle1848": {
+      "label": "« Élection présidentielle française de 1848 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848"
+    },
+    "commune": {
+      "label": "« Commune de Paris », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Commune_de_Paris_(1871)"
+    },
+    "pgm": {
+      "label": "« Première Guerre mondiale », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_mondiale"
+    },
+    "armistice1940": {
+      "label": "« Armistice du 22 juin 1940 », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Armistice_du_22_juin_1940"
+    },
+    "cnr": {
+      "label": "« Conseil national de la Résistance », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Conseil_national_de_la_R%C3%A9sistance"
+    },
+    "veRepublique": {
+      "label": "« Cinquième République (France) », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France)"
+    }
+  },
+  "chapters": [
+    {
+      "id": "prehistoire",
+      "title": "Préhistoire",
+      "period": "Jusqu'au IIIe millénaire av. J.-C.",
+      "icon": "biface",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "pre-1",
+          "icon": "torch",
+          "date": "1994",
+          "title": "La grotte Chauvet",
+          "text": "En décembre 1994, trois spéléologues découvrent en Ardèche une grotte ornée de centaines de figures animales : lions, rhinocéros, mammouths. Ses peintures, vieilles de plus de 30 000 ans, comptent parmi les plus anciennes connues au monde.",
+          "source": "chauvet"
+        },
+        {
+          "type": "quiz",
+          "id": "pre-q1",
+          "icon": "torch",
+          "question": "Dans quel département se trouve la grotte Chauvet ?",
+          "choices": [
+            "Dordogne",
+            "Ardèche",
+            "Ariège",
+            "Lot"
+          ],
+          "answer": 1,
+          "explanation": "La grotte Chauvet-Pont d'Arc se trouve en Ardèche. Elle est inscrite au patrimoine mondial de l'Unesco depuis 2014.",
+          "source": "chauvet"
+        },
+        {
+          "type": "recit",
+          "id": "pre-2",
+          "icon": "bison",
+          "date": "1940",
+          "title": "Lascaux, trouvée par des adolescents",
+          "text": "En septembre 1940, à Montignac (Dordogne), des adolescents découvrent la grotte de Lascaux et ses fresques du Paléolithique supérieur. Ouverte au public après la guerre, elle est fermée dès 1963 : la respiration des visiteurs abîmait les peintures.",
+          "source": "lascaux"
+        },
+        {
+          "type": "quiz",
+          "id": "pre-q3",
+          "icon": "bison",
+          "question": "Dans quel département se trouve la grotte de Lascaux ?",
+          "choices": [
+            "Ardèche",
+            "Dordogne",
+            "Lot",
+            "Ariège"
+          ],
+          "answer": 1,
+          "explanation": "Lascaux se trouve à Montignac, en Dordogne. Elle a été découverte en septembre 1940.",
+          "source": "lascaux"
+        },
+        {
+          "type": "recit",
+          "id": "pre-3",
+          "icon": "menhir",
+          "date": "Néolithique",
+          "title": "Les alignements de Carnac",
+          "text": "À Carnac, dans le Morbihan, des milliers de menhirs sont dressés en longues files parallèles. Ils ont été érigés au Néolithique par des sociétés d'agriculteurs, bien avant l'arrivée des Celtes.",
+          "source": "carnac"
+        },
+        {
+          "type": "quiz",
+          "id": "pre-q4",
+          "icon": "menhir",
+          "question": "À quelle période les menhirs de Carnac ont-ils été dressés ?",
+          "choices": [
+            "Au Paléolithique",
+            "Au Néolithique",
+            "À l'âge du fer",
+            "À l'époque romaine"
+          ],
+          "answer": 1,
+          "explanation": "Les quelque 3 000 menhirs de Carnac ont été érigés au Néolithique, vers 4 500 ans av. J.-C.",
+          "source": "carnac"
+        },
+        {
+          "type": "quiz",
+          "id": "pre-q2",
+          "icon": "bison",
+          "question": "En quelle année la grotte de Lascaux a-t-elle été fermée au public ?",
+          "choices": [
+            "1948",
+            "1963",
+            "1979",
+            "2001"
+          ],
+          "answer": 1,
+          "explanation": "Lascaux a été fermée au public en 1963 pour protéger les peintures, dégradées par le gaz carbonique et l'humidité apportés par les visiteurs.",
+          "source": "lascaux"
+        }
+      ]
+    },
+    {
+      "id": "gaule",
+      "title": "Gaule et Rome",
+      "period": "Ier siècle av. J.-C. – Ve siècle",
+      "icon": "shield",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "gau-1",
+          "icon": "shield",
+          "date": "52 av. J.-C.",
+          "title": "Alésia",
+          "text": "En 52 av. J.-C., Jules César assiège Vercingétorix dans l'oppidum d'Alésia. L'armée gauloise venue à la rescousse est repoussée, et le chef arverne se rend aux Romains.",
+          "source": "alesia"
+        },
+        {
+          "type": "quiz",
+          "id": "gau-q3",
+          "icon": "shield",
+          "question": "Avant Alésia, quelle victoire Vercingétorix remporte-t-il face à César en 52 av. J.-C. ?",
+          "choices": [
+            "Bibracte",
+            "Gergovie",
+            "Avaricum",
+            "Uxellodunum"
+          ],
+          "answer": 1,
+          "explanation": "Vercingétorix repousse César à Gergovie, en pays arverne, avant d'être assiégé à Alésia la même année.",
+          "source": "vercingetorix"
+        },
+        {
+          "type": "quiz",
+          "id": "gau-q4",
+          "icon": "scroll",
+          "question": "Quel ouvrage raconte la conquête de la Gaule par son propre vainqueur ?",
+          "choices": [
+            "L'Énéide",
+            "Les Commentaires sur la guerre des Gaules",
+            "La Germanie",
+            "Les Vies parallèles"
+          ],
+          "answer": 1,
+          "explanation": "Jules César raconte sa guerre en sept livres ; un huitième a été ajouté plus tard par Aulus Hirtius.",
+          "source": "guerreGaules"
+        },
+        {
+          "type": "quiz",
+          "id": "gau-q1",
+          "icon": "shield",
+          "question": "À quel peuple gaulois appartenait Vercingétorix ?",
+          "choices": [
+            "Les Éduens",
+            "Les Arvernes",
+            "Les Parisii",
+            "Les Vénètes"
+          ],
+          "answer": 1,
+          "explanation": "Vercingétorix était un noble arverne, peuple établi dans l'actuelle Auvergne. Il fut exécuté à Rome quelques années après sa reddition.",
+          "source": "vercingetorix"
+        },
+        {
+          "type": "recit",
+          "id": "gau-2",
+          "icon": "column",
+          "date": "43 av. J.-C.",
+          "title": "Lugdunum, capitale des Gaules",
+          "text": "En 43 av. J.-C., le Romain Lucius Munatius Plancus fonde la colonie de Lugdunum, l'actuelle Lyon. Elle devient la capitale des trois provinces de la Gaule chevelue.",
+          "source": "lyonAntique"
+        },
+        {
+          "type": "recit",
+          "id": "gau-3",
+          "icon": "column",
+          "date": "Ier – Ve siècle",
+          "title": "La Gaule romaine",
+          "text": "Après la conquête, la Gaule se couvre de villes, de routes, d'aqueducs et d'amphithéâtres. Le latin s'y diffuse et donnera naissance, des siècles plus tard, à la langue française.",
+          "source": "gauleRomaine"
+        },
+        {
+          "type": "quiz",
+          "id": "gau-q2",
+          "icon": "column",
+          "question": "Quel est le nom antique de Lyon ?",
+          "choices": [
+            "Lutèce",
+            "Burdigala",
+            "Lugdunum",
+            "Massalia"
+          ],
+          "answer": 2,
+          "explanation": "Lyon s'appelait Lugdunum. Lutèce est Paris, Burdigala Bordeaux et Massalia Marseille.",
+          "source": "lyonAntique"
+        },
+        {
+          "type": "quiz",
+          "id": "gau-q5",
+          "icon": "column",
+          "question": "Sur quelle commune actuelle situe-t-on généralement le site d'Alésia ?",
+          "choices": [
+            "Gergovie",
+            "Alise-Sainte-Reine",
+            "Autun",
+            "Bibracte"
+          ],
+          "answer": 1,
+          "explanation": "Alise-Sainte-Reine, en Bourgogne, est le site généralement retenu pour le siège d'Alésia.",
+          "source": "vercingetorix"
+        }
+      ]
+    },
+    {
+      "id": "francs",
+      "title": "Les rois francs",
+      "period": "Ve – IXe siècle",
+      "icon": "crown",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "fra-1",
+          "icon": "crown",
+          "date": "Fin du Ve siècle",
+          "title": "Le baptême de Clovis",
+          "text": "Le roi franc Clovis est baptisé à Reims par l'évêque Remi, un jour de Noël. L'année exacte reste débattue ; la tradition retient 496. Ce baptême lui assure le soutien de l'Église de Gaule.",
+          "source": "clovis"
+        },
+        {
+          "type": "recit",
+          "id": "fra-2",
+          "icon": "sword",
+          "date": "732",
+          "title": "Poitiers",
+          "text": "En 732, près de Poitiers, le maire du palais Charles Martel arrête une armée omeyyade venue d'al-Andalus. Certains historiens placent la bataille en 733.",
+          "source": "poitiers"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q5",
+          "icon": "crown",
+          "question": "Comment appelle-t-on la dynastie de Clovis ?",
+          "choices": [
+            "Les Carolingiens",
+            "Les Capétiens",
+            "Les Mérovingiens",
+            "Les Valois"
+          ],
+          "answer": 2,
+          "explanation": "Clovis appartient à la dynastie des Mérovingiens, qui règne sur les Francs jusqu'en 751.",
+          "source": "clovisRoi"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q6",
+          "icon": "crown",
+          "question": "Quel fils de Charles Martel devient roi des Francs en 751 ?",
+          "choices": [
+            "Carloman",
+            "Pépin le Bref",
+            "Louis le Pieux",
+            "Charles le Chauve"
+          ],
+          "answer": 1,
+          "explanation": "Pépin le Bref se fait élire roi des Francs en novembre 751 et fonde la dynastie carolingienne.",
+          "source": "carolingiens"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q1",
+          "icon": "crown",
+          "question": "Dans quelle ville Clovis a-t-il été baptisé ?",
+          "choices": [
+            "Paris",
+            "Soissons",
+            "Tours",
+            "Reims"
+          ],
+          "answer": 3,
+          "explanation": "Clovis a été baptisé à Reims par l'évêque Remi. Reims deviendra plus tard la ville du sacre des rois de France.",
+          "source": "clovis"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q3",
+          "icon": "sword",
+          "question": "En 486, contre qui Clovis remporte-t-il la bataille de Soissons ?",
+          "choices": [
+            "Les Wisigoths",
+            "Syagrius, dernier chef romain en Gaule",
+            "Les Burgondes",
+            "Attila"
+          ],
+          "answer": 1,
+          "explanation": "La victoire de Soissons sur Syagrius donne à Clovis le contrôle du nord de la Gaule.",
+          "source": "clovisRoi"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q4",
+          "icon": "sword",
+          "question": "Quelle victoire de 507 permet à Clovis de chasser les Wisigoths de la majeure partie de la Gaule ?",
+          "choices": [
+            "Tolbiac",
+            "Vouillé",
+            "Poitiers",
+            "Châlons"
+          ],
+          "answer": 1,
+          "explanation": "À Vouillé, Clovis bat les Wisigoths ; leur roi Alaric II y est tué.",
+          "source": "clovisRoi"
+        },
+        {
+          "type": "recit",
+          "id": "fra-3",
+          "icon": "crown",
+          "date": "800",
+          "title": "Charlemagne empereur",
+          "text": "Le 25 décembre 800, à Rome, le pape Léon III couronne Charlemagne empereur. Pour la première fois depuis 476, l'Occident a de nouveau un empereur.",
+          "source": "charlemagne"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q7",
+          "icon": "palace",
+          "question": "Dans quelle ville Charlemagne avait-il établi sa cour ?",
+          "choices": [
+            "Paris",
+            "Aix-la-Chapelle",
+            "Rome",
+            "Reims"
+          ],
+          "answer": 1,
+          "explanation": "Charlemagne avait établi sa cour à Aix-la-Chapelle, aujourd'hui en Allemagne.",
+          "source": "carolingiens"
+        },
+        {
+          "type": "quiz",
+          "id": "fra-q2",
+          "icon": "scroll",
+          "question": "En 843, le traité de Verdun partage l'empire carolingien entre…",
+          "choices": [
+            "Deux fils de Charlemagne",
+            "Trois petits-fils de Charlemagne",
+            "Le pape et l'empereur",
+            "Quatre comtes francs"
+          ],
+          "answer": 1,
+          "explanation": "Le traité de Verdun partage l'empire entre Lothaire, Louis le Germanique et Charles le Chauve, petits-fils de Charlemagne. La part de Charles, à l'ouest, préfigure la France.",
+          "source": "verdun843"
+        }
+      ]
+    },
+    {
+      "id": "capetiens",
+      "title": "Les premiers Capétiens",
+      "period": "987 – 1328",
+      "icon": "tower",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "cap-1",
+          "icon": "crown",
+          "date": "987",
+          "title": "Hugues Capet",
+          "text": "En 987, les grands du royaume élisent Hugues Capet roi des Francs. Il fonde la dynastie capétienne, dont les branches régneront sur la France jusqu'en 1848.",
+          "source": "huguesCapet"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q1",
+          "icon": "crown",
+          "question": "En quelle année Hugues Capet devient-il roi ?",
+          "choices": [
+            "843",
+            "987",
+            "1066",
+            "1214"
+          ],
+          "answer": 1,
+          "explanation": "Hugues Capet est élu puis sacré roi en 987, à la mort du dernier Carolingien régnant, Louis V.",
+          "source": "huguesCapet"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q3",
+          "icon": "tower",
+          "question": "Quelle grande province Philippe Auguste rattache-t-il au domaine royal en 1204 ?",
+          "choices": [
+            "La Bretagne",
+            "La Normandie",
+            "La Provence",
+            "La Bourgogne"
+          ],
+          "answer": 1,
+          "explanation": "Après la prise de Château-Gaillard puis de Rouen en 1204, la Normandie est rattachée au domaine royal.",
+          "source": "rouen1204"
+        },
+        {
+          "type": "recit",
+          "id": "cap-2",
+          "icon": "sword",
+          "date": "1214",
+          "title": "Bouvines",
+          "text": "Le 27 juillet 1214, à Bouvines, près de Lille, Philippe Auguste bat la coalition de l'empereur Otton IV et de ses alliés. Cette victoire renforce durablement le pouvoir royal.",
+          "source": "bouvines"
+        },
+        {
+          "type": "recit",
+          "id": "cap-3",
+          "icon": "tower",
+          "date": "1270",
+          "title": "Saint Louis",
+          "text": "Louis IX meurt en 1270 devant Tunis, pendant la huitième croisade. Réputé pour sa piété et sa justice, il est canonisé en 1297.",
+          "source": "louisIX"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q5",
+          "icon": "palace",
+          "question": "Quel roi fait construire la Sainte-Chapelle pour abriter les reliques de la Passion ?",
+          "choices": [
+            "Philippe Auguste",
+            "Louis IX",
+            "Philippe le Bel",
+            "Louis VII"
+          ],
+          "answer": 1,
+          "explanation": "Louis IX fait construire la Sainte-Chapelle, sur l'île de la Cité, pour abriter les reliques qu'il a acquises.",
+          "source": "louisIX"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q6",
+          "icon": "scroll",
+          "question": "Quel roi de France s'oppose violemment au pape Boniface VIII au début du XIVe siècle ?",
+          "choices": [
+            "Louis X",
+            "Philippe IV le Bel",
+            "Charles IV",
+            "Philippe VI"
+          ],
+          "answer": 1,
+          "explanation": "Philippe le Bel affronte Boniface VIII, notamment après la bulle Unam Sanctam de 1302.",
+          "source": "philippeIV"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q7",
+          "icon": "crown",
+          "question": "Quelle branche succède aux Capétiens directs en 1328 ?",
+          "choices": [
+            "Les Bourbons",
+            "Les Valois",
+            "Les Orléans",
+            "Les Plantagenêts"
+          ],
+          "answer": 1,
+          "explanation": "À la mort de Charles IV sans héritier mâle, Philippe VI ouvre la branche des Valois.",
+          "source": "capetiens"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q2",
+          "icon": "sword",
+          "question": "Quel roi remporte la bataille de Bouvines ?",
+          "choices": [
+            "Louis IX",
+            "Philippe le Bel",
+            "Philippe Auguste",
+            "Hugues Capet"
+          ],
+          "answer": 2,
+          "explanation": "C'est Philippe II, dit Philippe Auguste, qui l'emporte à Bouvines le 27 juillet 1214.",
+          "source": "bouvines"
+        },
+        {
+          "type": "quiz",
+          "id": "cap-q4",
+          "icon": "crown",
+          "question": "Qui exerce la régence pendant la minorité de Saint Louis ?",
+          "choices": [
+            "Aliénor d'Aquitaine",
+            "Blanche de Castille",
+            "Isabelle de France",
+            "Jeanne de Navarre"
+          ],
+          "answer": 1,
+          "explanation": "Sa mère, Blanche de Castille, gouverne de 1226 à sa majorité, puis de nouveau pendant sa croisade de 1248.",
+          "source": "blanche"
+        }
+      ]
+    },
+    {
+      "id": "cent-ans",
+      "title": "La guerre de Cent Ans",
+      "period": "1337 – 1453",
+      "icon": "sword",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "cen-1",
+          "icon": "sword",
+          "date": "1337 – 1453",
+          "title": "Une guerre de 116 ans",
+          "text": "La guerre de Cent Ans oppose les rois de France et d'Angleterre de 1337 à 1453, soit 116 ans. Ce n'est pas un combat continu, mais une suite de conflits entrecoupés de trêves.",
+          "source": "centAns"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q3",
+          "icon": "sword",
+          "question": "Quelle bataille de 1346 tourne au désastre pour la chevalerie française face aux archers anglais ?",
+          "choices": [
+            "Crécy",
+            "Bouvines",
+            "Castillon",
+            "Formigny"
+          ],
+          "answer": 0,
+          "explanation": "À Crécy, en 1346, les chevaliers français sont décimés par les flèches des archers anglais.",
+          "source": "centAns"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q4",
+          "icon": "crown",
+          "question": "Quel roi de France est fait prisonnier à la bataille de Poitiers en 1356 ?",
+          "choices": [
+            "Philippe VI",
+            "Jean II le Bon",
+            "Charles V",
+            "Charles VI"
+          ],
+          "answer": 1,
+          "explanation": "Jean II le Bon est capturé à Poitiers et emmené en Angleterre.",
+          "source": "centAns"
+        },
+        {
+          "type": "recit",
+          "id": "cen-2",
+          "icon": "skull",
+          "date": "1347",
+          "title": "La peste noire",
+          "text": "En 1347, la peste arrive à Marseille par des navires venus de Méditerranée orientale. En quelques années, elle tue entre 30 et 50 % de la population européenne.",
+          "source": "peste"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q5",
+          "icon": "sword",
+          "question": "Quelle bataille de 1415 est un désastre pour l'armée française ?",
+          "choices": [
+            "Azincourt",
+            "Patay",
+            "Orléans",
+            "Crécy"
+          ],
+          "answer": 0,
+          "explanation": "La bataille d'Azincourt, en 1415, est une lourde défaite française face à Henri V.",
+          "source": "centAns"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q6",
+          "icon": "scroll",
+          "question": "En 1420, quel traité fait du roi d'Angleterre l'héritier du trône de France ?",
+          "choices": [
+            "Le traité de Brétigny",
+            "Le traité de Troyes",
+            "Le traité d'Arras",
+            "Le traité de Picquigny"
+          ],
+          "answer": 1,
+          "explanation": "Par le traité de Troyes, Henri V devient l'héritier de Charles VI, au détriment du dauphin.",
+          "source": "centAns"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q1",
+          "icon": "sword",
+          "question": "Combien d'années a réellement duré la guerre de Cent Ans ?",
+          "choices": [
+            "100 ans",
+            "99 ans",
+            "116 ans",
+            "130 ans"
+          ],
+          "answer": 2,
+          "explanation": "Commencée en 1337 et achevée en 1453, la guerre de Cent Ans a duré 116 ans.",
+          "source": "centAns"
+        },
+        {
+          "type": "recit",
+          "id": "cen-3",
+          "icon": "banner",
+          "date": "1429",
+          "title": "Jeanne d'Arc à Orléans",
+          "text": "Le 8 mai 1429, les Anglais lèvent le siège d'Orléans après l'arrivée de Jeanne d'Arc. Le 17 juillet suivant, Charles VII est sacré à Reims.",
+          "source": "orleans"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q2",
+          "icon": "banner",
+          "question": "Dans quelle ville Jeanne d'Arc est-elle brûlée en 1431 ?",
+          "choices": [
+            "Rouen",
+            "Orléans",
+            "Reims",
+            "Paris"
+          ],
+          "answer": 0,
+          "explanation": "Condamnée par un tribunal ecclésiastique favorable aux Anglais, Jeanne d'Arc est brûlée à Rouen le 30 mai 1431.",
+          "source": "jeanne"
+        },
+        {
+          "type": "quiz",
+          "id": "cen-q7",
+          "icon": "banner",
+          "question": "Quelle victoire française de 1453 est décisive à la fin de la guerre ?",
+          "choices": [
+            "Formigny",
+            "Castillon",
+            "Patay",
+            "Orléans"
+          ],
+          "answer": 1,
+          "explanation": "La bataille de Castillon, en 1453, met en déroute les Anglais en Guyenne.",
+          "source": "centAns"
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "title": "La Renaissance",
+      "period": "1494 – 1559",
+      "icon": "quill",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "ren-1",
+          "icon": "sword",
+          "date": "1515",
+          "title": "Marignan",
+          "text": "Les 13 et 14 septembre 1515, au sud-est de Milan, le jeune François Ier bat les mercenaires suisses à Marignan. La victoire lui ouvre le duché de Milan.",
+          "source": "marignan"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q3",
+          "icon": "palace",
+          "question": "Quel château François Ier fait-il commencer en 1519 ?",
+          "choices": [
+            "Chenonceau",
+            "Chambord",
+            "Amboise",
+            "Fontainebleau"
+          ],
+          "answer": 1,
+          "explanation": "Le chantier de Chambord, dans le Loir-et-Cher, commence en 1519.",
+          "source": "chambord"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q4",
+          "icon": "banner",
+          "question": "Où François Ier rencontre-t-il Henri VIII d'Angleterre en 1520 ?",
+          "choices": [
+            "Au camp du Drap d'Or",
+            "À Calais",
+            "À Chambord",
+            "À Londres"
+          ],
+          "answer": 0,
+          "explanation": "La rencontre fastueuse du camp du Drap d'Or a lieu en 1520, près de Calais.",
+          "source": "francoisIer"
+        },
+        {
+          "type": "recit",
+          "id": "ren-2",
+          "icon": "quill",
+          "date": "1519",
+          "title": "Léonard de Vinci en France",
+          "text": "Invité par François Ier, Léonard de Vinci s'installe au Clos Lucé, près du château d'Amboise. Il y meurt le 2 mai 1519.",
+          "source": "leonard"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q5",
+          "icon": "sword",
+          "question": "À quelle bataille de 1525 François Ier est-il fait prisonnier ?",
+          "choices": [
+            "Marignan",
+            "Pavie",
+            "Cérisoles",
+            "Saint-Quentin"
+          ],
+          "answer": 1,
+          "explanation": "Battu à Pavie par les troupes de Charles Quint, François Ier est retenu prisonnier en Espagne.",
+          "source": "francoisIer"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q1",
+          "icon": "quill",
+          "question": "Où Léonard de Vinci a-t-il passé ses dernières années ?",
+          "choices": [
+            "À Florence",
+            "À Amboise",
+            "À Fontainebleau",
+            "À Milan"
+          ],
+          "answer": 1,
+          "explanation": "Léonard de Vinci a vécu ses dernières années au Clos Lucé, à Amboise, où il est mort en 1519.",
+          "source": "leonard"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q6",
+          "icon": "quill",
+          "question": "Quelle œuvre célèbre Léonard de Vinci apporte-t-il avec lui en France ?",
+          "choices": [
+            "La Cène",
+            "La Joconde",
+            "L'Homme de Vitruve",
+            "La Dame à l'hermine"
+          ],
+          "answer": 1,
+          "explanation": "Léonard apporte La Joconde en France ; elle est aujourd'hui conservée au Louvre.",
+          "source": "francoisIer"
+        },
+        {
+          "type": "recit",
+          "id": "ren-3",
+          "icon": "scroll",
+          "date": "1539",
+          "title": "Le français, langue du droit",
+          "text": "En 1539, l'ordonnance de Villers-Cotterêts impose le français dans les actes de justice et oblige les curés à tenir des registres de baptêmes. Certains de ses articles sont toujours en vigueur.",
+          "source": "villers"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q2",
+          "icon": "scroll",
+          "question": "Quel texte de 1539 impose le français dans les actes de justice ?",
+          "choices": [
+            "L'édit de Nantes",
+            "La Pragmatique Sanction",
+            "L'ordonnance de Villers-Cotterêts",
+            "Le Code Michau"
+          ],
+          "answer": 2,
+          "explanation": "C'est l'ordonnance de Villers-Cotterêts, signée par François Ier en août 1539.",
+          "source": "villers"
+        },
+        {
+          "type": "quiz",
+          "id": "ren-q7",
+          "icon": "sword",
+          "question": "Quel roi meurt en 1559 d'une blessure à l'œil reçue lors d'un tournoi ?",
+          "choices": [
+            "François Ier",
+            "Henri II",
+            "François II",
+            "Charles IX"
+          ],
+          "answer": 1,
+          "explanation": "Henri II est blessé par la lance de Gabriel de Montgommery et meurt une dizaine de jours plus tard.",
+          "source": "henriII"
+        }
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Les guerres de Religion",
+      "period": "1562 – 1610",
+      "icon": "scroll",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "rel-1",
+          "icon": "bell",
+          "date": "1572",
+          "title": "La Saint-Barthélemy",
+          "text": "Le 24 août 1572, quelques jours après le mariage du protestant Henri de Navarre et de Marguerite de Valois, des milliers de protestants sont massacrés à Paris. Les tueries s'étendent ensuite à d'autres villes.",
+          "source": "stBarth"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q3",
+          "icon": "bell",
+          "question": "Quel événement de 1562 déclenche les guerres de Religion ?",
+          "choices": [
+            "Le massacre de Wassy",
+            "La conjuration d'Amboise",
+            "La Saint-Barthélemy",
+            "L'édit de Nantes"
+          ],
+          "answer": 0,
+          "explanation": "Le massacre de protestants à Wassy, en 1562, ouvre la série des guerres de Religion.",
+          "source": "guerresReligion"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q4",
+          "icon": "scroll",
+          "question": "Combien de guerres de Religion distingue-t-on traditionnellement ?",
+          "choices": [
+            "Trois",
+            "Cinq",
+            "Huit",
+            "Douze"
+          ],
+          "answer": 2,
+          "explanation": "Les historiens distinguent traditionnellement huit guerres civiles d'origine religieuse, de 1562 à 1598.",
+          "source": "guerresReligion"
+        },
+        {
+          "type": "recit",
+          "id": "rel-2",
+          "icon": "scroll",
+          "date": "1598",
+          "title": "L'édit de Nantes",
+          "text": "En avril 1598, Henri IV signe l'édit de Nantes. Il accorde aux protestants la liberté de conscience et des droits de culte encadrés, et met fin aux guerres de Religion.",
+          "source": "nantes"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q5",
+          "icon": "banner",
+          "question": "Quel mouvement catholique cherche à empêcher Henri de Navarre de devenir roi ?",
+          "choices": [
+            "La Fronde",
+            "La Ligue",
+            "Le jansénisme",
+            "La Compagnie de Jésus"
+          ],
+          "answer": 1,
+          "explanation": "La Ligue catholique veut empêcher le protestant Henri de Navarre d'accéder au trône.",
+          "source": "guerresReligion"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q6",
+          "icon": "bell",
+          "question": "En quelle année Henri IV se convertit-il au catholicisme ?",
+          "choices": [
+            "1589",
+            "1593",
+            "1598",
+            "1610"
+          ],
+          "answer": 1,
+          "explanation": "Henri IV abjure le protestantisme en 1593, en la basilique de Saint-Denis.",
+          "source": "henriIVroi"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q1",
+          "icon": "scroll",
+          "question": "Quel roi signe l'édit de Nantes ?",
+          "choices": [
+            "Henri III",
+            "Henri IV",
+            "Louis XIII",
+            "Charles IX"
+          ],
+          "answer": 1,
+          "explanation": "L'édit de Nantes est signé par Henri IV en 1598.",
+          "source": "nantes"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q7",
+          "icon": "scroll",
+          "question": "Quel ministre d'Henri IV est chargé de redresser les finances du royaume ?",
+          "choices": [
+            "Colbert",
+            "Sully",
+            "Richelieu",
+            "Mazarin"
+          ],
+          "answer": 1,
+          "explanation": "Maximilien de Béthune, duc de Sully, s'attaque à la dette du royaume sous Henri IV.",
+          "source": "henriIVroi"
+        },
+        {
+          "type": "recit",
+          "id": "rel-3",
+          "icon": "dagger",
+          "date": "1610",
+          "title": "La mort d'Henri IV",
+          "text": "Le 14 mai 1610, rue de la Ferronnerie à Paris, Henri IV est poignardé dans son carrosse par François Ravaillac. Son fils Louis XIII n'a que huit ans.",
+          "source": "henriIV"
+        },
+        {
+          "type": "quiz",
+          "id": "rel-q2",
+          "icon": "dagger",
+          "question": "Qui a assassiné Henri IV ?",
+          "choices": [
+            "Jacques Clément",
+            "Robert-François Damiens",
+            "François Ravaillac",
+            "Jean Châtel"
+          ],
+          "answer": 2,
+          "explanation": "Henri IV a été assassiné par François Ravaillac le 14 mai 1610. Jacques Clément avait tué Henri III en 1589.",
+          "source": "henriIV"
+        }
+      ]
+    },
+    {
+      "id": "louis-xiv",
+      "title": "Le Grand Siècle",
+      "period": "1643 – 1715",
+      "icon": "sun",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "lxiv-1",
+          "icon": "sun",
+          "date": "1643 – 1715",
+          "title": "Le plus long règne",
+          "text": "Louis XIV devient roi en 1643, à 4 ans, et règne jusqu'à sa mort en 1715. Avec 72 ans de règne, c'est le plus long de l'histoire de France.",
+          "source": "regnes"
+        },
+        {
+          "type": "quiz",
+          "id": "lxiv-q3",
+          "icon": "banner",
+          "question": "Quelle révolte agite le royaume pendant la minorité de Louis XIV, à partir de 1648 ?",
+          "choices": [
+            "La Fronde",
+            "La Ligue",
+            "La jacquerie",
+            "Les camisards"
+          ],
+          "answer": 0,
+          "explanation": "La Fronde, contestation des parlements puis des princes, dure cinq ans, de 1648 à 1653.",
+          "source": "louisXIV"
+        },
+        {
+          "type": "quiz",
+          "id": "lxiv-q4",
+          "icon": "crown",
+          "question": "Quel cardinal gouverne aux côtés de la régente Anne d'Autriche ?",
+          "choices": [
+            "Richelieu",
+            "Mazarin",
+            "Fleury",
+            "Dubois"
+          ],
+          "answer": 1,
+          "explanation": "Anne d'Autriche maintient le cardinal Mazarin comme Premier ministre pendant la minorité du roi.",
+          "source": "louisXIV"
+        },
+        {
+          "type": "quiz",
+          "id": "lxiv-q1",
+          "icon": "sun",
+          "question": "Combien d'années a duré le règne de Louis XIV ?",
+          "choices": [
+            "54 ans",
+            "60 ans",
+            "72 ans",
+            "81 ans"
+          ],
+          "answer": 2,
+          "explanation": "De 1643 à 1715, Louis XIV a régné 72 ans, record parmi les souverains français.",
+          "source": "regnes"
+        },
+        {
+          "type": "quiz",
+          "id": "lxiv-q5",
+          "icon": "scroll",
+          "question": "Quel surintendant des finances Louis XIV fait-il arrêter en 1661 ?",
+          "choices": [
+            "Colbert",
+            "Fouquet",
+            "Louvois",
+            "Sully"
+          ],
+          "answer": 1,
+          "explanation": "Nicolas Fouquet est arrêté par d'Artagnan sur ordre du roi, au début de son règne personnel.",
+          "source": "louisXIV"
+        },
+        {
+          "type": "recit",
+          "id": "lxiv-2",
+          "icon": "palace",
+          "date": "1682",
+          "title": "La cour à Versailles",
+          "text": "Le 6 mai 1682, Louis XIV installe officiellement la cour et le gouvernement à Versailles. L'ancien pavillon de chasse de son père est devenu un immense palais.",
+          "source": "versailles"
+        },
+        {
+          "type": "quiz",
+          "id": "lxiv-q6",
+          "icon": "palace",
+          "question": "Sous la direction de quel architecte la galerie des Glaces est-elle réalisée ?",
+          "choices": [
+            "Louis Le Vau",
+            "Jules Hardouin-Mansart",
+            "André Le Nôtre",
+            "Claude Perrault"
+          ],
+          "answer": 1,
+          "explanation": "La galerie des Glaces appartient à la campagne de travaux dirigée par Jules Hardouin-Mansart.",
+          "source": "versailles"
+        },
+        {
+          "type": "recit",
+          "id": "lxiv-3",
+          "icon": "scroll",
+          "date": "1685",
+          "title": "La révocation",
+          "text": "En octobre 1685, par l'édit de Fontainebleau, Louis XIV révoque l'édit de Nantes. Le protestantisme est interdit et de nombreux protestants fuient à l'étranger.",
+          "source": "revocation"
+        },
+        {
+          "type": "quiz",
+          "id": "lxiv-q2",
+          "icon": "scroll",
+          "question": "Quel édit révoque l'édit de Nantes en 1685 ?",
+          "choices": [
+            "L'édit de Fontainebleau",
+            "L'édit de Saint-Germain",
+            "L'édit de Versailles",
+            "L'édit d'Amboise"
+          ],
+          "answer": 0,
+          "explanation": "C'est l'édit de Fontainebleau, signé en octobre 1685, qui révoque l'édit de Nantes.",
+          "source": "revocation"
+        }
+      ]
+    },
+    {
+      "id": "lumieres",
+      "title": "Le siècle des Lumières",
+      "period": "1715 – 1789",
+      "icon": "book",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "lum-1",
+          "icon": "crown",
+          "date": "1715",
+          "title": "Un roi de cinq ans",
+          "text": "À la mort de Louis XIV, son arrière-petit-fils Louis XV devient roi à l'âge de cinq ans. Le duc Philippe d'Orléans exerce la régence.",
+          "source": "louisXV"
+        },
+        {
+          "type": "quiz",
+          "id": "lum-q1",
+          "icon": "crown",
+          "question": "Qui exerce la régence au début du règne de Louis XV ?",
+          "choices": [
+            "Le cardinal Fleury",
+            "Philippe d'Orléans",
+            "Madame de Maintenon",
+            "Le duc de Bourbon"
+          ],
+          "answer": 1,
+          "explanation": "Le duc d'Orléans, neveu de Louis XIV, exerce la régence de 1715 à 1723.",
+          "source": "louisXV"
+        },
+        {
+          "type": "recit",
+          "id": "lum-2",
+          "icon": "book",
+          "date": "1751 – 1772",
+          "title": "L'Encyclopédie",
+          "text": "De 1751 à 1772 paraît l'Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers. Ce vaste ouvrage collectif diffuse les idées des Lumières.",
+          "source": "encyclopedie"
+        },
+        {
+          "type": "quiz",
+          "id": "lum-q2",
+          "icon": "book",
+          "question": "Quels philosophes dirigent l'Encyclopédie ?",
+          "choices": [
+            "Voltaire et Rousseau",
+            "Diderot et d'Alembert",
+            "Montesquieu et Buffon",
+            "Condorcet et Turgot"
+          ],
+          "answer": 1,
+          "explanation": "Denis Diderot et Jean Le Rond d'Alembert dirigent l'Encyclopédie, publiée de 1751 à 1772.",
+          "source": "encyclopedie"
+        },
+        {
+          "type": "quiz",
+          "id": "lum-q3",
+          "icon": "boat",
+          "question": "Par le traité de Paris de 1763, quel territoire la France perd-elle en Amérique du Nord ?",
+          "choices": [
+            "La Louisiane seule",
+            "Le Canada",
+            "La Guadeloupe",
+            "Saint-Pierre-et-Miquelon"
+          ],
+          "answer": 1,
+          "explanation": "À l'issue de la guerre de Sept Ans, la France perd le Canada mais conserve Saint-Pierre-et-Miquelon.",
+          "source": "septAns"
+        },
+        {
+          "type": "quiz",
+          "id": "lum-q4",
+          "icon": "palace",
+          "question": "Quelle région est rattachée à la France en 1766, à la mort de Stanislas Leszczynski ?",
+          "choices": [
+            "L'Alsace",
+            "La Lorraine",
+            "La Savoie",
+            "La Franche-Comté"
+          ],
+          "answer": 1,
+          "explanation": "Stanislas, beau-père de Louis XV, avait reçu le duché de Lorraine ; il revient à la France à sa mort en 1766.",
+          "source": "formationTerritoriale"
+        },
+        {
+          "type": "quiz",
+          "id": "lum-q5",
+          "icon": "island",
+          "question": "Par le traité de Versailles de 1768, que cède Gênes à la France ?",
+          "choices": [
+            "Nice",
+            "L'administration de la Corse",
+            "Monaco",
+            "La Sardaigne"
+          ],
+          "answer": 1,
+          "explanation": "Gênes cède à la France l'administration de la Corse en 1768 ; l'île est soumise militairement en 1769.",
+          "source": "formationTerritoriale"
+        },
+        {
+          "type": "recit",
+          "id": "lum-3",
+          "icon": "scroll",
+          "date": "5 mai 1789",
+          "title": "Les États généraux",
+          "text": "Face à la crise financière, Louis XVI convoque les États généraux. Il les ouvre le 5 mai 1789 à Versailles, où les députés ne s'étaient plus réunis en États généraux depuis 1614.",
+          "source": "revolution"
+        }
+      ]
+    },
+    {
+      "id": "revolution",
+      "title": "La Révolution",
+      "period": "1789 – 1799",
+      "icon": "cockade",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "rev-1",
+          "icon": "tower",
+          "date": "14 juillet 1789",
+          "title": "La prise de la Bastille",
+          "text": "Le 14 juillet 1789, les Parisiens s'emparent de la Bastille, forteresse et prison royale. L'événement devient le symbole de la fin de l'absolutisme.",
+          "source": "bastille"
+        },
+        {
+          "type": "quiz",
+          "id": "rev-q3",
+          "icon": "scroll",
+          "question": "Où les députés du tiers état prêtent-ils serment de ne pas se séparer avant d'avoir donné une constitution ?",
+          "choices": [
+            "Dans la salle du Jeu de paume",
+            "À l'Hôtel de Ville",
+            "Aux Tuileries",
+            "Au Champ-de-Mars"
+          ],
+          "answer": 0,
+          "explanation": "Privés de leur salle, les députés se réunissent dans la salle du Jeu de paume, à Versailles, en juin 1789.",
+          "source": "revolution"
+        },
+        {
+          "type": "recit",
+          "id": "rev-2",
+          "icon": "cockade",
+          "date": "4 août 1789",
+          "title": "La fin des privilèges",
+          "text": "Dans la nuit du 4 août 1789, l'Assemblée nationale constituante vote l'abolition des privilèges féodaux. Les décrets sont rédigés dans les jours qui suivent.",
+          "source": "aout1789"
+        },
+        {
+          "type": "quiz",
+          "id": "rev-q1",
+          "icon": "scroll",
+          "question": "Quand la Déclaration des droits de l'homme et du citoyen est-elle adoptée ?",
+          "choices": [
+            "14 juillet 1789",
+            "4 août 1789",
+            "26 août 1789",
+            "21 septembre 1792"
+          ],
+          "answer": 2,
+          "explanation": "La Déclaration est adoptée le 26 août 1789. Son article premier commence ainsi : « Les hommes naissent et demeurent libres et égaux en droits. »",
+          "source": "ddhc"
+        },
+        {
+          "type": "recit",
+          "id": "rev-3",
+          "icon": "crown",
+          "date": "1793",
+          "title": "L'exécution du roi",
+          "text": "Jugé par la Convention, Louis XVI est guillotiné le 21 janvier 1793, place de la Révolution, l'actuelle place de la Concorde.",
+          "source": "procesLouisXVI"
+        },
+        {
+          "type": "quiz",
+          "id": "rev-q4",
+          "icon": "crown",
+          "question": "Où la fuite de Louis XVI s'achève-t-elle en juin 1791 ?",
+          "choices": [
+            "À Varennes",
+            "À Metz",
+            "À Montmédy",
+            "À Reims"
+          ],
+          "answer": 0,
+          "explanation": "Reconnu en chemin, le roi est arrêté à Varennes et ramené à Paris.",
+          "source": "revolution"
+        },
+        {
+          "type": "quiz",
+          "id": "rev-q5",
+          "icon": "cockade",
+          "question": "Quelle assemblée abolit la royauté le 21 septembre 1792 ?",
+          "choices": [
+            "L'Assemblée constituante",
+            "L'Assemblée législative",
+            "La Convention nationale",
+            "Le Conseil des Anciens"
+          ],
+          "answer": 2,
+          "explanation": "Dès sa première séance, la Convention proclame l'abolition de la royauté.",
+          "source": "revolution"
+        },
+        {
+          "type": "quiz",
+          "id": "rev-q2",
+          "icon": "crown",
+          "question": "Quelle assemblée a jugé Louis XVI ?",
+          "choices": [
+            "Les États généraux",
+            "La Convention nationale",
+            "L'Assemblée législative",
+            "Le Directoire"
+          ],
+          "answer": 1,
+          "explanation": "Louis XVI a été jugé par la Convention nationale, qui l'a condamné à mort en janvier 1793.",
+          "source": "procesLouisXVI"
+        }
+      ]
+    },
+    {
+      "id": "empire",
+      "title": "Napoléon",
+      "period": "1799 – 1815",
+      "icon": "bicorne",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "emp-1",
+          "icon": "scroll",
+          "date": "1804",
+          "title": "Le Code civil",
+          "text": "Le 21 mars 1804, le Code civil des Français est promulgué. Il unifie le droit privé du pays et reste, profondément remanié, le socle du droit civil actuel.",
+          "source": "codeCivil"
+        },
+        {
+          "type": "quiz",
+          "id": "emp-q3",
+          "icon": "bicorne",
+          "question": "Par quel coup d'État Bonaparte prend-il le pouvoir en 1799 ?",
+          "choices": [
+            "Le 9 Thermidor",
+            "Le 18 Fructidor",
+            "Le 18 Brumaire",
+            "Le 2 Décembre"
+          ],
+          "answer": 2,
+          "explanation": "Le coup d'État du 18 Brumaire an VIII installe le Consulat.",
+          "source": "napoleon"
+        },
+        {
+          "type": "quiz",
+          "id": "emp-q4",
+          "icon": "scroll",
+          "question": "Quel titre porte Bonaparte sous le Consulat ?",
+          "choices": [
+            "Premier consul",
+            "Président",
+            "Directeur",
+            "Lieutenant général du royaume"
+          ],
+          "answer": 0,
+          "explanation": "Après le 18 Brumaire, Bonaparte est Premier consul, avant de devenir empereur.",
+          "source": "napoleon"
+        },
+        {
+          "type": "recit",
+          "id": "emp-2",
+          "icon": "bicorne",
+          "date": "2 décembre 1804",
+          "title": "Le sacre",
+          "text": "Le 2 décembre 1804, à Notre-Dame de Paris, Napoléon est sacré empereur des Français en présence du pape Pie VII. Le peintre David immortalise la scène.",
+          "source": "sacre"
+        },
+        {
+          "type": "quiz",
+          "id": "emp-q5",
+          "icon": "sword",
+          "question": "Quelle victoire de 1805 est surnommée la « bataille des Trois Empereurs » ?",
+          "choices": [
+            "Iéna",
+            "Wagram",
+            "Austerlitz",
+            "Eylau"
+          ],
+          "answer": 2,
+          "explanation": "À Austerlitz, Napoléon bat les empereurs d'Autriche et de Russie.",
+          "source": "napoleon"
+        },
+        {
+          "type": "quiz",
+          "id": "emp-q1",
+          "icon": "bicorne",
+          "question": "Quel pape assiste au sacre de Napoléon ?",
+          "choices": [
+            "Pie VI",
+            "Pie VII",
+            "Léon XII",
+            "Grégoire XVI"
+          ],
+          "answer": 1,
+          "explanation": "Le pape Pie VII se déplace à Paris pour le sacre du 2 décembre 1804.",
+          "source": "sacre"
+        },
+        {
+          "type": "recit",
+          "id": "emp-3",
+          "icon": "sword",
+          "date": "1815",
+          "title": "Waterloo",
+          "text": "Le 18 juin 1815, près de Bruxelles, Napoléon est vaincu à Waterloo par les armées coalisées de Wellington et de Blücher. Exilé à Sainte-Hélène, il y meurt le 5 mai 1821.",
+          "source": "waterloo"
+        },
+        {
+          "type": "quiz",
+          "id": "emp-q2",
+          "icon": "island",
+          "question": "Sur quelle île Napoléon meurt-il en exil ?",
+          "choices": [
+            "L'île d'Elbe",
+            "La Corse",
+            "Sainte-Hélène",
+            "Malte"
+          ],
+          "answer": 2,
+          "explanation": "Après Waterloo, Napoléon est exilé à Sainte-Hélène, dans l'Atlantique Sud, où il meurt en 1821. L'île d'Elbe était son premier exil, en 1814.",
+          "source": "napoleon"
+        }
+      ]
+    },
+    {
+      "id": "xixe",
+      "title": "Le XIXe siècle",
+      "period": "1815 – 1914",
+      "icon": "school",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "xix-1",
+          "icon": "banner",
+          "date": "1830",
+          "title": "Les Trois Glorieuses",
+          "text": "Les 27, 28 et 29 juillet 1830, Paris se soulève contre Charles X. Le roi abdique ; Louis-Philippe devient « roi des Français ».",
+          "source": "troisGlorieuses"
+        },
+        {
+          "type": "quiz",
+          "id": "xix-q3",
+          "icon": "crown",
+          "question": "Qui devient « roi des Français » après les Trois Glorieuses ?",
+          "choices": [
+            "Charles X",
+            "Louis XVIII",
+            "Louis-Philippe",
+            "Napoléon III"
+          ],
+          "answer": 2,
+          "explanation": "Louis-Philippe d'Orléans devient roi des Français en 1830 : c'est la monarchie de Juillet.",
+          "source": "troisGlorieuses"
+        },
+        {
+          "type": "recit",
+          "id": "xix-2",
+          "icon": "chain",
+          "date": "1848",
+          "title": "L'abolition de l'esclavage",
+          "text": "Le 27 avril 1848, le gouvernement provisoire de la IIe République abolit l'esclavage dans les colonies françaises. Le décret est porté par Victor Schœlcher.",
+          "source": "abolition1848"
+        },
+        {
+          "type": "quiz",
+          "id": "xix-q1",
+          "icon": "chain",
+          "question": "Quel homme politique a porté le décret d'abolition de l'esclavage de 1848 ?",
+          "choices": [
+            "Victor Hugo",
+            "Victor Schœlcher",
+            "Alphonse de Lamartine",
+            "Jules Ferry"
+          ],
+          "answer": 1,
+          "explanation": "Victor Schœlcher, sous-secrétaire d'État à la Marine et aux Colonies, est l'artisan du décret du 27 avril 1848.",
+          "source": "abolition1848"
+        },
+        {
+          "type": "quiz",
+          "id": "xix-q4",
+          "icon": "ballot",
+          "question": "Qui remporte la première élection présidentielle de l'histoire de France, en 1848 ?",
+          "choices": [
+            "Lamartine",
+            "Cavaignac",
+            "Louis-Napoléon Bonaparte",
+            "Ledru-Rollin"
+          ],
+          "answer": 2,
+          "explanation": "Élu au suffrage universel masculin, Louis-Napoléon Bonaparte obtient 74,2 % des suffrages exprimés.",
+          "source": "presidentielle1848"
+        },
+        {
+          "type": "recit",
+          "id": "xix-3",
+          "icon": "school",
+          "date": "1881 – 1882",
+          "title": "L'école de Jules Ferry",
+          "text": "Les lois Jules Ferry rendent l'école primaire publique gratuite (1881), puis l'instruction obligatoire et l'enseignement public laïque (1882).",
+          "source": "ferry"
+        },
+        {
+          "type": "quiz",
+          "id": "xix-q5",
+          "icon": "banner",
+          "question": "Comment appelle-t-on l'insurrection parisienne de 1871 écrasée lors de la « Semaine sanglante » ?",
+          "choices": [
+            "La Fronde",
+            "La Commune de Paris",
+            "Les Journées de Juin",
+            "Les Trois Glorieuses"
+          ],
+          "answer": 1,
+          "explanation": "La Commune dure 72 jours, du 18 mars 1871 à la Semaine sanglante de fin mai.",
+          "source": "commune"
+        },
+        {
+          "type": "quiz",
+          "id": "xix-q2",
+          "icon": "scale",
+          "question": "En quelle année est votée la loi de séparation des Églises et de l'État ?",
+          "choices": [
+            "1882",
+            "1894",
+            "1905",
+            "1919"
+          ],
+          "answer": 2,
+          "explanation": "La loi du 9 décembre 1905 garantit la liberté de conscience et met fin au financement public des cultes.",
+          "source": "loi1905"
+        }
+      ]
+    },
+    {
+      "id": "grande-guerre",
+      "title": "La Grande Guerre",
+      "period": "1914 – 1918",
+      "icon": "helmet",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "gg-1",
+          "icon": "helmet",
+          "date": "1916",
+          "title": "Verdun",
+          "text": "De février à décembre 1916, Français et Allemands s'affrontent à Verdun. La bataille fait plus de 300 000 morts dans les deux camps et devient le symbole de la guerre pour les Français.",
+          "source": "verdun1916"
+        },
+        {
+          "type": "quiz",
+          "id": "gg-q3",
+          "icon": "dagger",
+          "question": "Quel événement de 1914 sert de détonateur à la guerre ?",
+          "choices": [
+            "L'invasion de la Belgique",
+            "L'assassinat de l'archiduc François-Ferdinand à Sarajevo",
+            "Le naufrage du Lusitania",
+            "La mort de Jaurès"
+          ],
+          "answer": 1,
+          "explanation": "L'assassinat de l'héritier d'Autriche-Hongrie à Sarajevo déclenche la crise qui mène à la guerre.",
+          "source": "pgm"
+        },
+        {
+          "type": "quiz",
+          "id": "gg-q4",
+          "icon": "helmet",
+          "question": "Quelle bataille de septembre 1914 stoppe l'avance allemande vers Paris ?",
+          "choices": [
+            "La Somme",
+            "La Marne",
+            "Verdun",
+            "Le Chemin des Dames"
+          ],
+          "answer": 1,
+          "explanation": "La bataille de la Marne force les Allemands à reculer de 40 à 80 km.",
+          "source": "pgm"
+        },
+        {
+          "type": "quiz",
+          "id": "gg-q1",
+          "icon": "helmet",
+          "question": "En quelle année a lieu la bataille de Verdun ?",
+          "choices": [
+            "1914",
+            "1915",
+            "1916",
+            "1918"
+          ],
+          "answer": 2,
+          "explanation": "La bataille de Verdun commence le 21 février 1916 et s'achève en décembre de la même année.",
+          "source": "verdun1916"
+        },
+        {
+          "type": "recit",
+          "id": "gg-2",
+          "icon": "train",
+          "date": "11 novembre 1918",
+          "title": "L'armistice",
+          "text": "Le 11 novembre 1918, l'armistice est signé dans un wagon, en forêt de Compiègne, près de Rethondes. Les combats cessent à 11 heures.",
+          "source": "armistice"
+        },
+        {
+          "type": "quiz",
+          "id": "gg-q2",
+          "icon": "train",
+          "question": "Où l'armistice du 11 novembre 1918 est-il signé ?",
+          "choices": [
+            "À Versailles",
+            "Dans la forêt de Compiègne",
+            "À Verdun",
+            "À Paris"
+          ],
+          "answer": 1,
+          "explanation": "L'armistice est signé dans un wagon, dans la clairière de Rethondes, en forêt de Compiègne. Le traité de Versailles ne sera signé qu'en juin 1919.",
+          "source": "armistice"
+        },
+        {
+          "type": "quiz",
+          "id": "gg-q5",
+          "icon": "scroll",
+          "question": "Quel traité de 1919 fixe les conditions de paix avec l'Allemagne ?",
+          "choices": [
+            "Le traité de Versailles",
+            "Le traité de Francfort",
+            "Le traité de Locarno",
+            "Le traité de Sèvres"
+          ],
+          "answer": 0,
+          "explanation": "Le traité de Versailles impose ses conditions à l'Allemagne et rend l'Alsace-Moselle à la France.",
+          "source": "pgm"
+        }
+      ]
+    },
+    {
+      "id": "seconde-guerre",
+      "title": "La Seconde Guerre mondiale",
+      "period": "1939 – 1945",
+      "icon": "radio",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "sgm-1",
+          "icon": "radio",
+          "date": "18 juin 1940",
+          "title": "L'appel du 18 Juin",
+          "text": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle à la BBC à poursuivre le combat. Ce discours est considéré comme l'acte fondateur de la France libre.",
+          "source": "appel"
+        },
+        {
+          "type": "quiz",
+          "id": "sgm-q3",
+          "icon": "train",
+          "question": "Où l'armistice du 22 juin 1940 est-il signé ?",
+          "choices": [
+            "À Vichy",
+            "À Rethondes, dans le wagon de 1918",
+            "À Bordeaux",
+            "À Berlin"
+          ],
+          "answer": 1,
+          "explanation": "Hitler impose la signature dans le wagon de l'armistice de 1918, à Rethondes. La France est coupée en deux zones.",
+          "source": "armistice1940"
+        },
+        {
+          "type": "quiz",
+          "id": "sgm-q1",
+          "icon": "radio",
+          "question": "Depuis quelle ville de Gaulle lance-t-il l'appel du 18 Juin ?",
+          "choices": [
+            "Alger",
+            "Londres",
+            "Bordeaux",
+            "Brazzaville"
+          ],
+          "answer": 1,
+          "explanation": "L'appel est prononcé à Londres, sur les ondes de la BBC.",
+          "source": "appel"
+        },
+        {
+          "type": "quiz",
+          "id": "sgm-q4",
+          "icon": "radio",
+          "question": "Qui préside la première réunion du Conseil national de la Résistance, le 27 mai 1943 ?",
+          "choices": [
+            "Jean Moulin",
+            "Pierre Brossolette",
+            "Georges Bidault",
+            "Charles de Gaulle"
+          ],
+          "answer": 0,
+          "explanation": "Jean Moulin préside la réunion constitutive du CNR à Paris ; il est arrêté à Caluire quelques jours plus tard.",
+          "source": "cnr"
+        },
+        {
+          "type": "recit",
+          "id": "sgm-2",
+          "icon": "boat",
+          "date": "6 juin 1944",
+          "title": "Le Débarquement",
+          "text": "Le 6 juin 1944, les Alliés débarquent sur cinq plages de Normandie : Utah, Omaha, Gold, Juno et Sword. C'est la plus grande opération amphibie de l'histoire.",
+          "source": "debarquement"
+        },
+        {
+          "type": "quiz",
+          "id": "sgm-q5",
+          "icon": "banner",
+          "question": "Quelle unité française entre la première dans Paris en août 1944 ?",
+          "choices": [
+            "La 1re armée",
+            "La 2e division blindée",
+            "Les Forces aériennes",
+            "La Légion étrangère"
+          ],
+          "answer": 1,
+          "explanation": "Des éléments de la 2e DB du général Leclerc entrent dans Paris par les portes d'Italie et d'Orléans.",
+          "source": "liberationParis"
+        },
+        {
+          "type": "recit",
+          "id": "sgm-3",
+          "icon": "ballot",
+          "date": "1944 – 1945",
+          "title": "Le vote des femmes",
+          "text": "L'ordonnance du 21 avril 1944 accorde aux Françaises le droit de vote et d'éligibilité. Elles votent pour la première fois aux élections municipales du 29 avril 1945.",
+          "source": "ordonnance1944"
+        },
+        {
+          "type": "quiz",
+          "id": "sgm-q2",
+          "icon": "ballot",
+          "question": "À quelles élections les Françaises votent-elles pour la première fois ?",
+          "choices": [
+            "Présidentielle de 1947",
+            "Législatives de 1936",
+            "Municipales de 1945",
+            "Référendum de 1958"
+          ],
+          "answer": 2,
+          "explanation": "Les Françaises votent pour la première fois lors des élections municipales d'avril-mai 1945.",
+          "source": "municipales1945"
+        }
+      ]
+    },
+    {
+      "id": "ve-republique",
+      "title": "La Ve République",
+      "period": "Depuis 1958",
+      "icon": "ballot",
+      "cards": [
+        {
+          "type": "recit",
+          "id": "ve-1",
+          "icon": "scroll",
+          "date": "1958",
+          "title": "Une nouvelle constitution",
+          "text": "Approuvée par référendum le 28 septembre 1958, la Constitution de la Ve République est promulguée le 4 octobre 1958. Elle renforce le pouvoir exécutif.",
+          "source": "constitution1958"
+        },
+        {
+          "type": "quiz",
+          "id": "ve-q1",
+          "icon": "scroll",
+          "question": "Quelle est la date de la Constitution de la Ve République ?",
+          "choices": [
+            "13 mai 1958",
+            "4 octobre 1958",
+            "8 janvier 1959",
+            "28 octobre 1962"
+          ],
+          "answer": 1,
+          "explanation": "La Constitution porte la date de sa promulgation, le 4 octobre 1958.",
+          "source": "constitution1958"
+        },
+        {
+          "type": "quiz",
+          "id": "ve-q3",
+          "icon": "ballot",
+          "question": "Qui est le premier président élu de la Ve République ?",
+          "choices": [
+            "René Coty",
+            "Charles de Gaulle",
+            "Georges Pompidou",
+            "Michel Debré"
+          ],
+          "answer": 1,
+          "explanation": "Charles de Gaulle est élu en décembre 1958. René Coty, président en octobre 1958, appartenait à la IVe République.",
+          "source": "veRepublique"
+        },
+        {
+          "type": "quiz",
+          "id": "ve-q4",
+          "icon": "ballot",
+          "question": "En quelle année l'élection du président au suffrage universel direct est-elle adoptée ?",
+          "choices": [
+            "1958",
+            "1962",
+            "1969",
+            "1974"
+          ],
+          "answer": 1,
+          "explanation": "Un référendum organisé par de Gaulle en 1962 introduit l'élection du président au suffrage universel direct.",
+          "source": "veRepublique"
+        },
+        {
+          "type": "recit",
+          "id": "ve-2",
+          "icon": "scale",
+          "date": "1981",
+          "title": "L'abolition de la peine de mort",
+          "text": "Défendue par le garde des Sceaux Robert Badinter, la loi du 9 octobre 1981 abolit la peine de mort en France. L'interdiction est inscrite dans la Constitution en 2007.",
+          "source": "abolitionPeine"
+        },
+        {
+          "type": "recit",
+          "id": "ve-3",
+          "icon": "coin",
+          "date": "2002",
+          "title": "Le passage à l'euro",
+          "text": "Le 1er janvier 2002, les pièces et billets en euros entrent en circulation en France. Le franc cesse d'avoir cours légal le 17 février 2002.",
+          "source": "euroFrance"
+        },
+        {
+          "type": "quiz",
+          "id": "ve-q2",
+          "icon": "scale",
+          "question": "Quel ministre a porté l'abolition de la peine de mort en 1981 ?",
+          "choices": [
+            "Robert Badinter",
+            "Simone Veil",
+            "Pierre Mauroy",
+            "Gaston Defferre"
+          ],
+          "answer": 0,
+          "explanation": "Robert Badinter, garde des Sceaux, a défendu le projet de loi devant l'Assemblée nationale en septembre 1981.",
+          "source": "abolitionPeine"
+        }
+      ]
+    }
+  ]
+}
