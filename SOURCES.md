@@ -417,7 +417,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Vosges (88)** : à venir.
 
-### Hauts-de-France — 10 cartes
+### Hauts-de-France — 44 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -432,17 +432,31 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Armistice du 11 novembre 1918 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918) — L'armistice de Rethondes
 - [« Évacuation de Dunkerque », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89vacuation_de_Dunkerque) — Quiz : De quel port sont évacués plus de 300 000 soldats alliés en mai-juin 1940 ?
 
-**Aisne (02)** : à venir.
+**Aisne (02)** (7 cartes)
 
-**Nord (59)** : à venir.
+- [« Aisne (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Aisne_(d%C3%A9partement)) — Charles Martel meurt à Quierzy · Quiz : Quel frère de Charlemagne naît à Soissons en 751 ? · Quiz : Quelle ville est le chef-lieu de l'Aisne ?
+- [« Villers-Cotterêts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Villers_Cotterets) — L'ordonnance de Villers-Cotterêts · Quiz : Que trouve-t-on depuis 2023 au château de Villers-Cotterêts ?
+- [« Bataille du Chemin des Dames », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_du_Chemin_des_Dames) — Le Chemin des Dames
+- [« Donjon de Vincennes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Donjon_de_Vincennes) — Quiz : Quel donjon de l'Aisne, haut de 54 mètres, est détruit en 1917 ?
 
-**Oise (60)** : à venir.
+**Nord (59)** (6 cartes)
 
-**Pas-de-Calais (62)** : à venir.
+- [« Siège de Lille (1667) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Lille_(1667)) — Louis XIV prend Lille · Quiz : Quel ingénieur fait bâtir la citadelle de Lille après la conquête de 1667 ?
+- [« Nord (département français) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Nord_(d%C3%A9partement_fran%C3%A7ais)) — Définitivement française · Quiz : Quelle armée assiège Lille en 1792, sans parvenir à la prendre ? · Quiz : Quelle ville perd en 1803 le chef-lieu du Nord au profit de Lille ? · Les sous-préfectures bougent
 
-**Somme (80)** : à venir.
+**Oise (60)** (7 cartes)
 
-### Île-de-France — 10 cartes
+- [« Oise (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Oise_(d%C3%A9partement)) — Hugues Capet à Senlis · Quiz : Quel autre armistice est signé à Rethondes, après celui du 11 novembre 1918 ? · Une occupation britannique · Quiz : Quel château de l'Oise, commencé en 1396, est achevé en 1885 ? · Le château de Chantilly · Quiz : Comment s'appellent officiellement les habitants de l'Oise depuis 2004 ? · Quiz : Quelle est la préfecture de l'Oise ?
+
+**Pas-de-Calais (62)** (7 cartes)
+
+- [« Histoire du Nord-Pas-de-Calais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Nord-Pas-de-Calais) — Saint Omer, premier évêque · Quiz : Quelle industrie donne à Arras un rayonnement international au XIIe siècle ? · Thérouanne rasée · Quiz : Quelle bataille de 1648, pendant la guerre contre l'Espagne, porte le nom d'une ville du Pas-de-Calais ? · L'Artois devient français · Quiz : En quelle année a lieu la grève patriotique des cent mille mineurs du Nord-Pas-de-Calais ? · Quiz : Que deviennent les compagnies minières du bassin en 1946 ?
+
+**Somme (80)** (7 cartes)
+
+- [« Histoire de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Somme) — La bataille de Tertry · Quiz : Quels rois battent les Vikings à Saucourt-en-Vimeu, le 3 août 881 ? · Guillaume à Saint-Valery · Quiz : Quelle bataille de 1346 se déroule dans le Ponthieu ? · Le traité de Picquigny · Quiz : Quelle place forte de la Somme les Espagnols prennent-ils en 1636 ? · Quiz : Dans quelle ville le chevalier de La Barre est-il supplicié le 1er juillet 1766 ?
+
+### Île-de-France — 60 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -457,23 +471,42 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Exposition universelle de 1889 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889) — La tour Eiffel
 - [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris) — Quiz : Quel jour Paris est-il libéré en 1944 ?
 
-**Paris (75)** : à venir.
+**Paris (75)** (7 cartes)
 
-**Seine-et-Marne (77)** : à venir.
+- [« Histoire de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Paris) — Paris, capitale de Clovis · Quiz : En quelle année les Vikings atteignent-ils Paris pour la première fois ? · L'évêque Gozlin défend la ville · Quiz : Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ? · Le Livre des métiers · Quiz : Quelle épidémie décime la population parisienne en 1348 ? · Quiz : Quel roi fixe officiellement sa résidence à Paris en 1528 ?
 
-**Yvelines (78)** : à venir.
+**Seine-et-Marne (77)** (6 cartes)
 
-**Essonne (91)** : à venir.
+- [« Histoire de Seine-et-Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Seine-et-Marne) — Les chasseurs de Pincevent · Quiz : Quel mariage fait entrer la Brie dans le domaine royal en 1285 ? · La Jacquerie · Quiz : Quel duc de Bourgogne est assassiné sur le pont de Montereau en 1419 ? · Le siège de Melun · Quiz : Lors de quel événement de 1572 les protestants de Meaux sont-ils massacrés ?
 
-**Hauts-de-Seine (92)** : à venir.
+**Yvelines (78)** (7 cartes)
 
-**Seine-Saint-Denis (93)** : à venir.
+- [« Histoire des Yvelines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Yvelines) — Le colloque de Poissy · Quiz : Quel édit Catherine de Médicis fait-elle signer à Charles IX le 17 janvier 1562 ? · La Cour s'installe à Versailles · Quiz : Qui crée en 1760 la manufacture de toiles imprimées de Jouy-en-Josas ? · Charles X abdique à Rambouillet · Quiz : Quel roi inaugure le musée historique du château de Versailles le 10 juin 1837 ? · Quiz : Quand le département des Yvelines est-il officiellement créé ?
 
-**Val-de-Marne (94)** : à venir.
+**Essonne (91)** (6 cartes)
 
-**Val-d'Oise (95)** : à venir.
+- [« Essonne (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Essonne_(d%C3%A9partement)) — La première bataille d'Étampes · Quiz : Avec quel royaume le traité de Corbeil fixe-t-il les limites de la France en 1258 ? · La bataille de Montlhéry · Quiz : Quel maréchal remporte la seconde bataille d'Étampes, en 1652, pendant la Fronde ? · Port-Aviation · Quiz : Quelle ville est le chef-lieu de l'Essonne, créée le 1er janvier 1968 ?
 
-### Normandie — 10 cartes
+**Hauts-de-Seine (92)** (6 cartes)
+
+- [« Histoire des Hauts-de-Seine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Hauts-de-Seine) — Le coup d'État à Saint-Cloud · Quiz : Quelle ville des Hauts-de-Seine est connue pour sa manufacture de céramique depuis le XVIIIe siècle ? · Entre Paris et Seine-et-Oise · Quiz : Quel nouveau nom le département de Paris reçoit-il en 1795 ? · La naissance du département · Quiz : Quand débute le développement industriel du territoire des Hauts-de-Seine ?
+
+**Seine-Saint-Denis (93)** (6 cartes)
+
+- [« Histoire de la Seine-Saint-Denis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Seine-Saint-Denis) — La foire du Lendit · Quiz : Quel roi fait placer vers 630 les reliques de saint Denis dans l'église ? · Suger transforme l'abbatiale · Quiz : Quel sarcophage royal découvre-t-on à Saint-Denis en 1959 ? · La fin du Lendit · Quiz : Quelle ligne de tramway favorise depuis 1992 les liaisons entre banlieues ?
+
+**Val-de-Marne (94)** (6 cartes)
+
+- [« Donjon de Vincennes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Donjon_de_Vincennes) — Le donjon de Vincennes · Quiz : Quel futur roi est détenu au donjon de Vincennes en 1574 ?
+- [« Histoire du Val-de-Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Val-de-Marne) — Un territoire partagé · Quiz : Quel parti obtient 41,9 % des suffrages aux premières élections cantonales du Val-de-Marne, en 1967 ? · Les premiers préfets · Quiz : Qui remplace Gaston Viens à la présidence du conseil général en 1970 ?
+
+**Val-d'Oise (95)** (6 cartes)
+
+- [« Abbaye de Royaumont », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_de_Royaumont) — L'abbaye de Royaumont · Quiz : Que devient l'abbaye de Royaumont à partir de décembre 1914 ?
+- [« Maison du docteur Gachet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_du_Docteur_Gachet) — Van Gogh à Auvers-sur-Oise · Quiz : Quel médecin, ami des peintres, accueille Van Gogh à Auvers-sur-Oise ?
+- [« Hôtel de préfecture du Val-d'Oise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/H%C3%B4tel_de_pr%C3%A9fecture_du_Val-d'Oise) — La préfecture de Cergy · Quiz : Quand la création du Val-d'Oise devient-elle effective ?
+
+### Normandie — 44 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -488,15 +521,33 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Centre-ville reconstruit du Havre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre-ville_reconstruit_du_Havre) — Le Havre reconstruit par Perret
 - [« Réunification de la Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9unification_de_la_Normandie) — Quiz : En quelle année la Basse-Normandie et la Haute-Normandie fusionnent-elles en une seule région ?
 
-**Calvados (14)** : à venir.
+**Calvados (14)** (7 cartes)
 
-**Eure (27)** : à venir.
+- [« Abbaye aux Hommes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_aux_Hommes) — L'abbaye aux Hommes · Quiz : Où Guillaume le Conquérant est-il inhumé ? · Quiz : Qu'abritent les bâtiments de l'abbaye aux Hommes depuis les années 1960 ?
+- [« Tapisserie de Bayeux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux) — La tapisserie de Bayeux · Quiz : À quel registre de l'Unesco la tapisserie de Bayeux est-elle inscrite depuis 2007 ?
+- [« Thérèse de Lisieux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_de_Lisieux) — Thérèse au carmel de Lisieux
+- [« Histoire du Calvados », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Calvados) — Quiz : Avec quels départements le Calvados forme-t-il la Basse-Normandie en 1956 ?
 
-**Manche (50)** : à venir.
+**Eure (27)** (7 cartes)
 
-**Orne (61)** : à venir.
+- [« Château-Gaillard (Les Andelys) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_(Les_Andelys)) — Château-Gaillard · Quiz : Quel roi de France prend Château-Gaillard en 1204 ?
+- [« Maison et jardins de Claude-Monet - Giverny », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_et_jardins_de_Claude-Monet_-_Giverny) — Monet à Giverny · Quiz : En quelle année la maison de Monet à Giverny ouvre-t-elle au public ?
+- [« Histoire de l'Eure », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l'Eure) — Évreux perd puis retrouve le chef-lieu · Quiz : Quelles troupes occupent l'Eure après Waterloo, jusqu'en novembre 1818 ? · Quiz : Après quel événement l'Eure est-elle placée en état de siège ?
 
-**Seine-Maritime (76)** : à venir.
+**Manche (50)** (7 cartes)
+
+- [« Manche (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Manche_(d%C3%A9partement)) — Viridovix face à Rome · Quiz : À qui Charles le Chauve concède-t-il l'Avranchin et le Cotentin en 867 ? · Les Normands prennent la Manche · Quiz : Quelle révolte populaire éclate en Normandie en 1639 ? · Saint-Lô, chef-lieu · Quiz : Quelle ligne ferroviaire est inaugurée en 1858 ? · Quiz : Quelle ville de la Manche est occupée par les Anglais de 1378 à 1393 ?
+
+**Orne (61)** (7 cartes)
+
+- [« Orne (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Orne_(d%C3%A9partement)) — Le nom d'un fleuve · Quiz : Quelle est la préfecture de l'Orne ? · Quiz : Quelles troupes occupent l'Orne après Waterloo ?
+- [« Thérèse de Lisieux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_de_Lisieux) — Thérèse, née à Alençon · Quiz : Quel pape proclame Thérèse, née à Alençon, docteur de l'Église en 1997 ?
+- [« Bataille de Chambois », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Chambois) — Chambois ferme la poche · Quiz : Quelles armées alliées encerclent les troupes allemandes dans la poche de Falaise ?
+
+**Seine-Maritime (76)** (6 cartes)
+
+- [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
+- [« Raid de Dieppe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Raid_de_Dieppe) — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? · L'opération Jubilee
 
 ### Nouvelle-Aquitaine — 10 cartes
 

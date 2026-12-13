@@ -40,8 +40,10 @@ for (const f of lots) {
 const usedMain = {};
 const ids = new Set(main.chapters.flatMap((c) => c.cards.map((x) => x.id)));
 const errors = [];
+const ICONS = new Set([...fs.readFileSync(path.join(root, "icons.js"), "utf8").matchAll(/^  ([a-z]+):/gm)].map((m) => m[1]));
 function check(cards, where) {
   for (const c of cards) {
+    if (!ICONS.has(c.icon)) errors.push(`${c.id}: icône inconnue ${c.icon}`);
     if (ids.has(c.id)) errors.push(`${where}: id en double ${c.id}`);
     ids.add(c.id);
     if (!sources[c.source]) {
@@ -68,6 +70,8 @@ const regions = Object.entries(map.regionNames13).map(([id, name]) => {
     .map((code) => {
       const dc = deptCards[code] || [];
       check(dc, code);
+      if (dc.length && (dc.length < 6 || dc.length > 10)) errors.push(`${code}: ${dc.length} cartes (6 à 10 attendues)`);
+      if (dc.length && dc.filter((c) => c.type === "quiz").length * 2 < dc.length) errors.push(`${code}: moins de 50 % de quiz`);
       return { code, name: deptName(code), cards: dc };
     });
   return { id, group: "metropole", name: meta.name, chefLieu: meta.chefLieu, icon: meta.icon, cards, depts };

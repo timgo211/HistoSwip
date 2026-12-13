@@ -12,6 +12,10 @@
   }
  ],
  "sources": {
+  "abbayeHommes": {
+   "label": "« Abbaye aux Hommes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_aux_Hommes"
+  },
   "alalia": {
    "label": "« Alalia (Aléria) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Alalia_(Al%C3%A9ria)"
@@ -116,6 +120,14 @@
    "label": "« Montagne Sainte-Victoire (Cézanne) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Montagne_Sainte-Victoire_(C%C3%A9zanne)"
   },
+  "chGaillard": {
+   "label": "« Château-Gaillard (Les Andelys) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_(Les_Andelys)"
+  },
+  "chambois": {
+   "label": "« Bataille de Chambois », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Chambois"
+  },
   "chambord": {
    "label": "« Château de Chambord », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Chateau_de_Chambord"
@@ -135,6 +147,10 @@
   "chauvet": {
    "label": "« Grotte Chauvet », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet"
+  },
+  "cheminDames": {
+   "label": "« Bataille du Chemin des Dames », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_du_Chemin_des_Dames"
   },
   "chenonceau": {
    "label": "« Château de Chenonceau », Wikipédia (fr)",
@@ -188,9 +204,45 @@
    "label": "« Collectivité territoriale unique », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique"
   },
+  "d02": {
+   "label": "« Aisne (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Aisne_(d%C3%A9partement)"
+  },
+  "d14": {
+   "label": "« Histoire du Calvados », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Calvados"
+  },
+  "d50": {
+   "label": "« Manche (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Manche_(d%C3%A9partement)"
+  },
+  "d59": {
+   "label": "« Nord (département français) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Nord_(d%C3%A9partement_fran%C3%A7ais)"
+  },
+  "d60": {
+   "label": "« Oise (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Oise_(d%C3%A9partement)"
+  },
+  "d61": {
+   "label": "« Orne (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Orne_(d%C3%A9partement)"
+  },
+  "d76": {
+   "label": "« Seine-Maritime », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure"
+  },
+  "d91": {
+   "label": "« Essonne (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Essonne_(d%C3%A9partement)"
+  },
   "debarquement": {
    "label": "« Débarquement de Normandie », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
+  },
+  "dieppe": {
+   "label": "« Raid de Dieppe », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Raid_de_Dieppe"
   },
   "drapOr": {
    "label": "« Camp du Drap d'Or », Wikipédia (fr)",
@@ -220,6 +272,10 @@
    "label": "« Traité de Francfort », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort"
   },
+  "gachet": {
+   "label": "« Maison du docteur Gachet », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Maison_du_Docteur_Gachet"
+  },
   "georgeSand": {
    "label": "« Domaine de George Sand », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Domaine_de_George_Sand"
@@ -232,9 +288,49 @@
    "label": "« Gironde (Révolution française) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Gironde_(R%C3%A9volution_fran%C3%A7aise)"
   },
+  "giverny": {
+   "label": "« Maison et jardins de Claude-Monet - Giverny », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Maison_et_jardins_de_Claude-Monet_-_Giverny"
+  },
   "greveCarmaux": {
    "label": "« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895"
+  },
+  "h27": {
+   "label": "« Histoire de l'Eure », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_l'Eure"
+  },
+  "h77": {
+   "label": "« Histoire de Seine-et-Marne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Seine-et-Marne"
+  },
+  "h78": {
+   "label": "« Histoire des Yvelines », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Yvelines"
+  },
+  "h80": {
+   "label": "« Histoire de la Somme », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Somme"
+  },
+  "h92": {
+   "label": "« Histoire des Hauts-de-Seine », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Hauts-de-Seine"
+  },
+  "h93": {
+   "label": "« Histoire de la Seine-Saint-Denis », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Seine-Saint-Denis"
+  },
+  "h94": {
+   "label": "« Histoire du Val-de-Marne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Val-de-Marne"
+  },
+  "hNPdC": {
+   "label": "« Histoire du Nord-Pas-de-Calais », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Nord-Pas-de-Calais"
+  },
+  "hParis": {
+   "label": "« Histoire de Paris », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris"
   },
   "haussmannTransf": {
    "label": "« Transformations de Paris sous le Second Empire », Wikipédia (fr)",
@@ -416,6 +512,10 @@
    "label": "« Bataille de Ponte-Novo », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Ponte-Novo"
   },
+  "pref95": {
+   "label": "« Hôtel de préfecture du Val-d'Oise », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_de_pr%C3%A9fecture_du_Val-d'Oise"
+  },
   "provence1944": {
    "label": "« Débarquement de Provence », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence"
@@ -428,9 +528,17 @@
    "label": "« Siège de Rouen (1204) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)"
   },
+  "royaumont": {
+   "label": "« Abbaye de Royaumont », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Royaumont"
+  },
   "sermentsStrasbourg": {
    "label": "« Serments de Strasbourg », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Serments_de_Strasbourg"
+  },
+  "siegeLille": {
+   "label": "« Siège de Lille (1667) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Lille_(1667)"
   },
   "soissons486": {
    "label": "« Bataille de Soissons (486) », Wikipédia (fr)",
@@ -467,6 +575,10 @@
   "tautavel": {
    "label": "« Homme de Tautavel », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Homme_de_Tautavel"
+  },
+  "therese": {
+   "label": "« Thérèse de Lisieux », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_de_Lisieux"
   },
   "traiteNantes": {
    "label": "« Traite négrière à Nantes », Wikipédia (fr)",
@@ -515,6 +627,14 @@
   "vignerons": {
    "label": "« Révolte des vignerons de 1907 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907"
+  },
+  "villersCotterets": {
+   "label": "« Villers-Cotterêts », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Villers_Cotterets"
+  },
+  "vincennes": {
+   "label": "« Donjon de Vincennes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Donjon_de_Vincennes"
   }
  },
  "regions": [
@@ -1646,27 +1766,452 @@
     {
      "code": "02",
      "name": "Aisne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d02-1",
+       "icon": "crown",
+       "date": "741",
+       "title": "Charles Martel meurt à Quierzy",
+       "text": "Charles Martel meurt en 741 dans la résidence royale de Quierzy, dans l'actuel département de l'Aisne.",
+       "source": "d02"
+      },
+      {
+       "type": "quiz",
+       "id": "d02-2",
+       "icon": "crown",
+       "question": "Quel frère de Charlemagne naît à Soissons en 751 ?",
+       "choices": [
+        "Pépin le Bossu",
+        "Carloman",
+        "Louis le Pieux",
+        "Lothaire"
+       ],
+       "answer": 1,
+       "explanation": "Carloman, frère de Charlemagne, est né à Soissons en 751 et mort en 771 à Samoussy.",
+       "source": "d02"
+      },
+      {
+       "type": "recit",
+       "id": "d02-3",
+       "icon": "quill",
+       "date": "Août 1539",
+       "title": "L'ordonnance de Villers-Cotterêts",
+       "text": "En août 1539, François Ier signe à Villers-Cotterêts une ordonnance qui impose le français à la place du latin dans les actes notariaux et judiciaires.",
+       "source": "villersCotterets"
+      },
+      {
+       "type": "quiz",
+       "id": "d02-4",
+       "icon": "book",
+       "question": "Que trouve-t-on depuis 2023 au château de Villers-Cotterêts ?",
+       "choices": [
+        "Le musée de l'Armée",
+        "La Cité internationale de la langue française",
+        "Les Archives nationales",
+        "Le musée Alexandre-Dumas"
+       ],
+       "answer": 1,
+       "explanation": "Restauré à partir de 2018, le château accueille depuis 2023 la Cité internationale de la langue française, inaugurée le 30 octobre 2023.",
+       "source": "villersCotterets"
+      },
+      {
+       "type": "recit",
+       "id": "d02-5",
+       "icon": "helmet",
+       "date": "16 avril 1917",
+       "title": "Le Chemin des Dames",
+       "text": "Le 16 avril 1917 à 6 h, l'armée française du général Nivelle lance son offensive au Chemin des Dames. L'échec est suivi de mutineries touchant plus de 150 unités.",
+       "source": "cheminDames"
+      },
+      {
+       "type": "quiz",
+       "id": "d02-6",
+       "icon": "tower",
+       "question": "Quel donjon de l'Aisne, haut de 54 mètres, est détruit en 1917 ?",
+       "choices": [
+        "Le donjon de Coucy",
+        "Le donjon de Vincennes",
+        "Le donjon de Loches",
+        "Le donjon de Laon"
+       ],
+       "answer": 0,
+       "explanation": "Le donjon de Coucy, haut de 54 mètres, a été détruit en 1917 ; il dépassait celui de Vincennes (50 m).",
+       "source": "vincennes"
+      },
+      {
+       "type": "quiz",
+       "id": "d02-7",
+       "icon": "ballot",
+       "question": "Quelle ville est le chef-lieu de l'Aisne ?",
+       "choices": [
+        "Soissons",
+        "Saint-Quentin",
+        "Laon",
+        "Château-Thierry"
+       ],
+       "answer": 2,
+       "explanation": "L'Aisne, l'un des 83 départements créés en 1790, a pour chef-lieu Laon.",
+       "source": "d02"
+      }
+     ]
     },
     {
      "code": "59",
      "name": "Nord",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d59-1",
+       "icon": "tower",
+       "date": "Août 1667",
+       "title": "Louis XIV prend Lille",
+       "text": "En août 1667, Louis XIV assiège Lille à la tête de 35 000 hommes. Après une dizaine de jours, le gouverneur accepte de parlementer, le 27 août.",
+       "source": "siegeLille"
+      },
+      {
+       "type": "quiz",
+       "id": "d59-2",
+       "icon": "tower",
+       "question": "Quel ingénieur fait bâtir la citadelle de Lille après la conquête de 1667 ?",
+       "choices": [
+        "Vauban",
+        "Mansart",
+        "Le Nôtre",
+        "Perrault"
+       ],
+       "answer": 0,
+       "explanation": "Vauban fait construire le fort Saint-Sauveur et la citadelle de Lille, et aménage une zone inondable au sud-ouest.",
+       "source": "siegeLille"
+      },
+      {
+       "type": "recit",
+       "id": "d59-3",
+       "icon": "scroll",
+       "date": "1713",
+       "title": "Définitivement française",
+       "text": "Incorporée progressivement au royaume sous Louis XIV, la région ne devient définitivement française qu'après 1713, avec le traité d'Utrecht.",
+       "source": "d59"
+      },
+      {
+       "type": "quiz",
+       "id": "d59-4",
+       "icon": "cockade",
+       "question": "Quelle armée assiège Lille en 1792, sans parvenir à la prendre ?",
+       "choices": [
+        "L'armée prussienne",
+        "L'armée autrichienne",
+        "L'armée anglaise",
+        "L'armée espagnole"
+       ],
+       "answer": 1,
+       "explanation": "Assiégée en 1792 par les Autrichiens, Lille résiste ; la Convention décrète que « Lille et ses habitants ont bien mérité de la patrie ».",
+       "source": "d59"
+      },
+      {
+       "type": "quiz",
+       "id": "d59-5",
+       "icon": "ballot",
+       "question": "Quelle ville perd en 1803 le chef-lieu du Nord au profit de Lille ?",
+       "choices": [
+        "Cambrai",
+        "Valenciennes",
+        "Douai",
+        "Dunkerque"
+       ],
+       "answer": 2,
+       "explanation": "En 1803, le chef-lieu du département est déplacé de Douai à Lille.",
+       "source": "d59"
+      },
+      {
+       "type": "recit",
+       "id": "d59-6",
+       "icon": "scroll",
+       "date": "1803-1857",
+       "title": "Les sous-préfectures bougent",
+       "text": "En 1803, la sous-préfecture de Bergues est déplacée à Dunkerque ; en 1857, celle de Cassel part à Hazebrouck.",
+       "source": "d59"
+      }
+     ]
     },
     {
      "code": "60",
      "name": "Oise",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d60-1",
+       "icon": "crown",
+       "date": "Xe siècle",
+       "title": "Hugues Capet à Senlis",
+       "text": "C'est à Senlis, dans l'actuelle Oise, qu'Hugues Capet est désigné roi de France.",
+       "source": "d60"
+      },
+      {
+       "type": "quiz",
+       "id": "d60-2",
+       "icon": "scroll",
+       "question": "Quel autre armistice est signé à Rethondes, après celui du 11 novembre 1918 ?",
+       "choices": [
+        "Celui du 22 juin 1940",
+        "Celui du 8 mai 1945",
+        "Celui du 28 janvier 1871",
+        "Celui du 24 juin 1940"
+       ],
+       "answer": 0,
+       "explanation": "La clairière de Rethondes accueille l'armistice du 11 novembre 1918, puis celui du 22 juin 1940 entre l'Allemagne et la France.",
+       "source": "d60"
+      },
+      {
+       "type": "recit",
+       "id": "d60-3",
+       "icon": "helmet",
+       "date": "1815-1818",
+       "title": "Une occupation britannique",
+       "text": "Après Waterloo, le département de l'Oise est occupé par les troupes britanniques jusqu'en novembre 1818.",
+       "source": "d60"
+      },
+      {
+       "type": "quiz",
+       "id": "d60-4",
+       "icon": "tower",
+       "question": "Quel château de l'Oise, commencé en 1396, est achevé en 1885 ?",
+       "choices": [
+        "Chantilly",
+        "Compiègne",
+        "Pierrefonds",
+        "Coucy"
+       ],
+       "answer": 2,
+       "explanation": "La construction du château de Pierrefonds s'étend de 1396 à 1885.",
+       "source": "d60"
+      },
+      {
+       "type": "recit",
+       "id": "d60-5",
+       "icon": "palace",
+       "date": "1358-1882",
+       "title": "Le château de Chantilly",
+       "text": "Le château de Chantilly a été construit et reconstruit entre 1358 et 1882.",
+       "source": "d60"
+      },
+      {
+       "type": "quiz",
+       "id": "d60-6",
+       "icon": "book",
+       "question": "Comment s'appellent officiellement les habitants de l'Oise depuis 2004 ?",
+       "choices": [
+        "Les Oisiens",
+        "Les Isariens",
+        "Les Picards",
+        "Les Beauvaisiens"
+       ],
+       "answer": 1,
+       "explanation": "Depuis 2004, les habitants de l'Oise sont officiellement appelés Isariens.",
+       "source": "d60"
+      },
+      {
+       "type": "quiz",
+       "id": "d60-7",
+       "icon": "ballot",
+       "question": "Quelle est la préfecture de l'Oise ?",
+       "choices": [
+        "Compiègne",
+        "Senlis",
+        "Beauvais",
+        "Creil"
+       ],
+       "answer": 2,
+       "explanation": "Beauvais, préfecture de l'Oise, en est aussi la plus grande ville.",
+       "source": "d60"
+      }
+     ]
     },
     {
      "code": "62",
      "name": "Pas-de-Calais",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d62-1",
+       "icon": "bell",
+       "date": "VIIe siècle",
+       "title": "Saint Omer, premier évêque",
+       "text": "Le premier évêque de la région, Audomar, devenu saint Omer, n'y est envoyé qu'au VIIe siècle.",
+       "source": "hNPdC"
+      },
+      {
+       "type": "quiz",
+       "id": "d62-2",
+       "icon": "coin",
+       "question": "Quelle industrie donne à Arras un rayonnement international au XIIe siècle ?",
+       "choices": [
+        "La draperie",
+        "La verrerie",
+        "La faïence",
+        "La sidérurgie"
+       ],
+       "answer": 0,
+       "explanation": "Au XIIe siècle, Arras obtient un rayonnement international grâce à son industrie drapière.",
+       "source": "hNPdC"
+      },
+      {
+       "type": "recit",
+       "id": "d62-3",
+       "icon": "tower",
+       "date": "1553",
+       "title": "Thérouanne rasée",
+       "text": "En 1553, la ville de Thérouanne est rasée sur ordre de Charles Quint.",
+       "source": "hNPdC"
+      },
+      {
+       "type": "quiz",
+       "id": "d62-4",
+       "icon": "sword",
+       "question": "Quelle bataille de 1648, pendant la guerre contre l'Espagne, porte le nom d'une ville du Pas-de-Calais ?",
+       "choices": [
+        "Rocroi",
+        "Lens",
+        "Arras",
+        "Béthune"
+       ],
+       "answer": 1,
+       "explanation": "Les hostilités reprennent entre la France et l'Espagne à partir de 1635 ; la bataille de Lens a lieu en 1648.",
+       "source": "hNPdC"
+      },
+      {
+       "type": "recit",
+       "id": "d62-5",
+       "icon": "crown",
+       "date": "1659",
+       "title": "L'Artois devient français",
+       "text": "Après la guerre franco-espagnole reprise en 1635, l'Artois est annexé par la France en 1659.",
+       "source": "hNPdC"
+      },
+      {
+       "type": "quiz",
+       "id": "d62-6",
+       "icon": "banner",
+       "question": "En quelle année a lieu la grève patriotique des cent mille mineurs du Nord-Pas-de-Calais ?",
+       "choices": [
+        "1936",
+        "1941",
+        "1944",
+        "1948"
+       ],
+       "answer": 1,
+       "explanation": "La grève patriotique des cent mille mineurs se déroule en mai-juin 1941, sous l'Occupation.",
+       "source": "hNPdC"
+      },
+      {
+       "type": "quiz",
+       "id": "d62-7",
+       "icon": "coin",
+       "question": "Que deviennent les compagnies minières du bassin en 1946 ?",
+       "choices": [
+        "Elles fusionnent avec la sidérurgie",
+        "Elles sont nationalisées",
+        "Elles ferment",
+        "Elles sont vendues à l'étranger"
+       ],
+       "answer": 1,
+       "explanation": "En 1946, les compagnies de l'ensemble du bassin minier sont nationalisées.",
+       "source": "hNPdC"
+      }
+     ]
     },
     {
      "code": "80",
      "name": "Somme",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d80-1",
+       "icon": "sword",
+       "date": "Juin 687",
+       "title": "La bataille de Tertry",
+       "text": "Près de Péronne, en juin 687, Pépin de Herstal remporte la bataille de Tertry sur la Neustrie.",
+       "source": "h80"
+      },
+      {
+       "type": "quiz",
+       "id": "d80-2",
+       "icon": "boat",
+       "question": "Quels rois battent les Vikings à Saucourt-en-Vimeu, le 3 août 881 ?",
+       "choices": [
+        "Charles le Chauve et Lothaire",
+        "Louis III et Carloman II",
+        "Eudes et Robert",
+        "Charles le Simple et Raoul"
+       ],
+       "answer": 1,
+       "explanation": "Le 3 août 881, les rois Louis III et Carloman II remportent la bataille de Saucourt-en-Vimeu sur les Vikings.",
+       "source": "h80"
+      },
+      {
+       "type": "recit",
+       "id": "d80-3",
+       "icon": "boat",
+       "date": "1066",
+       "title": "Guillaume à Saint-Valery",
+       "text": "En 1066, avant de conquérir l'Angleterre, Guillaume le Conquérant abrite sa flotte deux semaines dans le port de Saint-Valery-sur-Somme.",
+       "source": "h80"
+      },
+      {
+       "type": "quiz",
+       "id": "d80-4",
+       "icon": "sword",
+       "question": "Quelle bataille de 1346 se déroule dans le Ponthieu ?",
+       "choices": [
+        "Poitiers",
+        "Azincourt",
+        "Crécy",
+        "Formigny"
+       ],
+       "answer": 2,
+       "explanation": "En 1346, le Ponthieu voit l'affrontement terrible de la bataille de Crécy.",
+       "source": "h80"
+      },
+      {
+       "type": "recit",
+       "id": "d80-5",
+       "icon": "scroll",
+       "date": "1475",
+       "title": "Le traité de Picquigny",
+       "text": "En 1475, le traité de Picquigny, conclu entre Édouard IV et Louis XI, met officiellement fin à la guerre de Cent Ans.",
+       "source": "h80"
+      },
+      {
+       "type": "quiz",
+       "id": "d80-6",
+       "icon": "tower",
+       "question": "Quelle place forte de la Somme les Espagnols prennent-ils en 1636 ?",
+       "choices": [
+        "Péronne",
+        "Corbie",
+        "Abbeville",
+        "Ham"
+       ],
+       "answer": 1,
+       "explanation": "En 1636, les Espagnols prennent Corbie, commandée par Antoine Maximilien de Belleforière.",
+       "source": "h80"
+      },
+      {
+       "type": "quiz",
+       "id": "d80-7",
+       "icon": "scale",
+       "question": "Dans quelle ville le chevalier de La Barre est-il supplicié le 1er juillet 1766 ?",
+       "choices": [
+        "Amiens",
+        "Abbeville",
+        "Péronne",
+        "Montdidier"
+       ],
+       "answer": 1,
+       "explanation": "Le chevalier de La Barre est supplicié sur la Grand-Place d'Abbeville le 1er juillet 1766.",
+       "source": "h80"
+      }
+     ]
     }
    ]
   },
@@ -1802,42 +2347,656 @@
     {
      "code": "75",
      "name": "Paris",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d75-1",
+       "icon": "crown",
+       "date": "508",
+       "title": "Paris, capitale de Clovis",
+       "text": "En 486, après sa victoire à Soissons sur Syagrius, Clovis assiège Paris. Il s'y établit en 508 et en fait sa capitale.",
+       "source": "hParis"
+      },
+      {
+       "type": "quiz",
+       "id": "d75-2",
+       "icon": "boat",
+       "question": "En quelle année les Vikings atteignent-ils Paris pour la première fois ?",
+       "choices": [
+        "799",
+        "845",
+        "911",
+        "987"
+       ],
+       "answer": 1,
+       "explanation": "Les Vikings arrivent pour la première fois à Paris en 845. Leurs raids cessent avec le traité de Saint-Clair-sur-Epte, en 911.",
+       "source": "hParis"
+      },
+      {
+       "type": "recit",
+       "id": "d75-3",
+       "icon": "tower",
+       "date": "885",
+       "title": "L'évêque Gozlin défend la ville",
+       "text": "En 885, face à une nouvelle attaque viking, l'évêque de Paris Gozlin fait réparer la muraille gallo-romaine de la Cité.",
+       "source": "hParis"
+      },
+      {
+       "type": "quiz",
+       "id": "d75-4",
+       "icon": "bell",
+       "question": "Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ?",
+       "choices": [
+        "Suger",
+        "Maurice de Sully",
+        "Fulbert",
+        "Gozlin"
+       ],
+       "answer": 1,
+       "explanation": "En 1163, l'évêque Maurice de Sully entreprend l'édification d'une cathédrale : Notre-Dame.",
+       "source": "hParis"
+      },
+      {
+       "type": "recit",
+       "id": "d75-5",
+       "icon": "scroll",
+       "date": "1268",
+       "title": "Le Livre des métiers",
+       "text": "En 1268, le prévôt Étienne Boileau organise et codifie les métiers de la capitale, alors l'une des plus grandes villes d'Occident.",
+       "source": "hParis"
+      },
+      {
+       "type": "quiz",
+       "id": "d75-6",
+       "icon": "skull",
+       "question": "Quelle épidémie décime la population parisienne en 1348 ?",
+       "choices": [
+        "La variole",
+        "Le choléra",
+        "La peste noire",
+        "La grippe"
+       ],
+       "answer": 2,
+       "explanation": "En 1348, la peste noire décime la population de Paris, comme celle de toute l'Europe.",
+       "source": "hParis"
+      },
+      {
+       "type": "quiz",
+       "id": "d75-7",
+       "icon": "palace",
+       "question": "Quel roi fixe officiellement sa résidence à Paris en 1528 ?",
+       "choices": [
+        "Louis XII",
+        "François Ier",
+        "Henri II",
+        "Charles IX"
+       ],
+       "answer": 1,
+       "explanation": "En 1528, François Ier fixe officiellement sa résidence à Paris.",
+       "source": "hParis"
+      }
+     ]
     },
     {
      "code": "77",
      "name": "Seine-et-Marne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d77-1",
+       "icon": "bison",
+       "date": "Il y a 12 300 ans",
+       "title": "Les chasseurs de Pincevent",
+       "text": "Sur le site de Pincevent, en Seine-et-Marne, les fouilles ont révélé une occupation humaine vieille d'environ 12 300 ans.",
+       "source": "h77"
+      },
+      {
+       "type": "quiz",
+       "id": "d77-2",
+       "icon": "crown",
+       "question": "Quel mariage fait entrer la Brie dans le domaine royal en 1285 ?",
+       "choices": [
+        "Louis IX et Marguerite de Provence",
+        "Philippe le Bel et Jeanne de Navarre",
+        "Louis VII et Aliénor d'Aquitaine",
+        "Charles VIII et Anne de Bretagne"
+       ],
+       "answer": 1,
+       "explanation": "La Brie rejoint le domaine royal en 1285 avec le mariage de Philippe le Bel et de Jeanne de Navarre.",
+       "source": "h77"
+      },
+      {
+       "type": "recit",
+       "id": "d77-3",
+       "icon": "banner",
+       "date": "1358",
+       "title": "La Jacquerie",
+       "text": "En 1358, l'instabilité née de la guerre pousse les paysans au soulèvement sous la conduite de Guillaume Callet.",
+       "source": "h77"
+      },
+      {
+       "type": "quiz",
+       "id": "d77-4",
+       "icon": "dagger",
+       "question": "Quel duc de Bourgogne est assassiné sur le pont de Montereau en 1419 ?",
+       "choices": [
+        "Philippe le Hardi",
+        "Jean sans Peur",
+        "Philippe le Bon",
+        "Charles le Téméraire"
+       ],
+       "answer": 1,
+       "explanation": "En 1419, Jean sans Peur, duc de Bourgogne, est assassiné sur le pont de Montereau.",
+       "source": "h77"
+      },
+      {
+       "type": "recit",
+       "id": "d77-5",
+       "icon": "tower",
+       "date": "1420",
+       "title": "Le siège de Melun",
+       "text": "En 1420, Melun soutient un siège mémorable face aux Anglais et aux Bourguignons, en pleine guerre de Cent Ans.",
+       "source": "h77"
+      },
+      {
+       "type": "quiz",
+       "id": "d77-6",
+       "icon": "dagger",
+       "question": "Lors de quel événement de 1572 les protestants de Meaux sont-ils massacrés ?",
+       "choices": [
+        "La conjuration d'Amboise",
+        "La Saint-Barthélemy",
+        "Le massacre de Wassy",
+        "La journée des Barricades"
+       ],
+       "answer": 1,
+       "explanation": "Les protestants de Meaux sont massacrés à l'occasion de la Saint-Barthélemy, en 1572. La paix religieuse revient en 1598 avec l'édit de Nantes.",
+       "source": "h77"
+      }
+     ]
     },
     {
      "code": "78",
      "name": "Yvelines",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d78-1",
+       "icon": "book",
+       "date": "Septembre 1561",
+       "title": "Le colloque de Poissy",
+       "text": "Du 9 au 26 septembre 1561, catholiques et protestants se réunissent à Poissy pour tenter de s'entendre : c'est le colloque de Poissy.",
+       "source": "h78"
+      },
+      {
+       "type": "quiz",
+       "id": "d78-2",
+       "icon": "scroll",
+       "question": "Quel édit Catherine de Médicis fait-elle signer à Charles IX le 17 janvier 1562 ?",
+       "choices": [
+        "L'édit de Nantes",
+        "L'édit de Saint-Germain",
+        "L'édit de Fontainebleau",
+        "L'édit d'Amboise"
+       ],
+       "answer": 1,
+       "explanation": "Le 17 janvier 1562, Catherine de Médicis fait signer au jeune Charles IX l'édit de Saint-Germain.",
+       "source": "h78"
+      },
+      {
+       "type": "recit",
+       "id": "d78-3",
+       "icon": "palace",
+       "date": "1682",
+       "title": "La Cour s'installe à Versailles",
+       "text": "Après les travaux engagés sur le château bâti par son père Louis XIII, Louis XIV décide en 1682 de transférer la Cour à Versailles.",
+       "source": "h78"
+      },
+      {
+       "type": "quiz",
+       "id": "d78-4",
+       "icon": "coin",
+       "question": "Qui crée en 1760 la manufacture de toiles imprimées de Jouy-en-Josas ?",
+       "choices": [
+        "Jacquard",
+        "Oberkampf",
+        "Réveillon",
+        "Colbert"
+       ],
+       "answer": 1,
+       "explanation": "Christophe-Philippe Oberkampf crée en 1760 à Jouy-en-Josas la manufacture de toiles imprimées, d'où la « toile de Jouy ».",
+       "source": "h78"
+      },
+      {
+       "type": "recit",
+       "id": "d78-5",
+       "icon": "crown",
+       "date": "2 août 1830",
+       "title": "Charles X abdique à Rambouillet",
+       "text": "Après les Trois Glorieuses, Charles X, retiré au château de Rambouillet, abdique le 2 août 1830.",
+       "source": "h78"
+      },
+      {
+       "type": "quiz",
+       "id": "d78-6",
+       "icon": "palace",
+       "question": "Quel roi inaugure le musée historique du château de Versailles le 10 juin 1837 ?",
+       "choices": [
+        "Charles X",
+        "Louis XVIII",
+        "Louis-Philippe",
+        "Napoléon III"
+       ],
+       "answer": 2,
+       "explanation": "Le 10 juin 1837, le roi Louis-Philippe inaugure le musée historique installé dans le château de Versailles.",
+       "source": "h78"
+      },
+      {
+       "type": "quiz",
+       "id": "d78-7",
+       "icon": "ballot",
+       "question": "Quand le département des Yvelines est-il officiellement créé ?",
+       "choices": [
+        "1er janvier 1790",
+        "1er janvier 1946",
+        "1er janvier 1968",
+        "1er janvier 1982"
+       ],
+       "answer": 2,
+       "explanation": "Issu du découpage de la Seine-et-Oise, le département des Yvelines est officiellement créé le 1er janvier 1968.",
+       "source": "h78"
+      }
+     ]
     },
     {
      "code": "91",
      "name": "Essonne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d91-1",
+       "icon": "sword",
+       "date": "604",
+       "title": "La première bataille d'Étampes",
+       "text": "En 604, les rois mérovingiens Clotaire II et Thierry II s'affrontent près d'Étampes : c'est la première bataille d'Étampes.",
+       "source": "d91"
+      },
+      {
+       "type": "quiz",
+       "id": "d91-2",
+       "icon": "scroll",
+       "question": "Avec quel royaume le traité de Corbeil fixe-t-il les limites de la France en 1258 ?",
+       "choices": [
+        "L'Angleterre",
+        "La Castille",
+        "L'Aragon",
+        "La Navarre"
+       ],
+       "answer": 2,
+       "explanation": "Scellé en 1258, le traité de Corbeil fixe les limites entre la France et l'Aragon.",
+       "source": "d91"
+      },
+      {
+       "type": "recit",
+       "id": "d91-3",
+       "icon": "sword",
+       "date": "1465",
+       "title": "La bataille de Montlhéry",
+       "text": "En 1465, Louis XI affronte à Montlhéry les troupes de Charles le Téméraire.",
+       "source": "d91"
+      },
+      {
+       "type": "quiz",
+       "id": "d91-4",
+       "icon": "helmet",
+       "question": "Quel maréchal remporte la seconde bataille d'Étampes, en 1652, pendant la Fronde ?",
+       "choices": [
+        "Condé",
+        "Turenne",
+        "Vauban",
+        "Villars"
+       ],
+       "answer": 1,
+       "explanation": "La seconde bataille d'Étampes, en 1652, mène à la victoire de Turenne.",
+       "source": "d91"
+      },
+      {
+       "type": "recit",
+       "id": "d91-5",
+       "icon": "radio",
+       "date": "1909",
+       "title": "Port-Aviation",
+       "text": "En 1909, Viry-Châtillon accueille à Port-Aviation le premier aéroport organisé du monde.",
+       "source": "d91"
+      },
+      {
+       "type": "quiz",
+       "id": "d91-6",
+       "icon": "ballot",
+       "question": "Quelle ville est le chef-lieu de l'Essonne, créée le 1er janvier 1968 ?",
+       "choices": [
+        "Corbeil-Essonnes",
+        "Étampes",
+        "Évry-Courcouronnes",
+        "Palaiseau"
+       ],
+       "answer": 2,
+       "explanation": "Le département de l'Essonne est officiellement créé le 1er janvier 1968 ; son chef-lieu est Évry-Courcouronnes.",
+       "source": "d91"
+      }
+     ]
     },
     {
      "code": "92",
      "name": "Hauts-de-Seine",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d92-1",
+       "icon": "bicorne",
+       "date": "1799",
+       "title": "Le coup d'État à Saint-Cloud",
+       "text": "C'est à l'Orangerie de Saint-Cloud que Napoléon Bonaparte conquiert le pouvoir lors du coup d'État du 18 Brumaire.",
+       "source": "h92"
+      },
+      {
+       "type": "quiz",
+       "id": "d92-2",
+       "icon": "coin",
+       "question": "Quelle ville des Hauts-de-Seine est connue pour sa manufacture de céramique depuis le XVIIIe siècle ?",
+       "choices": [
+        "Sèvres",
+        "Boulogne",
+        "Nanterre",
+        "Meudon"
+       ],
+       "answer": 0,
+       "explanation": "Parmi les activités du territoire au XVIIIe siècle figure la manufacture de céramique de Sèvres.",
+       "source": "h92"
+      },
+      {
+       "type": "recit",
+       "id": "d92-3",
+       "icon": "scroll",
+       "date": "1790-1795",
+       "title": "Entre Paris et Seine-et-Oise",
+       "text": "De 1790 à 1795, le territoire des Hauts-de-Seine est partagé entre le département de Paris et celui de Seine-et-Oise.",
+       "source": "h92"
+      },
+      {
+       "type": "quiz",
+       "id": "d92-4",
+       "icon": "scroll",
+       "question": "Quel nouveau nom le département de Paris reçoit-il en 1795 ?",
+       "choices": [
+        "Département de l'Île-de-France",
+        "Département de la Seine",
+        "Département de Seine-et-Oise",
+        "Département de Paris-Seine"
+       ],
+       "answer": 1,
+       "explanation": "Le département de Paris est rebaptisé « département de la Seine » en 1795.",
+       "source": "h92"
+      },
+      {
+       "type": "recit",
+       "id": "d92-5",
+       "icon": "ballot",
+       "date": "1964-1968",
+       "title": "La naissance du département",
+       "text": "La loi du 10 juillet 1964 portant réorganisation de la région parisienne crée les Hauts-de-Seine, qui naissent effectivement en 1968.",
+       "source": "h92"
+      },
+      {
+       "type": "quiz",
+       "id": "d92-6",
+       "icon": "train",
+       "question": "Quand débute le développement industriel du territoire des Hauts-de-Seine ?",
+       "choices": [
+        "Sous Louis XIV",
+        "Sous la Restauration et la monarchie de Juillet",
+        "Après 1945",
+        "Sous la Ve République"
+       ],
+       "answer": 1,
+       "explanation": "Il faut attendre la Restauration et la monarchie de Juillet pour que débute le développement industriel.",
+       "source": "h92"
+      }
+     ]
     },
     {
      "code": "93",
      "name": "Seine-Saint-Denis",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d93-1",
+       "icon": "coin",
+       "date": "VIIe siècle",
+       "title": "La foire du Lendit",
+       "text": "Selon un diplôme de fondation daté de 629, la foire du Lendit, près de Saint-Denis, aurait été créée par le roi Dagobert Ier.",
+       "source": "h93"
+      },
+      {
+       "type": "quiz",
+       "id": "d93-2",
+       "icon": "crown",
+       "question": "Quel roi fait placer vers 630 les reliques de saint Denis dans l'église ?",
+       "choices": [
+        "Clovis",
+        "Dagobert Ier",
+        "Pépin le Bref",
+        "Charlemagne"
+       ],
+       "answer": 1,
+       "explanation": "Vers 630, Dagobert Ier fait placer les corps de saint Denis et de ses compagnons dans l'église.",
+       "source": "h93"
+      },
+      {
+       "type": "recit",
+       "id": "d93-3",
+       "icon": "bell",
+       "date": "1140",
+       "title": "Suger transforme l'abbatiale",
+       "text": "Entre 1135 et 1144, l'abbé Suger agrandit l'abbatiale de Saint-Denis ; en 1140, il fait édifier un nouveau massif occidental.",
+       "source": "h93"
+      },
+      {
+       "type": "quiz",
+       "id": "d93-4",
+       "icon": "skull",
+       "question": "Quel sarcophage royal découvre-t-on à Saint-Denis en 1959 ?",
+       "choices": [
+        "Celui de Clotilde",
+        "Celui de Frédégonde",
+        "Celui de la reine Arégonde",
+        "Celui de Brunehaut"
+       ],
+       "answer": 2,
+       "explanation": "La découverte en 1959 du sarcophage de la reine Arégonde a éclairé l'histoire mérovingienne de Saint-Denis.",
+       "source": "h93"
+      },
+      {
+       "type": "recit",
+       "id": "d93-5",
+       "icon": "coin",
+       "date": "1556-1793",
+       "title": "La fin du Lendit",
+       "text": "En 1556, un arrêt d'Henri II déplace la foire du Lendit à l'intérieur de Saint-Denis. Elle disparaît en 1793.",
+       "source": "h93"
+      },
+      {
+       "type": "quiz",
+       "id": "d93-6",
+       "icon": "train",
+       "question": "Quelle ligne de tramway favorise depuis 1992 les liaisons entre banlieues ?",
+       "choices": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+       ],
+       "answer": 0,
+       "explanation": "Le tramway T1 favorise depuis 1992 les liaisons entre banlieues en Seine-Saint-Denis.",
+       "source": "h93"
+      }
+     ]
     },
     {
      "code": "94",
      "name": "Val-de-Marne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d94-1",
+       "icon": "tower",
+       "date": "XIVe siècle",
+       "title": "Le donjon de Vincennes",
+       "text": "Le donjon de Vincennes, espace d'habitation voulu par Charles V, s'élève à 50 mètres au-dessus de la cour.",
+       "source": "vincennes"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-2",
+       "icon": "crown",
+       "question": "Quel futur roi est détenu au donjon de Vincennes en 1574 ?",
+       "choices": [
+        "Louis XIII",
+        "Henri IV",
+        "Henri III",
+        "Louis XIV"
+       ],
+       "answer": 1,
+       "explanation": "Parmi les détenus célèbres du donjon figurent Jean Pic de la Mirandole (1488) et Henri IV (1574).",
+       "source": "vincennes"
+      },
+      {
+       "type": "recit",
+       "id": "d94-3",
+       "icon": "scroll",
+       "date": "1790-1795",
+       "title": "Un territoire partagé",
+       "text": "De 1790 à 1795, le territoire du Val-de-Marne est partagé entre le département de Paris et celui de Seine-et-Oise.",
+       "source": "h94"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-4",
+       "icon": "ballot",
+       "question": "Quel parti obtient 41,9 % des suffrages aux premières élections cantonales du Val-de-Marne, en 1967 ?",
+       "choices": [
+        "La SFIO",
+        "Le PCF",
+        "Les gaullistes",
+        "Le MRP"
+       ],
+       "answer": 1,
+       "explanation": "Le premier conseil général est élu en 1967 ; le PCF y obtient 41,9 % des suffrages exprimés.",
+       "source": "h94"
+      },
+      {
+       "type": "recit",
+       "id": "d94-5",
+       "icon": "scale",
+       "date": "1964-1974",
+       "title": "Les premiers préfets",
+       "text": "Paul Camous est préfet délégué du Val-de-Marne de 1964 à 1967, puis Lucien Lanier en est le préfet de 1967 à 1974.",
+       "source": "h94"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-6",
+       "icon": "ballot",
+       "question": "Qui remplace Gaston Viens à la présidence du conseil général en 1970 ?",
+       "choices": [
+        "Michel Germa",
+        "Roland Nungesser",
+        "Lucien Lanier",
+        "Paul Camous"
+       ],
+       "answer": 1,
+       "explanation": "En 1970, l'UDR Roland Nungesser devient président du conseil général à la place du communiste Gaston Viens.",
+       "source": "h94"
+      }
+     ]
     },
     {
      "code": "95",
      "name": "Val-d'Oise",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d95-1",
+       "icon": "bell",
+       "date": "1228-1235",
+       "title": "L'abbaye de Royaumont",
+       "text": "L'abbaye de Royaumont est construite entre 1228 et 1235 sous l'égide de Saint Louis. Elle reste cistercienne jusqu'à la Révolution.",
+       "source": "royaumont"
+      },
+      {
+       "type": "quiz",
+       "id": "d95-2",
+       "icon": "helmet",
+       "question": "Que devient l'abbaye de Royaumont à partir de décembre 1914 ?",
+       "choices": [
+        "Une caserne",
+        "Un hôpital de la Croix-Rouge",
+        "Une prison",
+        "Une usine d'armement"
+       ],
+       "answer": 1,
+       "explanation": "Ses propriétaires la mettent à la disposition de la Croix-Rouge française en décembre 1914 pour y ouvrir un hôpital.",
+       "source": "royaumont"
+      },
+      {
+       "type": "recit",
+       "id": "d95-3",
+       "icon": "sun",
+       "date": "20 mai 1890",
+       "title": "Van Gogh à Auvers-sur-Oise",
+       "text": "Sur recommandation de son frère Théo, Vincent van Gogh s'installe le 20 mai 1890 à Auvers-sur-Oise. Il y meurt le 29 juillet 1890, à 37 ans.",
+       "source": "gachet"
+      },
+      {
+       "type": "quiz",
+       "id": "d95-4",
+       "icon": "quill",
+       "question": "Quel médecin, ami des peintres, accueille Van Gogh à Auvers-sur-Oise ?",
+       "choices": [
+        "Le docteur Gachet",
+        "Le docteur Rey",
+        "Le docteur Charcot",
+        "Le docteur Pozzi"
+       ],
+       "answer": 0,
+       "explanation": "Van Gogh écrit avoir trouvé « un véritable ami » en la personne du docteur Gachet, dont la maison reçut aussi Cézanne et Pissarro.",
+       "source": "gachet"
+      },
+      {
+       "type": "recit",
+       "id": "d95-5",
+       "icon": "palace",
+       "date": "1970",
+       "title": "La préfecture de Cergy",
+       "text": "L'hôtel de préfecture du Val-d'Oise, bâti à Cergy entre 1967 et 1970 sur les plans d'Henry Bernard, est inauguré en juillet 1970.",
+       "source": "pref95"
+      },
+      {
+       "type": "quiz",
+       "id": "d95-6",
+       "icon": "ballot",
+       "question": "Quand la création du Val-d'Oise devient-elle effective ?",
+       "choices": [
+        "1er janvier 1964",
+        "1er janvier 1968",
+        "1er janvier 1972",
+        "1er janvier 1982"
+       ],
+       "answer": 1,
+       "explanation": "Prévue par la réorganisation de la région parisienne, la création du département n'est devenue effective que le 1er janvier 1968.",
+       "source": "pref95"
+      }
+     ]
     }
    ]
   },
@@ -1973,27 +3132,452 @@
     {
      "code": "14",
      "name": "Calvados",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d14-1",
+       "icon": "bell",
+       "date": "Vers 1064",
+       "title": "L'abbaye aux Hommes",
+       "text": "Vers 1064, Guillaume de Normandie, futur Conquérant, décide la fondation d'une abbaye à Caen : l'abbaye aux Hommes.",
+       "source": "abbayeHommes"
+      },
+      {
+       "type": "quiz",
+       "id": "d14-2",
+       "icon": "skull",
+       "question": "Où Guillaume le Conquérant est-il inhumé ?",
+       "choices": [
+        "À la cathédrale de Rouen",
+        "À l'abbaye de Westminster",
+        "En l'église Saint-Étienne de Caen",
+        "Au Mont-Saint-Michel"
+       ],
+       "answer": 2,
+       "explanation": "Le corps de Guillaume est transporté à Caen pour être inhumé dans l'église Saint-Étienne, abbatiale de l'abbaye aux Hommes.",
+       "source": "abbayeHommes"
+      },
+      {
+       "type": "recit",
+       "id": "d14-3",
+       "icon": "scroll",
+       "date": "Depuis 1983",
+       "title": "La tapisserie de Bayeux",
+       "text": "Longue de 68,38 mètres, la tapisserie de Bayeux est présentée depuis 1983 au centre Guillaume-le-Conquérant, à Bayeux.",
+       "source": "bayeux"
+      },
+      {
+       "type": "quiz",
+       "id": "d14-4",
+       "icon": "book",
+       "question": "À quel registre de l'Unesco la tapisserie de Bayeux est-elle inscrite depuis 2007 ?",
+       "choices": [
+        "Patrimoine mondial",
+        "Mémoire du monde",
+        "Patrimoine immatériel",
+        "Réserves de biosphère"
+       ],
+       "answer": 1,
+       "explanation": "La tapisserie est inscrite depuis 2007 au registre international Mémoire du monde de l'Unesco.",
+       "source": "bayeux"
+      },
+      {
+       "type": "recit",
+       "id": "d14-5",
+       "icon": "bell",
+       "date": "1888",
+       "title": "Thérèse au carmel de Lisieux",
+       "text": "En 1888, Thérèse Martin entre au carmel de Lisieux à quinze ans et trois mois. Elle est canonisée en 1925 par Pie XI.",
+       "source": "therese"
+      },
+      {
+       "type": "quiz",
+       "id": "d14-6",
+       "icon": "ballot",
+       "question": "Avec quels départements le Calvados forme-t-il la Basse-Normandie en 1956 ?",
+       "choices": [
+        "L'Eure et la Seine-Maritime",
+        "L'Orne et la Manche",
+        "La Sarthe et la Mayenne",
+        "La Manche et l'Eure"
+       ],
+       "answer": 1,
+       "explanation": "En 1956, le Calvados est regroupé avec l'Orne et la Manche au sein de la région de Basse-Normandie.",
+       "source": "d14"
+      },
+      {
+       "type": "quiz",
+       "id": "d14-7",
+       "icon": "palace",
+       "question": "Qu'abritent les bâtiments de l'abbaye aux Hommes depuis les années 1960 ?",
+       "choices": [
+        "Un musée",
+        "Le lycée Malherbe",
+        "L'hôtel de ville de Caen",
+        "La préfecture"
+       ],
+       "answer": 2,
+       "explanation": "Les bâtiments conventuels de l'abbaye aux Hommes abritent depuis les années 1960 l'hôtel de ville de Caen.",
+       "source": "abbayeHommes"
+      }
+     ]
     },
     {
      "code": "27",
      "name": "Eure",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d27-1",
+       "icon": "tower",
+       "date": "1196-1198",
+       "title": "Château-Gaillard",
+       "text": "Le roi d'Angleterre et duc de Normandie Richard Cœur de Lion fait bâtir Château-Gaillard en moins de deux ans : les travaux sont achevés en 1198.",
+       "source": "chGaillard"
+      },
+      {
+       "type": "quiz",
+       "id": "d27-2",
+       "icon": "crown",
+       "question": "Quel roi de France prend Château-Gaillard en 1204 ?",
+       "choices": [
+        "Louis VII",
+        "Philippe Auguste",
+        "Louis VIII",
+        "Saint Louis"
+       ],
+       "answer": 1,
+       "explanation": "Philippe Auguste entreprend le siège en septembre ; le château est pris en 1204.",
+       "source": "chGaillard"
+      },
+      {
+       "type": "recit",
+       "id": "d27-3",
+       "icon": "sun",
+       "date": "1890-1897",
+       "title": "Monet à Giverny",
+       "text": "Claude Monet achète sa propriété de Giverny en 1890. En 1893, il acquiert le terrain du futur « Jardin d'eau » et commence Les Nymphéas en 1897.",
+       "source": "giverny"
+      },
+      {
+       "type": "quiz",
+       "id": "d27-4",
+       "icon": "sun",
+       "question": "En quelle année la maison de Monet à Giverny ouvre-t-elle au public ?",
+       "choices": [
+        "1926",
+        "1966",
+        "1980",
+        "2000"
+       ],
+       "answer": 2,
+       "explanation": "En 1980, la Fondation Claude Monet est créée et la propriété ouvre ses portes au public le 1er juin.",
+       "source": "giverny"
+      },
+      {
+       "type": "recit",
+       "id": "d27-5",
+       "icon": "ballot",
+       "date": "1793",
+       "title": "Évreux perd puis retrouve le chef-lieu",
+       "text": "En 1793, Évreux cède le chef-lieu de l'Eure à Bernay, puis le récupère avant la fin de la même année.",
+       "source": "h27"
+      },
+      {
+       "type": "quiz",
+       "id": "d27-6",
+       "icon": "helmet",
+       "question": "Quelles troupes occupent l'Eure après Waterloo, jusqu'en novembre 1818 ?",
+       "choices": [
+        "Britanniques",
+        "Russes",
+        "Prussiennes",
+        "Autrichiennes"
+       ],
+       "answer": 2,
+       "explanation": "Après Waterloo, l'Eure est occupée par les troupes prussiennes jusqu'en novembre 1818.",
+       "source": "h27"
+      },
+      {
+       "type": "quiz",
+       "id": "d27-7",
+       "icon": "bicorne",
+       "question": "Après quel événement l'Eure est-elle placée en état de siège ?",
+       "choices": [
+        "La révolution de 1848",
+        "Le coup d'État du 2 décembre 1851",
+        "La Commune de 1871",
+        "La crise du 16 mai 1877"
+       ],
+       "answer": 1,
+       "explanation": "Après le coup d'État du 2 décembre 1851, l'Eure est placée en état de siège ; moins d'une centaine d'opposants sont arrêtés.",
+       "source": "h27"
+      }
+     ]
     },
     {
      "code": "50",
      "name": "Manche",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d50-1",
+       "icon": "shield",
+       "date": "56 av. J.-C.",
+       "title": "Viridovix face à Rome",
+       "text": "En 56 av. J.-C., la région est envahie par les Romains, qui l'emportent sur les troupes de Viridovix.",
+       "source": "d50"
+      },
+      {
+       "type": "quiz",
+       "id": "d50-2",
+       "icon": "crown",
+       "question": "À qui Charles le Chauve concède-t-il l'Avranchin et le Cotentin en 867 ?",
+       "choices": [
+        "À Rollon",
+        "À Salomon, roi de Bretagne",
+        "À Robert le Fort",
+        "À Nominoë"
+       ],
+       "answer": 1,
+       "explanation": "En 867, Charles le Chauve concède l'Avranchin et le Cotentin au roi Salomon de Bretagne.",
+       "source": "d50"
+      },
+      {
+       "type": "recit",
+       "id": "d50-3",
+       "icon": "boat",
+       "date": "933",
+       "title": "Les Normands prennent la Manche",
+       "text": "En 933, les Normands conquièrent le territoire de la Manche au détriment des Vikings de Bretagne.",
+       "source": "d50"
+      },
+      {
+       "type": "quiz",
+       "id": "d50-4",
+       "icon": "banner",
+       "question": "Quelle révolte populaire éclate en Normandie en 1639 ?",
+       "choices": [
+        "Les Croquants",
+        "Les Nu-pieds",
+        "Les Bonnets rouges",
+        "Les Camisards"
+       ],
+       "answer": 1,
+       "explanation": "La Manche est touchée par la révolte des Nu-pieds en 1639.",
+       "source": "d50"
+      },
+      {
+       "type": "recit",
+       "id": "d50-5",
+       "icon": "ballot",
+       "date": "1796",
+       "title": "Saint-Lô, chef-lieu",
+       "text": "Le chef-lieu du département est déplacé à Saint-Lô en 1796. La ville est toujours la préfecture de la Manche.",
+       "source": "d50"
+      },
+      {
+       "type": "quiz",
+       "id": "d50-6",
+       "icon": "train",
+       "question": "Quelle ligne ferroviaire est inaugurée en 1858 ?",
+       "choices": [
+        "Caen – Rouen",
+        "Cherbourg – Paris",
+        "Granville – Rennes",
+        "Saint-Lô – Coutances"
+       ],
+       "answer": 1,
+       "explanation": "En 1858 est inaugurée la ligne ferroviaire reliant Cherbourg à Paris.",
+       "source": "d50"
+      },
+      {
+       "type": "quiz",
+       "id": "d50-7",
+       "icon": "tower",
+       "question": "Quelle ville de la Manche est occupée par les Anglais de 1378 à 1393 ?",
+       "choices": [
+        "Avranches",
+        "Coutances",
+        "Cherbourg",
+        "Granville"
+       ],
+       "answer": 2,
+       "explanation": "Cherbourg est occupée par les Anglais de 1378 à 1393.",
+       "source": "d50"
+      }
+     ]
     },
     {
      "code": "61",
      "name": "Orne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d61-1",
+       "icon": "scroll",
+       "date": "1790",
+       "title": "Le nom d'un fleuve",
+       "text": "Le département porte depuis 1790 le nom de l'Orne, fleuve qui y prend sa source.",
+       "source": "d61"
+      },
+      {
+       "type": "quiz",
+       "id": "d61-2",
+       "icon": "ballot",
+       "question": "Quelle est la préfecture de l'Orne ?",
+       "choices": [
+        "Argentan",
+        "Flers",
+        "Alençon",
+        "Mortagne-au-Perche"
+       ],
+       "answer": 2,
+       "explanation": "Sa préfecture est Alençon.",
+       "source": "d61"
+      },
+      {
+       "type": "recit",
+       "id": "d61-3",
+       "icon": "bell",
+       "date": "XIXe siècle",
+       "title": "Thérèse, née à Alençon",
+       "text": "Thérèse Martin, future sainte Thérèse de Lisieux, naît au 36, rue Saint-Blaise à Alençon.",
+       "source": "therese"
+      },
+      {
+       "type": "quiz",
+       "id": "d61-4",
+       "icon": "book",
+       "question": "Quel pape proclame Thérèse, née à Alençon, docteur de l'Église en 1997 ?",
+       "choices": [
+        "Paul VI",
+        "Jean-Paul II",
+        "Benoît XVI",
+        "Pie XII"
+       ],
+       "answer": 1,
+       "explanation": "Pour le centenaire de sa mort, en 1997, Jean-Paul II la proclame 33e docteur de l'Église.",
+       "source": "therese"
+      },
+      {
+       "type": "recit",
+       "id": "d61-5",
+       "icon": "helmet",
+       "date": "1944",
+       "title": "Chambois ferme la poche",
+       "text": "Pendant la bataille de Normandie, la prise du village de Chambois par les Alliés permet de fermer la poche de Falaise.",
+       "source": "chambois"
+      },
+      {
+       "type": "quiz",
+       "id": "d61-6",
+       "icon": "helmet",
+       "question": "Quelles armées alliées encerclent les troupes allemandes dans la poche de Falaise ?",
+       "choices": [
+        "Britanniques et Français",
+        "Américains, Canadiens et Polonais",
+        "Américains et Britanniques seulement",
+        "Canadiens et Français"
+       ],
+       "answer": 1,
+       "explanation": "Les troupes allemandes sont encerclées par les Américains, les Canadiens et les Polonais.",
+       "source": "chambois"
+      },
+      {
+       "type": "quiz",
+       "id": "d61-7",
+       "icon": "helmet",
+       "question": "Quelles troupes occupent l'Orne après Waterloo ?",
+       "choices": [
+        "Britanniques",
+        "Prussiennes",
+        "Russes",
+        "Autrichiennes"
+       ],
+       "answer": 1,
+       "explanation": "Après Waterloo, le département est occupé par les troupes prussiennes.",
+       "source": "d61"
+      }
+     ]
     },
     {
      "code": "76",
      "name": "Seine-Maritime",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d76-1",
+       "icon": "scroll",
+       "date": "4 mars 1790",
+       "title": "La Seine-Inférieure",
+       "text": "Le département de la Seine-Inférieure est créé le 4 mars 1790 à partir d'une partie de la province de Normandie.",
+       "source": "d76"
+      },
+      {
+       "type": "quiz",
+       "id": "d76-2",
+       "icon": "scroll",
+       "question": "Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ?",
+       "choices": [
+        "Basse-Seine",
+        "Seine-Inférieure",
+        "Pays de Caux",
+        "Haute-Seine"
+       ],
+       "answer": 1,
+       "explanation": "Le 18 janvier 1955, la Seine-Inférieure prend le nom de Seine-Maritime.",
+       "source": "d76"
+      },
+      {
+       "type": "recit",
+       "id": "d76-3",
+       "icon": "helmet",
+       "date": "1815-1818",
+       "title": "L'occupation britannique",
+       "text": "Après Waterloo, le département est occupé par les troupes britanniques de juin 1815 à novembre 1818.",
+       "source": "d76"
+      },
+      {
+       "type": "quiz",
+       "id": "d76-4",
+       "icon": "helmet",
+       "question": "Quelle division mène le raid de Dieppe du 19 août 1942 ?",
+       "choices": [
+        "La 1re division blindée polonaise",
+        "La 2e division d'infanterie canadienne",
+        "La 2e DB de Leclerc",
+        "La 82e division aéroportée"
+       ],
+       "answer": 1,
+       "explanation": "À l'aube du 19 août 1942, la 2e division d'infanterie canadienne débarque à Dieppe.",
+       "source": "dieppe"
+      },
+      {
+       "type": "recit",
+       "id": "d76-5",
+       "icon": "boat",
+       "date": "19 août 1942",
+       "title": "L'opération Jubilee",
+       "text": "Le raid de Dieppe, ou opération Jubilee, tente un débarquement sur la côte normande. L'opération se solde par un cuisant échec.",
+       "source": "dieppe"
+      },
+      {
+       "type": "quiz",
+       "id": "d76-6",
+       "icon": "ballot",
+       "question": "Quelle est la préfecture de la Seine-Maritime ?",
+       "choices": [
+        "Le Havre",
+        "Dieppe",
+        "Rouen",
+        "Fécamp"
+       ],
+       "answer": 2,
+       "explanation": "La préfecture de la Seine-Maritime est Rouen.",
+       "source": "d76"
+      }
+     ]
     }
    ]
   },
