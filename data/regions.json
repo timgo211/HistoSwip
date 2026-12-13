@@ -260,6 +260,10 @@
    "label": "« Finistère », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Finistere"
   },
+  "d33": {
+   "label": "« Gironde (département) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Gironde_(d%C3%A9partement)"
+  },
   "d50": {
    "label": "« Manche (département) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Manche_(d%C3%A9partement)"
@@ -356,6 +360,18 @@
    "label": "« Assassinat d'Henri de Guise », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_de_Guise"
   },
+  "h04": {
+   "label": "« Histoire des Alpes-de-Haute-Provence », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Alpes-de-Haute-Provence"
+  },
+  "h05": {
+   "label": "« Histoire des Hautes-Alpes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Hautes-Alpes"
+  },
+  "h06": {
+   "label": "« Histoire des Alpes-Maritimes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Alpes-Maritimes"
+  },
   "h08": {
    "label": "« Histoire du département des Ardennes », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Ardennes"
@@ -363,6 +379,26 @@
   "h10": {
    "label": "« Histoire de l'Aube », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Aube"
+  },
+  "h16": {
+   "label": "« Histoire de la Charente », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Charente"
+  },
+  "h17": {
+   "label": "« Histoire de la Charente-Maritime », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Charente-Maritime"
+  },
+  "h19": {
+   "label": "« Histoire de la Corrèze », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Corr%C3%A8ze"
+  },
+  "h23": {
+   "label": "« Histoire de la Creuse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Creuse"
+  },
+  "h24": {
+   "label": "« Histoire de la Dordogne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Dordogne"
   },
   "h25": {
    "label": "« Histoire du Doubs », Wikipédia (fr)",
@@ -388,6 +424,10 @@
    "label": "« Histoire du département du Jura », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_du_Jura"
   },
+  "h40": {
+   "label": "« Histoire des Landes », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Landes"
+  },
   "h41": {
    "label": "« Histoire de Loir-et-Cher », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Loir-et-Cher"
@@ -399,6 +439,10 @@
   "h45": {
    "label": "« Histoire du Loiret », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Loiret"
+  },
+  "h47": {
+   "label": "« Histoire du Lot-et-Garonne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Lot-et-Garonne"
   },
   "h49": {
    "label": "« Histoire de Maine-et-Loire », Wikipédia (fr)",
@@ -436,6 +480,10 @@
    "label": "« Histoire de la Nièvre », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Ni%C3%A8vre"
   },
+  "h64": {
+   "label": "« Histoire des Pyrénées-Atlantiques », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques"
+  },
   "h67": {
    "label": "« Histoire du Bas-Rhin », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Bas-Rhin"
@@ -464,9 +512,25 @@
    "label": "« Histoire de la Somme », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Somme"
   },
+  "h83": {
+   "label": "« Histoire du Var », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Var"
+  },
+  "h84": {
+   "label": "« Histoire du Vaucluse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse"
+  },
   "h85": {
    "label": "« Histoire de la Vendée », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Vend%C3%A9e"
+  },
+  "h86": {
+   "label": "« Histoire de la Vienne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Vienne"
+  },
+  "h87": {
+   "label": "« Histoire de la Haute-Vienne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne"
   },
   "h88": {
    "label": "« Histoire du département des Vosges », Wikipédia (fr)",
@@ -6215,47 +6279,704 @@
     {
      "code": "16",
      "name": "Charente",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d16-1",
+       "icon": "biface",
+       "date": "Paléolithique",
+       "title": "Les Néandertaliens de la Quina",
+       "text": "Le site de la Quina, en Charente, a livré les restes fossiles de 27 Néandertaliens.",
+       "source": "h16"
+      },
+      {
+       "type": "quiz",
+       "id": "d16-2",
+       "icon": "crown",
+       "question": "Qui fonde en 866 la dynastie des comtes d'Angoulême dite des Taillefer ?",
+       "choices": [
+        "Vulgrin",
+        "Guillaume Taillefer",
+        "Pépin le Bref",
+        "Hasting"
+       ],
+       "answer": 0,
+       "explanation": "En 866, Vulgrin fonde la dynastie dite des Taillefer.",
+       "source": "h16"
+      },
+      {
+       "type": "recit",
+       "id": "d16-3",
+       "icon": "crown",
+       "date": "12 septembre 1494",
+       "title": "Un roi né à Cognac",
+       "text": "François Ier naît à Cognac le 12 septembre 1494.",
+       "source": "h16"
+      },
+      {
+       "type": "quiz",
+       "id": "d16-4",
+       "icon": "sword",
+       "question": "Quel chef protestant trouve la mort à la bataille de Jarnac, le 13 mars 1569 ?",
+       "choices": [
+        "Coligny",
+        "Condé",
+        "Henri de Navarre",
+        "Montgomery"
+       ],
+       "answer": 1,
+       "explanation": "Le prince de Condé trouve la mort à la bataille de Jarnac, le 13 mars 1569.",
+       "source": "h16"
+      },
+      {
+       "type": "recit",
+       "id": "d16-5",
+       "icon": "dagger",
+       "date": "20 septembre 1941",
+       "title": "Premier sabotage",
+       "text": "Le premier acte de sabotage du département vise la gare d'Angoulême, le 20 septembre 1941.",
+       "source": "h16"
+      },
+      {
+       "type": "quiz",
+       "id": "d16-6",
+       "icon": "tower",
+       "question": "Quelle prise marque en 1453 la fin de l'Aquitaine anglaise ?",
+       "choices": [
+        "Celle de Chalais",
+        "Celle de Cognac",
+        "Celle de Jarnac",
+        "Celle d'Angoulême"
+       ],
+       "answer": 0,
+       "explanation": "La prise de Chalais, en 1453, marque la fin de l'Aquitaine anglaise.",
+       "source": "h16"
+      }
+     ]
     },
     {
      "code": "17",
      "name": "Charente-Maritime",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d17-1",
+       "icon": "biface",
+       "date": "1979",
+       "title": "La néandertalienne de Saint-Césaire",
+       "text": "En 1979, le squelette d'une néandertalienne est découvert à Saint-Césaire, sur le site de La Roche à Pierrot.",
+       "source": "h17"
+      },
+      {
+       "type": "quiz",
+       "id": "d17-2",
+       "icon": "boat",
+       "question": "Quel chef viking conduit le pillage de Saintes en 845 ?",
+       "choices": [
+        "Rollon",
+        "Hasting",
+        "Ragnar",
+        "Sigfrid"
+       ],
+       "answer": 1,
+       "explanation": "En 845, Saintes est pillée sous la conduite de Hasting.",
+       "source": "h17"
+      },
+      {
+       "type": "recit",
+       "id": "d17-3",
+       "icon": "scroll",
+       "date": "1175",
+       "title": "La charte de La Rochelle",
+       "text": "En 1175, Henri II accorde à La Rochelle sa première charte communale.",
+       "source": "h17"
+      },
+      {
+       "type": "quiz",
+       "id": "d17-4",
+       "icon": "sword",
+       "question": "Qui remporte la bataille de Taillebourg, le 21 juillet 1242 ?",
+       "choices": [
+        "Les Anglais",
+        "Les Français",
+        "Les Castillans",
+        "Les Poitevins révoltés"
+       ],
+       "answer": 1,
+       "explanation": "La bataille de Taillebourg, le 21 juillet 1242, est remportée par les Français.",
+       "source": "h17"
+      },
+      {
+       "type": "quiz",
+       "id": "d17-5",
+       "icon": "boat",
+       "question": "Quelles flottes remportent la bataille navale de La Rochelle, le 22 juin 1372 ?",
+       "choices": [
+        "Anglaise et portugaise",
+        "Française et castillane",
+        "Française et génoise",
+        "Anglaise et flamande"
+       ],
+       "answer": 1,
+       "explanation": "La bataille navale de La Rochelle, le 22 juin 1372, est remportée par la flotte française et castillane.",
+       "source": "h17"
+      },
+      {
+       "type": "recit",
+       "id": "d17-6",
+       "icon": "ballot",
+       "date": "1941",
+       "title": "De l'Inférieure à la Maritime",
+       "text": "En 1941, le département de la Charente-Inférieure prend le nom de Charente-Maritime.",
+       "source": "h17"
+      }
+     ]
     },
     {
      "code": "19",
      "name": "Corrèze",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d19-1",
+       "icon": "crown",
+       "date": "584",
+       "title": "Un roi proclamé à Brive",
+       "text": "En 584, Gondovald se fait proclamer roi à Brive.",
+       "source": "h19"
+      },
+      {
+       "type": "quiz",
+       "id": "d19-2",
+       "icon": "tower",
+       "question": "Que se passe-t-il à Tulle en 1346 ?",
+       "choices": [
+        "Les Anglais assiègent et prennent la ville",
+        "Du Guesclin y entre en libérateur",
+        "Philippe VI y tient sa cour",
+        "Une crue y emporte l'écluse de l'hôpital"
+       ],
+       "answer": 0,
+       "explanation": "En 1346, les Anglais assiègent et prennent Tulle ; ils la reprennent de nouveau en 1369.",
+       "source": "h19"
+      },
+      {
+       "type": "recit",
+       "id": "d19-3",
+       "icon": "crown",
+       "date": "1607",
+       "title": "Le Limousin au domaine royal",
+       "text": "Le Limousin est rattaché au domaine royal français en 1607.",
+       "source": "h19"
+      },
+      {
+       "type": "quiz",
+       "id": "d19-4",
+       "icon": "ballot",
+       "question": "En quelle année le département de la Corrèze est-il créé ?",
+       "choices": [
+        "1789",
+        "1790",
+        "1793",
+        "1800"
+       ],
+       "answer": 1,
+       "explanation": "Le département de la Corrèze est créé en 1790.",
+       "source": "h19"
+      },
+      {
+       "type": "recit",
+       "id": "d19-5",
+       "icon": "banner",
+       "date": "1940",
+       "title": "En zone libre",
+       "text": "À partir de l'armistice de juin 1940, la Corrèze se trouve en zone libre.",
+       "source": "h19"
+      },
+      {
+       "type": "quiz",
+       "id": "d19-6",
+       "icon": "banner",
+       "question": "Combien de membres comptent les FFI de Corrèze à la fin de 1944 ?",
+       "choices": [
+        "2 705",
+        "4 092",
+        "13 965",
+        "30 000"
+       ],
+       "answer": 2,
+       "explanation": "À la fin de 1944, les FFI du département comptent 13 965 membres.",
+       "source": "h19"
+      }
+     ]
     },
     {
      "code": "23",
      "name": "Creuse",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d23-1",
+       "icon": "tower",
+       "date": "1624",
+       "title": "Les maçons de la Creuse",
+       "text": "En 1624, les maçons de la Creuse construisent la digue de La Rochelle.",
+       "source": "h23"
+      },
+      {
+       "type": "quiz",
+       "id": "d23-2",
+       "icon": "coin",
+       "question": "Quel minerai exploite-t-on à Bosmoreau-les-Mines de 1784 à 1958 ?",
+       "choices": [
+        "Le fer",
+        "Le charbon",
+        "L'or",
+        "Le kaolin"
+       ],
+       "answer": 1,
+       "explanation": "Les mines de charbon de Bosmoreau-les-Mines sont exploitées de 1784 à 1958.",
+       "source": "h23"
+      },
+      {
+       "type": "recit",
+       "id": "d23-3",
+       "icon": "skull",
+       "date": "Juin 1848",
+       "title": "Les révoltés d'Ajain",
+       "text": "En juin 1848, les révoltés d'Ajain marchent sur Guéret ; l'affrontement avec la Garde nationale fait 16 morts.",
+       "source": "h23"
+      },
+      {
+       "type": "quiz",
+       "id": "d23-4",
+       "icon": "radio",
+       "question": "Quelle ville creusoise est en 1886 la troisième ville française à recevoir l'électricité ?",
+       "choices": [
+        "Guéret",
+        "Aubusson",
+        "Bourganeuf",
+        "La Souterraine"
+       ],
+       "answer": 2,
+       "explanation": "En 1886, Bourganeuf reçoit l'électricité, troisième ville française à le faire.",
+       "source": "h23"
+      },
+      {
+       "type": "quiz",
+       "id": "d23-5",
+       "icon": "quill",
+       "question": "Quel peintre réalise en 1889 sa première série à Fresselines ?",
+       "choices": [
+        "Claude Monet",
+        "Paul Cézanne",
+        "Gustave Courbet",
+        "Camille Pissarro"
+       ],
+       "answer": 0,
+       "explanation": "En 1889, Claude Monet réalise à Fresselines sa première série.",
+       "source": "h23"
+      },
+      {
+       "type": "recit",
+       "id": "d23-6",
+       "icon": "helmet",
+       "date": "1917",
+       "title": "Mutinerie à La Courtine",
+       "text": "En 1917, des soldats russes se mutinent au camp de La Courtine.",
+       "source": "h23"
+      }
+     ]
     },
     {
      "code": "24",
      "name": "Dordogne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d24-1",
+       "icon": "biface",
+       "date": "Vers 17 000 av. J.-C.",
+       "title": "Le Périgord de Cro-Magnon",
+       "text": "Vers 17 000 av. J.-C., l'Homme de Cro-Magnon occupe tout le Périgord, comme à Laugerie-Haute, Laugerie-Basse ou Lascaux.",
+       "source": "h24"
+      },
+      {
+       "type": "quiz",
+       "id": "d24-2",
+       "icon": "sword",
+       "question": "Combien de guerriers les Pétrocores envoient-ils environ à Vercingétorix en 52 av. J.-C. ?",
+       "choices": [
+        "500",
+        "5 000",
+        "15 000",
+        "50 000"
+       ],
+       "answer": 1,
+       "explanation": "En −52, les Pétrocores envoient environ 5 000 guerriers à Vercingétorix contre les légions de César.",
+       "source": "h24"
+      },
+      {
+       "type": "recit",
+       "id": "d24-3",
+       "icon": "column",
+       "date": "−16",
+       "title": "Vesunna",
+       "text": "En −16 est fondée Vesunna, la future Périgueux.",
+       "source": "h24"
+      },
+      {
+       "type": "quiz",
+       "id": "d24-4",
+       "icon": "crown",
+       "question": "Quand un édit réunit-il le comté de Périgord au domaine de la Couronne ?",
+       "choices": [
+        "En 1360",
+        "En 1589",
+        "En juillet 1607",
+        "En 1661"
+       ],
+       "answer": 2,
+       "explanation": "L'édit de réunion du comté de Périgord au domaine de la Couronne date de juillet 1607.",
+       "source": "h24"
+      },
+      {
+       "type": "quiz",
+       "id": "d24-5",
+       "icon": "skull",
+       "question": "Dans quel village Alain de Monéys est-il supplicié par une foule le 16 août 1870 ?",
+       "choices": [
+        "Hautefaye",
+        "Brantôme",
+        "Sarlat",
+        "Ribérac"
+       ],
+       "answer": 0,
+       "explanation": "Le 16 août 1870, à Hautefaye, Alain de Monéys est supplicié par une foule ; quatre prévenus sont guillotinés le 6 février 1871.",
+       "source": "h24"
+      },
+      {
+       "type": "recit",
+       "id": "d24-6",
+       "icon": "banner",
+       "date": "1939-1940",
+       "title": "Les Alsaciens en Dordogne",
+       "text": "En 1939 et 1940, la Dordogne accueille environ 80 000 Alsaciens et 6 000 Mosellans.",
+       "source": "h24"
+      }
+     ]
     },
     {
      "code": "33",
      "name": "Gironde",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d33-1",
+       "icon": "column",
+       "date": "IVe siècle",
+       "title": "Capitale d'Aquitaine Seconde",
+       "text": "Au IVe siècle, Bordeaux devient le chef-lieu de la province d'Aquitaine Seconde.",
+       "source": "d33"
+      },
+      {
+       "type": "quiz",
+       "id": "d33-2",
+       "icon": "crown",
+       "question": "Quelle période couvre l'Aquitaine des rois d'Angleterre ?",
+       "choices": [
+        "1066-1204",
+        "1154-1453",
+        "1259-1360",
+        "1337-1475"
+       ],
+       "answer": 1,
+       "explanation": "La période de l'Aquitaine des rois d'Angleterre s'étend de 1154 à 1453.",
+       "source": "d33"
+      },
+      {
+       "type": "recit",
+       "id": "d33-3",
+       "icon": "cockade",
+       "date": "2 juin 1793",
+       "title": "La chute des Girondins",
+       "text": "Le 2 juin 1793, les Girondins sont vaincus par les Montagnards.",
+       "source": "d33"
+      },
+      {
+       "type": "quiz",
+       "id": "d33-4",
+       "icon": "cockade",
+       "question": "Quel nom porte la Gironde de novembre 1793 à avril 1795 ?",
+       "choices": [
+        "Département du Bordelais",
+        "Département du Bec-d'Ambès",
+        "Département de la Garonne",
+        "Département de la Dordogne-Maritime"
+       ],
+       "answer": 1,
+       "explanation": "De novembre 1793 à avril 1795, le département porte le nom de « département du Bec-d'Ambès ».",
+       "source": "d33"
+      },
+      {
+       "type": "quiz",
+       "id": "d33-5",
+       "icon": "crown",
+       "question": "Dans quelle situation est placée la Gironde après le coup d'État du 2 décembre 1851 ?",
+       "choices": [
+        "En état de siège",
+        "Sous administration militaire allemande",
+        "En zone libre",
+        "Sans préfet"
+       ],
+       "answer": 0,
+       "explanation": "Après le coup d'État du 2 décembre 1851 de Napoléon III, la Gironde est placée en état de siège.",
+       "source": "d33"
+      },
+      {
+       "type": "recit",
+       "id": "d33-6",
+       "icon": "sun",
+       "date": "Été 2022",
+       "title": "Les feux de 2022",
+       "text": "Durant l'été 2022, la Gironde subit de nombreux feux de forêt, notamment à La Teste et à Landiras.",
+       "source": "d33"
+      }
+     ]
     },
     {
      "code": "40",
      "name": "Landes",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d40-1",
+       "icon": "crown",
+       "date": "1530",
+       "title": "Un mariage royal à Mont-de-Marsan",
+       "text": "En 1530, François Ier épouse Éléonore de Habsbourg au couvent des Clarisses de Mont-de-Marsan.",
+       "source": "h40"
+      },
+      {
+       "type": "quiz",
+       "id": "d40-2",
+       "icon": "skull",
+       "question": "Combien de protestants sont abattus à Dax lors de la Saint-Barthélemy, en 1572 ?",
+       "choices": [
+        "4",
+        "14",
+        "40",
+        "140"
+       ],
+       "answer": 1,
+       "explanation": "Lors du massacre de la Saint-Barthélemy, le 24 août 1572, 14 protestants sont abattus à Dax.",
+       "source": "h40"
+      },
+      {
+       "type": "quiz",
+       "id": "d40-3",
+       "icon": "coin",
+       "question": "Contre quel impôt Bernard d'Audijos se révolte-t-il de 1664 à 1670 ?",
+       "choices": [
+        "La taille",
+        "La gabelle",
+        "La dîme",
+        "Le dixième"
+       ],
+       "answer": 1,
+       "explanation": "De 1664 à 1670, Bernard d'Audijos se révolte contre la gabelle du sel.",
+       "source": "h40"
+      },
+      {
+       "type": "recit",
+       "id": "d40-4",
+       "icon": "scroll",
+       "date": "19 juin 1857",
+       "title": "La loi des pins",
+       "text": "La loi du 19 juin 1857 encourage le drainage des landes et la plantation de pins.",
+       "source": "h40"
+      },
+      {
+       "type": "quiz",
+       "id": "d40-5",
+       "icon": "sun",
+       "question": "Quel nom reçoit le littoral landais en 1905 ?",
+       "choices": [
+        "Côte d'Émeraude",
+        "Côte d'Argent",
+        "Côte d'Opale",
+        "Côte basque"
+       ],
+       "answer": 1,
+       "explanation": "En 1905, le littoral est baptisé Côte d'Argent.",
+       "source": "h40"
+      },
+      {
+       "type": "recit",
+       "id": "d40-6",
+       "icon": "boat",
+       "date": "1930",
+       "title": "Les hydravions de Biscarrosse",
+       "text": "En 1930, Pierre-Georges Latécoère fonde la base d'hydraviation de Biscarrosse.",
+       "source": "h40"
+      }
+     ]
     },
     {
      "code": "47",
      "name": "Lot-et-Garonne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d47-1",
+       "icon": "shield",
+       "date": "Antiquité",
+       "title": "Le pays des Nitiobroges",
+       "text": "Le territoire correspond à peu près au royaume des Nitiobroges, dont la capitale était Agen.",
+       "source": "h47"
+      },
+      {
+       "type": "quiz",
+       "id": "d47-2",
+       "icon": "sword",
+       "question": "Quel roi des Nitiobroges combat aux côtés de Vercingétorix lors du siège d'Alésia ?",
+       "choices": [
+        "Teutomatos",
+        "Lucterios",
+        "Vercassivellaunos",
+        "Ambiorix"
+       ],
+       "answer": 0,
+       "explanation": "Durant le siège d'Alésia, en 52 avant notre ère, Teutomatos, roi des Nitiobroges, combat aux côtés de Vercingétorix.",
+       "source": "h47"
+      },
+      {
+       "type": "recit",
+       "id": "d47-3",
+       "icon": "crown",
+       "date": "1196",
+       "title": "L'Agenais en dot",
+       "text": "En 1196, Richard Cœur de Lion donne l'Agenais en dot à sa sœur.",
+       "source": "h47"
+      },
+      {
+       "type": "quiz",
+       "id": "d47-4",
+       "icon": "scroll",
+       "question": "Par quel traité Philippe le Hardi rend-il l'Agenais au roi d'Angleterre en 1279 ?",
+       "choices": [
+        "Le traité de Paris",
+        "Le traité d'Amiens",
+        "Le traité de Brétigny",
+        "Le traité de Troyes"
+       ],
+       "answer": 1,
+       "explanation": "Au traité d'Amiens, en 1279, Philippe le Hardi rend l'Agenais au roi d'Angleterre.",
+       "source": "h47"
+      },
+      {
+       "type": "quiz",
+       "id": "d47-5",
+       "icon": "bell",
+       "question": "Quel diocèse est créé en 1317 en scindant celui d'Agen ?",
+       "choices": [
+        "Celui de Condom",
+        "Celui de Cahors",
+        "Celui de Montauban",
+        "Celui de Bazas"
+       ],
+       "answer": 0,
+       "explanation": "Le diocèse d'Agen est scindé en deux lors de la création de celui de Condom, en 1317.",
+       "source": "h47"
+      },
+      {
+       "type": "recit",
+       "id": "d47-6",
+       "icon": "ballot",
+       "date": "1808",
+       "title": "Quatre cantons perdus",
+       "text": "En 1808, Napoléon Ier crée le Tarn-et-Garonne, avec Montauban pour chef-lieu : le Lot-et-Garonne y perd quatre cantons.",
+       "source": "h47"
+      }
+     ]
     },
     {
      "code": "64",
      "name": "Pyrénées-Atlantiques",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d64-1",
+       "icon": "crown",
+       "date": "1620",
+       "title": "Le Béarn rattaché",
+       "text": "Ce n'est qu'en 1620 que Louis XIII rattache le Béarn à la couronne de France.",
+       "source": "h64"
+      },
+      {
+       "type": "quiz",
+       "id": "d64-2",
+       "icon": "sword",
+       "question": "Qui Wellington bat-il à la bataille d'Orthez, en 1814 ?",
+       "choices": [
+        "Masséna",
+        "Soult",
+        "Ney",
+        "Suchet"
+       ],
+       "answer": 1,
+       "explanation": "En 1814, Wellington défait Soult à la bataille d'Orthez.",
+       "source": "h64"
+      },
+      {
+       "type": "quiz",
+       "id": "d64-3",
+       "icon": "crown",
+       "question": "Quel couple impérial découvre Biarritz et les Eaux-Bonnes entre 1854 et 1870 ?",
+       "choices": [
+        "Napoléon Ier et Joséphine",
+        "Napoléon III et Eugénie",
+        "Louis-Philippe et Marie-Amélie",
+        "Napoléon Ier et Marie-Louise"
+       ],
+       "answer": 1,
+       "explanation": "Entre 1854 et 1870, Napoléon III et l'impératrice Eugénie découvrent Biarritz et les Eaux-Bonnes.",
+       "source": "h64"
+      },
+      {
+       "type": "recit",
+       "id": "d64-4",
+       "icon": "sun",
+       "date": "1856",
+       "title": "Le premier golf du continent",
+       "text": "En 1856, Pau accueille le premier golf du continent.",
+       "source": "h64"
+      },
+      {
+       "type": "quiz",
+       "id": "d64-5",
+       "icon": "ballot",
+       "question": "Quel était le nom du département avant 1969 ?",
+       "choices": [
+        "Basses-Pyrénées",
+        "Pyrénées-Occidentales",
+        "Béarn-et-Pays-Basque",
+        "Pyrénées-Maritimes"
+       ],
+       "answer": 0,
+       "explanation": "Un décret du 10 octobre 1969 change le nom du département des Basses-Pyrénées.",
+       "source": "h64"
+      },
+      {
+       "type": "recit",
+       "id": "d64-6",
+       "icon": "banner",
+       "date": "1944",
+       "title": "Les FFI des Basses-Pyrénées",
+       "text": "À la fin de la Seconde Guerre mondiale, les FFI du département comptent 4 092 membres.",
+       "source": "h64"
+      }
+     ]
     },
     {
      "code": "79",
@@ -6265,12 +6986,158 @@
     {
      "code": "86",
      "name": "Vienne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d86-1",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Le Loudunais dans la Vienne",
+       "text": "En 1790, le Loudunais est rattaché au nouveau département de la Vienne.",
+       "source": "h86"
+      },
+      {
+       "type": "quiz",
+       "id": "d86-2",
+       "icon": "cockade",
+       "question": "Combien de bataillons de volontaires nationaux la Vienne fournit-elle de 1791 à 1793 ?",
+       "choices": [
+        "2",
+        "5",
+        "10",
+        "20"
+       ],
+       "answer": 1,
+       "explanation": "De 1791 à 1793, les six districts du département fournissent 5 bataillons de volontaires nationaux.",
+       "source": "h86"
+      },
+      {
+       "type": "quiz",
+       "id": "d86-3",
+       "icon": "ballot",
+       "question": "Quels arrondissements de la Vienne sont supprimés en 1926 ?",
+       "choices": [
+        "Loudun et Civray",
+        "Châtellerault et Montmorillon",
+        "Poitiers et Loudun",
+        "Civray et Montmorillon"
+       ],
+       "answer": 0,
+       "explanation": "En 1926, les arrondissements de Loudun et de Civray sont supprimés.",
+       "source": "h86"
+      },
+      {
+       "type": "recit",
+       "id": "d86-4",
+       "icon": "banner",
+       "date": "1940",
+       "title": "Coupée en deux",
+       "text": "Après l'armistice de 1940, le département de la Vienne est coupé en deux par la ligne de démarcation.",
+       "source": "h86"
+      },
+      {
+       "type": "quiz",
+       "id": "d86-5",
+       "icon": "chain",
+       "question": "Combien d'hommes de la Vienne le STO astreint-il environ au travail en Allemagne en 1943 ?",
+       "choices": [
+        "400",
+        "4 000",
+        "40 000",
+        "100 000"
+       ],
+       "answer": 1,
+       "explanation": "En 1943, le STO impose à environ 4 000 hommes des classes 41, 42 et 43 de travailler en Allemagne.",
+       "source": "h86"
+      },
+      {
+       "type": "recit",
+       "id": "d86-6",
+       "icon": "radio",
+       "date": "1942-1944",
+       "title": "Lise de Baissac",
+       "text": "De 1942 à 1944, Lise de Baissac agit dans la Vienne comme agent de liaison avec Londres.",
+       "source": "h86"
+      }
+     ]
     },
     {
      "code": "87",
      "name": "Haute-Vienne",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d87-1",
+       "icon": "bell",
+       "date": "1095",
+       "title": "La croisade prêchée à Limoges",
+       "text": "Le pape Urbain II vient prêcher la première croisade à Limoges en 1095.",
+       "source": "h87"
+      },
+      {
+       "type": "quiz",
+       "id": "d87-2",
+       "icon": "crown",
+       "question": "Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ?",
+       "choices": [
+        "Henri II",
+        "Richard Cœur de Lion",
+        "Jean sans Terre",
+        "Philippe Auguste"
+       ],
+       "answer": 1,
+       "explanation": "Richard Cœur de Lion est blessé lors du siège du château de Châlus-Chabrol en 1199 et meurt le 6 avril suivant.",
+       "source": "h87"
+      },
+      {
+       "type": "quiz",
+       "id": "d87-3",
+       "icon": "sword",
+       "question": "Qui met Limoges à sac en 1370 ?",
+       "choices": [
+        "Du Guesclin",
+        "Le Prince noir",
+        "Jean le Bon",
+        "Charles V"
+       ],
+       "answer": 1,
+       "explanation": "Le Prince noir met Limoges à sac en 1370.",
+       "source": "h87"
+      },
+      {
+       "type": "recit",
+       "id": "d87-4",
+       "icon": "coin",
+       "date": "1765",
+       "title": "La porcelaine de Limoges",
+       "text": "Turgot soutient la naissance de l'industrie porcelainière limousine en 1765.",
+       "source": "h87"
+      },
+      {
+       "type": "quiz",
+       "id": "d87-5",
+       "icon": "ballot",
+       "question": "Quelle organisation syndicale est créée à Limoges en 1895 ?",
+       "choices": [
+        "La CGT",
+        "La CFTC",
+        "Force ouvrière",
+        "La SFIO"
+       ],
+       "answer": 0,
+       "explanation": "La CGT est créée à Limoges en 1895.",
+       "source": "h87"
+      },
+      {
+       "type": "recit",
+       "id": "d87-6",
+       "icon": "skull",
+       "date": "1905",
+       "title": "Les grèves de Limoges",
+       "text": "Lors des grèves de Limoges de 1905, les manifestations font un mort, Camille Vardelle.",
+       "source": "h87"
+      }
+     ]
     }
    ]
   },
@@ -7123,17 +7990,242 @@
     {
      "code": "04",
      "name": "Alpes-de-Haute-Provence",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d04-1",
+       "icon": "sword",
+       "date": "571",
+       "title": "Mummole contre les Lombards",
+       "text": "En 571, le patrice Mummole bat les Lombards à la bataille de Mustiae-Calme, à Meyronnes, dans l'Ubaye.",
+       "source": "h04"
+      },
+      {
+       "type": "quiz",
+       "id": "d04-2",
+       "icon": "tower",
+       "question": "Quel comte autorise en 1231 la création de Barcelonnette ?",
+       "choices": [
+        "Charles d'Anjou",
+        "Raimond Bérenger IV",
+        "Raymond VII de Toulouse",
+        "Le roi René"
+       ],
+       "answer": 1,
+       "explanation": "En 1231, Raimond Bérenger IV autorise la création de Barcelonnette.",
+       "source": "h04"
+      },
+      {
+       "type": "quiz",
+       "id": "d04-3",
+       "icon": "crown",
+       "question": "Quel mariage de 1245 fait passer le comté de Provence à la maison angevine ?",
+       "choices": [
+        "Béatrice de Provence et Charles d'Anjou",
+        "Marguerite de Provence et Louis IX",
+        "Jeanne de Naples et Louis d'Anjou",
+        "Yolande d'Aragon et Louis II"
+       ],
+       "answer": 0,
+       "explanation": "En 1245, Béatrice de Provence épouse Charles d'Anjou : le comté passe sous la maison angevine.",
+       "source": "h04"
+      },
+      {
+       "type": "recit",
+       "id": "d04-4",
+       "icon": "helmet",
+       "date": "Décembre 1746",
+       "title": "L'invasion de 1746",
+       "text": "En décembre 1746, pendant la guerre de Succession d'Autriche, le territoire du département est envahi.",
+       "source": "h04"
+      },
+      {
+       "type": "recit",
+       "id": "d04-5",
+       "icon": "skull",
+       "date": "1834",
+       "title": "Le choléra",
+       "text": "En 1834, une épidémie de choléra ravage la Provence, dont le département.",
+       "source": "h04"
+      },
+      {
+       "type": "quiz",
+       "id": "d04-6",
+       "icon": "ballot",
+       "question": "Quel nom portait le département avant de devenir les Alpes-de-Haute-Provence en 1970 ?",
+       "choices": [
+        "Hautes-Alpes",
+        "Basses-Alpes",
+        "Alpes-Provençales",
+        "Durance"
+       ],
+       "answer": 1,
+       "explanation": "En 1970, le département prend le nom d'Alpes-de-Haute-Provence, en abandonnant celui de Basses-Alpes.",
+       "source": "h04"
+      }
+     ]
     },
     {
      "code": "05",
      "name": "Hautes-Alpes",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d05-1",
+       "icon": "ballot",
+       "date": "4 mars 1790",
+       "title": "Naissance des Hautes-Alpes",
+       "text": "Le département des Hautes-Alpes est créé le 4 mars 1790, avec Gap pour chef-lieu.",
+       "source": "h05"
+      },
+      {
+       "type": "quiz",
+       "id": "d05-2",
+       "icon": "menhir",
+       "question": "En quelle année a lieu la première ascension de la Meije ?",
+       "choices": [
+        "1828",
+        "1864",
+        "1877",
+        "1907"
+       ],
+       "answer": 2,
+       "explanation": "La première ascension de la Meije a lieu en 1877.",
+       "source": "h05"
+      },
+      {
+       "type": "quiz",
+       "id": "d05-3",
+       "icon": "train",
+       "question": "En quelle année le train arrive-t-il à Briançon ?",
+       "choices": [
+        "1859",
+        "1884",
+        "1900",
+        "1926"
+       ],
+       "answer": 1,
+       "explanation": "Le train arrive à Briançon en 1884.",
+       "source": "h05"
+      },
+      {
+       "type": "recit",
+       "id": "d05-4",
+       "icon": "helmet",
+       "date": "1900",
+       "title": "Le ski à Montgenèvre",
+       "text": "En 1900, le ski arrive à Montgenèvre, introduit par les chasseurs alpins de Briançon.",
+       "source": "h05"
+      },
+      {
+       "type": "quiz",
+       "id": "d05-5",
+       "icon": "helmet",
+       "question": "Quelle puissance occupe les Hautes-Alpes de novembre 1942 à septembre 1943 ?",
+       "choices": [
+        "L'Allemagne",
+        "L'Italie fasciste",
+        "La Suisse",
+        "Le Royaume-Uni"
+       ],
+       "answer": 1,
+       "explanation": "De novembre 1942 à septembre 1943, le département est occupé par l'Italie fasciste.",
+       "source": "h05"
+      },
+      {
+       "type": "recit",
+       "id": "d05-6",
+       "icon": "scroll",
+       "date": "10 février 1947",
+       "title": "Le Thabor et le Chaberton",
+       "text": "Le traité de Paris du 10 février 1947 rectifie la frontière avec l'Italie : le mont Thabor et le mont Chaberton sont annexés.",
+       "source": "h05"
+      }
+     ]
     },
     {
      "code": "06",
      "name": "Alpes-Maritimes",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d06-1",
+       "icon": "column",
+       "date": "7 av. J.-C.",
+       "title": "La province des Alpes-Maritimes",
+       "text": "En 7 av. J.-C. est créée la province romaine des Alpes-Maritimes, avec Cemenelum (Cimiez) pour capitale.",
+       "source": "h06"
+      },
+      {
+       "type": "quiz",
+       "id": "d06-2",
+       "icon": "column",
+       "question": "En l'honneur de quel empereur le trophée de La Turbie est-il élevé ?",
+       "choices": [
+        "Jules César",
+        "Auguste",
+        "Tibère",
+        "Constantin"
+       ],
+       "answer": 1,
+       "explanation": "Le trophée de La Turbie est élevé en l'honneur d'Auguste, en 6 av. J.-C.",
+       "source": "h06"
+      },
+      {
+       "type": "quiz",
+       "id": "d06-3",
+       "icon": "bell",
+       "question": "Qui fonde le monastère de Lérins vers 410 ?",
+       "choices": [
+        "Saint Martin",
+        "Saint Honorat",
+        "Saint Benoît",
+        "Saint Colomban"
+       ],
+       "answer": 1,
+       "explanation": "En 410, saint Honorat fonde le monastère de Lérins.",
+       "source": "h06"
+      },
+      {
+       "type": "recit",
+       "id": "d06-4",
+       "icon": "crown",
+       "date": "1388",
+       "title": "Nice passe à la Savoie",
+       "text": "En 1388, Nice et plusieurs vallées se rallient à Amédée VII : le comté de Nice passe sous l'autorité des princes de Savoie.",
+       "source": "h06"
+      },
+      {
+       "type": "quiz",
+       "id": "d06-5",
+       "icon": "sword",
+       "question": "Quelles armées assiègent Nice en 1543 ?",
+       "choices": [
+        "Françaises et ottomanes",
+        "Espagnoles et génoises",
+        "Autrichiennes et piémontaises",
+        "Anglaises et savoyardes"
+       ],
+       "answer": 0,
+       "explanation": "En 1543, Nice est assiégée par les Français et les Ottomans.",
+       "source": "h06"
+      },
+      {
+       "type": "quiz",
+       "id": "d06-6",
+       "icon": "tower",
+       "question": "Sur ordre de quel roi le château de Nice est-il rasé en 1706 ?",
+       "choices": [
+        "Louis XIII",
+        "Louis XIV",
+        "Louis XV",
+        "Henri IV"
+       ],
+       "answer": 1,
+       "explanation": "En 1706, après sa capitulation en janvier, le château de Nice est rasé sur ordre de Louis XIV.",
+       "source": "h06"
+      }
+     ]
     },
     {
      "code": "13",
@@ -7143,12 +8235,158 @@
     {
      "code": "83",
      "name": "Var",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d83-1",
+       "icon": "cockade",
+       "date": "1791-1793",
+       "title": "Les volontaires du Var",
+       "text": "De 1791 à 1793, les 9 districts du Var fournissent 10 bataillons de volontaires nationaux.",
+       "source": "h83"
+      },
+      {
+       "type": "quiz",
+       "id": "d83-2",
+       "icon": "ballot",
+       "question": "Quelle ville devient chef-lieu du Var en 1797 ?",
+       "choices": [
+        "Toulon",
+        "Brignoles",
+        "Draguignan",
+        "Grasse"
+       ],
+       "answer": 2,
+       "explanation": "Draguignan devient chef-lieu du Var en 1797.",
+       "source": "h83"
+      },
+      {
+       "type": "recit",
+       "id": "d83-3",
+       "icon": "banner",
+       "date": "2 décembre 1851",
+       "title": "Le soulèvement de 1851",
+       "text": "Le coup d'État de Louis-Napoléon Bonaparte, le 2 décembre 1851, provoque un soulèvement dans le Var.",
+       "source": "h83"
+      },
+      {
+       "type": "quiz",
+       "id": "d83-4",
+       "icon": "ballot",
+       "question": "Quel arrondissement le Var perd-il en 1860 au profit des Alpes-Maritimes ?",
+       "choices": [
+        "Toulon",
+        "Brignoles",
+        "Grasse",
+        "Draguignan"
+       ],
+       "answer": 2,
+       "explanation": "En 1860, la création des Alpes-Maritimes prend au Var l'arrondissement de Grasse.",
+       "source": "h83"
+      },
+      {
+       "type": "quiz",
+       "id": "d83-5",
+       "icon": "skull",
+       "question": "Quel homme politique se fait connaître lors de l'épidémie de choléra de Toulon, en 1884 ?",
+       "choices": [
+        "Jean Jaurès",
+        "Georges Clemenceau",
+        "Léon Gambetta",
+        "Jules Ferry"
+       ],
+       "answer": 1,
+       "explanation": "Lors de l'épidémie de choléra de 1884 à Toulon, Georges Clemenceau se fait connaître ; il est ensuite député du Var de 1888 à 1893.",
+       "source": "h83"
+      },
+      {
+       "type": "recit",
+       "id": "d83-6",
+       "icon": "train",
+       "date": "1859",
+       "title": "Le rail à Toulon",
+       "text": "Le chemin de fer parvient à Toulon en 1859.",
+       "source": "h83"
+      }
+     ]
     },
     {
      "code": "84",
      "name": "Vaucluse",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d84-1",
+       "icon": "menhir",
+       "date": "1971",
+       "title": "Le Mourre de Pradel",
+       "text": "En 1971 est découvert, au Mourre de Pradel à Courthézon, le plus ancien site néolithique de France.",
+       "source": "h84"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-2",
+       "icon": "sword",
+       "question": "Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ?",
+       "choices": [
+        "Les Teutons et les Cimbres",
+        "Les Allobroges",
+        "Les Carthaginois d'Hannibal",
+        "Les Salyens"
+       ],
+       "answer": 0,
+       "explanation": "En 105 av. J.-C., les Teutons, les Cimbres et leurs alliés écrasent les légions romaines à la bataille d'Orange (Arausio).",
+       "source": "h84"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-3",
+       "icon": "column",
+       "question": "Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ?",
+       "choices": [
+        "Orange",
+        "Carpentras",
+        "Vaison-la-Romaine",
+        "Apt"
+       ],
+       "answer": 2,
+       "explanation": "Vaison-la-Romaine (Vasio), fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée.",
+       "source": "h84"
+      },
+      {
+       "type": "recit",
+       "id": "d84-4",
+       "icon": "column",
+       "date": "35 av. J.-C.",
+       "title": "La colonie d'Orange",
+       "text": "Orange est fondée en 35 av. J.-C. par des vétérans de la IIe légion gallica, sous le nom de Colonia Julia Secundanorum Arausio.",
+       "source": "h84"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-5",
+       "icon": "column",
+       "question": "Sur quelle rivière est construit le pont Julien, près d'Apt ?",
+       "choices": [
+        "La Durance",
+        "Le Calavon",
+        "L'Ouvèze",
+        "La Sorgue"
+       ],
+       "answer": 1,
+       "explanation": "Le pont Julien est construit près d'Apt, sur le Calavon, lors de la réfection de la voie Domitienne en 3 av. J.-C.",
+       "source": "h84"
+      },
+      {
+       "type": "recit",
+       "id": "d84-6",
+       "icon": "column",
+       "date": "120 av. J.-C.",
+       "title": "La voie Domitienne",
+       "text": "En 120 av. J.-C. est construite la voie Domitienne, qui relie notamment Apt à Cavaillon.",
+       "source": "h84"
+      }
+     ]
     }
    ]
   },

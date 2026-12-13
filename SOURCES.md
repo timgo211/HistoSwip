@@ -632,7 +632,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
 - [« Raid de Dieppe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Raid_de_Dieppe) — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? · L'opération Jubilee
 
-### Nouvelle-Aquitaine — 10 cartes
+### Nouvelle-Aquitaine — 76 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -647,29 +647,51 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Massacre d'Oradour-sur-Glane », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Massacre_d'Oradour-sur-Glane) — Le massacre d'Oradour-sur-Glane
 - [« Dune du Pilat », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Dune_du_Pilat) — Quiz : Quelle dune, sur le bassin d'Arcachon, est la plus haute d'Europe ?
 
-**Charente (16)** : à venir.
+**Charente (16)** (6 cartes)
 
-**Charente-Maritime (17)** : à venir.
+- [« Histoire de la Charente », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Charente) — Les Néandertaliens de la Quina · Quiz : Qui fonde en 866 la dynastie des comtes d'Angoulême dite des Taillefer ? · Un roi né à Cognac · Quiz : Quel chef protestant trouve la mort à la bataille de Jarnac, le 13 mars 1569 ? · Premier sabotage · Quiz : Quelle prise marque en 1453 la fin de l'Aquitaine anglaise ?
 
-**Corrèze (19)** : à venir.
+**Charente-Maritime (17)** (6 cartes)
 
-**Creuse (23)** : à venir.
+- [« Histoire de la Charente-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Charente-Maritime) — La néandertalienne de Saint-Césaire · Quiz : Quel chef viking conduit le pillage de Saintes en 845 ? · La charte de La Rochelle · Quiz : Qui remporte la bataille de Taillebourg, le 21 juillet 1242 ? · Quiz : Quelles flottes remportent la bataille navale de La Rochelle, le 22 juin 1372 ? · De l'Inférieure à la Maritime
 
-**Dordogne (24)** : à venir.
+**Corrèze (19)** (6 cartes)
 
-**Gironde (33)** : à venir.
+- [« Histoire de la Corrèze », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Corr%C3%A8ze) — Un roi proclamé à Brive · Quiz : Que se passe-t-il à Tulle en 1346 ? · Le Limousin au domaine royal · Quiz : En quelle année le département de la Corrèze est-il créé ? · En zone libre · Quiz : Combien de membres comptent les FFI de Corrèze à la fin de 1944 ?
 
-**Landes (40)** : à venir.
+**Creuse (23)** (6 cartes)
 
-**Lot-et-Garonne (47)** : à venir.
+- [« Histoire de la Creuse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Creuse) — Les maçons de la Creuse · Quiz : Quel minerai exploite-t-on à Bosmoreau-les-Mines de 1784 à 1958 ? · Les révoltés d'Ajain · Quiz : Quelle ville creusoise est en 1886 la troisième ville française à recevoir l'électricité ? · Quiz : Quel peintre réalise en 1889 sa première série à Fresselines ? · Mutinerie à La Courtine
 
-**Pyrénées-Atlantiques (64)** : à venir.
+**Dordogne (24)** (6 cartes)
+
+- [« Histoire de la Dordogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Dordogne) — Le Périgord de Cro-Magnon · Quiz : Combien de guerriers les Pétrocores envoient-ils environ à Vercingétorix en 52 av. J.-C. ? · Vesunna · Quiz : Quand un édit réunit-il le comté de Périgord au domaine de la Couronne ? · Quiz : Dans quel village Alain de Monéys est-il supplicié par une foule le 16 août 1870 ? · Les Alsaciens en Dordogne
+
+**Gironde (33)** (6 cartes)
+
+- [« Gironde (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gironde_(d%C3%A9partement)) — Capitale d'Aquitaine Seconde · Quiz : Quelle période couvre l'Aquitaine des rois d'Angleterre ? · La chute des Girondins · Quiz : Quel nom porte la Gironde de novembre 1793 à avril 1795 ? · Quiz : Dans quelle situation est placée la Gironde après le coup d'État du 2 décembre 1851 ? · Les feux de 2022
+
+**Landes (40)** (6 cartes)
+
+- [« Histoire des Landes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Landes) — Un mariage royal à Mont-de-Marsan · Quiz : Combien de protestants sont abattus à Dax lors de la Saint-Barthélemy, en 1572 ? · Quiz : Contre quel impôt Bernard d'Audijos se révolte-t-il de 1664 à 1670 ? · La loi des pins · Quiz : Quel nom reçoit le littoral landais en 1905 ? · Les hydravions de Biscarrosse
+
+**Lot-et-Garonne (47)** (6 cartes)
+
+- [« Histoire du Lot-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Lot-et-Garonne) — Le pays des Nitiobroges · Quiz : Quel roi des Nitiobroges combat aux côtés de Vercingétorix lors du siège d'Alésia ? · L'Agenais en dot · Quiz : Par quel traité Philippe le Hardi rend-il l'Agenais au roi d'Angleterre en 1279 ? · Quiz : Quel diocèse est créé en 1317 en scindant celui d'Agen ? · Quatre cantons perdus
+
+**Pyrénées-Atlantiques (64)** (6 cartes)
+
+- [« Histoire des Pyrénées-Atlantiques », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques) — Le Béarn rattaché · Quiz : Qui Wellington bat-il à la bataille d'Orthez, en 1814 ? · Quiz : Quel couple impérial découvre Biarritz et les Eaux-Bonnes entre 1854 et 1870 ? · Le premier golf du continent · Quiz : Quel était le nom du département avant 1969 ? · Les FFI des Basses-Pyrénées
 
 **Deux-Sèvres (79)** : à venir.
 
-**Vienne (86)** : à venir.
+**Vienne (86)** (6 cartes)
 
-**Haute-Vienne (87)** : à venir.
+- [« Histoire de la Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Vienne) — Le Loudunais dans la Vienne · Quiz : Combien de bataillons de volontaires nationaux la Vienne fournit-elle de 1791 à 1793 ? · Quiz : Quels arrondissements de la Vienne sont supprimés en 1926 ? · Coupée en deux · Quiz : Combien d'hommes de la Vienne le STO astreint-il environ au travail en Allemagne en 1943 ? · Lise de Baissac
+
+**Haute-Vienne (87)** (6 cartes)
+
+- [« Histoire de la Haute-Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne) — La croisade prêchée à Limoges · Quiz : Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ? · Quiz : Qui met Limoges à sac en 1370 ? · La porcelaine de Limoges · Quiz : Quelle organisation syndicale est créée à Limoges en 1895 ? · Les grèves de Limoges
 
 ### Occitanie — 10 cartes
 
@@ -754,7 +776,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Bataille de La Chabotterie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_La_Chabotterie) — Charette capturé · Quiz : Sur quelle place de Nantes Charette est-il fusillé en 1796 ?
 - [« Musée national Clemenceau-de-Lattre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Clemenceau-de-Lattre) — Un village, deux grands hommes · Quiz : Quels deux grands personnages sont nés à Mouilleron-en-Pareds ?
 
-### Provence-Alpes-Côte d'Azur — 10 cartes
+### Provence-Alpes-Côte d'Azur — 40 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -769,17 +791,27 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Débarquement de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence) — Le débarquement de Provence
 - [« Festival de Cannes 1946 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Festival_de_Cannes_1946) — Quiz : En quelle année se tient la première édition effective du Festival de Cannes ?
 
-**Alpes-de-Haute-Provence (04)** : à venir.
+**Alpes-de-Haute-Provence (04)** (6 cartes)
 
-**Hautes-Alpes (05)** : à venir.
+- [« Histoire des Alpes-de-Haute-Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Alpes-de-Haute-Provence) — Mummole contre les Lombards · Quiz : Quel comte autorise en 1231 la création de Barcelonnette ? · Quiz : Quel mariage de 1245 fait passer le comté de Provence à la maison angevine ? · L'invasion de 1746 · Le choléra · Quiz : Quel nom portait le département avant de devenir les Alpes-de-Haute-Provence en 1970 ?
 
-**Alpes-Maritimes (06)** : à venir.
+**Hautes-Alpes (05)** (6 cartes)
+
+- [« Histoire des Hautes-Alpes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Hautes-Alpes) — Naissance des Hautes-Alpes · Quiz : En quelle année a lieu la première ascension de la Meije ? · Quiz : En quelle année le train arrive-t-il à Briançon ? · Le ski à Montgenèvre · Quiz : Quelle puissance occupe les Hautes-Alpes de novembre 1942 à septembre 1943 ? · Le Thabor et le Chaberton
+
+**Alpes-Maritimes (06)** (6 cartes)
+
+- [« Histoire des Alpes-Maritimes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Alpes-Maritimes) — La province des Alpes-Maritimes · Quiz : En l'honneur de quel empereur le trophée de La Turbie est-il élevé ? · Quiz : Qui fonde le monastère de Lérins vers 410 ? · Nice passe à la Savoie · Quiz : Quelles armées assiègent Nice en 1543 ? · Quiz : Sur ordre de quel roi le château de Nice est-il rasé en 1706 ?
 
 **Bouches-du-Rhône (13)** : à venir.
 
-**Var (83)** : à venir.
+**Var (83)** (6 cartes)
 
-**Vaucluse (84)** : à venir.
+- [« Histoire du Var », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Var) — Les volontaires du Var · Quiz : Quelle ville devient chef-lieu du Var en 1797 ? · Le soulèvement de 1851 · Quiz : Quel arrondissement le Var perd-il en 1860 au profit des Alpes-Maritimes ? · Quiz : Quel homme politique se fait connaître lors de l'épidémie de choléra de Toulon, en 1884 ? · Le rail à Toulon
+
+**Vaucluse (84)** (6 cartes)
+
+- [« Histoire du Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse) — Le Mourre de Pradel · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ? · La voie Domitienne
 
 ### Guadeloupe (outre-mer) — 0 cartes
 
