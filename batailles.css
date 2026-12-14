@@ -85,6 +85,7 @@
 .bat-result { margin: 10px 0 0; display: inline-block; font: 600 13px var(--font-body); border-radius: 8px; padding: 4px 9px; background: var(--bg); border: 1px solid var(--border); }
 .bat-result.res-victoire { background: var(--camp-blue-soft); }
 .bat-result.res-defaite { background: var(--camp-red-soft); }
+.bat-result-note { margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--ink); font-style: italic; }
 .side-blue { --c: var(--camp-blue); --cs: var(--camp-blue-soft); }
 .side-red { --c: var(--camp-red); --cs: var(--camp-red-soft); }
 .bat-swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: var(--c); margin-right: 6px; }

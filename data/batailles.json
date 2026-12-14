@@ -72,7 +72,7 @@
    "label": "Issue indécise"
   }
  ],
- "resultNote": "Résultat vu du camp « français » : pour l'Antiquité, celui des Gaulois.",
+ "resultNote": "Résultat du point de vue du camp qui incarnera la France (gaulois, puis français selon les époques).",
  "stepKinds": {
   "contexte": "Contexte",
   "deroulement": "Déroulement",
@@ -155,6 +155,7 @@
    ],
    "result": "defaite",
    "resultLabel": "Victoire romaine : défaite des Gaulois",
+   "resultComment": "Défaite militaire gauloise, mais événement fondateur de l'historiographie nationale française.",
    "place": {
     "label": "Alise-Sainte-Reine (mont Auxois), Côte-d'Or",
     "lat": 47.537,

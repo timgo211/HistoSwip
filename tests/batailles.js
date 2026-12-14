@@ -62,6 +62,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.mouse.click(box.x + box.width / 2, box.y + box.height / 2); await p.waitForTimeout(1300);
   ok((await visible(p)) === 'battle-screen', 'clic sur le marqueur Bouvines → fiche');
   ok((await p.textContent('#bat-name')) === 'Bataille de Bouvines', 'fiche : nom affiché');
+  ok((await p.textContent('#bat-head')).includes('du point de vue du camp qui incarnera la France'), 'fiche : label Résultat corrigé');
   ok(await p.isVisible('#bat-disclaimer') && (await p.textContent('#bat-disclaimer')).startsWith('Reconstitution schématique à but pédagogique'), 'mention « reconstitution schématique » visible');
 
   // 5. Niveaux B et C : étapes, unités qui bougent, flèches
@@ -90,6 +91,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await p.textContent('#region-battles')).includes('Alésia'), 'Bourgogne-Franche-Comté : bataille associée Alésia');
   await p.click('[data-battle-open=alesia]'); await p.waitForTimeout(700);
   ok((await p.textContent('#bat-name')) === "Siège d'Alésia", 'clic → fiche Alésia');
+  ok((await p.textContent('#bat-head')).includes("Défaite militaire gauloise, mais événement fondateur de l'historiographie nationale française."), 'Alésia : mention « événement fondateur »');
   await p.click('#close-battle'); await p.waitForTimeout(400);
   ok((await visible(p)) === 'region-screen' && (await p.textContent('#region-h')) === 'Bourgogne-Franche-Comté', 'retour de la fiche → région d\'origine');
   await p.click('#close-region'); await p.waitForTimeout(300);
@@ -100,6 +102,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.click('#tabbar [data-tab=batailles]'); await p.waitForTimeout(600);
   if ((await visible(p)) === 'battle-screen') { await p.click('#close-battle'); await p.waitForTimeout(400); }
   await p.click('#bat-filters summary');
+  ok((await p.textContent('#bat-filter-groups')).includes('du point de vue du camp qui incarnera la France (gaulois, puis français selon les époques)'), 'filtres : label Résultat corrigé');
   const count = () => p.$$eval('#bat-markers .bat-mk', (x) => x.length);
   await p.click('[data-fkey=epoque][data-fval=antiquite]'); await p.waitForTimeout(200);
   ok((await count()) === 1, 'filtre Antiquité : 1 marqueur');

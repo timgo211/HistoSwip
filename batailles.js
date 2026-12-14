@@ -324,7 +324,9 @@ window.HistoBatailles = (() => {
       <p class="bat-in" style="--d:2">${regLink}</p>
       <div class="bat-sides bat-in" style="--d:3">${b.sides.map((s, i) => `${i ? '<span class="bat-vs">contre</span>' : ""}
         <span class="bat-side side-${s.color}"><i aria-hidden="true"></i><b>${esc(s.name)}</b><small>${esc(s.leaders.join(", "))}</small></span>`).join("")}</div>
-      <p class="bat-result bat-in res-${b.result}" style="--d:4">${esc(b.resultLabel)}</p>`;
+      <p class="bat-result bat-in res-${b.result}" style="--d:4">${esc(b.resultLabel)}</p>
+      ${b.resultComment ? `<p class="bat-result-note bat-in" style="--d:4">${esc(b.resultComment)}</p>` : ""}
+      <p class="tip-note bat-in" style="--d:4">${esc(DATA.resultNote)}</p>`;
   }
 
   /* ---------- Niveau C : schéma tactique ---------- */
