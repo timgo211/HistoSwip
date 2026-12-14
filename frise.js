@@ -1,0 +1,275 @@
+/* HistoSwip — onglet Frise : la ligne du temps de toute l'app.
+   Aucun contenu propre : data/frise.json (généré par tools/build-frise.mjs) ne contient que
+   des points de navigation vers des fiches existantes. Ouvrir un événement délègue à app.js
+   (api.openFiche), qui sait ouvrir une carte de l'accueil, une carte ou un département de
+   l'onglet Régions, une bataille ou un tracé de l'onglet Carte.
+   Deux vues : liste verticale groupée par époque (par défaut) et vue compacte horizontale.
+   Filtres combinables (époque, onglet source, région) gardés pendant la session seulement
+   (sessionStorage) : à la réouverture de l'app, la frise repart complète. */
+window.HistoFrise = (() => {
+  "use strict";
+
+  const $ = (sel) => document.querySelector(sel);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const SKEY = "histoswip:frise";
+  const ZOOMS = [26, 40, 60, 92]; // largeur d'un créneau (px) dans la vue compacte
+  const MAP_ICON = '<svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16 L24 10 L40 16 L56 10 L56 48 L40 54 L24 48 L8 54Z M24 10 L24 48 M40 16 L40 54"/><circle class="a" cx="33" cy="30" r="4"/></svg>';
+
+  let DATA = null, loading = null, api = null;
+  let ui = loadUi();
+  let selected = null;   // vue compacte : événement affiché sous la frise
+  let returnTo = null;   // { id, y } pour revenir au bon endroit après une fiche
+
+  function loadUi() {
+    const def = { epoques: [], onglets: [], region: "", view: "liste", zoom: 1 };
+    try { return Object.assign(def, JSON.parse(sessionStorage.getItem(SKEY)) || {}); } catch { return def; }
+  }
+  function saveUi() { try { sessionStorage.setItem(SKEY, JSON.stringify(ui)); } catch { /* indisponible */ } }
+
+  const load = () => loading || (loading = fetch("data/frise.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => { DATA = d; return d; }));
+
+  const epoque = (id) => DATA.epoques.find((e) => e.id === id);
+  const ongletLabel = (id) => DATA.onglets.find((o) => o.id === id).label;
+  const evById = (id) => DATA.evenements.find((e) => e.id === id);
+  const iconOf = (ev) => (ev.icone === "carte" ? MAP_ICON : icon(ev.icone));
+  const linkLabel = (ev, i) => {
+    const tab = ev.onglet_source[i];
+    if (tab === "regions" && ev.lien_fiche[i].startsWith("regions-dept-")) return `Régions · ${ev.departement}`;
+    if (tab === "regions" && ev.region_nom) return `Régions · ${ev.region_nom}`;
+    return ongletLabel(tab);
+  };
+  const ariaOf = (ev) => [ev.titre, ev.date_affichage, ev.resultat].filter(Boolean).join(", ")
+    + `. ${epoque(ev.epoque).label}. ${ev.onglet_source.length > 1 ? "Disponible dans " + ev.onglet_source.map(ongletLabel).join(" et ") : "Ouvrir dans " + ongletLabel(ev.onglet_source[0])}.`;
+
+  function filtered() {
+    return DATA.evenements.filter((e) =>
+      (!ui.epoques.length || ui.epoques.includes(e.epoque))
+      && (!ui.onglets.length || e.onglet_source.some((o) => ui.onglets.includes(o)))
+      && (!ui.region || e.region === ui.region));
+  }
+  const activeCount = () => ui.epoques.length + ui.onglets.length + (ui.region ? 1 : 0);
+
+  /* ---------- Filtres ---------- */
+  function renderFilters() {
+    const count = (pred) => DATA.evenements.filter(pred).length;
+    $("#fr-f-epoques").innerHTML = DATA.epoques.map((e) =>
+      `<button type="button" class="fr-chip era-${e.id}" data-fr-f="epoques" data-val="${e.id}" aria-pressed="${ui.epoques.includes(e.id)}">${esc(e.label)} <small>${count((x) => x.epoque === e.id)}</small></button>`).join("");
+    $("#fr-f-onglets").innerHTML = DATA.onglets.map((o) =>
+      `<button type="button" class="fr-chip" data-fr-f="onglets" data-val="${o.id}" aria-pressed="${ui.onglets.includes(o.id)}">${esc(o.label)} <small>${count((x) => x.onglet_source.includes(o.id))}</small></button>`).join("");
+    const sel = $("#fr-f-region");
+    if (!sel.options.length) {
+      const groups = [["metropole", "Métropole"], ["drom", "Outre-mer"]];
+      sel.innerHTML = `<option value="">Toutes les régions</option>` + groups.map(([g, label]) => {
+        const regs = DATA.regions.filter((r) => r.groupe === g);
+        return regs.length ? `<optgroup label="${label}">${regs.map((r) => `<option value="${r.id}">${esc(r.nom)} (${count((x) => x.region === r.id)})</option>`).join("")}</optgroup>` : "";
+      }).join("");
+    }
+    sel.value = ui.region;
+    const n = activeCount();
+    $("#fr-reset").disabled = n === 0;
+    $("#fr-reset").textContent = n ? `Réinitialiser (${n})` : "Réinitialiser";
+    document.querySelectorAll("#fr-views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === ui.view)));
+  }
+
+  /* ---------- Vue liste (verticale) ---------- */
+  function itemHtml(ev) {
+    const multi = ev.onglet_source.length > 1;
+    const tabs = ev.onglet_source.map((t) => `<span class="fr-tab">${esc(ongletLabel(t))}</span>`).join("");
+    return `<li class="fr-item era-${ev.epoque}" id="fr-${ev.id}" data-audio-scope data-audio-key="frise:${ev.id}">
+      <span class="fr-dot" aria-hidden="true"></span>
+      <div class="fr-card"><div class="fr-main">
+        <button type="button" class="fr-open" data-fr-open="${ev.id}" aria-label="${esc(ariaOf(ev))}"${multi ? ` aria-expanded="false" aria-controls="fr-ch-${ev.id}"` : ""}>
+          <span class="fr-ico">${iconOf(ev)}</span>
+          <span class="fr-body">
+            <span class="fr-title" data-speak>${esc(ev.titre)}</span>
+            <span class="fr-date" data-speak data-speak-prefix="${ev.date.precision === "periode" ? "Période :" : ""}">${esc(ev.date_affichage)}</span>
+            <span class="fr-ctx" data-speak>${esc(ev.contexte)}</span>
+            <span class="fr-tabs">${tabs}${multi ? '<span class="fr-more" aria-hidden="true">▾</span>' : ""}</span>
+          </span>
+        </button>
+        <div class="fr-side">${window.HistoAudio ? window.HistoAudio.button() : ""}</div></div>
+        ${multi ? chooserHtml(ev, `fr-ch-${ev.id}`, true) : ""}
+      </div>
+    </li>`;
+  }
+  function chooserHtml(ev, id, hidden) {
+    return `<div class="fr-choose" id="${id}" role="group" aria-label="Ouvrir ${esc(ev.titre)} dans"${hidden ? " hidden" : ""}>
+      ${ev.lien_fiche.map((l, i) => `<button type="button" class="fr-go" data-fr-go="${ev.id}" data-i="${i}">Voir dans ${esc(linkLabel(ev, i))}</button>`).join("")}
+    </div>`;
+  }
+
+  function renderList(list) {
+    const groups = DATA.epoques.map((e) => [e, list.filter((x) => x.epoque === e.id)]).filter(([, l]) => l.length);
+    $("#fr-list").innerHTML = groups.map(([e, l]) => `<section class="fr-era era-${e.id}" aria-labelledby="fr-h-${e.id}">
+        <h3 class="fr-era-h" id="fr-h-${e.id}">${esc(e.label)} <small>${l.length} événement${l.length > 1 ? "s" : ""}</small></h3>
+        <ol class="fr-items">${l.map(itemHtml).join("")}</ol>
+      </section>`).join("");
+  }
+
+  /* ---------- Vue compacte (horizontale, zoomable) ---------- */
+  // Un créneau par événement, rangés par ordre chronologique ; un écart marque chaque époque.
+  // Les étiquettes alternent sur 4 rangées (2 au-dessus, 2 au-dessous de l'axe) : jamais de chevauchement.
+  function renderCompact(list) {
+    const slot = ZOOMS[ui.zoom];
+    const GAP = slot * 1.5, PAD = 24, H = 300, AXIS = 150;
+    let x = PAD, prevEra = null;
+    const pts = list.map((ev, i) => {
+      if (prevEra && ev.epoque !== prevEra) x += GAP;
+      prevEra = ev.epoque;
+      const p = { ev, x, lane: i % 4 };
+      x += slot;
+      return p;
+    });
+    const W = Math.max(x + PAD + slot * 3, 320);
+    const bands = [];
+    pts.forEach((p) => {
+      const b = bands[bands.length - 1];
+      if (b && b.era === p.ev.epoque) b.x2 = p.x;
+      else bands.push({ era: p.ev.epoque, x1: p.x, x2: p.x });
+    });
+    const labelW = Math.min(slot * 4 - 10, 200);
+    const svg = `<svg class="fr-axis" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">
+      ${bands.map((b) => `<rect class="fr-band era-${b.era}" x="${b.x1 - slot / 2}" y="0" width="${b.x2 - b.x1 + slot}" height="${H}"/>
+        <text class="fr-band-t" x="${b.x1 - slot / 2 + 6}" y="${H - 8}">${esc(epoque(b.era).label)}</text>`).join("")}
+      <line class="fr-axis-l" x1="${PAD / 2}" x2="${W - PAD / 2}" y1="${AXIS}" y2="${AXIS}"/>
+    </svg>`;
+    const LANES = [{ top: 8, up: true }, { top: AXIS + 22, up: false }, { top: 72, up: true }, { top: AXIS + 82, up: false }];
+    const btns = pts.map((p) => {
+      const L = LANES[p.lane];
+      const stem = L.up ? AXIS - (L.top + 50) : L.top - AXIS;
+      return `<button type="button" class="fr-pt era-${p.ev.epoque} ${L.up ? "up" : "down"}${selected === p.ev.id ? " sel" : ""}" data-fr-pick="${p.ev.id}"
+        style="left:${p.x}px;top:${L.top}px;--w:${labelW}px;--stem:${stem}px" aria-label="${esc(ariaOf(p.ev))}" aria-pressed="${selected === p.ev.id}">
+        <span class="fr-pt-l"><b>${esc(p.ev.date_affichage)}</b>${esc(p.ev.titre)}</span>
+      </button><span class="fr-pt-dot era-${p.ev.epoque}" style="left:${p.x}px;top:${AXIS}px" aria-hidden="true"></span>`;
+    }).join("");
+    $("#fr-track").style.width = W + "px";
+    $("#fr-track").innerHTML = svg + btns;
+    $("#fr-zoom-out").disabled = ui.zoom === 0;
+    $("#fr-zoom-in").disabled = ui.zoom === ZOOMS.length - 1;
+    renderDetail();
+  }
+
+  function renderDetail() {
+    const box = $("#fr-detail");
+    const ev = selected && evById(selected);
+    if (!ev || !filtered().includes(ev)) { box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    box.className = `fr-detail era-${ev.epoque}`;
+    box.innerHTML = `<div class="fr-card" data-audio-scope data-audio-key="frise:${ev.id}">
+        <div class="fr-detail-head"><span class="fr-ico">${iconOf(ev)}</span>
+          <div class="fr-body"><span class="fr-title" data-speak>${esc(ev.titre)}</span>
+          <span class="fr-date" data-speak>${esc(ev.date_affichage)}</span></div>
+          <div class="fr-side">${window.HistoAudio ? window.HistoAudio.button() : ""}</div></div>
+        <p class="fr-ctx full" data-speak>${esc(ev.contexte)}</p>
+        ${chooserHtml(ev, "fr-detail-ch", false)}
+      </div>`;
+  }
+
+  /* ---------- Rendu ---------- */
+  function render() {
+    renderFilters();
+    const list = filtered();
+    const compact = ui.view === "compacte";
+    $("#fr-list").hidden = compact;
+    $("#fr-compact").hidden = !compact;
+    $("#fr-empty").hidden = list.length > 0;
+    $("#fr-count").textContent = `${list.length} événement${list.length > 1 ? "s" : ""} sur ${DATA.evenements.length}`;
+    if (window.HistoAudio) window.HistoAudio.stop();
+    if (compact) { $("#fr-list").innerHTML = ""; renderCompact(list); }
+    else { $("#fr-track").innerHTML = ""; renderList(list); }
+  }
+
+  /* ---------- Ouverture d'une fiche ---------- */
+  function go(ev, i) {
+    returnTo = { id: ev.id, y: window.scrollY, x: $("#fr-track-wrap").scrollLeft, i };
+    api.openFiche(ev.lien_fiche[i], back);
+  }
+  function back() {
+    open(api, { restore: true });
+  }
+
+  /* ---------- Entrée ---------- */
+  function open(appApi, opts = {}) {
+    api = appApi;
+    return load().then(() => {
+      $("#frise-error").hidden = true;
+      if (!opts.restore || !$("#fr-list").innerHTML && !$("#fr-track").innerHTML) render();
+      api.show("frise-screen");
+      if (opts.restore && returnTo) {
+        const r = returnTo;
+        window.scrollTo(0, r.y);
+        $("#fr-track-wrap").scrollLeft = r.x;
+        const target = ui.view === "compacte"
+          ? document.querySelector(`#fr-detail [data-fr-go][data-i="${r.i}"]`) || document.querySelector(`[data-fr-pick="${r.id}"]`)
+          : document.querySelector(`#fr-ch-${r.id}:not([hidden]) [data-i="${r.i}"]`) || document.querySelector(`#fr-${r.id} .fr-open`);
+        if (target) target.focus({ preventScroll: true });
+      }
+    }).catch(() => {
+      loading = null;
+      $("#frise-error").hidden = false;
+      api.show("frise-screen");
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    if (!DATA || $("#frise-screen").hidden) return;
+    const f = e.target.closest("[data-fr-f]");
+    if (f) {
+      const arr = ui[f.dataset.frF], v = f.dataset.val, k = arr.indexOf(v);
+      if (k >= 0) arr.splice(k, 1); else arr.push(v);
+      saveUi(); render(); return;
+    }
+    const o = e.target.closest("[data-fr-open]");
+    if (o) {
+      const ev = evById(o.dataset.frOpen);
+      if (ev.onglet_source.length === 1) { go(ev, 0); return; }
+      const ch = document.getElementById("fr-ch-" + ev.id);
+      const opened = ch.hidden;
+      ch.hidden = !opened;
+      o.setAttribute("aria-expanded", String(opened));
+      if (opened) ch.querySelector("button").focus();
+      return;
+    }
+    const g = e.target.closest("[data-fr-go]");
+    if (g) { go(evById(g.dataset.frGo), Number(g.dataset.i)); return; }
+    const p = e.target.closest("[data-fr-pick]");
+    if (p) {
+      selected = p.dataset.frPick;
+      document.querySelectorAll("[data-fr-pick]").forEach((b) => { const on = b === p; b.classList.toggle("sel", on); b.setAttribute("aria-pressed", String(on)); });
+      if (window.HistoAudio) window.HistoAudio.stop();
+      renderDetail();
+      const d = $("#fr-detail");
+      if (d.getBoundingClientRect().bottom > window.innerHeight - 70) d.scrollIntoView({ block: "end", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      return;
+    }
+    const v = e.target.closest("#fr-views [data-view]");
+    if (v) { ui.view = v.dataset.view; saveUi(); render(); return; }
+  });
+  $("#fr-f-region").addEventListener("change", (e) => { ui.region = e.target.value; saveUi(); render(); });
+  $("#fr-reset").addEventListener("click", () => { ui.epoques = []; ui.onglets = []; ui.region = ""; saveUi(); render(); $("#fr-count").focus(); });
+  function zoom(d) {
+    const wrap = $("#fr-track-wrap");
+    const center = (wrap.scrollLeft + wrap.clientWidth / 2) / ZOOMS[ui.zoom];
+    ui.zoom = Math.max(0, Math.min(ZOOMS.length - 1, ui.zoom + d));
+    saveUi(); renderCompact(filtered());
+    wrap.scrollLeft = center * ZOOMS[ui.zoom] - wrap.clientWidth / 2;
+  }
+  $("#fr-zoom-in").addEventListener("click", () => zoom(1));
+  $("#fr-zoom-out").addEventListener("click", () => zoom(-1));
+  // Pincer pour zoomer dans la vue compacte (deux doigts)
+  (() => {
+    let d0 = null;
+    const wrap = $("#fr-track-wrap");
+    const dist = (t) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+    wrap.addEventListener("touchstart", (e) => { d0 = e.touches.length === 2 ? dist(e.touches) : null; }, { passive: true });
+    wrap.addEventListener("touchmove", (e) => {
+      if (d0 == null || e.touches.length !== 2) return;
+      const r = dist(e.touches) / d0;
+      if (r > 1.35 || r < 0.74) { zoom(r > 1 ? 1 : -1); d0 = dist(e.touches); }
+    }, { passive: true });
+  })();
+
+  return { open, _data: () => DATA, _ui: () => ui };
+})();

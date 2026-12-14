@@ -55,6 +55,7 @@
   --color-camp-red-soft: #F3DCD6;
 
   /* Époques (fonds de pastilles, de filtres, d'en-têtes de fiche) */
+  --color-era-prehistoire: #E2DACB;
   --color-era-antiquite: #E9D2AC;
   --color-era-moyen-age: #D5DDBF;
   --color-era-ancien-regime: #EBCFC6;
@@ -124,6 +125,7 @@
   --color-camp-red: #E8806F;
   --color-camp-red-soft: #4a2723;
 
+  --color-era-prehistoire: #3d3832;
   --color-era-antiquite: #4a3d27;
   --color-era-moyen-age: #39402c;
   --color-era-ancien-regime: #4a332d;

@@ -22,12 +22,12 @@ const root = path.join(__dirname, '..');
 
 // 1. Aucune couleur en dur dans les composants
 const COLOR = /#[0-9a-fA-F]{3,8}\b(?![-\w])|rgba?\(|hsla?\(/g;
-for (const f of ['styles.css', 'batailles.css']) {
+for (const f of ['styles.css', 'batailles.css', 'frise.css']) {
   const src = fs.readFileSync(path.join(root, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   const hits = (src.match(COLOR) || []).filter((h) => !/^#(bat|tac|map|hatch|feed|home|start|theme|open|audio)/.test(h));
   ok(hits.length === 0, `${f} : aucune couleur codée en dur${hits.length ? ' (' + hits.join(', ') + ')' : ''}`);
 }
-for (const f of ['app.js', 'map.js', 'regions.js', 'batailles.js', 'audio.js', 'icons.js']) {
+for (const f of ['app.js', 'map.js', 'regions.js', 'batailles.js', 'frise.js', 'audio.js', 'icons.js']) {
   const src = fs.readFileSync(path.join(root, f), 'utf8');
   const hits = (src.match(/(fill|stroke|color|background)\s*[=:]\s*["']?(#[0-9a-fA-F]{3,8}|rgba?\()/g) || []);
   ok(hits.length === 0, `${f} : aucune couleur codée en dur${hits.length ? ' (' + hits.join(', ') + ')' : ''}`);
@@ -38,7 +38,7 @@ const lightVars = varsOf(themeCss.slice(themeCss.indexOf(':root'), themeCss.inde
 const darkVars = varsOf(themeCss.slice(themeCss.indexOf('[data-theme="dark"] {')));
 ok([...lightVars].every((v) => darkVars.has(v)), `theme.css : les ${lightVars.size} variables claires ont toutes une valeur sombre`);
 const used = new Set();
-for (const f of ['styles.css', 'batailles.css']) (fs.readFileSync(path.join(root, f), 'utf8').match(/var\(--color-[a-z0-9-]+/g) || []).forEach((v) => used.add(v.slice(4)));
+for (const f of ['styles.css', 'batailles.css', 'frise.css']) (fs.readFileSync(path.join(root, f), 'utf8').match(/var\(--color-[a-z0-9-]+/g) || []).forEach((v) => used.add(v.slice(4)));
 ok([...used].every((v) => lightVars.has(v)), 'chaque variable --color-* utilisée est définie dans theme.css');
 const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 ok(['theme.js', 'theme.css', 'audio.js'].every((f) => sw.includes(`"${f}"`)) && !sw.includes('histoswip-v14"'), 'service worker : nouveaux fichiers en cache, version du cache changée');
@@ -218,6 +218,13 @@ const ctlState = (p, sel) => p.$eval(sel, (el) => el.querySelector('[data-audio-
     ok(scheme === 'dark' ? tacBg === 'rgb(33, 30, 25)' : tacBg === 'rgb(247, 241, 228)', `${scheme} : fond du schéma tactique (${tacBg})`);
     const blue = await p.evaluate(() => getComputedStyle(document.querySelector('.tac-u.side-blue .tac-unit')).stroke);
     ok(scheme === 'dark' ? blue === 'rgb(127, 166, 224)' : blue === 'rgb(63, 95, 143)', `${scheme} : camp bleu du schéma (${blue})`);
+    // Onglet Frise (lot 2) : liste, choix d'onglet, vue compacte, fiche ouverte depuis la frise
+    await p.click('#tabbar [data-tab=frise]'); await p.waitForTimeout(700); await check('Frise : liste');
+    await p.click('[data-fr-open=verdun]'); await p.waitForTimeout(200); await check('Frise : choix de l\'onglet');
+    await p.click('[data-fr-f=epoques][data-val=xxe]'); await p.waitForTimeout(200); await check('Frise : filtre actif');
+    await p.click('#fr-reset'); await p.click('#fr-views [data-view=compacte]'); await p.waitForTimeout(300);
+    await p.click('[data-fr-pick=austerlitz]'); await p.waitForTimeout(300); await check('Frise : vue compacte');
+    await p.click('#fr-detail [data-fr-go]'); await p.waitForTimeout(1200); await check('Fiche ouverte depuis la frise (← Frise)');
     for (const [name, bad] of report) ok(bad.length === 0, `${scheme} : contraste AA du texte, ${name}${bad.length ? ' → ' + bad.slice(0, 6).join(' | ') : ''}`);
     ok(p.errs.length === 0, `${scheme} : aucune erreur JS ${p.errs.join(' ')}`);
     await ctx.close();

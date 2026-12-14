@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="batailles.css">
+  <link rel="stylesheet" href="frise.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -59,6 +60,7 @@
   <!-- Flux de cartes -->
   <section id="feed-screen" class="screen" hidden>
     <div class="feed-top">
+      <button type="button" class="frise-back" data-frise-back>← Frise</button>
       <button id="close-feed" class="icon-btn" type="button" aria-label="Retour à l'accueil">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
       </button>
@@ -74,6 +76,7 @@
   <!-- Fin de session -->
   <section id="end-screen" class="screen" hidden>
     <div class="end-wrap">
+      <button type="button" class="frise-back" data-frise-back>← Frise</button>
       <div id="end-icon" class="end-icon"></div>
       <h2 class="end-title">Session terminée</h2>
       <p id="end-chapter" class="end-chapter"></p>
@@ -148,6 +151,7 @@
   <!-- Onglet Carte (étape 2) -->
   <section id="map-screen" class="screen map-screen" hidden aria-labelledby="map-h">
     <header class="map-head">
+      <button type="button" class="frise-back" data-frise-back>← Frise</button>
       <h2 id="map-h" class="visually-hidden">Carte de France</h2>
       <div class="ruler" aria-live="polite">
         <p class="ruler-k">Chef de l'État</p>
@@ -237,6 +241,7 @@
   <!-- Fiche d'une bataille : animation A (ambiance), B (récit), C (tactique) -->
   <section id="battle-screen" class="screen bat-screen" hidden aria-labelledby="bat-name">
     <div class="sources-top">
+      <button type="button" class="frise-back" data-frise-back>← Frise</button>
       <button id="close-battle" class="icon-btn" type="button" aria-label="Retour">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
@@ -261,6 +266,42 @@
     <div id="bat-toast" class="toast" aria-hidden="true"></div>
   </section>
 
+  <!-- Onglet Frise : ligne du temps de toute l'app (points de navigation vers les fiches) -->
+  <section id="frise-screen" class="screen frise-screen" hidden aria-labelledby="frise-h">
+    <header class="reg-head">
+      <h2 id="frise-h">Frise chronologique</h2>
+      <p class="reg-intro">Les grands repères de toute l'app, de la Préhistoire à nos jours. Touchez un événement pour ouvrir sa fiche.</p>
+    </header>
+    <p class="map-error" id="frise-error" hidden>Impossible de charger la frise. Lancez l'app via un serveur web (voir README).</p>
+    <div class="seg fr-views" id="fr-views" role="group" aria-label="Affichage de la frise">
+      <button type="button" data-view="liste" aria-pressed="true">Liste</button>
+      <button type="button" data-view="compacte" aria-pressed="false">Vue compacte</button>
+    </div>
+    <div class="fr-filters" role="group" aria-label="Filtres de la frise">
+      <div class="fr-row" id="fr-f-epoques" role="group" aria-label="Époques"></div>
+      <div class="fr-row" id="fr-f-onglets" role="group" aria-label="Onglets sources"></div>
+      <div class="fr-row fr-row-last">
+        <label class="visually-hidden" for="fr-f-region">Région</label>
+        <select id="fr-f-region" class="fr-select"></select>
+        <button type="button" class="link-btn muted fr-reset" id="fr-reset">Réinitialiser</button>
+      </div>
+    </div>
+    <p class="fr-count" id="fr-count" role="status" tabindex="-1"></p>
+    <div id="fr-list" class="fr-list"></div>
+    <div id="fr-compact" class="fr-compact" hidden>
+      <div class="fr-zoom" role="group" aria-label="Zoom de la frise">
+        <button type="button" class="step" id="fr-zoom-out" aria-label="Dézoomer">−</button>
+        <span class="fr-zoom-hint">Glissez pour parcourir, pincez ou utilisez − + pour zoomer.</span>
+        <button type="button" class="step" id="fr-zoom-in" aria-label="Zoomer">+</button>
+      </div>
+      <div class="fr-track-wrap" id="fr-track-wrap" role="region" aria-label="Frise horizontale" tabindex="0">
+        <div class="fr-track" id="fr-track"></div>
+      </div>
+      <div id="fr-detail" class="fr-detail" hidden aria-live="polite"></div>
+    </div>
+    <p class="start-hint" id="fr-empty" hidden>Aucun événement ne correspond à ces filtres.</p>
+  </section>
+
   <!-- Barre d'onglets -->
   <nav id="tabbar" class="tabbar" aria-label="Navigation principale" hidden>
     <button type="button" data-tab="home">
@@ -279,6 +320,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4 L15 14 M4 4 L5 4 L5 5 M13 16 L16 13 M15 15 L19 19 M19 4 L9 14 M20 4 L19 4 L19 5 M11 16 L8 13 M9 15 L5 19"/></svg>
       <span>Batailles</span>
     </button>
+    <button type="button" data-tab="frise">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L12 21"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="18" r="2"/><path d="M15 6 L20 6 M4 12 L9 12 M15 18 L20 18"/></svg>
+      <span>Frise</span>
+    </button>
   </nav>
 
   <script src="icons.js"></script>
@@ -286,6 +331,7 @@
   <script src="map.js"></script>
   <script src="regions.js"></script>
   <script src="batailles.js"></script>
+  <script src="frise.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

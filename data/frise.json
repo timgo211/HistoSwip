@@ -1,0 +1,4186 @@
+{
+ "_comment": "Généré par tools/build-frise.mjs depuis tools/frise/selection.mjs. Ne pas éditer à la main. Aucun contenu historique propre : titre, contexte et source viennent de la fiche liée.",
+ "version": 1,
+ "epoques": [
+  {
+   "id": "prehistoire",
+   "label": "Préhistoire",
+   "from": -50000,
+   "to": -801
+  },
+  {
+   "id": "antiquite",
+   "label": "Antiquité",
+   "from": -800,
+   "to": 475
+  },
+  {
+   "id": "moyen-age",
+   "label": "Moyen Âge",
+   "from": 476,
+   "to": 1491
+  },
+  {
+   "id": "ancien-regime",
+   "label": "Ancien Régime",
+   "from": 1492,
+   "to": 1788
+  },
+  {
+   "id": "revolution-empire",
+   "label": "Révolution-Empire",
+   "from": 1789,
+   "to": 1815
+  },
+  {
+   "id": "xixe",
+   "label": "XIXe siècle",
+   "from": 1816,
+   "to": 1913
+  },
+  {
+   "id": "xxe",
+   "label": "XXe-XXIe siècles",
+   "from": 1914,
+   "to": 2026
+  }
+ ],
+ "onglets": [
+  {
+   "id": "accueil",
+   "label": "Accueil"
+  },
+  {
+   "id": "carte",
+   "label": "Carte"
+  },
+  {
+   "id": "regions",
+   "label": "Régions"
+  },
+  {
+   "id": "batailles",
+   "label": "Batailles"
+  }
+ ],
+ "regions": [
+  {
+   "id": "ara",
+   "nom": "Auvergne-Rhône-Alpes",
+   "groupe": "metropole"
+  },
+  {
+   "id": "bfc",
+   "nom": "Bourgogne-Franche-Comté",
+   "groupe": "metropole"
+  },
+  {
+   "id": "bre",
+   "nom": "Bretagne",
+   "groupe": "metropole"
+  },
+  {
+   "id": "cvl",
+   "nom": "Centre-Val de Loire",
+   "groupe": "metropole"
+  },
+  {
+   "id": "cor",
+   "nom": "Corse",
+   "groupe": "metropole"
+  },
+  {
+   "id": "ges",
+   "nom": "Grand Est",
+   "groupe": "metropole"
+  },
+  {
+   "id": "hdf",
+   "nom": "Hauts-de-France",
+   "groupe": "metropole"
+  },
+  {
+   "id": "idf",
+   "nom": "Île-de-France",
+   "groupe": "metropole"
+  },
+  {
+   "id": "nor",
+   "nom": "Normandie",
+   "groupe": "metropole"
+  },
+  {
+   "id": "naq",
+   "nom": "Nouvelle-Aquitaine",
+   "groupe": "metropole"
+  },
+  {
+   "id": "occ",
+   "nom": "Occitanie",
+   "groupe": "metropole"
+  },
+  {
+   "id": "pdl",
+   "nom": "Pays de la Loire",
+   "groupe": "metropole"
+  },
+  {
+   "id": "pac",
+   "nom": "Provence-Alpes-Côte d'Azur",
+   "groupe": "metropole"
+  },
+  {
+   "id": "gp",
+   "nom": "Guadeloupe",
+   "groupe": "drom"
+  },
+  {
+   "id": "mq",
+   "nom": "Martinique",
+   "groupe": "drom"
+  },
+  {
+   "id": "gf",
+   "nom": "Guyane",
+   "groupe": "drom"
+  },
+  {
+   "id": "re",
+   "nom": "La Réunion",
+   "groupe": "drom"
+  },
+  {
+   "id": "yt",
+   "nom": "Mayotte",
+   "groupe": "drom"
+  }
+ ],
+ "evenements": [
+  {
+   "id": "chauvet",
+   "date": {
+    "annee": -34000,
+    "precision": "environ"
+   },
+   "date_affichage": "Il y a environ 36 000 ans",
+   "titre": "Les fresques de la grotte Chauvet",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "regions",
+    "accueil"
+   ],
+   "lien_fiche": [
+    "regions-ara-1",
+    "accueil-pre-1"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "En Ardèche, la grotte Chauvet abrite parmi les plus anciennes peintures connues : lions, rhinocéros, chevaux. Elle a été découverte en 1994.",
+   "source": {
+    "fiche": "regions:ara-1",
+    "cle": "chauvet",
+    "label": "« Grotte Chauvet », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet"
+   },
+   "icone": "bison"
+  },
+  {
+   "id": "cosquer",
+   "date": {
+    "annee": -25000,
+    "precision": "environ"
+   },
+   "date_affichage": "Il y a 27 000 puis 19 000 ans",
+   "titre": "La grotte Cosquer",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-pac-1"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Près de Marseille, la grotte Cosquer s'ouvre à 37 mètres sous la mer. Son entrée, trouvée en 1985 par Henri Cosquer, cache des mains négatives et des animaux peints.",
+   "source": {
+    "fiche": "regions:pac-1",
+    "cle": "cosquer",
+    "label": "« Grotte Cosquer », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Grotte_Cosquer"
+   },
+   "icone": "bison"
+  },
+  {
+   "id": "lascaux",
+   "date": {
+    "annee": -15000,
+    "precision": "environ"
+   },
+   "date_affichage": "Il y a environ 17 000 ans",
+   "titre": "La grotte de Lascaux",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "regions",
+    "accueil"
+   ],
+   "lien_fiche": [
+    "regions-naq-1",
+    "accueil-pre-2"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "En Dordogne, la grotte de Lascaux est ornée de centaines de peintures et gravures d'animaux. Découverte en 1940, elle est fermée au public pour la protéger.",
+   "source": {
+    "fiche": "regions:naq-1",
+    "cle": "lascaux",
+    "label": "« Grotte de Lascaux », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+   },
+   "icone": "bison"
+  },
+  {
+   "id": "saint-mihiel",
+   "date": {
+    "annee": -12000,
+    "precision": "environ"
+   },
+   "date_affichage": "Vers 12 000 av. J.-C.",
+   "titre": "Les Magdaléniens de Saint-Mihiel",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d55-1"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Le Magdalénien supérieur, il y a environ 12 000 ans avant notre ère, a été reconnu à Saint-Mihiel, dans la Meuse.",
+   "source": {
+    "fiche": "regions:d55-1",
+    "cle": "h55",
+    "label": "« Histoire de la Meuse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Meuse"
+   },
+   "icone": "bison"
+  },
+  {
+   "id": "pincevent",
+   "date": {
+    "annee": -10300,
+    "precision": "environ"
+   },
+   "date_affichage": "Il y a environ 12 300 ans",
+   "titre": "Les chasseurs de Pincevent",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d77-1"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Sur le site de Pincevent, en Seine-et-Marne, les fouilles ont révélé une occupation humaine vieille d'environ 12 300 ans.",
+   "source": {
+    "fiche": "regions:d77-1",
+    "cle": "h77",
+    "label": "« Histoire de Seine-et-Marne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Seine-et-Marne"
+   },
+   "icone": "bison"
+  },
+  {
+   "id": "carnac",
+   "date": {
+    "annee": -4500,
+    "precision": "periode"
+   },
+   "date_affichage": "Néolithique",
+   "titre": "Les alignements de Carnac",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-pre-3",
+    "regions-bre-1"
+   ],
+   "region": "bre",
+   "region_nom": "Bretagne",
+   "contexte": "À Carnac, dans le Morbihan, des milliers de menhirs sont dressés en longues files parallèles. Ils ont été érigés au Néolithique par des sociétés d'agriculteurs, bien avant l'arrivée des Celtes.",
+   "source": {
+    "fiche": "accueil:pre-3",
+    "cle": "carnac",
+    "label": "« Alignements de Carnac », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
+   },
+   "icone": "menhir"
+  },
+  {
+   "id": "filitosa",
+   "date": {
+    "annee": -2000,
+    "precision": "periode"
+   },
+   "date_affichage": "Âge du bronze",
+   "titre": "Les statues-menhirs de Filitosa",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-cor-1"
+   ],
+   "region": "cor",
+   "region_nom": "Corse",
+   "contexte": "En Corse-du-Sud, le site de Filitosa rassemble des statues-menhirs sculptées de visages et d'armes, parmi les plus célèbres de l'île.",
+   "source": {
+    "fiche": "regions:cor-1",
+    "cle": "statuesCorse",
+    "label": "« Statues-menhirs du groupe corse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Statues-menhirs_du_groupe_corse"
+   },
+   "icone": "menhir"
+  },
+  {
+   "id": "narbonnaise",
+   "date": {
+    "annee": -121,
+    "precision": "annee"
+   },
+   "date_affichage": "121 av. J.-C.",
+   "titre": "La Narbonnaise devient romaine",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte--121"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 121 av. J.-C. : Narbonnaise romaine et Gaule indépendante.",
+   "source": {
+    "fiche": "carte:-121",
+    "cle": "narbonnaise",
+    "label": "« Gaule narbonnaise », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Gaule_narbonnaise"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "helvetes",
+   "date": {
+    "annee": -58,
+    "precision": "annee"
+   },
+   "date_affichage": "58 av. J.-C.",
+   "titre": "César arrête les Helvètes",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d01-1"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "En 58 av. J.-C., c'est dans le futur département de l'Ain que Jules César porte les premiers coups aux Helvètes.",
+   "source": {
+    "fiche": "regions:d01-1",
+    "cle": "h01",
+    "label": "« Histoire de l'Ain », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Ain"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "avaricum",
+   "date": {
+    "annee": -52,
+    "precision": "annee"
+   },
+   "date_affichage": "52 av. J.-C.",
+   "titre": "Le siège d'Avaricum",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-cvl-1"
+   ],
+   "region": "cvl",
+   "region_nom": "Centre-Val de Loire",
+   "contexte": "César assiège Avaricum, l'actuelle Bourges, capitale des Bituriges. La prise de la ville est l'un des épisodes majeurs de la guerre des Gaules.",
+   "source": {
+    "fiche": "regions:cvl-1",
+    "cle": "avaricum",
+    "label": "« Siège d'Avaricum », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Avaricum"
+   },
+   "icone": "shield"
+  },
+  {
+   "id": "gergovie",
+   "date": {
+    "annee": -52,
+    "precision": "annee"
+   },
+   "date_affichage": "Printemps 52 av. J.-C.",
+   "titre": "Siège de Gergovie",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-gergovie",
+    "regions-dept-63"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Au printemps 52 av. J.-C., Vercingétorix et la coalition gauloise repoussent les légions de César devant Gergovie, principal oppidum des Arvernes, au sud de l'actuelle Clermont-Ferrand.",
+   "source": {
+    "fiche": "batailles:gergovie",
+    "cle": "wp-gergovie",
+    "label": "« Siège de Gergovie », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie"
+   },
+   "icone": "sword",
+   "departement": "Puy-de-Dôme (63)",
+   "resultat": "victoire gauloise"
+  },
+  {
+   "id": "alesia",
+   "date": {
+    "annee": -52,
+    "precision": "annee"
+   },
+   "date_affichage": "52 av. J.-C.",
+   "titre": "Siège d'Alésia",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "batailles",
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-alesia",
+    "accueil-gau-1",
+    "regions-bfc-1"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "En 52 av. J.-C., Jules César assiège Vercingétorix dans l'oppidum d'Alésia, qu'il enferme dans une double ligne de fortifications.",
+   "source": {
+    "fiche": "batailles:alesia",
+    "cle": "univ-alesia",
+    "label": "Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/alesia/"
+   },
+   "icone": "sword",
+   "resultat": "défaite gauloise"
+  },
+  {
+   "id": "uxellodunum",
+   "date": {
+    "annee": -51,
+    "precision": "annee"
+   },
+   "date_affichage": "51 av. J.-C.",
+   "titre": "Le siège d'Uxellodunum",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d46-2"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "En 51 av. J.-C., le Cadurque Lucterios et le Sénon Drappès se réfugient dans l'oppidum d'Uxellodunum, assiégé par les Romains.",
+   "source": {
+    "fiche": "regions:d46-2",
+    "cle": "uxellodunum",
+    "label": "« Siège d'Uxellodunum », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Uxellodunum"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "gaule-conquise",
+   "date": {
+    "annee": -51,
+    "precision": "annee"
+   },
+   "date_affichage": "51 av. J.-C.",
+   "titre": "Gaule conquise par César",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte--51"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 51 av. J.-C. : Gaule conquise par César.",
+   "source": {
+    "fiche": "carte:-51",
+    "cle": "gauleRomaine",
+    "label": "« Gaule romaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Gaule_romaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "lugdunum",
+   "date": {
+    "annee": -43,
+    "precision": "annee"
+   },
+   "date_affichage": "43 av. J.-C.",
+   "titre": "Lugdunum, capitale des Gaules",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-gau-2",
+    "regions-ara-3"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "En 43 av. J.-C., le Romain Lucius Munatius Plancus fonde la colonie de Lugdunum, l'actuelle Lyon.",
+   "source": {
+    "fiche": "accueil:gau-2",
+    "cle": "lyonAntique",
+    "label": "« Lyon pendant l'Antiquité », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9"
+   },
+   "icone": "column"
+  },
+  {
+   "id": "orange",
+   "date": {
+    "annee": -35,
+    "precision": "annee"
+   },
+   "date_affichage": "35 av. J.-C.",
+   "titre": "La colonie d'Orange",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d84-4"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Orange est fondée en 35 av. J.-C. par des vétérans de la IIe légion gallica, sous le nom de Colonia Julia Secundanorum Arausio.",
+   "source": {
+    "fiche": "regions:d84-4",
+    "cle": "h84",
+    "label": "« Histoire du Vaucluse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse"
+   },
+   "icone": "column"
+  },
+  {
+   "id": "provinces-gaule",
+   "date": {
+    "annee": -27,
+    "precision": "annee"
+   },
+   "date_affichage": "27 av. J.-C.",
+   "titre": "Les provinces de la Gaule romaine",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte--27"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 27 av. J.-C. : Les provinces de la Gaule romaine.",
+   "source": {
+    "fiche": "carte:-27",
+    "cle": "gauleRomaine",
+    "label": "« Gaule romaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Gaule_romaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "augustodunum",
+   "date": {
+    "annee": -16,
+    "precision": "environ"
+   },
+   "date_affichage": "Vers 16 av. J.-C.",
+   "titre": "Autun, la ville d'Auguste",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d71-1"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "La ville d'Autun, Augustodunum, est créée vers 16 av. J.-C. sur le territoire des Éduens.",
+   "source": {
+    "fiche": "regions:d71-1",
+    "cle": "d71",
+    "label": "« Saône-et-Loire », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Sa%C3%B4ne-et-Loire"
+   },
+   "icone": "column"
+  },
+  {
+   "id": "saturnin",
+   "date": {
+    "annee": 250,
+    "precision": "annee"
+   },
+   "date_affichage": "250",
+   "titre": "Saint Saturnin, martyr à Toulouse",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d31-8"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "En 250, saint Saturnin, premier évêque de Toulouse, subit le martyre.",
+   "source": {
+    "fiche": "regions:d31-8",
+    "cle": "hToulouse",
+    "label": "« Histoire de Toulouse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Toulouse"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "attila",
+   "date": {
+    "annee": 451,
+    "precision": "periode"
+   },
+   "date_affichage": "Milieu du Ve siècle",
+   "titre": "Face à Attila",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d51-3"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Vers le milieu du Ve siècle, Attila menace la région : Francs, Wisigoths et légions d'Aetius s'unissent pour la défendre.",
+   "source": {
+    "fiche": "regions:d51-3",
+    "cle": "h51",
+    "label": "« Histoire de la Marne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Marne"
+   },
+   "icone": "shield"
+  },
+  {
+   "id": "avitus",
+   "date": {
+    "annee": 455,
+    "mois": 7,
+    "jour": 9,
+    "precision": "jour"
+   },
+   "date_affichage": "9 juillet 455",
+   "titre": "Un empereur proclamé à Toulouse",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d31-1"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Le 9 juillet 455, Avitus est proclamé empereur romain d'Occident à Tolosa.",
+   "source": {
+    "fiche": "regions:d31-1",
+    "cle": "hToulouse",
+    "label": "« Histoire de Toulouse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Toulouse"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "fin-empire",
+   "date": {
+    "annee": 476,
+    "precision": "annee"
+   },
+   "date_affichage": "476",
+   "titre": "Fin de l'Empire romain d'Occident",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-476"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 476 : Fin de l'Empire romain d'Occident : royaumes barbares.",
+   "source": {
+    "fiche": "carte:476",
+    "cle": "royaumesFrancs",
+    "label": "« Royaumes francs », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Royaumes_francs"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "soissons",
+   "date": {
+    "annee": 486,
+    "precision": "annee"
+   },
+   "date_affichage": "486",
+   "titre": "Clovis victorieux à Soissons",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-hdf-1"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "En 486, Clovis bat Syagrius, dernier représentant du pouvoir romain en Gaule du Nord, près de Soissons. Le royaume franc s'étend vers la Seine.",
+   "source": {
+    "fiche": "regions:hdf-1",
+    "cle": "soissons486",
+    "label": "« Bataille de Soissons (486) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Soissons_(486)"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "bapteme-clovis",
+   "date": {
+    "annee": 496,
+    "precision": "periode"
+   },
+   "date_affichage": "Fin du Ve siècle",
+   "titre": "Le baptême de Clovis",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-fra-1",
+    "regions-ges-1"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Le roi franc Clovis est baptisé à Reims par l'évêque Remi, un jour de Noël. L'année exacte reste débattue ; la tradition retient 496.",
+   "source": {
+    "fiche": "accueil:fra-1",
+    "cle": "clovis",
+    "label": "« Baptême de Clovis », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "mort-clovis",
+   "date": {
+    "annee": 511,
+    "precision": "annee"
+   },
+   "date_affichage": "511",
+   "titre": "Mort de Clovis : le royaume des Francs",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-511"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 511 : Mort de Clovis : le royaume des Francs.",
+   "source": {
+    "fiche": "carte:511",
+    "cle": "royaumesFrancs",
+    "label": "« Royaumes francs », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Royaumes_francs"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "mont-saint-michel",
+   "date": {
+    "annee": 708,
+    "precision": "annee"
+   },
+   "date_affichage": "708",
+   "titre": "Le Mont-Saint-Michel",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-nor-1"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Selon la tradition, Aubert, évêque d'Avranches, fonde en 708 un sanctuaire dédié à l'archange Michel sur le mont. L'abbaye est inscrite au patrimoine mondial en 1979.",
+   "source": {
+    "fiche": "regions:nor-1",
+    "cle": "montStMichel",
+    "label": "« Abbaye du Mont-Saint-Michel », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Abbaye_du_Mont-Saint-Michel"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "poitiers",
+   "date": {
+    "annee": 732,
+    "precision": "annee"
+   },
+   "date_affichage": "732",
+   "titre": "La bataille de Poitiers",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-fra-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "En 732, près de Poitiers, le maire du palais Charles Martel arrête une armée omeyyade venue d'al-Andalus. Certains historiens placent la bataille en 733.",
+   "source": {
+    "fiche": "accueil:fra-2",
+    "cle": "poitiers",
+    "label": "« Bataille de Poitiers (732) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "charlemagne",
+   "date": {
+    "annee": 800,
+    "precision": "annee"
+   },
+   "date_affichage": "800",
+   "titre": "Charlemagne empereur",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-fra-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 25 décembre 800, à Rome, le pape Léon III couronne Charlemagne empereur. Pour la première fois depuis 476, l'Occident a de nouveau un empereur.",
+   "source": {
+    "fiche": "accueil:fra-3",
+    "cle": "charlemagne",
+    "label": "« Charlemagne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Charles_Ier_(roi_de_France)"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "verdun-843",
+   "date": {
+    "annee": 843,
+    "precision": "annee"
+   },
+   "date_affichage": "843",
+   "titre": "Traité de Verdun : l'Empire partagé",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-843"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 843 : Traité de Verdun : partage de l'Empire carolingien.",
+   "source": {
+    "fiche": "carte:843",
+    "cle": "verdun843",
+    "label": "« Traité de Verdun », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "cluny",
+   "date": {
+    "annee": 910,
+    "precision": "environ"
+   },
+   "date_affichage": "909 ou 910",
+   "titre": "La fondation de Cluny",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-bfc-3"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Guillaume, duc d'Aquitaine, fonde l'abbaye de Cluny en 909 ou 910. Son abbatiale fut le plus grand édifice religieux d'Occident jusqu'à la reconstruction de Saint-Pierre de Rome.",
+   "source": {
+    "fiche": "regions:bfc-3",
+    "cle": "cluny",
+    "label": "« Abbaye de Cluny », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "hugues-capet",
+   "date": {
+    "annee": 987,
+    "precision": "annee"
+   },
+   "date_affichage": "987",
+   "titre": "Hugues Capet",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil",
+    "carte"
+   ],
+   "lien_fiche": [
+    "accueil-cap-1",
+    "carte-987"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "En 987, les grands du royaume élisent Hugues Capet roi des Francs. Il fonde la dynastie capétienne, dont les branches régneront sur la France jusqu'en 1848.",
+   "source": {
+    "fiche": "accueil:cap-1",
+    "cle": "huguesCapet",
+    "label": "« Hugues Capet », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Hugues_Capet"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "hastings",
+   "date": {
+    "annee": 1066,
+    "precision": "annee"
+   },
+   "date_affichage": "1066",
+   "titre": "Guillaume conquiert l'Angleterre",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-nor-3"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Le duc Guillaume de Normandie traverse la Manche et remporte la bataille d'Hastings en 1066. La tapisserie de Bayeux raconte cette conquête.",
+   "source": {
+    "fiche": "regions:nor-3",
+    "cle": "bayeux",
+    "label": "« Tapisserie de Bayeux », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "croisade",
+   "date": {
+    "annee": 1095,
+    "precision": "annee"
+   },
+   "date_affichage": "1095",
+   "titre": "La croisade prêchée à Limoges",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d87-1"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Le pape Urbain II vient prêcher la première croisade à Limoges en 1095.",
+   "source": {
+    "fiche": "regions:d87-1",
+    "cle": "h87",
+    "label": "« Histoire de la Haute-Vienne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "suger",
+   "date": {
+    "annee": 1140,
+    "precision": "annee"
+   },
+   "date_affichage": "1140",
+   "titre": "Saint-Denis, naissance du gothique",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d93-3"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Entre 1135 et 1144, l'abbé Suger agrandit l'abbatiale de Saint-Denis ; en 1140, il fait édifier un nouveau massif occidental.",
+   "source": {
+    "fiche": "regions:d93-3",
+    "cle": "h93",
+    "label": "« Histoire de la Seine-Saint-Denis », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Seine-Saint-Denis"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "chateau-gaillard",
+   "date": {
+    "annee": 1196,
+    "precision": "annee"
+   },
+   "date_affichage": "1196-1198",
+   "titre": "Château-Gaillard",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d27-1"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Le roi d'Angleterre et duc de Normandie Richard Cœur de Lion fait bâtir Château-Gaillard en moins de deux ans : les travaux sont achevés en 1198.",
+   "source": {
+    "fiche": "regions:d27-1",
+    "cle": "chGaillard",
+    "label": "« Château-Gaillard (Les Andelys) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_(Les_Andelys)"
+   },
+   "icone": "tower"
+  },
+  {
+   "id": "albigeois",
+   "date": {
+    "annee": 1209,
+    "precision": "annee"
+   },
+   "date_affichage": "1209",
+   "titre": "La croisade des Albigeois",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d31-9"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "La croisade des Albigeois commence en 1209, après le meurtre du légat du pape Pierre de Castelnau.",
+   "source": {
+    "fiche": "regions:d31-9",
+    "cle": "hToulouse",
+    "label": "« Histoire de Toulouse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Toulouse"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "bouvines",
+   "date": {
+    "annee": 1214,
+    "mois": 7,
+    "jour": 27,
+    "precision": "jour"
+   },
+   "date_affichage": "27 juillet 1214",
+   "titre": "Bataille de Bouvines",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "batailles",
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-bouvines",
+    "accueil-cap-2",
+    "regions-dept-59"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Le dimanche 27 juillet 1214, Philippe Auguste bat près de Bouvines la coalition de l'empereur Otton IV, du comte de Flandre et du comte de Boulogne, financée par Jean sans Terre.",
+   "source": {
+    "fiche": "batailles:bouvines",
+    "cle": "univ-bouvines",
+    "label": "Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/bataille-de-bouvines/"
+   },
+   "icone": "sword",
+   "departement": "Nord (59)",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "traite-paris",
+   "date": {
+    "annee": 1229,
+    "precision": "annee"
+   },
+   "date_affichage": "1229",
+   "titre": "Le domaine royal s'agrandit",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1229"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1229 : Après Bouvines et le traité de Paris : le domaine royal s'agrandit.",
+   "source": {
+    "fiche": "carte:1229",
+    "cle": "formation",
+    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "montsegur",
+   "date": {
+    "annee": 1244,
+    "precision": "annee"
+   },
+   "date_affichage": "1244",
+   "titre": "La chute de Montségur",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-occ-5"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "En 1244, la forteresse ariégeoise de Montségur capitule après un long siège. Plus de deux cents cathares refusant d'abjurer sont brûlés.",
+   "source": {
+    "fiche": "regions:occ-5",
+    "cle": "montsegur",
+    "label": "« Siège de Montségur », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Monts%C3%A9gur"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "saint-louis",
+   "date": {
+    "annee": 1270,
+    "precision": "annee"
+   },
+   "date_affichage": "1270",
+   "titre": "Saint Louis",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-cap-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Louis IX meurt en 1270 devant Tunis, pendant la huitième croisade. Réputé pour sa piété et sa justice, il est canonisé en 1297.",
+   "source": {
+    "fiche": "accueil:cap-3",
+    "cle": "louisIX",
+    "label": "« Louis IX », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Louis_IX_(Saint_Louis)"
+   },
+   "icone": "tower"
+  },
+  {
+   "id": "cent-ans",
+   "date": {
+    "annee": 1337,
+    "precision": "annee"
+   },
+   "date_affichage": "1337 – 1453",
+   "titre": "La guerre de Cent Ans",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-cen-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "La guerre de Cent Ans oppose les rois de France et d'Angleterre de 1337 à 1453, soit 116 ans. Ce n'est pas un combat continu, mais une suite de conflits entrecoupés de trêves.",
+   "source": {
+    "fiche": "accueil:cen-1",
+    "cle": "centAns",
+    "label": "« Guerre de Cent Ans », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "peste-noire",
+   "date": {
+    "annee": 1347,
+    "precision": "annee"
+   },
+   "date_affichage": "1347",
+   "titre": "La peste noire",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-cen-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "En 1347, la peste arrive à Marseille par des navires venus de Méditerranée orientale. En quelques années, elle tue entre 30 et 50 % de la population européenne.",
+   "source": {
+    "fiche": "accueil:cen-2",
+    "cle": "peste",
+    "label": "« Peste noire », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Peste_noire"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "bretigny",
+   "date": {
+    "annee": 1360,
+    "precision": "annee"
+   },
+   "date_affichage": "1360",
+   "titre": "Traité de Brétigny",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1360"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1360 : Traité de Brétigny : l'Aquitaine anglaise agrandie.",
+   "source": {
+    "fiche": "carte:1360",
+    "cle": "bretigny",
+    "label": "« Traité de Brétigny », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Br%C3%A9tigny"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "azincourt",
+   "date": {
+    "annee": 1415,
+    "mois": 10,
+    "jour": 25,
+    "precision": "jour"
+   },
+   "date_affichage": "25 octobre 1415",
+   "titre": "Bataille d'Azincourt",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-azincourt",
+    "regions-hdf-5"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Le 25 octobre 1415, l'armée d'Henri V, roi d'Angleterre, écrase près d'Azincourt une armée française plus nombreuse mais mal commandée.",
+   "source": {
+    "fiche": "batailles:azincourt",
+    "cle": "wp-azincourt",
+    "label": "« Bataille d'Azincourt », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt"
+   },
+   "icone": "sword",
+   "resultat": "défaite française"
+  },
+  {
+   "id": "orleans",
+   "date": {
+    "annee": 1429,
+    "precision": "annee"
+   },
+   "date_affichage": "1429",
+   "titre": "Jeanne d'Arc à Orléans",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "accueil",
+    "carte"
+   ],
+   "lien_fiche": [
+    "accueil-cen-3",
+    "carte-1429"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 8 mai 1429, les Anglais lèvent le siège d'Orléans après l'arrivée de Jeanne d'Arc. Le 17 juillet suivant, Charles VII est sacré à Reims.",
+   "source": {
+    "fiche": "accueil:cen-3",
+    "cle": "orleans",
+    "label": "« Siège d'Orléans (1428-1429) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "jeanne-rouen",
+   "date": {
+    "annee": 1431,
+    "mois": 5,
+    "jour": 30,
+    "precision": "jour"
+   },
+   "date_affichage": "30 mai 1431",
+   "titre": "Jeanne d'Arc brûlée à Rouen",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-nor-5"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Capturée puis jugée par un tribunal ecclésiastique favorable aux Anglais, Jeanne d'Arc est brûlée vive sur la place du Vieux-Marché de Rouen.",
+   "source": {
+    "fiche": "regions:nor-5",
+    "cle": "jeanne",
+    "label": "« Jeanne d'Arc », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "castillon",
+   "date": {
+    "annee": 1453,
+    "mois": 7,
+    "jour": 17,
+    "precision": "jour"
+   },
+   "date_affichage": "17 juillet 1453",
+   "titre": "Bataille de Castillon",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-castillon",
+    "regions-dept-33"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Le 17 juillet 1453, devant Castillon, l'armée de Charles VII et son artillerie écrasent les Anglo-Gascons de John Talbot, qui est tué.",
+   "source": {
+    "fiche": "batailles:castillon",
+    "cle": "wp-castillon",
+    "label": "« Bataille de Castillon », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Castillon"
+   },
+   "icone": "sword",
+   "departement": "Gironde (33)",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "temeraire",
+   "date": {
+    "annee": 1477,
+    "precision": "annee"
+   },
+   "date_affichage": "1477",
+   "titre": "Louis XI saisit la Bourgogne",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1477"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1477 : Mort de Charles le Téméraire : Louis XI saisit la Bourgogne.",
+   "source": {
+    "fiche": "carte:1477",
+    "cle": "formation",
+    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "provence",
+   "date": {
+    "annee": 1481,
+    "precision": "annee"
+   },
+   "date_affichage": "1481",
+   "titre": "La Provence devient française",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-pac-5"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "À la mort de Charles III du Maine en 1481, le comté de Provence revient au roi Louis XI. Il est ensuite uni au royaume.",
+   "source": {
+    "fiche": "regions:pac-5",
+    "cle": "comteProvence",
+    "label": "« Comté de Provence », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Provence"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "marignan",
+   "date": {
+    "annee": 1515,
+    "mois": 9,
+    "jour": 13,
+    "precision": "jour"
+   },
+   "date_affichage": "13 et 14 septembre 1515",
+   "titre": "Bataille de Marignan",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles",
+    "accueil"
+   ],
+   "lien_fiche": [
+    "bataille-marignan",
+    "accueil-ren-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Les 13 et 14 septembre 1515, près de Milan, François Ier et ses alliés vénitiens battent les mercenaires suisses qui défendent le duché. La victoire lui ouvre les portes de Milan.",
+   "source": {
+    "fiche": "batailles:marignan",
+    "cle": "wp-marignan",
+    "label": "« Bataille de Marignan », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marignan"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "leonard",
+   "date": {
+    "annee": 1519,
+    "precision": "annee"
+   },
+   "date_affichage": "1519",
+   "titre": "Léonard de Vinci en France",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-ren-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Invité par François Ier, Léonard de Vinci s'installe au Clos Lucé, près du château d'Amboise. Il y meurt le 2 mai 1519.",
+   "source": {
+    "fiche": "accueil:ren-2",
+    "cle": "leonard",
+    "label": "« Léonard de Vinci », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+   },
+   "icone": "quill"
+  },
+  {
+   "id": "union-bretagne",
+   "date": {
+    "annee": 1532,
+    "precision": "annee"
+   },
+   "date_affichage": "1532",
+   "titre": "L'union de la Bretagne à la France",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions",
+    "carte"
+   ],
+   "lien_fiche": [
+    "regions-bre-3",
+    "carte-1532"
+   ],
+   "region": "bre",
+   "region_nom": "Bretagne",
+   "contexte": "En 1532, le duché de Bretagne est uni à la couronne de France. La province conserve des privilèges, notamment fiscaux, et son parlement.",
+   "source": {
+    "fiche": "regions:bre-3",
+    "cle": "unionBretagne",
+    "label": "« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Union_de_la_Bretagne_%C3%A0_la_France"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "villers-cotterets",
+   "date": {
+    "annee": 1539,
+    "mois": 8,
+    "precision": "mois"
+   },
+   "date_affichage": "Août 1539",
+   "titre": "L'ordonnance de Villers-Cotterêts",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-ren-3",
+    "regions-d02-3"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "En 1539, l'ordonnance de Villers-Cotterêts impose le français dans les actes de justice et oblige les curés à tenir des registres de baptêmes. Certains de ses articles sont toujours en vigueur.",
+   "source": {
+    "fiche": "accueil:ren-3",
+    "cle": "villers",
+    "label": "« Ordonnance de Villers-Cotterêts », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "saint-barthelemy",
+   "date": {
+    "annee": 1572,
+    "mois": 8,
+    "jour": 24,
+    "precision": "jour"
+   },
+   "date_affichage": "24 août 1572",
+   "titre": "La Saint-Barthélemy",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-rel-1",
+    "regions-idf-5"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Le 24 août 1572, quelques jours après le mariage du protestant Henri de Navarre et de Marguerite de Valois, des milliers de protestants sont massacrés à Paris. Les tueries s'étendent ensuite à d'autres villes.",
+   "source": {
+    "fiche": "accueil:rel-1",
+    "cle": "stBarth",
+    "label": "« Massacre de la Saint-Barthélemy », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "edit-nantes",
+   "date": {
+    "annee": 1598,
+    "precision": "annee"
+   },
+   "date_affichage": "1598",
+   "titre": "L'édit de Nantes",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-rel-2",
+    "regions-pdl-3"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "En avril 1598, Henri IV signe l'édit de Nantes. Il accorde aux protestants la liberté de conscience et des droits de culte encadrés, et met fin aux guerres de Religion.",
+   "source": {
+    "fiche": "accueil:rel-2",
+    "cle": "nantes",
+    "label": "« Édit de Nantes », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "traite-lyon",
+   "date": {
+    "annee": 1601,
+    "precision": "annee"
+   },
+   "date_affichage": "1601",
+   "titre": "Traité de Lyon : la Bresse et le Bugey",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1601"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1601 : Traité de Lyon : Henri IV acquiert la Bresse et le Bugey.",
+   "source": {
+    "fiche": "carte:1601",
+    "cle": "formation",
+    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "henri-iv",
+   "date": {
+    "annee": 1610,
+    "precision": "annee"
+   },
+   "date_affichage": "1610",
+   "titre": "La mort d'Henri IV",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-rel-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 14 mai 1610, rue de la Ferronnerie à Paris, Henri IV est poignardé dans son carrosse par François Ravaillac. Son fils Louis XIII n'a que huit ans.",
+   "source": {
+    "fiche": "accueil:rel-3",
+    "cle": "henriIV",
+    "label": "« Assassinat d'Henri IV », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV"
+   },
+   "icone": "dagger"
+  },
+  {
+   "id": "bearn",
+   "date": {
+    "annee": 1620,
+    "precision": "annee"
+   },
+   "date_affichage": "1620",
+   "titre": "Le Béarn rattaché",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d64-1"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Ce n'est qu'en 1620 que Louis XIII rattache le Béarn à la couronne de France.",
+   "source": {
+    "fiche": "regions:d64-1",
+    "cle": "h64",
+    "label": "« Histoire des Pyrénées-Atlantiques », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "martinique",
+   "date": {
+    "annee": 1635,
+    "mois": 9,
+    "precision": "mois"
+   },
+   "date_affichage": "Septembre 1635",
+   "titre": "La colonie de Martinique",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-mq-1"
+   ],
+   "region": "mq",
+   "region_nom": "Martinique",
+   "contexte": "La Martinique devient française en septembre 1635 avec Pierre Belain d'Esnambuc, qui fonde la colonie.",
+   "source": {
+    "fiche": "regions:mq-1",
+    "cle": "momMq",
+    "label": "« Martinique », ministère des Outre-mer",
+    "url": "https://www.outre-mer.gouv.fr/territoires/martinique"
+   },
+   "icone": "boat"
+  },
+  {
+   "id": "louis-xiv",
+   "date": {
+    "annee": 1643,
+    "precision": "annee"
+   },
+   "date_affichage": "1643 – 1715",
+   "titre": "Louis XIV, le plus long règne",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-lxiv-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Louis XIV devient roi en 1643, à 4 ans, et règne jusqu'à sa mort en 1715. Avec 72 ans de règne, c'est le plus long de l'histoire de France.",
+   "source": {
+    "fiche": "accueil:lxiv-1",
+    "cle": "regnes",
+    "label": "« Liste des règnes français par durée », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_des_r%C3%A8gnes_fran%C3%A7ais_par_dur%C3%A9e"
+   },
+   "icone": "sun"
+  },
+  {
+   "id": "rocroi",
+   "date": {
+    "annee": 1643,
+    "mois": 5,
+    "jour": 19,
+    "precision": "jour"
+   },
+   "date_affichage": "19 mai 1643",
+   "titre": "Bataille de Rocroi",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-rocroi",
+    "regions-dept-08"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Le 19 mai 1643, pendant la guerre de Trente Ans, le jeune duc d'Enghien bat l'armée espagnole des Flandres qui assiégeait Rocroi. L'infanterie espagnole y perd sa réputation d'invincibilité.",
+   "source": {
+    "fiche": "batailles:rocroi",
+    "cle": "wp-rocroi",
+    "label": "« Bataille de Rocroi », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Rocroi"
+   },
+   "icone": "sword",
+   "departement": "Ardennes (08)",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "bourbon",
+   "date": {
+    "annee": 1649,
+    "precision": "annee"
+   },
+   "date_affichage": "1649",
+   "titre": "L'Isle Bourbon (La Réunion)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-re-1"
+   ],
+   "region": "re",
+   "region_nom": "La Réunion",
+   "contexte": "En 1649, Roger Le Bourg reprend possession de l'île, à La Possession, et la nomme officiellement « Isle Bourbon ». Elle reste inhabitée.",
+   "source": {
+    "fiche": "regions:re-1",
+    "cle": "hRe",
+    "label": "« Histoire de La Réunion », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_La_R%C3%A9union"
+   },
+   "icone": "boat"
+  },
+  {
+   "id": "pyrenees",
+   "date": {
+    "annee": 1659,
+    "precision": "annee"
+   },
+   "date_affichage": "1659",
+   "titre": "Traité des Pyrénées",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1659",
+    "regions-d62-5"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Carte de France, tracé de 1659 : Traité des Pyrénées : Roussillon et Artois deviennent français.",
+   "source": {
+    "fiche": "carte:1659",
+    "cle": "formation",
+    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "bonnets-rouges",
+   "date": {
+    "annee": 1675,
+    "precision": "annee"
+   },
+   "date_affichage": "1675",
+   "titre": "La révolte des Bonnets rouges",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-bre-5"
+   ],
+   "region": "bre",
+   "region_nom": "Bretagne",
+   "contexte": "En 1675, des paysans de Basse-Bretagne se soulèvent contre de nouvelles taxes, dont le papier timbré. La révolte est durement réprimée.",
+   "source": {
+    "fiche": "regions:bre-5",
+    "cle": "bonnetsRouges",
+    "label": "« La Révolte des bonnets rouges », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "nimegue",
+   "date": {
+    "annee": 1678,
+    "precision": "annee"
+   },
+   "date_affichage": "1678",
+   "titre": "Traités de Nimègue",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1678",
+    "regions-bfc-7"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Carte de France, tracé de 1678 : Traités de Nimègue : la Flandre et la Franche-Comté.",
+   "source": {
+    "fiche": "carte:1678",
+    "cle": "nimegue",
+    "label": "« Traités de Nimègue », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "versailles",
+   "date": {
+    "annee": 1682,
+    "precision": "annee"
+   },
+   "date_affichage": "1682",
+   "titre": "La cour à Versailles",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-lxiv-2",
+    "regions-d78-3"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Le 6 mai 1682, Louis XIV installe officiellement la cour et le gouvernement à Versailles. L'ancien pavillon de chasse de son père est devenu un immense palais.",
+   "source": {
+    "fiche": "accueil:lxiv-2",
+    "cle": "versailles",
+    "label": "« Château de Versailles », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+   },
+   "icone": "palace"
+  },
+  {
+   "id": "revocation",
+   "date": {
+    "annee": 1685,
+    "precision": "annee"
+   },
+   "date_affichage": "1685",
+   "titre": "La révocation de l'édit de Nantes",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-lxiv-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "En octobre 1685, par l'édit de Fontainebleau, Louis XIV révoque l'édit de Nantes. Le protestantisme est interdit et de nombreux protestants fuient à l'étranger.",
+   "source": {
+    "fiche": "accueil:lxiv-3",
+    "cle": "revocation",
+    "label": "« Révocation de l'édit de Nantes », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l'%C3%A9dit_de_Nantes"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "camisards",
+   "date": {
+    "annee": 1702,
+    "precision": "annee"
+   },
+   "date_affichage": "1702",
+   "titre": "La guerre des Camisards",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d30-4"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "En 1702 commence la guerre des Camisards.",
+   "source": {
+    "fiche": "regions:d30-4",
+    "cle": "h30",
+    "label": "« Histoire du Gard », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Gard"
+   },
+   "icone": "sword"
+  },
+  {
+   "id": "denain",
+   "date": {
+    "annee": 1712,
+    "mois": 7,
+    "jour": 24,
+    "precision": "jour"
+   },
+   "date_affichage": "24 juillet 1712",
+   "titre": "Bataille de Denain",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-denain",
+    "regions-dept-59"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Le 24 juillet 1712, pendant la guerre de Succession d'Espagne, le maréchal de Villars trompe le prince Eugène par une feinte, franchit l'Escaut et enlève le camp coalisé de Denain.",
+   "source": {
+    "fiche": "batailles:denain",
+    "cle": "larousse-denain",
+    "label": "« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100"
+   },
+   "icone": "sword",
+   "departement": "Nord (59)",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "louis-xv",
+   "date": {
+    "annee": 1715,
+    "precision": "annee"
+   },
+   "date_affichage": "1715",
+   "titre": "Un roi de cinq ans",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-lum-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "À la mort de Louis XIV, son arrière-petit-fils Louis XV devient roi à l'âge de cinq ans. Le duc Philippe d'Orléans exerce la régence.",
+   "source": {
+    "fiche": "accueil:lum-1",
+    "cle": "louisXV",
+    "label": "« Louis XV », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Louis_XV_de_France"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "peste-marseille",
+   "date": {
+    "annee": 1720,
+    "precision": "annee"
+   },
+   "date_affichage": "1720",
+   "titre": "La peste de Marseille",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d13-1"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "En 1720, la peste arrive à Marseille avec le Grand-Saint-Antoine, navire venu du Proche-Orient, puis gagne la Provence.",
+   "source": {
+    "fiche": "regions:d13-1",
+    "cle": "peste1720",
+    "label": "« Peste de Marseille (1720) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "fontenoy",
+   "date": {
+    "annee": 1745,
+    "mois": 5,
+    "jour": 11,
+    "precision": "jour"
+   },
+   "date_affichage": "11 mai 1745",
+   "titre": "Bataille de Fontenoy",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-fontenoy"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 11 mai 1745, pendant la guerre de Succession d'Autriche, le maréchal de Saxe bat près de Tournai l'armée anglo-hollandaise du duc de Cumberland, en présence de Louis XV.",
+   "source": {
+    "fiche": "batailles:fontenoy",
+    "cle": "univ-fontenoy",
+    "label": "Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "encyclopedie",
+   "date": {
+    "annee": 1751,
+    "precision": "annee"
+   },
+   "date_affichage": "1751 – 1772",
+   "titre": "L'Encyclopédie",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-lum-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "De 1751 à 1772 paraît l'Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers. Ce vaste ouvrage collectif diffuse les idées des Lumières.",
+   "source": {
+    "fiche": "accueil:lum-2",
+    "cle": "encyclopedie",
+    "label": "« Encyclopédie », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die"
+   },
+   "icone": "book"
+  },
+  {
+   "id": "gevaudan",
+   "date": {
+    "annee": 1764,
+    "mois": 6,
+    "jour": 30,
+    "precision": "jour"
+   },
+   "date_affichage": "30 juin 1764",
+   "titre": "La Bête du Gévaudan",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d48-1"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Le 30 juin 1764, Jeanne Boulet, âgée de quatorze ans, est tuée près de Langogne : c'est la première victime attribuée à la Bête du Gévaudan.",
+   "source": {
+    "fiche": "regions:d48-1",
+    "cle": "beteGevaudan",
+    "label": "« Bête du Gévaudan », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "lorraine",
+   "date": {
+    "annee": 1766,
+    "precision": "annee"
+   },
+   "date_affichage": "1766",
+   "titre": "Réunion de la Lorraine",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1766",
+    "regions-d88-1"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Carte de France, tracé de 1766 : Réunion de la Lorraine.",
+   "source": {
+    "fiche": "carte:1766",
+    "cle": "formation",
+    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "corse",
+   "date": {
+    "annee": 1769,
+    "precision": "annee"
+   },
+   "date_affichage": "1769",
+   "titre": "La Corse devient française",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1769",
+    "regions-cor-5"
+   ],
+   "region": "cor",
+   "region_nom": "Corse",
+   "contexte": "Carte de France, tracé de 1769 : La Corse devient française.",
+   "source": {
+    "fiche": "carte:1769",
+    "cle": "corse1768",
+    "label": "« Traité de Versailles (1768) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1768)"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "etats-generaux",
+   "date": {
+    "annee": 1789,
+    "mois": 5,
+    "jour": 5,
+    "precision": "jour"
+   },
+   "date_affichage": "5 mai 1789",
+   "titre": "Les États généraux",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-lum-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Face à la crise financière, Louis XVI convoque les États généraux. Il les ouvre le 5 mai 1789 à Versailles, où les députés ne s'étaient plus réunis en États généraux depuis 1614.",
+   "source": {
+    "fiche": "accueil:lum-3",
+    "cle": "revolution",
+    "label": "« Révolution française », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "bastille",
+   "date": {
+    "annee": 1789,
+    "mois": 7,
+    "jour": 14,
+    "precision": "jour"
+   },
+   "date_affichage": "14 juillet 1789",
+   "titre": "La prise de la Bastille",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-rev-1",
+    "regions-idf-7"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Le 14 juillet 1789, les Parisiens s'emparent de la Bastille, forteresse et prison royale. L'événement devient le symbole de la fin de l'absolutisme.",
+   "source": {
+    "fiche": "accueil:rev-1",
+    "cle": "bastille",
+    "label": "« Prise de la Bastille », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille"
+   },
+   "icone": "tower"
+  },
+  {
+   "id": "nuit-4-aout",
+   "date": {
+    "annee": 1789,
+    "mois": 8,
+    "jour": 4,
+    "precision": "jour"
+   },
+   "date_affichage": "4 août 1789",
+   "titre": "La fin des privilèges",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-rev-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Dans la nuit du 4 août 1789, l'Assemblée nationale constituante vote l'abolition des privilèges féodaux. Les décrets sont rédigés dans les jours qui suivent.",
+   "source": {
+    "fiche": "accueil:rev-2",
+    "cle": "aout1789",
+    "label": "« Décrets des 4, 6, 7, 8 et 11 août 1789 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9crets_des_4,_6,_7,_8_et_11_ao%C3%BBt_1789"
+   },
+   "icone": "cockade"
+  },
+  {
+   "id": "departements",
+   "date": {
+    "annee": 1789,
+    "mois": 12,
+    "jour": 22,
+    "precision": "jour"
+   },
+   "date_affichage": "22 décembre 1789",
+   "titre": "Naissance des départements",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d08-5"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Le 22 décembre 1789 est voté le décret créant les départements, dont celui des Ardennes.",
+   "source": {
+    "fiche": "regions:d08-5",
+    "cle": "h08",
+    "label": "« Histoire du département des Ardennes », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Ardennes"
+   },
+   "icone": "ballot"
+  },
+  {
+   "id": "departements-1790",
+   "date": {
+    "annee": 1790,
+    "precision": "annee"
+   },
+   "date_affichage": "1790",
+   "titre": "Création des 83 départements",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1790"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1790 : Création des 83 départements.",
+   "source": {
+    "fiche": "carte:1790",
+    "cle": "deps1790",
+    "label": "« Liste des départements français de 1790 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_des_d%C3%A9partements_fran%C3%A7ais_de_1790"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "avignon",
+   "date": {
+    "annee": 1791,
+    "precision": "annee"
+   },
+   "date_affichage": "1791",
+   "titre": "Avignon et le Comtat deviennent français",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1791",
+    "regions-d84-12"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Carte de France, tracé de 1791 : Annexion d'Avignon et du Comtat.",
+   "source": {
+    "fiche": "carte:1791",
+    "cle": "avignon",
+    "label": "« Histoire d'Avignon », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_d'Avignon"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "marseillaise",
+   "date": {
+    "annee": 1792,
+    "mois": 4,
+    "precision": "mois"
+   },
+   "date_affichage": "Avril 1792",
+   "titre": "La Marseillaise naît à Strasbourg",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-ges-5"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "En avril 1792, Rouget de Lisle compose à Strasbourg un chant de guerre pour l'armée du Rhin. Repris par les fédérés marseillais, il devient La Marseillaise.",
+   "source": {
+    "fiche": "regions:ges-5",
+    "cle": "marseillaise",
+    "label": "« La Marseillaise », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Hymne_national_de_la_France"
+   },
+   "icone": "cockade"
+  },
+  {
+   "id": "valmy",
+   "date": {
+    "annee": 1792,
+    "mois": 9,
+    "jour": 20,
+    "precision": "jour"
+   },
+   "date_affichage": "20 septembre 1792",
+   "titre": "Bataille de Valmy",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-valmy",
+    "regions-dept-51"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Le 20 septembre 1792, à Valmy, les soldats français de Kellermann et Dumouriez, inexpérimentés mais motivés, arrêtent l'armée prussienne de Brunswick qui marchait sur Paris. Le lendemain, la royauté est abolie.",
+   "source": {
+    "fiche": "batailles:valmy",
+    "cle": "wp-valmy",
+    "label": "« Bataille de Valmy », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Valmy"
+   },
+   "icone": "sword",
+   "departement": "Marne (51)",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "execution-roi",
+   "date": {
+    "annee": 1793,
+    "precision": "annee"
+   },
+   "date_affichage": "1793",
+   "titre": "L'exécution du roi",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-rev-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Jugé par la Convention, Louis XVI est guillotiné le 21 janvier 1793, place de la Révolution, l'actuelle place de la Concorde.",
+   "source": {
+    "fiche": "accueil:rev-3",
+    "cle": "procesLouisXVI",
+    "label": "« Procès de Louis XVI », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Louis_XVI"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "girondins",
+   "date": {
+    "annee": 1793,
+    "mois": 6,
+    "jour": 2,
+    "precision": "jour"
+   },
+   "date_affichage": "2 juin 1793",
+   "titre": "La chute des Girondins",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d33-3"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Le 2 juin 1793, les Girondins sont vaincus par les Montagnards.",
+   "source": {
+    "fiche": "regions:d33-3",
+    "cle": "d33",
+    "label": "« Gironde (département) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Gironde_(d%C3%A9partement)"
+   },
+   "icone": "cockade"
+  },
+  {
+   "id": "charette",
+   "date": {
+    "annee": 1796,
+    "mois": 3,
+    "jour": 23,
+    "precision": "jour"
+   },
+   "date_affichage": "23 mars 1796",
+   "titre": "Charette capturé",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d85-3"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "À l'aube du 23 mars 1796, à La Chabotterie, le chef vendéen Charette est pris par les troupes de l'adjudant-général Travot.",
+   "source": {
+    "fiche": "regions:d85-3",
+    "cle": "chabotterie",
+    "label": "« Bataille de La Chabotterie », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_La_Chabotterie"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "brumaire",
+   "date": {
+    "annee": 1799,
+    "precision": "annee"
+   },
+   "date_affichage": "1799",
+   "titre": "Le coup d'État du 18 Brumaire",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d92-1"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "C'est à l'Orangerie de Saint-Cloud que Napoléon Bonaparte conquiert le pouvoir lors du coup d'État du 18 Brumaire.",
+   "source": {
+    "fiche": "regions:d92-1",
+    "cle": "h92",
+    "label": "« Histoire des Hauts-de-Seine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_des_Hauts-de-Seine"
+   },
+   "icone": "bicorne"
+  },
+  {
+   "id": "delgres",
+   "date": {
+    "annee": 1802,
+    "mois": 5,
+    "jour": 10,
+    "precision": "jour"
+   },
+   "date_affichage": "10 mai 1802",
+   "titre": "La déclaration de Delgrès",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-gp-1"
+   ],
+   "region": "gp",
+   "region_nom": "Guadeloupe",
+   "contexte": "Le 10 mai 1802, Louis Delgrès publie une déclaration annonçant qu'il n'y aura pas de reddition ; les combats commencent le même jour.",
+   "source": {
+    "fiche": "regions:gp-1",
+    "cle": "fmeFouillole",
+    "label": "« Mémorial des fusillés de Fouillole », Fondation pour la mémoire de l'esclavage",
+    "url": "https://memoire-esclavage.org/memorial-des-fusilles-de-fouillole"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "esclavage-1802",
+   "date": {
+    "annee": 1802,
+    "mois": 6,
+    "jour": 16,
+    "precision": "jour"
+   },
+   "date_affichage": "16 juin 1802",
+   "titre": "L'esclavage rétabli en Guadeloupe",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-gp-5"
+   ],
+   "region": "gp",
+   "region_nom": "Guadeloupe",
+   "contexte": "Le 16 juin 1802, un arrêté de Richepance rétablit l'esclavage en Guadeloupe.",
+   "source": {
+    "fiche": "regions:gp-5",
+    "cle": "fmeFouillole",
+    "label": "« Mémorial des fusillés de Fouillole », Fondation pour la mémoire de l'esclavage",
+    "url": "https://memoire-esclavage.org/memorial-des-fusilles-de-fouillole"
+   },
+   "icone": "chain"
+  },
+  {
+   "id": "code-civil",
+   "date": {
+    "annee": 1804,
+    "precision": "annee"
+   },
+   "date_affichage": "1804",
+   "titre": "Le Code civil",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-emp-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 21 mars 1804, le Code civil des Français est promulgué. Il unifie le droit privé du pays et reste, profondément remanié, le socle du droit civil actuel.",
+   "source": {
+    "fiche": "accueil:emp-1",
+    "cle": "codeCivil",
+    "label": "« Code civil (France) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Code_civil_(France)"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "sacre",
+   "date": {
+    "annee": 1804,
+    "mois": 12,
+    "jour": 2,
+    "precision": "jour"
+   },
+   "date_affichage": "2 décembre 1804",
+   "titre": "Le sacre de Napoléon",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-emp-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 2 décembre 1804, à Notre-Dame de Paris, Napoléon est sacré empereur des Français en présence du pape Pie VII. Le peintre David immortalise la scène.",
+   "source": {
+    "fiche": "accueil:emp-2",
+    "cle": "sacre",
+    "label": "« Le Sacre de Napoléon », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on"
+   },
+   "icone": "bicorne"
+  },
+  {
+   "id": "trafalgar",
+   "date": {
+    "annee": 1805,
+    "mois": 10,
+    "jour": 21,
+    "precision": "jour"
+   },
+   "date_affichage": "21 octobre 1805",
+   "titre": "Bataille de Trafalgar",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-trafalgar"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 21 octobre 1805, au large du cap de Trafalgar, la flotte britannique de Nelson détruit la flotte franco-espagnole de Villeneuve. Nelson est tué, mais la victoire assure au Royaume-Uni la maîtrise des mers.",
+   "source": {
+    "fiche": "batailles:trafalgar",
+    "cle": "univ-trafalgar",
+    "label": "« Bataille de Trafalgar », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/"
+   },
+   "icone": "sword",
+   "resultat": "défaite française"
+  },
+  {
+   "id": "austerlitz",
+   "date": {
+    "annee": 1805,
+    "mois": 12,
+    "jour": 2,
+    "precision": "jour"
+   },
+   "date_affichage": "2 décembre 1805",
+   "titre": "Bataille d'Austerlitz",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-austerlitz"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 2 décembre 1805, en Moravie, Napoléon laisse les Austro-Russes attaquer son aile droite affaiblie, puis s'empare du plateau de Pratzen qu'ils ont dégarni.",
+   "source": {
+    "fiche": "batailles:austerlitz",
+    "cle": "univ-austerlitz",
+    "label": "Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "iena",
+   "date": {
+    "annee": 1806,
+    "mois": 10,
+    "jour": 14,
+    "precision": "jour"
+   },
+   "date_affichage": "14 octobre 1806",
+   "titre": "Bataille d'Iéna",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-iena"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 14 octobre 1806, près d'Iéna, Napoléon écrase l'armée prussienne du prince de Hohenlohe ; le même jour, Davout bat Brunswick à Auerstedt. La Prusse s'effondre et Napoléon entre à Berlin le 27 octobre.",
+   "source": {
+    "fiche": "batailles:iena",
+    "cle": "wp-iena",
+    "label": "« Bataille d'Iéna », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "campagne-france",
+   "date": {
+    "annee": 1814,
+    "precision": "annee"
+   },
+   "date_affichage": "1814",
+   "titre": "La campagne de France",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d51-5"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "En 1814, la Marne est l'un des théâtres de la campagne de France de Napoléon.",
+   "source": {
+    "fiche": "regions:d51-5",
+    "cle": "h51",
+    "label": "« Histoire de la Marne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Marne"
+   },
+   "icone": "bicorne"
+  },
+  {
+   "id": "waterloo",
+   "date": {
+    "annee": 1815,
+    "mois": 6,
+    "jour": 18,
+    "precision": "jour"
+   },
+   "date_affichage": "18 juin 1815",
+   "titre": "Bataille de Waterloo",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "batailles",
+    "accueil"
+   ],
+   "lien_fiche": [
+    "bataille-waterloo",
+    "accueil-emp-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 18 juin 1815, au sud de Waterloo, Napoléon attaque l'armée de Wellington sans parvenir à la rompre ; l'arrivée des Prussiens de Blücher sur son flanc provoque la déroute de l'armée française.",
+   "source": {
+    "fiche": "batailles:waterloo",
+    "cle": "univ-waterloo",
+    "label": "Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/bataille-de-waterloo/"
+   },
+   "icone": "sword",
+   "resultat": "défaite française"
+  },
+  {
+   "id": "savoie-nice-1815",
+   "date": {
+    "annee": 1815,
+    "precision": "annee"
+   },
+   "date_affichage": "1815",
+   "titre": "La Savoie et Nice rendues",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1815"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1815 : Après Napoléon : la Savoie et Nice rendues au roi de Sardaigne.",
+   "source": {
+    "fiche": "carte:1815",
+    "cle": "evolution",
+    "label": "« Évolution territoriale de la France contemporaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89volution_territoriale_de_la_France_contemporaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "chemin-de-fer",
+   "date": {
+    "annee": 1827,
+    "precision": "annee"
+   },
+   "date_affichage": "1827",
+   "titre": "Le premier chemin de fer français",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d42-11"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "En 1827, le premier chemin de fer français, de Saint-Étienne à Andrézieux, est mis en service.",
+   "source": {
+    "fiche": "regions:d42-11",
+    "cle": "xStEtienne",
+    "label": "« Saint-Étienne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Saint-%C3%89tienne"
+   },
+   "icone": "train"
+  },
+  {
+   "id": "niepce",
+   "date": {
+    "annee": 1827,
+    "precision": "environ"
+   },
+   "date_affichage": "Vers 1827",
+   "titre": "Niépce invente la photographie",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-bfc-9"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "À Saint-Loup-de-Varennes, en Saône-et-Loire, Nicéphore Niépce fixe une vue depuis sa fenêtre : le « Point de vue du Gras », considéré comme la plus ancienne photographie conservée.",
+   "source": {
+    "fiche": "regions:bfc-9",
+    "cle": "pointGras",
+    "label": "« Point de vue du Gras », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras"
+   },
+   "icone": "sun"
+  },
+  {
+   "id": "trois-glorieuses",
+   "date": {
+    "annee": 1830,
+    "precision": "annee"
+   },
+   "date_affichage": "1830",
+   "titre": "Les Trois Glorieuses",
+   "epoque": "xixe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-xix-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Les 27, 28 et 29 juillet 1830, Paris se soulève contre Charles X. Le roi abdique ; Louis-Philippe devient « roi des Français ».",
+   "source": {
+    "fiche": "accueil:xix-1",
+    "cle": "troisGlorieuses",
+    "label": "« Trois Glorieuses », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trois_Glorieuses"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "canuts",
+   "date": {
+    "annee": 1831,
+    "precision": "annee"
+   },
+   "date_affichage": "1831",
+   "titre": "La révolte des canuts",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-ara-5"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "En 1831, les canuts, ouvriers tisseurs de la soie de Lyon, se soulèvent pour obtenir un tarif minimum. Leur révolte est l'une des premières grandes insurrections ouvrières.",
+   "source": {
+    "fiche": "regions:ara-5",
+    "cle": "canuts",
+    "label": "« Révolte des canuts », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_canuts"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "mayotte-1841",
+   "date": {
+    "annee": 1841,
+    "mois": 4,
+    "precision": "mois"
+   },
+   "date_affichage": "Avril 1841",
+   "titre": "La vente de Mayotte",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-yt-1"
+   ],
+   "region": "yt",
+   "region_nom": "Mayotte",
+   "contexte": "En avril 1841, le sultan Andriantsoly, qui règne sur Mayotte, décide de vendre l'île à la France.",
+   "source": {
+    "fiche": "regions:yt-1",
+    "cle": "momYt",
+    "label": "« Mayotte », ministère des Outre-mer",
+    "url": "https://www.outre-mer.gouv.fr/territoires/mayotte"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "abolition",
+   "date": {
+    "annee": 1848,
+    "mois": 4,
+    "jour": 27,
+    "precision": "jour"
+   },
+   "date_affichage": "27 avril 1848",
+   "titre": "L'abolition de l'esclavage",
+   "epoque": "xixe",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-xix-2",
+    "regions-gf-1"
+   ],
+   "region": "gf",
+   "region_nom": "Guyane",
+   "contexte": "Le 27 avril 1848, le gouvernement provisoire de la IIe République abolit l'esclavage dans les colonies françaises. Le décret est porté par Victor Schœlcher.",
+   "source": {
+    "fiche": "accueil:xix-2",
+    "cle": "abolition1848",
+    "label": "« Décret d'abolition de l'esclavage du 27 avril 1848 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9cret_d'abolition_de_l'esclavage_du_27_avril_1848"
+   },
+   "icone": "chain"
+  },
+  {
+   "id": "abolition-martinique",
+   "date": {
+    "annee": 1848,
+    "mois": 5,
+    "jour": 22,
+    "precision": "jour"
+   },
+   "date_affichage": "22 mai 1848",
+   "titre": "Abolition en Martinique : le 22 mai",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-mq-3"
+   ],
+   "region": "mq",
+   "region_nom": "Martinique",
+   "contexte": "Le 22 mai 1848, l'esclavage est aboli en Martinique ; la date est célébrée comme le symbole d'une révolte pour la liberté.",
+   "source": {
+    "fiche": "regions:mq-3",
+    "cle": "fmeMq1848",
+    "label": "« Martinique 22 mé : abolition de l'esclavage », Fondation pour la mémoire de l'esclavage",
+    "url": "https://memoire-esclavage.org/martinique-22-me-abolition-de-lesclavage"
+   },
+   "icone": "chain"
+  },
+  {
+   "id": "coup-1851",
+   "date": {
+    "annee": 1851,
+    "mois": 12,
+    "jour": 2,
+    "precision": "jour"
+   },
+   "date_affichage": "2 décembre 1851",
+   "titre": "Le soulèvement de 1851",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d83-3"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Le coup d'État de Louis-Napoléon Bonaparte, le 2 décembre 1851, provoque un soulèvement dans le Var.",
+   "source": {
+    "fiche": "regions:d83-3",
+    "cle": "h83",
+    "label": "« Histoire du Var », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Var"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "lourdes",
+   "date": {
+    "annee": 1858,
+    "precision": "annee"
+   },
+   "date_affichage": "1858",
+   "titre": "Les apparitions de Lourdes",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-occ-7"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "En 1858, Bernadette Soubirous affirme avoir vu la Vierge dans la grotte de Massabielle, à Lourdes. La ville devient un grand lieu de pèlerinage.",
+   "source": {
+    "fiche": "regions:occ-7",
+    "cle": "lourdes",
+    "label": "« Apparitions mariales de Lourdes », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes"
+   },
+   "icone": "bell"
+  },
+  {
+   "id": "solferino",
+   "date": {
+    "annee": 1859,
+    "mois": 6,
+    "jour": 24,
+    "precision": "jour"
+   },
+   "date_affichage": "24 juin 1859",
+   "titre": "Bataille de Solférino",
+   "epoque": "xixe",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-solferino"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 24 juin 1859, en Lombardie, les armées de Napoléon III et de Victor-Emmanuel II battent l'armée autrichienne de François-Joseph après une rencontre imprévue sur un front d'une vingtaine de kilomètres.",
+   "source": {
+    "fiche": "batailles:solferino",
+    "cle": "larousse-solferino",
+    "label": "« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "turin",
+   "date": {
+    "annee": 1860,
+    "precision": "annee"
+   },
+   "date_affichage": "1860",
+   "titre": "Nice et la Savoie deviennent françaises",
+   "epoque": "xixe",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1860",
+    "regions-pac-7"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Carte de France, tracé de 1860 : Traité de Turin : Savoie, Haute-Savoie, Alpes-Maritimes.",
+   "source": {
+    "fiche": "carte:1860",
+    "cle": "turin",
+    "label": "« Traité de Turin (1860) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Turin_(1860)"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "belfort",
+   "date": {
+    "annee": 1870,
+    "precision": "annee"
+   },
+   "date_affichage": "1870-1871",
+   "titre": "Denfert-Rochereau tient Belfort",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d90-3"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Pendant la guerre de 1870, la garnison de 15 000 hommes du colonel Denfert-Rochereau tient tête à 40 000 Prussiens.",
+   "source": {
+    "fiche": "regions:d90-3",
+    "cle": "h90",
+    "label": "« Histoire du Territoire de Belfort », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Territoire_de_Belfort"
+   },
+   "icone": "helmet"
+  },
+  {
+   "id": "empire-allemand",
+   "date": {
+    "annee": 1871,
+    "mois": 1,
+    "jour": 18,
+    "precision": "jour"
+   },
+   "date_affichage": "18 janvier 1871",
+   "titre": "L'Empire allemand proclamé à Versailles",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d78-8"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Le 18 janvier 1871, le roi de Prusse Guillaume Ier est proclamé empereur allemand dans la galerie des Glaces du château de Versailles.",
+   "source": {
+    "fiche": "regions:d78-8",
+    "cle": "janv1871",
+    "label": "« Janvier 1871 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Janvier_1871"
+   },
+   "icone": "crown"
+  },
+  {
+   "id": "francfort",
+   "date": {
+    "annee": 1871,
+    "precision": "annee"
+   },
+   "date_affichage": "1871",
+   "titre": "Traité de Francfort : l'Alsace-Moselle annexée",
+   "epoque": "xixe",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1871",
+    "regions-ges-7"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Carte de France, tracé de 1871 : Traité de Francfort : l'Alsace-Moselle annexée.",
+   "source": {
+    "fiche": "carte:1871",
+    "cle": "francfort",
+    "label": "« Traité de Francfort », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "impression",
+   "date": {
+    "annee": 1872,
+    "precision": "annee"
+   },
+   "date_affichage": "1872",
+   "titre": "Impression, soleil levant",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-nor-7"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Claude Monet peint le port du Havre au lever du jour. Le titre de ce tableau, exposé en 1874, donne son nom à l'impressionnisme.",
+   "source": {
+    "fiche": "regions:nor-7",
+    "cle": "impression",
+    "label": "« Impression, soleil levant », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Impression,_soleil_levant"
+   },
+   "icone": "sun"
+  },
+  {
+   "id": "ferry",
+   "date": {
+    "annee": 1881,
+    "precision": "annee"
+   },
+   "date_affichage": "1881 – 1882",
+   "titre": "L'école de Jules Ferry",
+   "epoque": "xixe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-xix-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Les lois Jules Ferry rendent l'école primaire publique gratuite (1881), puis l'instruction obligatoire et l'enseignement public laïque (1882).",
+   "source": {
+    "fiche": "accueil:xix-3",
+    "cle": "ferry",
+    "label": "« Lois Jules Ferry », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Loi_Jules_Ferry_(obligatoire_et_la%C3%AFque)"
+   },
+   "icone": "school"
+  },
+  {
+   "id": "tour-eiffel",
+   "date": {
+    "annee": 1889,
+    "precision": "annee"
+   },
+   "date_affichage": "1889",
+   "titre": "La tour Eiffel",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-idf-9"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Construite par l'entreprise de Gustave Eiffel pour l'Exposition universelle de 1889, la tour célèbre le centenaire de la Révolution. Elle devait être provisoire.",
+   "source": {
+    "fiche": "regions:idf-9",
+    "cle": "expo1889",
+    "label": "« Exposition universelle de 1889 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889"
+   },
+   "icone": "tower"
+  },
+  {
+   "id": "pelee",
+   "date": {
+    "annee": 1902,
+    "mois": 5,
+    "jour": 8,
+    "precision": "jour"
+   },
+   "date_affichage": "8 mai 1902",
+   "titre": "L'éruption de la montagne Pelée",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-mq-8"
+   ],
+   "region": "mq",
+   "region_nom": "Martinique",
+   "contexte": "Le 8 mai 1902, à 8 h 02, une nuée ardente s'échappe de la montagne Pelée et anéantit la ville de Saint-Pierre et ses 28 000 habitants.",
+   "source": {
+    "fiche": "regions:mq-8",
+    "cle": "pelee",
+    "label": "« 8 mai 1902 : éruption de la montagne Pelée », Herodote.net",
+    "url": "https://www.herodote.net/8_mai_1902-evenement-19020508.php"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "courrieres",
+   "date": {
+    "annee": 1906,
+    "mois": 3,
+    "jour": 10,
+    "precision": "jour"
+   },
+   "date_affichage": "10 mars 1906",
+   "titre": "La catastrophe de Courrières",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-hdf-7"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Un coup de poussier ravage les galeries de la Compagnie des mines de Courrières : 1 099 morts officiels, la pire catastrophe minière de l'histoire européenne.",
+   "source": {
+    "fiche": "regions:hdf-7",
+    "cle": "courrieres",
+    "label": "« Catastrophe de Courrières », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Catastrophe_de_Courri%C3%A8res"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "vignerons",
+   "date": {
+    "annee": 1907,
+    "precision": "annee"
+   },
+   "date_affichage": "1907",
+   "titre": "La révolte des vignerons",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-occ-9"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "En 1907, la crise du vin pousse les vignerons du Languedoc à de gigantesques manifestations, menées par Marcelin Albert.",
+   "source": {
+    "fiche": "regions:occ-9",
+    "cle": "vignerons",
+    "label": "« Révolte des vignerons de 1907 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907"
+   },
+   "icone": "banner"
+  },
+  {
+   "id": "wright",
+   "date": {
+    "annee": 1908,
+    "precision": "annee"
+   },
+   "date_affichage": "1908",
+   "titre": "Wilbur Wright au Mans",
+   "epoque": "xixe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d72-3"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "En 1908, l'Américain Wilbur Wright fait voler son avion sur le champ de courses des Hunaudières, près du Mans.",
+   "source": {
+    "fiche": "regions:d72-3",
+    "cle": "hunaudieres",
+    "label": "« Hunaudières », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Hunaudi%C3%A8res"
+   },
+   "icone": "radio"
+  },
+  {
+   "id": "verdun",
+   "date": {
+    "annee": 1916,
+    "mois": 2,
+    "jour": 21,
+    "precision": "jour"
+   },
+   "date_affichage": "21 février – décembre 1916",
+   "titre": "Bataille de Verdun",
+   "epoque": "xxe",
+   "onglet_source": [
+    "batailles",
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-verdun",
+    "accueil-gg-1",
+    "regions-dept-55"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "De février à décembre 1916, Français et Allemands s'affrontent autour de Verdun.",
+   "source": {
+    "fiche": "batailles:verdun",
+    "cle": "univ-verdun",
+    "label": "Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/bataille-de-verdun/"
+   },
+   "icone": "sword",
+   "departement": "Meuse (55)",
+   "resultat": "issue indécise"
+  },
+  {
+   "id": "somme",
+   "date": {
+    "annee": 1916,
+    "mois": 7,
+    "jour": 1,
+    "precision": "jour"
+   },
+   "date_affichage": "1er juillet – novembre 1916",
+   "titre": "Bataille de la Somme",
+   "epoque": "xxe",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-somme",
+    "regions-dept-80"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Du 1er juillet à novembre 1916, Britanniques et Français attaquent les lignes allemandes au nord et au sud de la Somme.",
+   "source": {
+    "fiche": "batailles:somme",
+    "cle": "wp-somme",
+    "label": "« Bataille de la Somme », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
+   },
+   "icone": "sword",
+   "departement": "Somme (80)",
+   "resultat": "issue indécise"
+  },
+  {
+   "id": "chemin-des-dames",
+   "date": {
+    "annee": 1917,
+    "mois": 4,
+    "jour": 16,
+    "precision": "jour"
+   },
+   "date_affichage": "16 avril 1917",
+   "titre": "Le Chemin des Dames",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d02-5"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Le 16 avril 1917 à 6 h, l'armée française du général Nivelle lance son offensive au Chemin des Dames. L'échec est suivi de mutineries touchant plus de 150 unités.",
+   "source": {
+    "fiche": "regions:d02-5",
+    "cle": "cheminDames",
+    "label": "« Bataille du Chemin des Dames », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_du_Chemin_des_Dames"
+   },
+   "icone": "helmet"
+  },
+  {
+   "id": "armistice-1918",
+   "date": {
+    "annee": 1918,
+    "mois": 11,
+    "jour": 11,
+    "precision": "jour"
+   },
+   "date_affichage": "11 novembre 1918",
+   "titre": "L'armistice",
+   "epoque": "xxe",
+   "onglet_source": [
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "accueil-gg-2",
+    "regions-hdf-9"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Le 11 novembre 1918, l'armistice est signé dans un wagon, en forêt de Compiègne, près de Rethondes. Les combats cessent à 11 heures.",
+   "source": {
+    "fiche": "accueil:gg-2",
+    "cle": "armistice",
+    "label": "« Armistice du 11 novembre 1918 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
+   },
+   "icone": "train"
+  },
+  {
+   "id": "alsace-moselle-1919",
+   "date": {
+    "annee": 1919,
+    "precision": "annee"
+   },
+   "date_affichage": "1919",
+   "titre": "Retour de l'Alsace-Moselle",
+   "epoque": "xxe",
+   "onglet_source": [
+    "carte",
+    "regions"
+   ],
+   "lien_fiche": [
+    "carte-1919",
+    "regions-d57-3"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Carte de France, tracé de 1919 : Retour de l'Alsace-Moselle.",
+   "source": {
+    "fiche": "carte:1919",
+    "cle": "evolution",
+    "label": "« Évolution territoriale de la France contemporaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89volution_territoriale_de_la_France_contemporaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "normandie-paquebot",
+   "date": {
+    "annee": 1935,
+    "precision": "annee"
+   },
+   "date_affichage": "1935",
+   "titre": "Le paquebot Normandie",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-pdl-7"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "Construit aux chantiers de Penhoët à Saint-Nazaire, le Normandie remporte le Ruban bleu lors de son voyage inaugural en 1935, seul paquebot français à l'obtenir.",
+   "source": {
+    "fiche": "regions:pdl-7",
+    "cle": "paquebotNormandie",
+    "label": "« Normandie (paquebot) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Normandie_(paquebot)"
+   },
+   "icone": "boat"
+  },
+  {
+   "id": "armistice-1940",
+   "date": {
+    "annee": 1940,
+    "precision": "annee"
+   },
+   "date_affichage": "1940",
+   "titre": "Armistice : zone occupée et zone libre",
+   "epoque": "xxe",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1940"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1940 : Armistice : zone occupée et zone libre.",
+   "source": {
+    "fiche": "carte:1940",
+    "cle": "ligne",
+    "label": "« Ligne de démarcation (France) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ligne_de_d%C3%A9marcation_(France)"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "appel-18-juin",
+   "date": {
+    "annee": 1940,
+    "mois": 6,
+    "jour": 18,
+    "precision": "jour"
+   },
+   "date_affichage": "18 juin 1940",
+   "titre": "L'appel du 18 Juin",
+   "epoque": "xxe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-sgm-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle à la BBC à poursuivre le combat. Ce discours est considéré comme l'acte fondateur de la France libre.",
+   "source": {
+    "fiche": "accueil:sgm-1",
+    "cle": "appel",
+    "label": "« Appel du 18 Juin », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+   },
+   "icone": "radio"
+  },
+  {
+   "id": "vichy",
+   "date": {
+    "annee": 1940,
+    "precision": "annee"
+   },
+   "date_affichage": "1940-1944",
+   "titre": "Vichy, capitale de l'État français",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-ara-9"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Après la défaite de 1940, le gouvernement de Philippe Pétain s'installe à Vichy, dans l'Allier. Le régime de Vichy collabore avec l'occupant jusqu'en 1944.",
+   "source": {
+    "fiche": "regions:ara-9",
+    "cle": "vichy",
+    "label": "« Régime de Vichy », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_Vichy"
+   },
+   "icone": "helmet"
+  },
+  {
+   "id": "struthof",
+   "date": {
+    "annee": 1941,
+    "precision": "annee"
+   },
+   "date_affichage": "1941",
+   "titre": "Le camp du Struthof",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-ges-9"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.",
+   "source": {
+    "fiche": "regions:ges-9",
+    "cle": "struthof",
+    "label": "« Camp de concentration de Natzweiler-Struthof », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "bir-hakeim",
+   "date": {
+    "annee": 1942,
+    "mois": 5,
+    "jour": 27,
+    "precision": "jour"
+   },
+   "date_affichage": "27 mai – 11 juin 1942",
+   "titre": "Bataille de Bir Hakeim",
+   "epoque": "xxe",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-birhakeim"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Du 27 mai au 11 juin 1942, en Libye, la 1re brigade française libre du général Kœnig tient le point d'appui de Bir Hakeim face aux forces de Rommel, puis sort de vive force.",
+   "source": {
+    "fiche": "batailles:birhakeim",
+    "cle": "wp-birhakeim",
+    "label": "« Bataille de Bir Hakeim », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "zone-libre-1942",
+   "date": {
+    "annee": 1942,
+    "mois": 11,
+    "precision": "mois"
+   },
+   "date_affichage": "Novembre 1942",
+   "titre": "Invasion de la zone libre",
+   "epoque": "xxe",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1942"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1942 : Novembre 1942 : invasion de la zone libre.",
+   "source": {
+    "fiche": "carte:1942",
+    "cle": "zoneItalienne",
+    "label": "« Zone d'occupation italienne en France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Zone_d'occupation_italienne_en_France"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "vote-femmes",
+   "date": {
+    "annee": 1944,
+    "mois": 4,
+    "jour": 21,
+    "precision": "jour"
+   },
+   "date_affichage": "21 avril 1944",
+   "titre": "Le vote des femmes",
+   "epoque": "xxe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-sgm-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "L'ordonnance du 21 avril 1944 accorde aux Françaises le droit de vote et d'éligibilité. Elles votent pour la première fois aux élections municipales du 29 avril 1945.",
+   "source": {
+    "fiche": "accueil:sgm-3",
+    "cle": "ordonnance1944",
+    "label": "« Ordonnance portant organisation des pouvoirs publics en France après la Libération », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ordonnance_portant_organisation_des_pouvoirs_publics_en_France_apr%C3%A8s_la_Lib%C3%A9ration"
+   },
+   "icone": "ballot"
+  },
+  {
+   "id": "debarquement",
+   "date": {
+    "annee": 1944,
+    "mois": 6,
+    "jour": 6,
+    "precision": "jour"
+   },
+   "date_affichage": "6 juin 1944",
+   "titre": "Débarquement de Normandie",
+   "epoque": "xxe",
+   "onglet_source": [
+    "batailles",
+    "accueil",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-normandie",
+    "accueil-sgm-2",
+    "regions-dept-14"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Le 6 juin 1944, environ 156 000 soldats alliés débarquent ou sont parachutés en Normandie, sur cinq plages entre le Cotentin et l'Orne.",
+   "source": {
+    "fiche": "batailles:normandie",
+    "cle": "univ-normandie",
+    "label": "Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/"
+   },
+   "icone": "sword",
+   "departement": "Calvados (14)",
+   "resultat": "victoire française"
+  },
+  {
+   "id": "oradour",
+   "date": {
+    "annee": 1944,
+    "mois": 6,
+    "jour": 10,
+    "precision": "jour"
+   },
+   "date_affichage": "10 juin 1944",
+   "titre": "Le massacre d'Oradour-sur-Glane",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-naq-9"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "En Haute-Vienne, des soldats de la division SS Das Reich massacrent la population d'Oradour-sur-Glane. Le village en ruine est conservé comme lieu de mémoire.",
+   "source": {
+    "fiche": "regions:naq-9",
+    "cle": "oradour",
+    "label": "« Massacre d'Oradour-sur-Glane », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Massacre_d'Oradour-sur-Glane"
+   },
+   "icone": "skull"
+  },
+  {
+   "id": "provence-1944",
+   "date": {
+    "annee": 1944,
+    "mois": 8,
+    "jour": 15,
+    "precision": "jour"
+   },
+   "date_affichage": "15 août 1944",
+   "titre": "Le débarquement de Provence",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-pac-9"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Les Alliés, dont l'armée française de De Lattre, débarquent sur les côtes du Var. Toulon et Marseille sont libérées dès la fin août.",
+   "source": {
+    "fiche": "regions:pac-9",
+    "cle": "provence1944",
+    "label": "« Débarquement de Provence », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence"
+   },
+   "icone": "helmet"
+  },
+  {
+   "id": "liberation",
+   "date": {
+    "annee": 1944,
+    "precision": "annee"
+   },
+   "date_affichage": "1944",
+   "titre": "La Libération",
+   "epoque": "xxe",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1944"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1944 : Libération.",
+   "source": {
+    "fiche": "carte:1944",
+    "cle": "evolution",
+    "label": "« Évolution territoriale de la France contemporaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89volution_territoriale_de_la_France_contemporaine"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "departementalisation",
+   "date": {
+    "annee": 1946,
+    "mois": 3,
+    "jour": 19,
+    "precision": "jour"
+   },
+   "date_affichage": "19 mars 1946",
+   "titre": "Guyane, Antilles, Réunion : départements",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-gf-7"
+   ],
+   "region": "gf",
+   "region_nom": "Guyane",
+   "contexte": "La loi n° 46-451 du 19 mars 1946 érige la Guyane française, avec la Guadeloupe, la Martinique et la Réunion, en département français.",
+   "source": {
+    "fiche": "regions:gf-7",
+    "cle": "loi1946",
+    "label": "Loi n° 46-451 du 19 mars 1946 (texte), Université de Perpignan, « La France d'outre-mer »",
+    "url": "https://mjp.univ-perp.fr/france/loi1946-451.htm"
+   },
+   "icone": "ballot"
+  },
+  {
+   "id": "dien-bien-phu",
+   "date": {
+    "annee": 1954,
+    "mois": 3,
+    "jour": 13,
+    "precision": "jour"
+   },
+   "date_affichage": "13 mars – 7 mai 1954",
+   "titre": "Bataille de Diên Biên Phu",
+   "epoque": "xxe",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-dienbienphu"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "De mars à mai 1954, le Viêt Minh du général Giáp encercle et pilonne le camp retranché français de Diên Biên Phu, au Tonkin.",
+   "source": {
+    "fiche": "batailles:dienbienphu",
+    "cle": "univ-dbp",
+    "label": "Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis",
+    "url": "https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/"
+   },
+   "icone": "sword",
+   "resultat": "défaite française"
+  },
+  {
+   "id": "constitution-1958",
+   "date": {
+    "annee": 1958,
+    "precision": "annee"
+   },
+   "date_affichage": "1958",
+   "titre": "La Constitution de la Ve République",
+   "epoque": "xxe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-ve-1"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Approuvée par référendum le 28 septembre 1958, la Constitution de la Ve République est promulguée le 4 octobre 1958. Elle renforce le pouvoir exécutif.",
+   "source": {
+    "fiche": "accueil:ve-1",
+    "cle": "constitution1958",
+    "label": "« Constitution française du 4 octobre 1958 », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Constitution_du_4_octobre_1958"
+   },
+   "icone": "scroll"
+  },
+  {
+   "id": "regions-1960",
+   "date": {
+    "annee": 1960,
+    "precision": "annee"
+   },
+   "date_affichage": "1960",
+   "titre": "21 circonscriptions d'action régionale",
+   "epoque": "xxe",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-1960"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 1960 : 21 circonscriptions d'action régionale.",
+   "source": {
+    "fiche": "carte:1960",
+    "cle": "region",
+    "label": "« Région française », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9gion_fran%C3%A7aise"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "rance",
+   "date": {
+    "annee": 1966,
+    "precision": "annee"
+   },
+   "date_affichage": "1966",
+   "titre": "L'usine marémotrice de la Rance",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-bre-7"
+   ],
+   "region": "bre",
+   "region_nom": "Bretagne",
+   "contexte": "Inaugurée par le général de Gaulle et mise en service en 1966, l'usine de la Rance produit de l'électricité grâce aux marées. Elle fut la plus puissante du monde pendant 45 ans.",
+   "source": {
+    "fiche": "regions:bre-7",
+    "cle": "rance",
+    "label": "« Usine marémotrice de la Rance », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance"
+   },
+   "icone": "radio"
+  },
+  {
+   "id": "mayotte-1976",
+   "date": {
+    "annee": 1976,
+    "mois": 2,
+    "precision": "mois"
+   },
+   "date_affichage": "Février 1976",
+   "titre": "Mayotte confirme son choix",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-yt-3"
+   ],
+   "region": "yt",
+   "region_nom": "Mayotte",
+   "contexte": "Un second référendum, en février 1976, confirme le choix de Mayotte avec plus de 99 % des voix.",
+   "source": {
+    "fiche": "regions:yt-3",
+    "cle": "momYt",
+    "label": "« Mayotte », ministère des Outre-mer",
+    "url": "https://www.outre-mer.gouv.fr/territoires/mayotte"
+   },
+   "icone": "ballot"
+  },
+  {
+   "id": "peine-de-mort",
+   "date": {
+    "annee": 1981,
+    "precision": "annee"
+   },
+   "date_affichage": "1981",
+   "titre": "L'abolition de la peine de mort",
+   "epoque": "xxe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-ve-2"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Défendue par le garde des Sceaux Robert Badinter, la loi du 9 octobre 1981 abolit la peine de mort en France. L'interdiction est inscrite dans la Constitution en 2007.",
+   "source": {
+    "fiche": "accueil:ve-2",
+    "cle": "abolitionPeine",
+    "label": "« Abolition de la peine de mort en France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
+   },
+   "icone": "scale"
+  },
+  {
+   "id": "euro",
+   "date": {
+    "annee": 2002,
+    "precision": "annee"
+   },
+   "date_affichage": "2002",
+   "titre": "Le passage à l'euro",
+   "epoque": "xxe",
+   "onglet_source": [
+    "accueil"
+   ],
+   "lien_fiche": [
+    "accueil-ve-3"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 1er janvier 2002, les pièces et billets en euros entrent en circulation en France. Le franc cesse d'avoir cours légal le 17 février 2002.",
+   "source": {
+    "fiche": "accueil:ve-3",
+    "cle": "euroFrance",
+    "label": "« Euro en France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Euro_en_France"
+   },
+   "icone": "coin"
+  },
+  {
+   "id": "guyane-2015",
+   "date": {
+    "annee": 2015,
+    "mois": 12,
+    "precision": "mois"
+   },
+   "date_affichage": "Décembre 2015",
+   "titre": "Guyane : une collectivité unique",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-gf-6"
+   ],
+   "region": "gf",
+   "region_nom": "Guyane",
+   "contexte": "Avec les élections de décembre 2015, le conseil régional et le conseil général de Guyane fusionnent en une collectivité unique.",
+   "source": {
+    "fiche": "regions:gf-6",
+    "cle": "ctu",
+    "label": "« Collectivité territoriale unique », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique"
+   },
+   "icone": "ballot"
+  },
+  {
+   "id": "regions-2016",
+   "date": {
+    "annee": 2016,
+    "precision": "annee"
+   },
+   "date_affichage": "2016",
+   "titre": "13 régions métropolitaines",
+   "epoque": "xxe",
+   "onglet_source": [
+    "carte"
+   ],
+   "lien_fiche": [
+    "carte-2016"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Carte de France, tracé de 2016 : 13 régions métropolitaines.",
+   "source": {
+    "fiche": "carte:2016",
+    "cle": "region",
+    "label": "« Région française », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9gion_fran%C3%A7aise"
+   },
+   "icone": "carte"
+  },
+  {
+   "id": "feux-2022",
+   "date": {
+    "annee": 2022,
+    "precision": "annee"
+   },
+   "date_affichage": "Été 2022",
+   "titre": "Les feux de forêt de 2022 en Gironde",
+   "epoque": "xxe",
+   "onglet_source": [
+    "regions"
+   ],
+   "lien_fiche": [
+    "regions-d33-6"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Durant l'été 2022, la Gironde subit de nombreux feux de forêt, notamment à La Teste et à Landiras.",
+   "source": {
+    "fiche": "regions:d33-6",
+    "cle": "d33",
+    "label": "« Gironde (département) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Gironde_(d%C3%A9partement)"
+   },
+   "icone": "sun"
+  }
+ ]
+}

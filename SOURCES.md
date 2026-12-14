@@ -14,6 +14,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | **Régions, total** | **865** | **447** | **323** |
 | **Total des cartes** | **993** | **531** | |
 | Batailles (lots 1 à 3) : 20 batailles, 100 étapes | — | — | 51 |
+| Frise : 147 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
 
 ### Accueil, par période
 
@@ -1478,3 +1479,270 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
 - **Fond de carte** : Natural Earth 1:50m (domaine public), via le paquet world-atlas.
 
 <!-- batailles:end -->
+
+<!-- frise:start -->
+## Onglet Frise
+
+Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. **La frise n'apporte aucune source nouvelle** : chaque événement est un point de navigation vers une fiche existante, dont il reprend le titre (ou un titre court), une à deux phrases de contexte et la source. Seules la date de tri et la date affichée (celle de la fiche) sont saisies dans la sélection.
+
+### Méthode de sélection
+
+1. **Inventaire** : toutes les fiches datées de l'app ont été relevées : 44 récits de l'accueil, environ 420 récits de l'onglet Régions (vues d'ensemble et départements), 20 batailles, 35 tracés clés de l'onglet Carte. Les quiz ne sont pas utilisés comme points d'entrée (ils redisent un récit).
+2. **Critère** : un événement est retenu s'il structure l'histoire de France à l'échelle nationale (changement de régime ou de souverain, traité ou rattachement qui modifie le territoire, bataille majeure, révolution, réforme fondatrice, invention ou fondation marquante), ou s'il est le repère principal d'une région ou d'un territoire d'outre-mer, pour que chaque région ait au moins un point sur la frise.
+3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.
+4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.
+5. **Plafond** : 150 au plus, 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.
+
+### Volume
+
+| Époque | Événements |
+|---|---:|
+| Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 7 |
+| Antiquité (800 av. J.-C. – 475) | 14 |
+| Moyen Âge (476 – 1491) | 28 |
+| Ancien Régime (1492 – 1788) | 27 |
+| Révolution-Empire (1789 – 1815) | 22 |
+| XIXe siècle (1816 – 1913) | 21 |
+| XXe-XXIe siècles (1914 – 2026) | 28 |
+| **Total** | **147** |
+
+| Onglet source | Événements qui y renvoient |
+|---|---:|
+| Accueil | 43 |
+| Carte | 28 |
+| Régions | 96 |
+| Batailles | 20 |
+
+36 événements renvoient à plusieurs onglets ; 96 sont liés à une région (filtre Région).
+
+### Événements et fiches liées
+
+**Préhistoire**
+
+- Il y a environ 36 000 ans : Les fresques de la grotte Chauvet → Régions › ara-1 ; Accueil › pre-1
+- Il y a 27 000 puis 19 000 ans : La grotte Cosquer → Régions › pac-1
+- Il y a environ 17 000 ans : La grotte de Lascaux → Régions › naq-1 ; Accueil › pre-2
+- Vers 12 000 av. J.-C. : Les Magdaléniens de Saint-Mihiel → Régions › d55-1
+- Il y a environ 12 300 ans : Les chasseurs de Pincevent → Régions › d77-1
+- Néolithique : Les alignements de Carnac → Accueil › pre-3 ; Régions › bre-1
+- Âge du bronze : Les statues-menhirs de Filitosa → Régions › cor-1
+
+**Antiquité**
+
+- 121 av. J.-C. : La Narbonnaise devient romaine → Carte › tracé de 121 av. J.-C.
+- 58 av. J.-C. : César arrête les Helvètes → Régions › d01-1
+- 52 av. J.-C. : Le siège d'Avaricum → Régions › cvl-1
+- Printemps 52 av. J.-C. : Siège de Gergovie → Batailles › Siège de Gergovie ; Régions › Puy-de-Dôme (63)
+- 52 av. J.-C. : Siège d'Alésia → Batailles › Siège d'Alésia ; Accueil › gau-1 ; Régions › bfc-1
+- 51 av. J.-C. : Le siège d'Uxellodunum → Régions › d46-2
+- 51 av. J.-C. : Gaule conquise par César → Carte › tracé de 51 av. J.-C.
+- 43 av. J.-C. : Lugdunum, capitale des Gaules → Accueil › gau-2 ; Régions › ara-3
+- 35 av. J.-C. : La colonie d'Orange → Régions › d84-4
+- 27 av. J.-C. : Les provinces de la Gaule romaine → Carte › tracé de 27 av. J.-C.
+- Vers 16 av. J.-C. : Autun, la ville d'Auguste → Régions › d71-1
+- 250 : Saint Saturnin, martyr à Toulouse → Régions › d31-8
+- Milieu du Ve siècle : Face à Attila → Régions › d51-3
+- 9 juillet 455 : Un empereur proclamé à Toulouse → Régions › d31-1
+
+**Moyen Âge**
+
+- 476 : Fin de l'Empire romain d'Occident → Carte › tracé de 476
+- 486 : Clovis victorieux à Soissons → Régions › hdf-1
+- Fin du Ve siècle : Le baptême de Clovis → Accueil › fra-1 ; Régions › ges-1
+- 511 : Mort de Clovis : le royaume des Francs → Carte › tracé de 511
+- 708 : Le Mont-Saint-Michel → Régions › nor-1
+- 732 : La bataille de Poitiers → Accueil › fra-2
+- 800 : Charlemagne empereur → Accueil › fra-3
+- 843 : Traité de Verdun : l'Empire partagé → Carte › tracé de 843
+- 909 ou 910 : La fondation de Cluny → Régions › bfc-3
+- 987 : Hugues Capet → Accueil › cap-1 ; Carte › tracé de 987
+- 1066 : Guillaume conquiert l'Angleterre → Régions › nor-3
+- 1095 : La croisade prêchée à Limoges → Régions › d87-1
+- 1140 : Saint-Denis, naissance du gothique → Régions › d93-3
+- 1196-1198 : Château-Gaillard → Régions › d27-1
+- 1209 : La croisade des Albigeois → Régions › d31-9
+- 27 juillet 1214 : Bataille de Bouvines → Batailles › Bataille de Bouvines ; Accueil › cap-2 ; Régions › Nord (59)
+- 1229 : Le domaine royal s'agrandit → Carte › tracé de 1229
+- 1244 : La chute de Montségur → Régions › occ-5
+- 1270 : Saint Louis → Accueil › cap-3
+- 1337 – 1453 : La guerre de Cent Ans → Accueil › cen-1
+- 1347 : La peste noire → Accueil › cen-2
+- 1360 : Traité de Brétigny → Carte › tracé de 1360
+- 25 octobre 1415 : Bataille d'Azincourt → Batailles › Bataille d'Azincourt ; Régions › hdf-5
+- 1429 : Jeanne d'Arc à Orléans → Accueil › cen-3 ; Carte › tracé de 1429
+- 30 mai 1431 : Jeanne d'Arc brûlée à Rouen → Régions › nor-5
+- 17 juillet 1453 : Bataille de Castillon → Batailles › Bataille de Castillon ; Régions › Gironde (33)
+- 1477 : Louis XI saisit la Bourgogne → Carte › tracé de 1477
+- 1481 : La Provence devient française → Régions › pac-5
+
+**Ancien Régime**
+
+- 13 et 14 septembre 1515 : Bataille de Marignan → Batailles › Bataille de Marignan ; Accueil › ren-1
+- 1519 : Léonard de Vinci en France → Accueil › ren-2
+- 1532 : L'union de la Bretagne à la France → Régions › bre-3 ; Carte › tracé de 1532
+- Août 1539 : L'ordonnance de Villers-Cotterêts → Accueil › ren-3 ; Régions › d02-3
+- 24 août 1572 : La Saint-Barthélemy → Accueil › rel-1 ; Régions › idf-5
+- 1598 : L'édit de Nantes → Accueil › rel-2 ; Régions › pdl-3
+- 1601 : Traité de Lyon : la Bresse et le Bugey → Carte › tracé de 1601
+- 1610 : La mort d'Henri IV → Accueil › rel-3
+- 1620 : Le Béarn rattaché → Régions › d64-1
+- Septembre 1635 : La colonie de Martinique → Régions › mq-1
+- 1643 – 1715 : Louis XIV, le plus long règne → Accueil › lxiv-1
+- 19 mai 1643 : Bataille de Rocroi → Batailles › Bataille de Rocroi ; Régions › Ardennes (08)
+- 1649 : L'Isle Bourbon (La Réunion) → Régions › re-1
+- 1659 : Traité des Pyrénées → Carte › tracé de 1659 ; Régions › d62-5
+- 1675 : La révolte des Bonnets rouges → Régions › bre-5
+- 1678 : Traités de Nimègue → Carte › tracé de 1678 ; Régions › bfc-7
+- 1682 : La cour à Versailles → Accueil › lxiv-2 ; Régions › d78-3
+- 1685 : La révocation de l'édit de Nantes → Accueil › lxiv-3
+- 1702 : La guerre des Camisards → Régions › d30-4
+- 24 juillet 1712 : Bataille de Denain → Batailles › Bataille de Denain ; Régions › Nord (59)
+- 1715 : Un roi de cinq ans → Accueil › lum-1
+- 1720 : La peste de Marseille → Régions › d13-1
+- 11 mai 1745 : Bataille de Fontenoy → Batailles › Bataille de Fontenoy
+- 1751 – 1772 : L'Encyclopédie → Accueil › lum-2
+- 30 juin 1764 : La Bête du Gévaudan → Régions › d48-1
+- 1766 : Réunion de la Lorraine → Carte › tracé de 1766 ; Régions › d88-1
+- 1769 : La Corse devient française → Carte › tracé de 1769 ; Régions › cor-5
+
+**Révolution-Empire**
+
+- 5 mai 1789 : Les États généraux → Accueil › lum-3
+- 14 juillet 1789 : La prise de la Bastille → Accueil › rev-1 ; Régions › idf-7
+- 4 août 1789 : La fin des privilèges → Accueil › rev-2
+- 22 décembre 1789 : Naissance des départements → Régions › d08-5
+- 1790 : Création des 83 départements → Carte › tracé de 1790
+- 1791 : Avignon et le Comtat deviennent français → Carte › tracé de 1791 ; Régions › d84-12
+- Avril 1792 : La Marseillaise naît à Strasbourg → Régions › ges-5
+- 20 septembre 1792 : Bataille de Valmy → Batailles › Bataille de Valmy ; Régions › Marne (51)
+- 1793 : L'exécution du roi → Accueil › rev-3
+- 2 juin 1793 : La chute des Girondins → Régions › d33-3
+- 23 mars 1796 : Charette capturé → Régions › d85-3
+- 1799 : Le coup d'État du 18 Brumaire → Régions › d92-1
+- 10 mai 1802 : La déclaration de Delgrès → Régions › gp-1
+- 16 juin 1802 : L'esclavage rétabli en Guadeloupe → Régions › gp-5
+- 1804 : Le Code civil → Accueil › emp-1
+- 2 décembre 1804 : Le sacre de Napoléon → Accueil › emp-2
+- 21 octobre 1805 : Bataille de Trafalgar → Batailles › Bataille de Trafalgar
+- 2 décembre 1805 : Bataille d'Austerlitz → Batailles › Bataille d'Austerlitz
+- 14 octobre 1806 : Bataille d'Iéna → Batailles › Bataille d'Iéna
+- 1814 : La campagne de France → Régions › d51-5
+- 18 juin 1815 : Bataille de Waterloo → Batailles › Bataille de Waterloo ; Accueil › emp-3
+- 1815 : La Savoie et Nice rendues → Carte › tracé de 1815
+
+**XIXe siècle**
+
+- 1827 : Le premier chemin de fer français → Régions › d42-11
+- Vers 1827 : Niépce invente la photographie → Régions › bfc-9
+- 1830 : Les Trois Glorieuses → Accueil › xix-1
+- 1831 : La révolte des canuts → Régions › ara-5
+- Avril 1841 : La vente de Mayotte → Régions › yt-1
+- 27 avril 1848 : L'abolition de l'esclavage → Accueil › xix-2 ; Régions › gf-1
+- 22 mai 1848 : Abolition en Martinique : le 22 mai → Régions › mq-3
+- 2 décembre 1851 : Le soulèvement de 1851 → Régions › d83-3
+- 1858 : Les apparitions de Lourdes → Régions › occ-7
+- 24 juin 1859 : Bataille de Solférino → Batailles › Bataille de Solférino
+- 1860 : Nice et la Savoie deviennent françaises → Carte › tracé de 1860 ; Régions › pac-7
+- 1870-1871 : Denfert-Rochereau tient Belfort → Régions › d90-3
+- 18 janvier 1871 : L'Empire allemand proclamé à Versailles → Régions › d78-8
+- 1871 : Traité de Francfort : l'Alsace-Moselle annexée → Carte › tracé de 1871 ; Régions › ges-7
+- 1872 : Impression, soleil levant → Régions › nor-7
+- 1881 – 1882 : L'école de Jules Ferry → Accueil › xix-3
+- 1889 : La tour Eiffel → Régions › idf-9
+- 8 mai 1902 : L'éruption de la montagne Pelée → Régions › mq-8
+- 10 mars 1906 : La catastrophe de Courrières → Régions › hdf-7
+- 1907 : La révolte des vignerons → Régions › occ-9
+- 1908 : Wilbur Wright au Mans → Régions › d72-3
+
+**XXe-XXIe siècles**
+
+- 21 février – décembre 1916 : Bataille de Verdun → Batailles › Bataille de Verdun ; Accueil › gg-1 ; Régions › Meuse (55)
+- 1er juillet – novembre 1916 : Bataille de la Somme → Batailles › Bataille de la Somme ; Régions › Somme (80)
+- 16 avril 1917 : Le Chemin des Dames → Régions › d02-5
+- 11 novembre 1918 : L'armistice → Accueil › gg-2 ; Régions › hdf-9
+- 1919 : Retour de l'Alsace-Moselle → Carte › tracé de 1919 ; Régions › d57-3
+- 1935 : Le paquebot Normandie → Régions › pdl-7
+- 1940 : Armistice : zone occupée et zone libre → Carte › tracé de 1940
+- 18 juin 1940 : L'appel du 18 Juin → Accueil › sgm-1
+- 1940-1944 : Vichy, capitale de l'État français → Régions › ara-9
+- 1941 : Le camp du Struthof → Régions › ges-9
+- 27 mai – 11 juin 1942 : Bataille de Bir Hakeim → Batailles › Bataille de Bir Hakeim
+- Novembre 1942 : Invasion de la zone libre → Carte › tracé de 1942
+- 21 avril 1944 : Le vote des femmes → Accueil › sgm-3
+- 6 juin 1944 : Débarquement de Normandie → Batailles › Débarquement de Normandie ; Accueil › sgm-2 ; Régions › Calvados (14)
+- 10 juin 1944 : Le massacre d'Oradour-sur-Glane → Régions › naq-9
+- 15 août 1944 : Le débarquement de Provence → Régions › pac-9
+- 1944 : La Libération → Carte › tracé de 1944
+- 19 mars 1946 : Guyane, Antilles, Réunion : départements → Régions › gf-7
+- 13 mars – 7 mai 1954 : Bataille de Diên Biên Phu → Batailles › Bataille de Diên Biên Phu
+- 1958 : La Constitution de la Ve République → Accueil › ve-1
+- 1960 : 21 circonscriptions d'action régionale → Carte › tracé de 1960
+- 1966 : L'usine marémotrice de la Rance → Régions › bre-7
+- Février 1976 : Mayotte confirme son choix → Régions › yt-3
+- 1981 : L'abolition de la peine de mort → Accueil › ve-2
+- 2002 : Le passage à l'euro → Accueil › ve-3
+- Décembre 2015 : Guyane : une collectivité unique → Régions › gf-6
+- 2016 : 13 régions métropolitaines → Carte › tracé de 2016
+- Été 2022 : Les feux de forêt de 2022 en Gironde → Régions › d33-6
+
+### Événements écartés
+
+**Hors de la plage -50 000 / 2026**
+
+- L'Homme de Tautavel (vers 450 000 ans) (`regions:occ-1`)
+- Les premiers Sarthois (vers 400 000 av. J.-C.) (`regions:d72-1`)
+- Les grottes de Soyons (vers 150 000 ans) (`regions:d07-1`)
+- Les Néandertaliens de la Quina (Paléolithique, sans date) (`regions:d16-1`)
+
+**Fiche sans date exploitable (période vague ou date de découverte seulement)**
+
+- Lutèce, la ville des Parisii (« Antiquité ») (`regions:idf-1`)
+- Saint-Denis, nécropole des rois (« Moyen Âge ») (`regions:idf-3`)
+- La cité de Carcassonne (« Moyen Âge ») (`regions:occ-3`)
+- Aliénor d'Aquitaine (« XIIe siècle ») (`regions:naq-3`)
+- La Gaule romaine (« Ier – Ve siècle ») (`accueil:gau-3`)
+- La désobéissance du Plateau (« Seconde Guerre mondiale ») (`regions:d43-5`)
+- La néandertalienne de Saint-Césaire (1979 = date de la découverte) (`regions:d17-1`)
+
+**Doublon : même fait déjà présent par une autre fiche**
+
+- La bataille de Lutèce (52 av. J.-C. : Avaricum, Gergovie et Alésia sont gardés) (`regions:d75-8`)
+- Narbonne romaine, 118 av. J.-C. (le tracé de la Narbonnaise, 121 av. J.-C., est gardé) (`regions:d11-1`)
+- Vesunna, −16 (Autun, même année, est gardé) (`regions:d24-3`)
+- Le bûcher de Montségur (= « La chute de Montségur », Occitanie) (`regions:d09-1`)
+- Michelin à Clermont-Ferrand (= ara-7) (`regions:d63-6`)
+- Départements du 4 mars 1790 (Jura, Seine-Inférieure, Deux-Sèvres, Hautes-Alpes) : regroupés sous le tracé de 1790 (`regions:d39-1`)
+- Occupations autrichienne et britannique de 1815-1818 (Côte-d'Or, Rhône, Vosges, Oise, Seine-Inférieure) (`regions:d21-3`)
+- Jeanne d'Arc naît à Domrémy (Orléans 1429 et Rouen 1431 sont gardés) (`regions:ges-3`)
+- Guillaume à Saint-Valery, 1066 (= la conquête de l'Angleterre, Normandie) (`regions:d80-3`)
+
+**Écartés pour tenir le plafond de 150 (fiches valables, moins structurantes)**
+
+- Paris défendue contre les Normands, 885 (`regions:d75-3`)
+- La fondation de Clairvaux, 1115 (`regions:d10-7`)
+- La cathédrale d'Amiens, 1220 (`regions:hdf-3`)
+- Le combat des Trente, 1351 (`regions:d56-1`)
+- La Jacquerie, 1358 (`regions:d77-3`)
+- Le traité de Picquigny, 1475 (`regions:d80-5`)
+- Chambord, 1519 (`regions:cvl-7`)
+- La conjuration d'Amboise, 1560 (`regions:d37-1`)
+- L'assassinat du duc de Guise, 1588 (`regions:d41-3`)
+- Blaise Pascal, 1623 (`regions:d63-4`)
+- Louis XIV prend Lille, 1667 (`regions:d59-1`)
+- Pascal Paoli et la Corse indépendante, 1755 (`regions:cor-3`)
+- La porcelaine de Limoges, 1765 (`regions:d87-4`)
+- L'expédition de Quiberon, 1795 (`regions:d56-5`)
+- Le phylloxéra, 1863 (`regions:d30-6`)
+- Michelin à Clermont-Ferrand, 1889 (`regions:ara-7`)
+- L'évacuation des villages mosellans, 1939 (`regions:d57-5`)
+- L'opération Jubilee à Dieppe, 1942 (`regions:d76-5`)
+- Le radôme de Pleumeur-Bodou, 1962 (`regions:d22-6`)
+- L'incendie du parlement de Bretagne, 1994 (`regions:bre-9`)
+- Tracé de 537 (le royaume franc s'étend) (`carte:537`)
+- Tracé de 1180 (avènement de Philippe Auguste) (`carte:1180`)
+- Tracé de 1793 (Mont-Blanc, Alpes-Maritimes, Vaucluse) (`carte:1793`)
+- Tracé de 1808 (création du Tarn-et-Garonne) (`carte:1808`)
+- Tracé de 1811 (la Corse redevient un seul département) (`carte:1811`)
+- Tracé de 1970 (la Corse devient une région) (`carte:1970`)
+
+<!-- frise:end -->
