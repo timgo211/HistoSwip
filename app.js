@@ -66,14 +66,19 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
-  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles" };
+  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise" };
+  // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
+  const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen"];
+  let fromFrise = false;
   function show(id) {
     // Changer d'écran arrête la lecture audio en cours.
     if (window.HistoAudio) window.HistoAudio.stop();
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
-    const tab = TAB_OF[id] || null;
+    if (!FICHE_SCREENS.includes(id)) fromFrise = false;
+    document.body.classList.toggle("from-frise", fromFrise);
+    const tab = fromFrise && TAB_OF[id] ? "frise" : TAB_OF[id] || null;
     $("#tabbar").hidden = !tab;
     document.querySelectorAll("#tabbar [data-tab]").forEach((b) => {
       const on = b.dataset.tab === tab;
@@ -119,18 +124,20 @@
   // ch : un chapitre de main.json ou un « deck » de l'onglet Régions
   // ({ id, title, period, icon, cards, origin: "regions", onClose, onEnd }).
   const isRegional = (ch) => ch.origin === "regions";
-  function startChapter(ch, { restart = false } = {}) {
+  // at : index de la carte où commencer (ouverture depuis la frise) ; back : retour du ×.
+  function startChapter(ch, { restart = false, at = null, back = null } = {}) {
     let start = 0;
-    if (!restart && !isRegional(ch) && state.current && state.current.chapter === ch.id) start = state.current.index || 0;
-    if (!restart && start === 0) {
+    if (at == null && !restart && !isRegional(ch) && state.current && state.current.chapter === ch.id) start = state.current.index || 0;
+    if (at != null) start = at;
+    else if (!restart && start === 0) {
       // reprendre à la première carte non terminée
       const firstTodo = ch.cards.findIndex((c) => !state.done[c.id]);
       start = firstTodo === -1 ? 0 : firstTodo;
     }
     if (start >= ch.cards.length) start = 0;
 
-    session = { ch, start, rendered: start, xp: 0, asked: 0, right: 0, seen: new Set() };
-    if (!isRegional(ch)) state.current = { chapter: ch.id, index: start };
+    session = { ch, start, rendered: start, xp: 0, asked: 0, right: 0, seen: new Set(), back };
+    if (!isRegional(ch) && at == null) state.current = { chapter: ch.id, index: start };
     save();
 
     $("#feed").innerHTML = "";
@@ -394,7 +401,7 @@
     const ch = CHAPTERS[chapterIndex(b.dataset.chapter)];
     startChapter(ch, { restart: chapterDone(ch) === ch.cards.length });
   });
-  $("#close-feed").addEventListener("click", () => (session && isRegional(session.ch) ? session.ch.onClose() : goHome()));
+  $("#close-feed").addEventListener("click", () => (session && session.back ? session.back() : session && isRegional(session.ch) ? session.ch.onClose() : goHome()));
   $("#home-btn").onclick = goHome;
   $("#open-sources").addEventListener("click", () => { renderSources(); show("sources-screen"); });
   $("#close-sources").addEventListener("click", goHome);
@@ -415,15 +422,20 @@
   // Barre d'onglets
   document.querySelectorAll("#tabbar [data-tab]").forEach((b) => b.addEventListener("click", () => {
     const tab = b.dataset.tab;
+    fromFrise = false;
     if (tab === "home") goHome();
     else if (tab === "map") openMap();
     else if (tab === "batailles") window.HistoBatailles.open();
+    else if (tab === "frise") openFrise();
     else openRegions();
   }));
 
   /* ---------- Onglet Régions (logique dans regions.js) ---------- */
   function openRegions(opts) {
-    window.HistoRegions.open({
+    window.HistoRegions.open(regionsApi(), opts);
+  }
+  function regionsApi() {
+    return {
       state: () => state,
       save,
       show,
@@ -431,7 +443,7 @@
       addSources: (src) => Object.assign(SOURCES, src),
       // Lien croisé : « ⚔️ Bataille associée » ouvre la fiche, le retour ramène à la région.
       openBattle: (id, back) => window.HistoBatailles.openBattle(id, { from: "regions", back }),
-    }, opts);
+    };
   }
 
   // Crédite l'XP d'un élément hors flux (étape d'une bataille) : une seule fois par id.
@@ -452,6 +464,32 @@
     award,
     openRegion: (id) => openRegions({ region: id }),
   });
+
+  /* ---------- Onglet Frise (logique dans frise.js) ---------- */
+  const friseApi = { show, openFiche };
+  let friseBack = null;
+  function openFrise() { window.HistoFrise.open(friseApi); }
+  // Ouvre la fiche source d'un événement de la frise. lien : « accueil-<carte> »,
+  // « regions-<carte> », « regions-dept-<code> », « bataille-<id> » ou « carte-<année> ».
+  function openFiche(lien, back) {
+    const kind = lien.slice(0, lien.indexOf("-")), key = lien.slice(lien.indexOf("-") + 1);
+    friseBack = back;
+    fromFrise = true;
+    if (kind === "accueil") {
+      const ch = CHAPTERS.find((c) => c.cards.some((x) => x.id === key));
+      if (ch) startChapter(ch, { at: ch.cards.findIndex((x) => x.id === key), back });
+    } else if (kind === "regions") {
+      window.HistoRegions.openCard(regionsApi(), key, back);
+    } else if (kind === "bataille") {
+      window.HistoBatailles.openBattle(key, { from: "frise", back });
+    } else if (kind === "carte") {
+      show("map-screen");
+      window.HistoMap.openAt(Number(key), (v) => { state.lastByTab.map = v; save(); });
+    }
+  }
+  document.querySelectorAll("[data-frise-back]").forEach((b) => b.addEventListener("click", () => {
+    if (friseBack) friseBack(); else openFrise();
+  }));
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */
   function openMap() {

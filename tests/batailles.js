@@ -40,7 +40,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.goto(URL); await p.waitForTimeout(1000);
 
   // 2. Quatre onglets, sans régression des trois premiers
-  ok((await p.$$('#tabbar [data-tab]')).length === 4, '4 onglets dans la barre du bas');
+  ok((await p.$$('#tabbar [data-tab]')).length === 5, '5 onglets dans la barre du bas (Frise ajoutée au lot 2)');
   for (const [tab, screen] of [['map', 'map-screen'], ['regions', null], ['home', 'home'], ['batailles', 'battles-screen']]) {
     await p.click(`#tabbar [data-tab=${tab}]`); await p.waitForTimeout(700);
     const v = await visible(p);

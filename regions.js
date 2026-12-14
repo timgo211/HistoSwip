@@ -144,6 +144,28 @@ window.HistoRegions = (() => {
     });
   }
 
+  // Depuis la frise : ouvre la série qui contient une carte (« d55-1 », « ara-1 ») à cette
+  // carte, ou la série d'un département (« dept-55 ») à son début. back : retour à la frise.
+  function openCard(appApi, key, back) {
+    api = appApi;
+    return load().then(() => {
+      let deck = null, at = 0;
+      if (key.startsWith("dept-")) {
+        const code = key.slice(5);
+        data.regions.forEach((r) => r.depts.forEach((d) => { if (d.code === code) deck = deptDeck(r, d); }));
+      } else {
+        data.regions.forEach((r) => {
+          const i = r.cards.findIndex((c) => c.id === key);
+          if (i >= 0) { deck = overviewDeck(r); at = i; }
+          r.depts.forEach((d) => { const j = d.cards.findIndex((c) => c.id === key); if (j >= 0) { deck = deptDeck(r, d); at = j; } });
+        });
+      }
+      if (!deck) return;
+      deck.onClose = back;
+      api.startDeck(deck, { at, back });
+    });
+  }
+
   document.addEventListener("click", (e) => {
     const bat = e.target.closest("[data-battle-open]");
     if (bat) {
@@ -161,5 +183,5 @@ window.HistoRegions = (() => {
   });
   $("#close-region").addEventListener("click", () => { remember(null); renderList(); });
 
-  return { open };
+  return { open, openCard };
 })();

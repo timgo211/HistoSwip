@@ -9,6 +9,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 16 cartes chacun) et 5 territoires d'outre-mer, soit 865 cartes, dont 447 quiz.
 - **Mode sombre** (clair, sombre ou auto) et **mode audio** (lecture à voix haute de chaque carte) : voir plus bas.
 - **Batailles** (lots 1 à 3) : carte du monde des grandes batailles, avec 20 batailles, de Gergovie à Diên Biên Phu, racontées en 5 étapes et animées sur un schéma tactique.
+- **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
@@ -31,7 +32,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 ## Fonctionnement
 
-- **Navigation** : barre d'onglets en bas (Accueil, Carte, Régions, Batailles). Les quatre onglets partagent le même XP et la même série.
+- **Navigation** : barre d'onglets en bas (Accueil, Carte, Régions, Batailles, Frise). Tous les onglets partagent le même XP et la même série.
 - **Flux** : défilement vertical carte par carte. Un quiz doit être répondu avant de voir la suite.
 - **XP** : +5 par carte terminée (récit lu ou quiz répondu), +10 de bonus par bonne réponse. Chaque carte ne rapporte qu'une fois.
 - **Série** : jours consécutifs avec au moins une carte terminée.
@@ -116,6 +117,63 @@ Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucun
   - `tactical` : `basis` (d'où vient le tracé), `terrain[]` (`river`, `hill`, `wood`, `water`, `sea`, `land`, `road`, `front`, `line`, `town`, `fort`, `bridge`, `plain` ; `from` / `to` limitent un élément à certaines phases, par exemple les lignes de front successives), `units[]` (`inf`, `cav`, `art` pour l'artillerie, `ship` pour un navire ou une flotte, `camp`), `phases[]` avec `pos` (`id: [x, y]` ou `[x, y, "out"]`, dans une boîte de 100 × 70) et `arrows[]` (`side`, `pts`, `kind` : `move`, `retreat` ou `fire` pour un tir).
 - `SOURCES.md` (section Batailles et ligne du tableau) se régénère avec `node tools/build-batailles-sources.mjs`.
 - Une unité absente d'une phase est masquée. Les identifiants d'étape (`bat:<id>:<n>`) servent à la progression : ne pas les renommer.
+
+## Onglet Frise
+
+La ligne du temps de toute l'app : 147 événements, de la grotte Chauvet (il y a environ 36 000 ans) aux feux de 2022. La frise ne contient **aucun contenu historique propre** : chaque événement est un point de navigation vers une fiche existante (carte de l'accueil, carte ou département de l'onglet Régions, bataille, tracé de l'onglet Carte), dont il reprend le titre, une à deux phrases et la source.
+
+### Naviguer dans la frise
+
+1. Touchez **Frise** (5e onglet). La vue **Liste** affiche les événements du plus ancien (en haut) au plus récent (en bas), sur une ligne verticale, par blocs d'époque (Préhistoire, Antiquité, Moyen Âge, Ancien Régime, Révolution-Empire, XIXe, XXe-XXIe) : en-tête collant et couleur propre à chaque époque.
+2. Chaque carte-résumé donne la date, le titre, une mini-icône, deux lignes de contexte et les onglets où la fiche existe (badges). Le bouton **🔊 Écouter** lit le titre, la date et le contexte (jamais la source).
+3. Touchez un événement : sa fiche s'ouvre dans son onglet (la carte exacte dans le flux de l'accueil ou des Régions, la fiche de la bataille, ou la Carte de France à l'année du tracé). Si l'événement existe dans plusieurs onglets (▾), un sélecteur s'ouvre sous la carte : « Voir dans Batailles », « Voir dans Accueil », « Voir dans Régions · Meuse (55) »…
+4. **← Frise**, en haut de la fiche, ramène à la frise, au même endroit et sur le même événement. L'onglet Frise reste allumé tant que vous êtes dans une fiche ouverte depuis la frise ; toucher un autre onglet quitte ce mode.
+5. **Vue compacte** : une vraie frise horizontale, avec les époques en bandes de couleur. Glissez pour la parcourir ; **− / +** ou un pincement à deux doigts zooment (4 niveaux). Les étiquettes alternent sur quatre rangées et ne se chevauchent jamais. Touchez un point : son détail (contexte, 🔊 Écouter, boutons « Voir dans… ») s'affiche sous la frise.
+
+### Filtres
+
+En haut de la frise, trois rangées compactes, combinables :
+- **Époque** (7 boutons) et **Onglet source** (Accueil, Carte, Régions, Batailles) : les choix d'un même groupe s'additionnent (XIXe *ou* XXe), les groupes se combinent (XXe *et* Batailles) ;
+- **Région** (menu, métropole puis outre-mer) : seuls les événements liés à cette région restent ;
+- **Réinitialiser** (avec le nombre de filtres actifs) remet tout.
+
+Les filtres et la vue choisie sont gardés **pendant la session** (`sessionStorage["histoswip:frise"]`) : on les retrouve en revenant d'une fiche ou d'un autre onglet, mais la frise repart complète à la réouverture de l'app. Ce choix évite de retrouver, des jours plus tard, une frise filtrée sans comprendre pourquoi des événements manquent.
+
+### Accessibilité et performances
+
+- Clavier : Tab parcourt filtres puis événements, Entrée ouvre la fiche (ou le sélecteur). Chaque événement a un `aria-label` du type « Bataille d'Austerlitz, 2 décembre 1805, victoire française. Révolution-Empire. Ouvrir dans Batailles. » ; listes ordonnées par époque, groupes et statut ARIA (nombre d'événements affichés).
+- `prefers-reduced-motion` : aucune animation ni transition, défilement instantané.
+- Mode sombre : uniquement les variables de `theme.css` ; une 7e teinte d'époque (`--color-era-prehistoire`) a été ajoutée dans les deux thèmes. Les contrastes de la frise sont audités par `tests/theme-audio.js`.
+- 150 événements au plus, en HTML et CSS simples (SVG pour l'axe de la vue compacte), sans bibliothèque. Les cartes hors écran ne sont pas rendues (`content-visibility: auto`), ce qui tient lieu de virtualisation sans fausser le défilement ni la recherche dans la page.
+
+### Barre à 5 onglets
+
+Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fait 64 px, au-dessus du minimum tactile de 44 px, et tous les libellés restent entiers. Sous 380 px, icônes et libellés sont légèrement réduits (`frise.css`). Aucun menu supplémentaire n'est nécessaire ; si un 6e onglet arrive, il faudra passer les onglets secondaires dans un menu « Plus ».
+
+### Données (`data/frise.json`)
+
+- Généré par `node tools/build-frise.mjs` à partir de `tools/frise/selection.mjs` (une ligne par événement : identifiant, date de tri, date affichée, fiches liées, titre court facultatif ; puis la liste des événements écartés et leur raison). Le script lit titre, contexte, source et icône dans les fiches, refuse une fiche introuvable, un titre de plus de 60 caractères, un identifiant en double ou un total hors de 100-150, et régénère la section « Onglet Frise » de `SOURCES.md`. Ne modifiez pas `frise.json` à la main.
+- Structure : `epoques[]` (`id`, `label`, `from`, `to`), `onglets[]`, `regions[]` (celles qui ont au moins un événement), `evenements[]` :
+
+```jsonc
+{
+  "id": "verdun",
+  "date": { "annee": 1916, "mois": 2, "jour": 21, "precision": "jour" },  // precision : jour, mois, annee, environ, periode
+  "date_affichage": "21 février – décembre 1916",
+  "titre": "Bataille de Verdun",                                           // ≤ 60 caractères
+  "epoque": "xxe",
+  "onglet_source": ["batailles", "accueil", "regions"],
+  "lien_fiche": ["bataille-verdun", "accueil-gg-1", "regions-dept-55"],     // un lien par onglet, dans le même ordre
+  "region": "ges", "region_nom": "Grand Est", "departement": "Meuse (55)",
+  "contexte": "De février à décembre 1916, Français et Allemands s'affrontent autour de Verdun.",
+  "source": { "fiche": "batailles:verdun", "cle": "…", "label": "…", "url": "https://…" },
+  "icone": "sword",
+  "resultat": "issue indécise"                                             // batailles seulement
+}
+```
+
+- Formes de `lien_fiche` : `accueil-<id de carte>`, `regions-<id de carte>`, `regions-dept-<code>` (série du département, à son début), `bataille-<id>`, `carte-<année du tracé>` (Carte de France à cette année, en mode Règne, ou Période avant Clovis).
+- Quand la fiche ne donne qu'une période (« Néolithique »), `date.annee` sert seulement au tri (`precision: "periode"`) et n'est jamais affiché.
 
 ## Thèmes clair et sombre
 
@@ -219,14 +277,14 @@ Aucune étape de compilation n'est nécessaire : le dépôt est servi tel quel.
 1. Sur le téléphone, ouvrez https://timgo211.github.io/HistoSwip/ dans **Chrome**.
 2. Touchez **Installer l'application** dans la bannière, ou le menu **⋮** puis **Installer l'application** (ou **Ajouter à l'écran d'accueil**).
 3. L'icône HistoSwip apparaît sur l'écran d'accueil. L'app s'ouvre en plein écran, sans barre d'adresse.
-4. Après la première ouverture en ligne, les quatre onglets fonctionnent hors ligne : contenu, carte, régions, batailles et sources sont mis en cache par le service worker. Le mode sombre aussi, et le mode audio si la voix française est installée sur le téléphone.
+4. Après la première ouverture en ligne, les cinq onglets fonctionnent hors ligne : contenu, carte, régions, batailles, frise et sources sont mis en cache par le service worker. Le mode sombre aussi, et le mode audio si la voix française est installée sur le téléphone.
 
 La progression (XP, série, cartes terminées, dernière région ouverte) est stockée sur l'appareil, dans `localStorage`. Désinstaller l'app ou effacer les données du site la remet à zéro.
 
 ## Tester
 
 Les tests de bout en bout utilisent Playwright, avec un Pixel 7 émulé. Ils vérifient :
-- les quatre onglets ;
+- les cinq onglets ;
 - un compteur d'XP et une série uniques ;
 - la progression conservée après fermeture et réouverture ;
 - le fonctionnement hors ligne des trois onglets ;
@@ -239,6 +297,7 @@ npm install playwright   # une fois
 node tests/qa.js         # ou HISTOSWIP_URL=http://localhost:8765/ node tests/qa.js
 node tests/batailles.js  # onglet Batailles : données, carte, fiche, animations, filtres, lien Régions, hors ligne, mouvement réduit
 node tests/theme-audio.js  # thème clair/sombre/auto, contrastes AA de tous les écrans, mode audio (synthèse vocale simulée)
+node tests/frise.js        # frise : données, ouverture de chaque fiche, filtres, vue compacte, audio, sombre, 320 px, hors ligne, défilement CPU ×6
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
@@ -256,16 +315,20 @@ map.js                onglet Carte : curseur, tracés, infobulles
 regions.js            onglet Régions : liste, région, départements
 batailles.js          onglet Batailles : carte du monde, filtres, liste, fiche, animations
 batailles.css         styles de l'onglet Batailles
+frise.js              onglet Frise : liste verticale, vue compacte, filtres, ouverture des fiches
+frise.css             styles de l'onglet Frise et du bouton « ← Frise »
 data/main.json        contenu historique et sources
+data/frise.json       frise : points de navigation vers les fiches (généré par tools/build-frise.mjs)
 data/map.json         carte : tracés clés, chefs d'État, fiefs, préfets, sources
 data/map-geo.json     contours des départements (topologie simplifiée)
 data/regions.json     onglet Régions : régions, départements, cartes, sources
 data/batailles.json   onglet Batailles : batailles, récits, schémas tactiques, sources
 data/batailles-geo.json  fond de carte du monde (Natural Earth, simplifié)
-tools/                générateurs : contours, regions.json (+ lots dans tools/regions/)
+tools/                générateurs : contours, regions.json (+ lots dans tools/regions/), frise.json (+ sélection dans tools/frise/)
 tests/qa.js           test de bout en bout (Playwright)
 tests/batailles.js    tests de l'onglet Batailles (Playwright)
 tests/theme-audio.js  tests du mode sombre et du mode audio (Playwright)
+tests/frise.js        tests de l'onglet Frise (Playwright)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA

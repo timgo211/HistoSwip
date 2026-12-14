@@ -1,0 +1,350 @@
+// Tests de l'onglet Frise (lot 2). Usage : python3 -m http.server 8000, puis node tests/frise.js
+// Vérifie :
+//  - données : 100 à 150 événements, de -50 000 à 2026, triés ; champs obligatoires ; titre ≤ 60 ;
+//    chaque lien_fiche pointe vers une fiche existante (carte de l'accueil, carte ou département
+//    des Régions, bataille, tracé de la Carte) ; titre, contexte et source repris de la fiche ;
+//    data/frise.json à jour avec tools/build-frise.mjs ;
+//  - affichage : 5 onglets, tous les événements du plus ancien au plus récent, groupés par époque,
+//    aria-label, rôles, navigation au clavier (Tab + Entrée) ;
+//  - ouverture de la bonne fiche pour chaque type, choix d'onglet pour les événements multi-onglets,
+//    bouton « ← Frise » et retour au même événement ;
+//  - filtres époque / onglet / région combinés, réinitialisation, gardés pendant la session seulement ;
+//  - vue compacte : points, zoom, détail, ouverture ;
+//  - audio (synthèse simulée) : titre + date + contexte, jamais la source ;
+//  - mode sombre, prefers-reduced-motion, barre à 5 onglets à 320 px, hors ligne ;
+//  - fluidité du défilement avec le processeur bridé ×6 (mesure indicative en headless).
+const { chromium, devices } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const URL = process.env.HISTOSWIP_URL || 'http://localhost:8000/';
+let fails = 0;
+const ok = (cond, msg) => { console.log(`${cond ? 'OK  ' : 'ÉCHEC'} ${msg}`); if (!cond) fails++; };
+const root = path.join(__dirname, '..');
+const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
+
+/* ===== 1. Données ===== */
+const F = read('data/frise.json'), M = read('data/main.json'), R = read('data/regions.json'), B = read('data/batailles.json'), C = read('data/map.json');
+const EV = F.evenements;
+ok(EV.length >= 100 && EV.length <= 150, `${EV.length} événements (100 à 150)`);
+ok(EV.every((e) => e.date.annee >= -50000 && e.date.annee <= 2026), 'toutes les dates entre -50 000 et 2026');
+const key = (e) => e.date.annee * 10000 + (e.date.mois || 0) * 100 + (e.date.jour || 0);
+ok(EV.every((e, i) => i === 0 || e.date.annee >= EV[i - 1].date.annee), 'événements triés du plus ancien au plus récent');
+ok(new Set(EV.map((e) => e.id)).size === EV.length, 'identifiants uniques');
+const FIELDS = ['id', 'date', 'date_affichage', 'titre', 'epoque', 'onglet_source', 'lien_fiche', 'contexte', 'source'];
+ok(EV.every((e) => FIELDS.every((f) => e[f] != null && e[f] !== '')), `champs obligatoires présents (${FIELDS.join(', ')})`);
+ok(EV.every((e) => e.titre.length <= 60), 'titres de 60 caractères au plus');
+ok(EV.every((e) => e.onglet_source.length === e.lien_fiche.length && e.onglet_source.length >= 1), 'un lien_fiche par onglet source');
+ok(EV.every((e) => F.epoques.some((x) => x.id === e.epoque)), 'chaque époque est connue');
+ok(EV.every((e) => e.source.url && e.source.url.startsWith('https://') && e.source.label), 'chaque événement cite la source de sa fiche (URL https)');
+const cards = new Map();
+M.chapters.forEach((ch) => ch.cards.forEach((c) => cards.set(c.id, { c, tab: 'accueil', src: M.sources[c.source] })));
+R.regions.forEach((r) => { r.cards.forEach((c) => cards.set(c.id, { c, tab: 'regions', src: R.sources[c.source], r })); r.depts.forEach((d) => d.cards.forEach((c) => cards.set(c.id, { c, tab: 'regions', src: R.sources[c.source], r }))); });
+const bad = [];
+EV.forEach((e) => e.lien_fiche.forEach((l, i) => {
+  const kind = l.slice(0, l.indexOf('-')), k = l.slice(l.indexOf('-') + 1), tab = e.onglet_source[i];
+  let found = false;
+  if (kind === 'accueil' || (kind === 'regions' && !k.startsWith('dept-'))) found = cards.has(k) && cards.get(k).tab === tab;
+  else if (kind === 'regions') found = tab === 'regions' && R.regions.some((r) => r.depts.some((d) => d.code === k.slice(5) && d.cards.length));
+  else if (kind === 'bataille') found = tab === 'batailles' && B.battles.some((b) => b.id === k);
+  else if (kind === 'carte') found = tab === 'carte' && C.snapshots.some((s) => String(s.from) === k);
+  if (!found) bad.push(`${e.id} → ${l}`);
+}));
+ok(bad.length === 0, `chaque lien_fiche pointe vers une fiche existante${bad.length ? ' : ' + bad.join(', ') : ''}`);
+// Rien d'inventé : le contexte est une phrase de la fiche, la source est celle de la fiche.
+const ctxBad = EV.filter((e) => {
+  const l = e.lien_fiche[0], kind = l.slice(0, l.indexOf('-')), k = l.slice(l.indexOf('-') + 1);
+  if (kind === 'accueil' || kind === 'regions') { const x = cards.get(k); return !x.c.text.replace(/\s+/g, ' ').startsWith(e.contexte.split(' ').slice(0, 6).join(' ')) || x.src.url !== e.source.url; }
+  if (kind === 'bataille') { const b = B.battles.find((y) => y.id === k); return !b.summary.startsWith(e.contexte.split(' ').slice(0, 6).join(' ')); }
+  const s = C.snapshots.find((y) => String(y.from) === k); return !e.contexte.includes(s.label) || C.sources[s.src].url !== e.source.url;
+}).map((e) => e.id);
+ok(ctxBad.length === 0, `contexte et source repris de la fiche liée${ctxBad.length ? ' : ' + ctxBad.join(', ') : ''}`);
+const before = fs.readFileSync(path.join(root, 'data/frise.json'), 'utf8');
+execFileSync('node', [path.join(root, 'tools/build-frise.mjs')], { stdio: 'pipe' });
+ok(fs.readFileSync(path.join(root, 'data/frise.json'), 'utf8') === before, 'data/frise.json est à jour (régénéré à l\'identique par tools/build-frise.mjs)');
+const multi = EV.filter((e) => e.onglet_source.length > 1);
+ok(multi.some((e) => e.id === 'verdun' && e.onglet_source.join() === 'batailles,accueil,regions'), 'Verdun : Batailles + Accueil + Régions (Meuse)');
+const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+ok(['frise.js', 'frise.css', 'data/frise.json'].every((f) => sw.includes(`"${f}"`)) && !sw.includes('histoswip-v15"'), 'service worker : fichiers de la frise en cache, version du cache changée');
+
+const FAKE_TTS = () => {
+  window.__tts = { spoken: [] };
+  class U { constructor(t) { this.text = t; } }
+  const v = [{ name: 'Amélie', lang: 'fr-FR', voiceURI: 'Amélie', localService: true }];
+  const synth = { speaking: false, paused: false, pending: false, getVoices: () => v, speak(u) { window.__tts.spoken.push(u.text); window.__tts.cur = u; }, cancel() { const u = window.__tts.cur; window.__tts.cur = null; if (u && u.onerror) u.onerror({ error: 'interrupted' }); }, pause() {}, resume() {}, addEventListener() {} };
+  window.__tts.finish = () => { const u = window.__tts.cur; window.__tts.cur = null; if (u && u.onend) u.onend({}); };
+  Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
+  window.SpeechSynthesisUtterance = U;
+};
+const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')].find((s) => !s.hidden).id);
+async function newPage(b, opts = {}) {
+  const ctx = await b.newContext({ ...devices['Pixel 7'], deviceScaleFactor: 1, ...opts });
+  await ctx.addInitScript(FAKE_TTS);
+  const p = await ctx.newPage(); p.errs = [];
+  p.on('pageerror', (e) => p.errs.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') p.errs.push(m.text()); });
+  await p.goto(URL); await p.waitForTimeout(900);
+  return { ctx, p };
+}
+const openFrise = async (p) => { await p.click('#tabbar [data-tab=frise]'); await p.waitForTimeout(600); };
+// Ouvre le sélecteur d'un événement multi-onglets s'il est fermé, puis choisit l'onglet i.
+const choose = async (p, id, i) => { if (await p.isHidden(`#fr-ch-${id}`)) await p.click(`[data-fr-open=${id}]`); await p.click(`#fr-ch-${id} [data-i="${i}"]`); };
+const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); await p.waitForTimeout(500); };
+
+(async () => {
+  const b = await chromium.launch();
+
+  /* ===== 2. Affichage, ouverture des fiches, retour ===== */
+  {
+    const { ctx, p } = await newPage(b);
+    const tabs = await p.$$eval('#tabbar [data-tab]', (l) => l.map((x) => x.textContent.trim()));
+    ok(tabs.join('/') === 'Accueil/Carte/Régions/Batailles/Frise', `barre du bas : ${tabs.join(' / ')}`);
+    await openFrise(p);
+    ok(await visible(p) === 'frise-screen' && await p.getAttribute('#tabbar [data-tab=frise]', 'aria-current') === 'page', 'onglet Frise ouvert et marqué actif');
+    const ids = await p.$$eval('.fr-item', (l) => l.map((x) => x.id.slice(3)));
+    ok(ids.length === EV.length && ids.join() === EV.map((e) => e.id).join(), `${ids.length} événements affichés, dans l'ordre chronologique`);
+    const heads = await p.$$eval('.fr-era-h', (l) => l.map((x) => x.firstChild.textContent.trim()));
+    ok(heads.length === 7 && heads[0] === 'Préhistoire' && heads[6] === 'XXe-XXIe siècles', `regroupés par époque : ${heads.join(', ')}`);
+    ok(await p.$eval('.fr-era-h', (h) => getComputedStyle(h).position) === 'sticky', 'en-têtes d\'époque collants');
+    const aria = await p.getAttribute('[data-fr-open=austerlitz]', 'aria-label');
+    ok(/^Bataille d'Austerlitz, 2 décembre 1805, victoire française\./.test(aria), `aria-label : « ${aria} »`);
+    ok(await p.$eval('#fr-list ol', (o) => o.tagName) === 'OL' && await p.getAttribute('#fr-views', 'role') === 'group' && await p.getAttribute('#fr-count', 'role') === 'status', 'listes ordonnées, groupes et statut ARIA');
+
+    // Carte de l'accueil
+    await p.click('[data-fr-open=code-civil]'); await p.waitForTimeout(700);
+    ok(await visible(p) === 'feed-screen' && /Code civil/.test(await p.textContent('#feed .slide:first-child .card-title')), 'Code civil → carte « Le Code civil » de l\'accueil');
+    ok(await p.isVisible('#feed-screen [data-frise-back]') && !(await p.isVisible('#close-feed')), 'fiche : bouton « ← Frise » en haut');
+    await back(p, 'feed-screen');
+    ok(await visible(p) === 'frise-screen' && await p.evaluate(() => document.activeElement.dataset.frOpen) === 'code-civil', '← Frise : retour à la frise, sur le même événement');
+    // Carte de l'onglet Régions (carte d'un département)
+    await p.click('[data-fr-open=chemin-de-fer]'); await p.waitForTimeout(700);
+    ok(/premier chemin de fer/i.test(await p.textContent('#feed .slide:first-child .card-title')), 'Premier chemin de fer → carte de la Loire (Régions)');
+    await back(p, 'feed-screen');
+    // Bataille
+    await p.click('[data-fr-open=austerlitz]'); await p.waitForTimeout(1200);
+    ok(await visible(p) === 'battle-screen' && /Austerlitz/.test(await p.textContent('#bat-head')), 'Austerlitz → fiche de la bataille');
+    ok(await p.isVisible('#battle-screen [data-frise-back]') && await p.getAttribute('#tabbar [data-tab=frise]', 'aria-current') === 'page', 'fiche bataille : « ← Frise », onglet Frise toujours actif');
+    await back(p, 'battle-screen');
+    // Tracé de l'onglet Carte
+    await p.click('[data-fr-open=departements-1790]'); await p.waitForTimeout(1200);
+    ok(await visible(p) === 'map-screen' && (await p.textContent('#map-date')).trim() === '1790' && /Création des 83 départements/.test(await p.textContent('#map-snap')), 'Création des 83 départements → Carte en 1790, tracé correspondant');
+    ok(/Louis XVI/.test(await p.textContent('#ruler-name')), 'Carte : chef de l\'État à la date du tracé (Louis XVI)');
+    await back(p, 'map-screen');
+    await p.click('[data-fr-open=narbonnaise]'); await p.waitForTimeout(800);
+    ok(/121 av/.test(await p.textContent('#map-date')) && /Aucun chef/.test(await p.textContent('#ruler-name')), 'tracé avant Clovis : 121 av. J.-C., pas de roi affiché');
+    await back(p, 'map-screen');
+
+    // Multi-onglets : Verdun
+    await p.click('[data-fr-open=verdun]'); await p.waitForTimeout(200);
+    ok(await visible(p) === 'frise-screen' && await p.getAttribute('[data-fr-open=verdun]', 'aria-expanded') === 'true', 'Verdun : le clic ouvre le sélecteur au lieu d\'une fiche');
+    const choices = await p.$$eval('#fr-ch-verdun button', (l) => l.map((x) => x.textContent));
+    ok(choices.join(' | ') === 'Voir dans Batailles | Voir dans Accueil | Voir dans Régions · Meuse (55)', `choix : ${choices.join(' | ')}`);
+    ok(await p.evaluate(() => document.activeElement.textContent) === 'Voir dans Batailles', 'focus sur le premier choix');
+    await p.click('#fr-ch-verdun [data-i="2"]'); await p.waitForTimeout(700); await back(p, 'feed-screen');
+    ok(await p.isVisible('#fr-ch-verdun') && await p.evaluate(() => document.activeElement.dataset.i) === '2', 'au retour, le sélecteur reste ouvert, focus sur le choix utilisé');
+    await p.click('#fr-ch-verdun [data-i="2"]'); await p.waitForTimeout(700);
+    const meuse = R.regions.find((r) => r.id === 'ges').depts.find((d) => d.code === '55').cards[0];
+    const first = await p.$eval('#feed .slide:first-child', (s) => s.textContent);
+    ok(first.includes(meuse.title || meuse.question), 'Verdun → Régions : série de la Meuse (55), à sa première carte');
+    await back(p, 'feed-screen');
+    await choose(p, 'verdun', 0); await p.waitForTimeout(1200);
+    ok(/Verdun/.test(await p.textContent('#bat-head')), 'Verdun → Batailles : fiche de Verdun');
+    await back(p, 'battle-screen');
+    await choose(p, 'verdun', 1); await p.waitForTimeout(700);
+    ok(/Verdun/.test(await p.textContent('#feed .slide:first-child .card-title')), 'Verdun → Accueil : carte « Verdun » de la Grande Guerre');
+    await back(p, 'feed-screen');
+
+    // Toutes les fiches s'ouvrent (un clic par lien). QUICK=1 saute ces deux boucles (≈ 3 min).
+    const misses = [];
+    for (const e of process.env.QUICK ? [] : EV) {
+      for (let i = 0; i < e.lien_fiche.length; i++) {
+        const r = await p.evaluate(([id, i]) => new Promise((res) => {
+          const ev = window.HistoFrise._data().evenements.find((x) => x.id === id);
+          const btn = ev.onglet_source.length > 1 ? null : document.querySelector(`[data-fr-open="${id}"]`);
+          if (btn) btn.click(); else { if (document.getElementById(`fr-ch-${id}`).hidden) document.querySelector(`[data-fr-open="${id}"]`).click(); document.querySelector(`#fr-ch-${id} [data-i="${i}"]`).click(); }
+          setTimeout(() => res([...document.querySelectorAll('.screen')].find((s) => !s.hidden).id), 450);
+        }), [e.id, i]);
+        const want = { accueil: 'feed-screen', regions: 'feed-screen', batailles: 'battle-screen', carte: 'map-screen' }[e.onglet_source[i]];
+        if (r !== want) misses.push(`${e.id}[${i}] → ${r}`);
+        await p.evaluate(() => { const v = [...document.querySelectorAll('.screen')].find((s) => !s.hidden); v.querySelector('[data-frise-back]').click(); });
+        await p.waitForTimeout(150);
+      }
+    }
+    ok(misses.length === 0, `les ${EV.reduce((n, e) => n + e.lien_fiche.length, 0)} liens ouvrent l'écran attendu${misses.length ? ' : ' + misses.slice(0, 5).join(', ') : ''}`);
+    // La bonne carte est en tête du flux pour les cartes (accueil et régions)
+    const wrong = [];
+    for (const e of (process.env.QUICK ? [] : EV).filter((x) => x.onglet_source.length === 1 && /^(accueil|regions)-(?!dept)/.test(x.lien_fiche[0]))) {
+      await p.click(`[data-fr-open="${e.id}"]`); await p.waitForTimeout(350);
+      const t = await p.textContent('#feed .slide:first-child .card-title');
+      const card = cards.get(e.lien_fiche[0].replace(/^(accueil|regions)-/, ''));
+      if (t.trim() !== card.c.title) wrong.push(`${e.id} (${t.trim()})`);
+      await back(p, 'feed-screen');
+    }
+    ok(wrong.length === 0, `chaque carte ouverte est bien la carte liée${wrong.length ? ' : ' + wrong.join(', ') : ''}`);
+    // Quitter par la barre d'onglets : plus de « ← Frise »
+    await p.click('[data-fr-open=austerlitz]'); await p.waitForTimeout(900);
+    await p.click('#tabbar [data-tab=batailles]'); await p.waitForTimeout(800);
+    ok(!(await p.evaluate(() => document.body.classList.contains('from-frise'))) && await p.getAttribute('#tabbar [data-tab=batailles]', 'aria-current') === 'page', 'changer d\'onglet efface le retour vers la frise');
+    await p.click('#bat-views [data-view=liste]'); await p.waitForTimeout(200);
+    await p.click('#bat-list [data-open=austerlitz]'); await p.waitForTimeout(900);
+    ok(!(await p.isVisible('#battle-screen [data-frise-back]')) && await p.isVisible('#close-battle'), 'fiche ouverte hors frise : pas de bouton « ← Frise »');
+    ok(p.errs.length === 0, `aucune erreur JS ${p.errs.join(' ')}`);
+    await ctx.close();
+  }
+
+  /* ===== 3. Filtres ===== */
+  {
+    const { ctx, p } = await newPage(b);
+    await openFrise(p);
+    const n = () => p.$$eval('.fr-item', (l) => l.length);
+    const expect = (f) => EV.filter(f).length;
+    await p.click('[data-fr-f=epoques][data-val=xxe]'); await p.waitForTimeout(150);
+    ok(await n() === expect((e) => e.epoque === 'xxe'), `époque XXe-XXIe : ${await n()} événements`);
+    await p.click('[data-fr-f=epoques][data-val=xixe]'); await p.waitForTimeout(150);
+    ok(await n() === expect((e) => ['xxe', 'xixe'].includes(e.epoque)), 'deux époques : elles s\'additionnent');
+    await p.click('[data-fr-f=onglets][data-val=batailles]'); await p.waitForTimeout(150);
+    ok(await n() === expect((e) => ['xxe', 'xixe'].includes(e.epoque) && e.onglet_source.includes('batailles')), `+ onglet Batailles : ${await n()} (les groupes se combinent)`);
+    await p.selectOption('#fr-f-region', 'ges'); await p.waitForTimeout(150);
+    ok(await n() === expect((e) => ['xxe', 'xixe'].includes(e.epoque) && e.onglet_source.includes('batailles') && e.region === 'ges'), `+ région Grand Est : ${await n()} (Verdun)`);
+    ok((await p.$$eval('.fr-item', (l) => l.map((x) => x.id))).join() === 'fr-verdun', 'résultat : Verdun seul');
+    ok(/Réinitialiser \(4\)/.test(await p.textContent('#fr-reset')), 'bouton Réinitialiser avec le nombre de filtres actifs');
+    await p.selectOption('#fr-f-region', 'cor'); await p.waitForTimeout(150);
+    ok(await n() === 0 && await p.isVisible('#fr-empty'), 'aucun résultat : message « Aucun événement… »');
+    await p.reload(); await p.waitForTimeout(800); await openFrise(p);
+    ok(await n() === 0 && await p.inputValue('#fr-f-region') === 'cor', 'filtres gardés pendant la session (rechargement)');
+    await p.click('#fr-reset'); await p.waitForTimeout(150);
+    ok(await n() === EV.length && await p.isDisabled('#fr-reset'), 'Réinitialiser : tout réapparaît');
+    await p.selectOption('#fr-f-region', 'gp'); await p.waitForTimeout(100);
+    ok(await n() === expect((e) => e.region === 'gp'), `région Guadeloupe (outre-mer) : ${await n()}`);
+    const page2 = await ctx.browser().newContext({ ...devices['Pixel 7'], deviceScaleFactor: 1 });
+    const q = await page2.newPage(); await q.goto(URL); await q.waitForTimeout(700); await q.click('#tabbar [data-tab=frise]'); await q.waitForTimeout(600);
+    ok(await q.$$eval('.fr-item', (l) => l.length) === EV.length, 'réouverture de l\'app : frise complète (filtres remis à zéro)');
+    await page2.close();
+    await ctx.close();
+  }
+
+  /* ===== 4. Vue compacte ===== */
+  {
+    const { ctx, p } = await newPage(b);
+    await openFrise(p);
+    await p.click('#fr-views [data-view=compacte]'); await p.waitForTimeout(300);
+    ok(await p.isVisible('#fr-compact') && !(await p.isVisible('#fr-list')), 'vue compacte affichée');
+    ok(await p.$$eval('.fr-pt', (l) => l.length) === EV.length, `${EV.length} points sur la frise horizontale`);
+    const xs = await p.$$eval('.fr-pt', (l) => l.map((x) => parseFloat(x.style.left)));
+    ok(xs.every((x, i) => i === 0 || x > xs[i - 1]), 'points rangés de gauche à droite dans l\'ordre chronologique');
+    // Pas de chevauchement entre étiquettes d'une même rangée
+    const overlap = await p.$$eval('.fr-pt', (l) => { const rows = {}; let n = 0; l.forEach((x) => { const r = x.getBoundingClientRect(); const k = Math.round(r.top); (rows[k] = rows[k] || []).forEach((o) => { if (r.left < o.right - 1 && o.left < r.right - 1) n++; }); rows[k].push(r); }); return n; });
+    ok(overlap === 0, `aucune étiquette ne se chevauche (${overlap})`);
+    const w0 = await p.$eval('#fr-track', (t) => t.scrollWidth);
+    await p.click('#fr-zoom-in'); await p.waitForTimeout(150);
+    const w1 = await p.$eval('#fr-track', (t) => t.scrollWidth);
+    ok(w1 > w0, `zoom + : frise élargie (${w0} → ${w1} px)`);
+    await p.click('#fr-zoom-out'); await p.click('#fr-zoom-out'); await p.waitForTimeout(150);
+    ok(await p.$eval('#fr-track', (t) => t.scrollWidth) < w0, 'zoom − : frise resserrée');
+    await p.click('[data-fr-f=epoques][data-val=moyen-age]'); await p.waitForTimeout(150);
+    ok(await p.$$eval('.fr-pt', (l) => l.length) === EV.filter((e) => e.epoque === 'moyen-age').length, 'filtres appliqués à la vue compacte');
+    await p.click('#fr-reset'); await p.waitForTimeout(150);
+    await p.focus('[data-fr-pick=valmy]'); await p.keyboard.press('Enter'); await p.waitForTimeout(200);
+    ok(await p.isVisible('#fr-detail') && /Valmy/.test(await p.textContent('#fr-detail')) && await p.getAttribute('[data-fr-pick=valmy]', 'aria-pressed') === 'true', 'clavier : Entrée sur un point affiche son détail');
+    const go = await p.$$eval('#fr-detail [data-fr-go]', (l) => l.map((x) => x.textContent));
+    ok(go.join(' | ') === 'Voir dans Batailles | Voir dans Régions · Marne (51)', `détail : ${go.join(' | ')}`);
+    await p.click('#fr-detail [data-fr-go][data-i="0"]'); await p.waitForTimeout(1000);
+    ok(/Valmy/.test(await p.textContent('#bat-head')), 'vue compacte → fiche de Valmy');
+    await back(p, 'battle-screen');
+    ok(await visible(p) === 'frise-screen' && await p.isVisible('#fr-compact'), 'retour dans la vue compacte');
+    ok(p.errs.length === 0, `aucune erreur JS ${p.errs.join(' ')}`);
+    await ctx.close();
+  }
+
+  /* ===== 5. Clavier, audio, sombre, mouvement réduit, petit écran ===== */
+  {
+    const { ctx, p } = await newPage(b, { colorScheme: 'dark', reducedMotion: 'reduce' });
+    await openFrise(p);
+    await p.focus('#fr-f-region');
+    let reached = false;
+    for (let i = 0; i < 8 && !reached; i++) { await p.keyboard.press('Tab'); reached = await p.evaluate(() => document.activeElement.dataset.frOpen === 'chauvet'); }
+    ok(reached, 'Tab : du filtre au premier événement');
+    await p.keyboard.press('Enter'); await p.waitForTimeout(200);
+    ok(await p.evaluate(() => document.activeElement.textContent) === 'Voir dans Régions · Auvergne-Rhône-Alpes', 'Entrée sur un événement multi-onglets : sélecteur ouvert, focus sur le premier choix');
+    await p.keyboard.press('Enter'); await p.waitForTimeout(700);
+    ok(await visible(p) === 'feed-screen', 'Entrée : ouvre la fiche');
+    await back(p, 'feed-screen');
+    // Audio
+    await p.click('#fr-austerlitz .audio-btn'); await p.waitForTimeout(100);
+    ok(await p.$eval('#fr-austerlitz [data-audio-ctl]', (c) => c.dataset.state) === 'playing', 'pendant la lecture : bouton en pause (⏸)');
+    for (let i = 0; i < 6; i++) await p.evaluate(() => window.__tts.finish());
+    ok(await p.$eval('#fr-austerlitz [data-audio-ctl]', (c) => c.dataset.state) !== 'playing', 'fin de lecture : retour à l\'état initial');
+    const said = await p.evaluate(() => window.__tts.spoken.join(' '));
+    const ev = EV.find((e) => e.id === 'austerlitz');
+    ok(said.startsWith(ev.titre) && said.includes(ev.date_affichage) && said.includes(ev.contexte.slice(0, 40)), `🔊 Écouter : titre, date, contexte (« ${said.slice(0, 70)}… »)`);
+    ok(!said.includes(ev.source.label) && !said.includes('BATAILLES'), 'source et badges jamais lus');
+    ok(await p.getAttribute('#fr-austerlitz .audio-btn', 'aria-label') !== null, 'bouton audio avec aria-label');
+    await p.click('#fr-code-civil .audio-btn'); await p.waitForTimeout(100);
+    await p.click('[data-fr-open=code-civil]'); await p.waitForTimeout(600);
+    ok(await p.evaluate(() => !window.__tts.cur), 'ouvrir une fiche arrête la lecture');
+    await back(p, 'feed-screen');
+    const all = await p.$$eval('.fr-item .audio-btn', (l) => l.length);
+    ok(all === EV.length, `un bouton audio par événement (${all})`);
+    // Sombre
+    ok(await p.evaluate(() => getComputedStyle(document.querySelector('.fr-card')).backgroundColor) === 'rgb(36, 33, 28)', 'mode sombre : cartes de la frise sur la surface sombre');
+    const eraBg = await p.$$eval('.fr-era-h', (l) => [...new Set(l.map((h) => getComputedStyle(h).backgroundColor))].length);
+    ok(eraBg === 7, `mode sombre : 7 teintes d'époque distinctes (${eraBg})`);
+    // Mouvement réduit
+    ok(await p.evaluate(() => [...document.querySelectorAll('#frise-screen *')].every((e) => { const cs = getComputedStyle(e); return cs.animationName === 'none' && (cs.transitionDuration === '0s' || cs.transitionDuration.split(',').every((d) => parseFloat(d) === 0)); })), 'prefers-reduced-motion : aucune animation ni transition dans la frise');
+    // 5 onglets à 320 px
+    await p.setViewportSize({ width: 320, height: 640 }); await p.waitForTimeout(200);
+    const tb = await p.$$eval('#tabbar [data-tab]', (l) => l.map((x) => { const r = x.getBoundingClientRect(); const s = x.querySelector('span'); return { w: r.width, h: r.height, fit: s.scrollWidth <= r.width, right: r.right }; }));
+    ok(tb.every((x) => x.w >= 56 && x.h >= 44 && x.fit) && tb[4].right <= 320, `320 px : 5 onglets d'au moins ${Math.floor(Math.min(...tb.map((x) => x.w)))} × ${Math.floor(Math.min(...tb.map((x) => x.h)))} px, libellés entiers`);
+    ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 320, '320 px : pas de défilement horizontal de la page');
+    ok(p.errs.length === 0, `aucune erreur JS ${p.errs.join(' ')}`);
+    await ctx.close();
+  }
+
+  /* ===== 6. Hors ligne ===== */
+  {
+    const { ctx, p } = await newPage(b);
+    await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500);
+    await p.reload(); await p.waitForTimeout(800);
+    await ctx.setOffline(true);
+    await p.reload(); await p.waitForTimeout(1000);
+    await openFrise(p);
+    ok(await p.$$eval('.fr-item', (l) => l.length) === EV.length, 'mode avion : la frise s\'affiche en entier');
+    await p.click('[data-fr-open=austerlitz]'); await p.waitForTimeout(1200);
+    ok(/Austerlitz/.test(await p.textContent('#bat-head')), 'mode avion : une fiche s\'ouvre depuis la frise');
+    await back(p, 'battle-screen');
+    await p.click('[data-fr-open=departements-1790]'); await p.waitForTimeout(1200);
+    ok(/1790/.test(await p.textContent('#map-date')), 'mode avion : la Carte s\'ouvre depuis la frise');
+    await ctx.setOffline(false);
+    await ctx.close();
+  }
+
+  /* ===== 7. Fluidité du défilement (CPU bridé ×6) ===== */
+  {
+    const { ctx, p } = await newPage(b);
+    await openFrise(p);
+    const cdp = await ctx.newCDPSession(p);
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 6 });
+    const r = await p.evaluate(() => new Promise((res) => {
+      const frames = []; let last = performance.now(); const end = last + 4000;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const step = () => {
+        const now = performance.now(); frames.push(now - last); last = now;
+        window.scrollBy(0, 14);
+        if (now < end && scrollY < max) requestAnimationFrame(step); else res(frames.slice(2));
+      };
+      requestAnimationFrame(step);
+    }));
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+    const sorted = [...r].sort((a, b) => a - b);
+    const med = sorted[Math.floor(sorted.length / 2)], p95 = sorted[Math.floor(sorted.length * 0.95)];
+    const fps = 1000 / (r.reduce((a, c) => a + c, 0) / r.length);
+    console.log(`INFO défilement CPU ×6 : ${r.length} images, ${fps.toFixed(0)} i/s en moyenne, médiane ${med.toFixed(1)} ms, 95e centile ${p95.toFixed(1)} ms`);
+    ok(med <= 20, `défilement CPU ×6 : image médiane ${med.toFixed(1)} ms (≤ 20 ms, mesure headless indicative)`);
+    const cv = await p.$eval('.fr-item', (e) => getComputedStyle(e).contentVisibility);
+    ok(cv === 'auto', 'événements hors écran non rendus (content-visibility: auto)');
+    await ctx.close();
+  }
+
+  await b.close();
+  console.log(fails ? `\n${fails} test(s) en échec.` : '\nTous les tests passent.');
+  process.exit(fails ? 1 : 0);
+})();

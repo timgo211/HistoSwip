@@ -14,7 +14,7 @@
 
   let MAP = null, GEO = null, ready = null;
   let deptPath = {}, arcPath = [], arcDepts = [];
-  let items = [], view = { mode: "regne", idx: 0 }, selected = null, save = () => {};
+  let items = [], view = { mode: "regne", idx: 0, pin: null }, selected = null, save = () => {};
 
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI"];
   const fmtYear = (y) => (y < 0 ? `${Math.abs(y).toLocaleString("fr-FR")} av. J.-C.` : String(y));
@@ -75,7 +75,7 @@
   const timeline = (tl, date, dflt) => { let r = dflt; if (tl) for (const [from, v] of tl) if (from <= date) r = v; return r; };
 
   function rulerAt(date) {
-    if (view.mode === "regne" && items[view.idx]) return MAP.rulers[view.idx];
+    if (view.mode === "regne" && items[view.idx] && view.pin == null) return MAP.rulers[view.idx];
     return lastFrom(MAP.rulers, date);
   }
   const snapshotAt = (date) => lastFrom(MAP.snapshots, date) || MAP.snapshots[0];
@@ -186,8 +186,16 @@
     return st + "|" + (h ? h.name : z.fief || z.id) + "|" + (Array.isArray(z.sov) ? "" : z.sov || "");
   }
 
-  function render() {
+  // Ouverture depuis la frise : la carte est montrée à l'année exacte du tracé (view.pin),
+  // le curseur reste sur le règne qui la contient ; bouger le curseur annule l'épinglage.
+  function cur() {
     const it = items[view.idx];
+    if (view.pin == null) return it;
+    return Object.assign({}, it, { date: view.pin, big: fmtYear(view.pin), sub: it.name ? `règne : ${it.name}` : `période : ${it.big}` });
+  }
+
+  function render() {
+    const it = cur();
     const date = it.date;
     const snap = snapshotAt(date);
     const of = zoneIndex(snap);
@@ -245,7 +253,7 @@
   }
 
   function select(code, keep) {
-    const date = items[view.idx].date;
+    const date = cur().date;
     const snap = snapshotAt(date);
     const of = zoneIndex(snap);
     const zi = of[code];
@@ -267,7 +275,7 @@
       sub = z.depts.length > 1 ? "Département (tracé regroupant plusieurs départements actuels)" : "Département";
     } else if (snap.kind === "regions") sub = "Région";
     const st = effStatus(z, date);
-    let html = `<p class="tip-eyebrow">${esc(items[view.idx].big)} · ${esc(LEGEND[st] || "")}</p><h3 id="map-tip-title">${esc(name)}</h3>${sub ? `<p class="tip-sub">${esc(sub)}</p>` : ""}`;
+    let html = `<p class="tip-eyebrow">${esc(cur().big)} · ${esc(LEGEND[st] || "")}</p><h3 id="map-tip-title">${esc(name)}</h3>${sub ? `<p class="tip-sub">${esc(sub)}</p>` : ""}`;
     html += row("Souverain", sovereignText(z, date));
     const modern = snap.kind === "depts" || snap.kind === "regions";
     if (!modern && snap.kind === "provinces") {
@@ -321,7 +329,8 @@
   }
 
   function setMode(mode, keepDate) {
-    const date = keepDate != null ? keepDate : items[view.idx] ? items[view.idx].date : 1610;
+    const date = keepDate != null ? keepDate : items[view.idx] ? cur().date : 1610;
+    view.pin = null;
     view.mode = mode;
     items = buildItems(mode);
     let best = 0;
@@ -332,6 +341,7 @@
   }
 
   function go(i) {
+    view.pin = null;
     view.idx = Math.max(0, Math.min(items.length - 1, i));
     persist();
     render();
@@ -355,6 +365,7 @@
       save = onSave || save;
       bind();
       return load().then(() => {
+        view.pin = null;
         const mode = saved && ["periode", "siecle", "regne"].includes(saved.mode) ? saved.mode : "regne";
         view.mode = mode;
         items = buildItems(mode);
@@ -364,6 +375,23 @@
       }).catch(() => {
         $("#map-error").hidden = false;
       });
+    },
+    // Depuis la frise : carte à l'année d'un tracé clé (mode Règne, ou Période avant Clovis).
+    openAt(year, onSave) {
+      save = onSave || save;
+      bind();
+      return load().then(() => {
+        $("#map-error").hidden = true;
+        // Avant le premier roi (Clovis), le curseur passe en mode Période.
+        view.mode = year >= MAP.rulers[0].from ? "regne" : "periode";
+        items = buildItems(view.mode);
+        let best = 0;
+        items.forEach((it, i) => { if (it.from <= year) best = i; });
+        view.idx = best;
+        view.pin = year;
+        closeTip();
+        render();
+      }).catch(() => { $("#map-error").hidden = false; });
     },
     // Accès pour les tests et le débogage
     _state: () => ({ view, items, MAP }),

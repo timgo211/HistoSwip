@@ -1,0 +1,234 @@
+// Génère data/frise.json à partir de tools/frise/selection.mjs et des données existantes.
+// Usage : node tools/build-frise.mjs
+//
+// La frise ne crée aucun contenu historique : chaque événement est un point de navigation
+// vers une fiche existante (carte de l'accueil, carte ou département de l'onglet Régions,
+// bataille, tracé de l'onglet Carte). Titre, contexte, source et icône sont lus dans la
+// fiche ; la sélection ne fournit que la date de tri, la date affichée (celle de la fiche)
+// et, si besoin, un titre court. Le script refuse : un identifiant en double, une fiche
+// introuvable, un titre de plus de 60 caractères, un contexte vide, une source absente,
+// plus de 150 événements ou moins de 100.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import selection, { ecartes } from "./frise/selection.mjs";
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), "utf8"));
+const main = read("data/main.json");
+const regions = read("data/regions.json");
+const bat = read("data/batailles.json");
+const map = read("data/map.json");
+
+const EPOQUES = [
+  { id: "prehistoire", label: "Préhistoire", from: -50000, to: -801 },
+  { id: "antiquite", label: "Antiquité", from: -800, to: 475 },
+  { id: "moyen-age", label: "Moyen Âge", from: 476, to: 1491 },
+  { id: "ancien-regime", label: "Ancien Régime", from: 1492, to: 1788 },
+  { id: "revolution-empire", label: "Révolution-Empire", from: 1789, to: 1815 },
+  { id: "xixe", label: "XIXe siècle", from: 1816, to: 1913 },
+  { id: "xxe", label: "XXe-XXIe siècles", from: 1914, to: 2026 },
+];
+const ONGLETS = [
+  { id: "accueil", label: "Accueil" },
+  { id: "carte", label: "Carte" },
+  { id: "regions", label: "Régions" },
+  { id: "batailles", label: "Batailles" },
+];
+const RESULTAT = { victoire: "victoire", defaite: "défaite", indecise: "issue indécise" };
+
+// Index des fiches
+const cards = new Map(); // id -> { card, tab, chapter?, region?, dept? }
+main.chapters.forEach((ch) => ch.cards.forEach((c) => cards.set(c.id, { card: c, tab: "accueil", src: main.sources[c.source] })));
+const deptRegion = new Map();
+regions.regions.forEach((r) => {
+  r.cards.forEach((c) => cards.set(c.id, { card: c, tab: "regions", region: r, src: regions.sources[c.source] }));
+  r.depts.forEach((d) => {
+    deptRegion.set(d.code, { r, d });
+    d.cards.forEach((c) => cards.set(c.id, { card: c, tab: "regions", region: r, dept: d, src: regions.sources[c.source] }));
+  });
+});
+
+const errors = [];
+const fail = (id, msg) => errors.push(`${id} : ${msg}`);
+
+// 1 à 2 phrases de la fiche, 230 caractères au plus.
+function context(text) {
+  const parts = text.replace(/\s+/g, " ").trim().split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÖØ-Ý«])/);
+  let out = parts[0];
+  if (parts[1] && out.length + parts[1].length < 230) out += " " + parts[1];
+  return out;
+}
+
+function resolve(id, ref) {
+  const [tab, key] = [ref.slice(0, ref.indexOf(":")), ref.slice(ref.indexOf(":") + 1)];
+  if (tab === "accueil" || (tab === "regions" && !key.startsWith("dept-"))) {
+    const e = cards.get(key);
+    if (!e || e.tab !== tab) return fail(id, `fiche introuvable ${ref}`);
+    if (!e.src) return fail(id, `source absente pour ${ref}`);
+    return {
+      tab, lien: `${tab}-${key}`, titre: e.card.title || e.card.question, contexte: context(e.card.text || e.card.explanation),
+      source: { fiche: ref, cle: e.card.source, label: e.src.label, url: e.src.url }, icone: e.card.icon,
+      region: e.region ? e.region.id : null,
+    };
+  }
+  if (tab === "regions") {
+    const code = key.slice(5);
+    const e = deptRegion.get(code);
+    if (!e || !e.d.cards.length) return fail(id, `département introuvable ${ref}`);
+    return { tab, lien: `regions-dept-${code}`, region: e.r.id, dept: `${e.d.name} (${code})` };
+  }
+  if (tab === "batailles") {
+    const b = bat.battles.find((x) => x.id === key);
+    if (!b) return fail(id, `bataille introuvable ${ref}`);
+    const s = bat.sources[b.sources[0]];
+    if (!s) return fail(id, `source absente pour ${ref}`);
+    return {
+      tab, lien: `bataille-${key}`, titre: b.name, contexte: context(b.summary),
+      source: { fiche: ref, cle: b.sources[0], label: s.label, url: s.url }, icone: "sword",
+      region: b.place.region || null, resultat: RESULTAT[b.result], camp: b.epoque === "antiquite" ? "gaulois" : "français",
+    };
+  }
+  if (tab === "carte") {
+    const snap = map.snapshots.find((s) => String(s.from) === key);
+    if (!snap) return fail(id, `tracé introuvable ${ref}`);
+    const s = map.sources[snap.src];
+    if (!s) return fail(id, `source absente pour ${ref}`);
+    const y = snap.from < 0 ? `${-snap.from} av. J.-C.` : String(snap.from);
+    return {
+      tab, lien: `carte-${key}`, titre: snap.label, contexte: `Carte de France, tracé de ${y} : ${snap.label}.`,
+      source: { fiche: ref, cle: snap.src, label: s.label, url: s.url }, icone: "carte", region: null,
+    };
+  }
+  return fail(id, `onglet inconnu ${ref}`);
+}
+
+function parseDate(id, s) {
+  const m = s.match(/^([~=]?)(-?\d+)(?:-(\d\d))?(?:-(\d\d))?(?:@(\d+))?$/);
+  if (!m) { fail(id, `date de tri illisible « ${s} »`); return null; }
+  const [, mark, y, mo, d, rank] = m;
+  const date = { annee: Number(y) };
+  if (mo) date.mois = Number(mo);
+  if (d) date.jour = Number(d);
+  date.precision = mark === "=" ? "periode" : mark === "~" ? "environ" : d ? "jour" : mo ? "mois" : "annee";
+  // Clé de tri : année, puis mois (ou rang « @n »), puis jour.
+  const sort = Number(y) * 10000 + Number(mo || rank || 0) * 100 + Number(d || 0);
+  return { date, sort };
+}
+
+const seen = new Set();
+const events = [];
+selection.forEach(([id, when, affichage, refs, titreCourt], order) => {
+  if (seen.has(id)) fail(id, "identifiant en double");
+  if (!/^[a-z][a-z0-9-]*$/.test(id)) fail(id, "identifiant : minuscules, chiffres et tirets, commençant par une lettre");
+  seen.add(id);
+  const parsed = parseDate(id, when);
+  const links = refs.map((r) => resolve(id, r)).filter(Boolean);
+  if (!parsed || links.length !== refs.length) return;
+  const tabs = links.map((l) => l.tab);
+  if (new Set(tabs).size !== tabs.length) fail(id, "deux fiches du même onglet");
+  const first = links[0];
+  const titre = titreCourt || first.titre;
+  if (!titre || titre.length > 60) fail(id, `titre absent ou trop long (${titre && titre.length} > 60) : ${titre}`);
+  if (!first.contexte) fail(id, "contexte vide");
+  const y = parsed.date.annee;
+  const ep = EPOQUES.find((e) => y >= e.from && y <= e.to);
+  if (!ep) fail(id, `année hors plage ${y}`);
+  const region = (links.find((l) => l.region) || {}).region || null;
+  const deptLink = links.find((l) => l.dept);
+  const ev = {
+    id,
+    date: parsed.date,
+    date_affichage: affichage,
+    titre,
+    epoque: ep && ep.id,
+    onglet_source: tabs,
+    lien_fiche: links.map((l) => l.lien),
+    region,
+    region_nom: region ? regions.regions.find((r) => r.id === region).name : null,
+    contexte: first.contexte,
+    source: first.source,
+    icone: first.icone,
+  };
+  if (deptLink) ev.departement = deptLink.dept;
+  const battle = links.find((l) => l.resultat);
+  if (battle) ev.resultat = `${battle.resultat} ${battle.resultat === "issue indécise" ? "" : battle.camp === "gaulois" ? "gauloise" : "française"}`.trim();
+  events.push({ ev, sort: parsed.sort, order });
+});
+
+// Les écartés doivent exister aussi (sinon la liste de SOURCES.md mentirait).
+ecartes.forEach(([, list]) => list.forEach(([ref]) => {
+  const k = ref.slice(ref.indexOf(":") + 1);
+  const okRef = ref.startsWith("carte:") ? map.snapshots.some((x) => String(x.from) === k) : cards.has(k);
+  if (!okRef) fail("écartés", `fiche introuvable ${ref}`);
+}));
+
+events.sort((a, b) => a.sort - b.sort || a.order - b.order);
+const out = events.map((e) => e.ev);
+if (out.length < 100 || out.length > 150) errors.push(`volume hors cible : ${out.length} événements (100 à 150)`);
+
+if (errors.length) {
+  console.error("Erreurs :\n - " + errors.join("\n - "));
+  process.exit(1);
+}
+
+const usedRegions = [...new Set(out.map((e) => e.region).filter(Boolean))];
+const data = {
+  _comment: "Généré par tools/build-frise.mjs depuis tools/frise/selection.mjs. Ne pas éditer à la main. Aucun contenu historique propre : titre, contexte et source viennent de la fiche liée.",
+  version: 1,
+  epoques: EPOQUES,
+  onglets: ONGLETS,
+  regions: regions.regions.filter((r) => usedRegions.includes(r.id)).map((r) => ({ id: r.id, nom: r.name, groupe: r.group })),
+  evenements: out,
+};
+fs.writeFileSync(path.join(root, "data/frise.json"), JSON.stringify(data, null, 1) + "\n");
+
+// Récapitulatif
+const tally = (k) => out.reduce((m, e) => { [].concat(e[k]).forEach((v) => { m[v] = (m[v] || 0) + 1; }); return m; }, {});
+const nEp = tally("epoque"), nTab = tally("onglet_source");
+const multi = out.filter((e) => e.onglet_source.length > 1).length;
+
+// Section Frise de SOURCES.md (entre deux marqueurs) : méthode, volume, liste, écartés.
+const fiche = (l) => {
+  const k = l.slice(l.indexOf("-") + 1);
+  if (l.startsWith("bataille-")) return `Batailles › ${bat.battles.find((b) => b.id === k).name}`;
+  if (l.startsWith("carte-")) return `Carte › tracé de ${Number(k) < 0 ? -k + " av. J.-C." : k}`;
+  if (l.startsWith("regions-dept-")) return `Régions › ${deptRegion.get(k.slice(5)).d.name} (${k.slice(5)})`;
+  return `${l.startsWith("accueil-") ? "Accueil" : "Régions"} › ${k}`;
+};
+const md = ["<!-- frise:start -->", "## Onglet Frise", "",
+  "Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. **La frise n'apporte aucune source nouvelle** : chaque événement est un point de navigation vers une fiche existante, dont il reprend le titre (ou un titre court), une à deux phrases de contexte et la source. Seules la date de tri et la date affichée (celle de la fiche) sont saisies dans la sélection.", "",
+  "### Méthode de sélection", "",
+  "1. **Inventaire** : toutes les fiches datées de l'app ont été relevées : 44 récits de l'accueil, environ 420 récits de l'onglet Régions (vues d'ensemble et départements), 20 batailles, 35 tracés clés de l'onglet Carte. Les quiz ne sont pas utilisés comme points d'entrée (ils redisent un récit).",
+  "2. **Critère** : un événement est retenu s'il structure l'histoire de France à l'échelle nationale (changement de régime ou de souverain, traité ou rattachement qui modifie le territoire, bataille majeure, révolution, réforme fondatrice, invention ou fondation marquante), ou s'il est le repère principal d'une région ou d'un territoire d'outre-mer, pour que chaque région ait au moins un point sur la frise.",
+  "3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.",
+  "4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.",
+  `5. **Plafond** : 150 au plus, 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.`, "",
+  "### Volume", "",
+  "| Époque | Événements |", "|---|---:|",
+  ...EPOQUES.map((e) => `| ${e.label} (${e.from < 0 ? -e.from + " av. J.-C." : e.from} – ${e.to < 0 ? -e.to + " av. J.-C." : e.to}) | ${nEp[e.id] || 0} |`),
+  `| **Total** | **${out.length}** |`, "",
+  "| Onglet source | Événements qui y renvoient |", "|---|---:|",
+  ...ONGLETS.map((o) => `| ${o.label} | ${nTab[o.id] || 0} |`), "",
+  `${multi} événements renvoient à plusieurs onglets ; ${out.filter((e) => e.region).length} sont liés à une région (filtre Région).`, "",
+  "### Événements et fiches liées", "",
+  ...EPOQUES.flatMap((e) => [`**${e.label}**`, "", ...out.filter((x) => x.epoque === e.id).map((x) => `- ${x.date_affichage} : ${x.titre} → ${x.lien_fiche.map(fiche).join(" ; ")}`), ""]),
+  "### Événements écartés", "",
+  ...ecartes.flatMap(([why, list]) => [`**${why}**`, "", ...list.map(([ref, label]) => `- ${label} (\`${ref}\`)`), ""]),
+  "<!-- frise:end -->"];
+const sp = path.join(root, "SOURCES.md");
+let smd = fs.readFileSync(sp, "utf8");
+const block = md.join("\n");
+smd = /<!-- frise:start -->[\s\S]*<!-- frise:end -->/.test(smd)
+  ? smd.replace(/<!-- frise:start -->[\s\S]*<!-- frise:end -->/, block)
+  : smd.trimEnd() + "\n\n" + block + "\n";
+const row = `| Frise : ${out.length} événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |`;
+smd = /^\| Frise : .*$/m.test(smd) ? smd.replace(/^\| Frise : .*$/m, row) : smd.replace(/^(\| Batailles \(.*)$/m, `$1\n${row}`);
+fs.writeFileSync(sp, smd);
+
+const by = (k) => out.reduce((m, e) => { [].concat(e[k]).forEach((v) => { m[v] = (m[v] || 0) + 1; }); return m; }, {});
+console.log(`${out.length} événements`);
+console.log("Par époque :", by("epoque"));
+console.log("Par onglet source :", by("onglet_source"));
+console.log("Multi-onglets :", out.filter((e) => e.onglet_source.length > 1).length);
+console.log("Liés à une région :", out.filter((e) => e.region).length);
