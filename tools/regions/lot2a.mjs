@@ -33,6 +33,8 @@ export const extraUrls = [
   ["chambois", "Bataille de Chambois", "Bataille_de_Chambois"],
   ["d76", "Seine-Maritime", "Seine-Inf%C3%A9rieure"],
   ["dieppe", "Raid de Dieppe", "Raid_de_Dieppe"],
+  ["lutece52", "Bataille de Lutèce (52 av. J.-C.)", "Bataille_de_Lut%C3%A8ce_(52_av._J.-C.)"],
+  ["janv1871", "Janvier 1871", "Janvier_1871"],
 ];
 export const depts = {
 "75": { cards: [
@@ -43,6 +45,7 @@ export const depts = {
   R("d75-5", "scroll", "1268", "Le Livre des métiers", "En 1268, le prévôt Étienne Boileau organise et codifie les métiers de la capitale, alors l'une des plus grandes villes d'Occident.", "hParis"),
   Q("d75-6", "skull", "Quelle épidémie décime la population parisienne en 1348 ?", ["La variole", "Le choléra", "La peste noire", "La grippe"], 2, "En 1348, la peste noire décime la population de Paris, comme celle de toute l'Europe.", "hParis"),
   Q("d75-7", "palace", "Quel roi fixe officiellement sa résidence à Paris en 1528 ?", ["Louis XII", "François Ier", "Henri II", "Charles IX"], 1, "En 1528, François Ier fixe officiellement sa résidence à Paris.", "hParis"),
+  R("d75-8", "sword", "52 av. J.-C.", "La bataille de Lutèce", "En 52 av. J.-C., pendant la guerre des Gaules, les Romains de Titus Labienus battent près de Lutèce la coalition gauloise du chef Camulogène, qui est tué.", "lutece52"),
 ]},
 "77": { cards: [
   R("d77-1", "bison", "Il y a 12 300 ans", "Les chasseurs de Pincevent", "Sur le site de Pincevent, en Seine-et-Marne, les fouilles ont révélé une occupation humaine vieille d'environ 12 300 ans.", "h77"),
@@ -60,6 +63,7 @@ export const depts = {
   R("d78-5", "crown", "2 août 1830", "Charles X abdique à Rambouillet", "Après les Trois Glorieuses, Charles X, retiré au château de Rambouillet, abdique le 2 août 1830.", "h78"),
   Q("d78-6", "palace", "Quel roi inaugure le musée historique du château de Versailles le 10 juin 1837 ?", ["Charles X", "Louis XVIII", "Louis-Philippe", "Napoléon III"], 2, "Le 10 juin 1837, le roi Louis-Philippe inaugure le musée historique installé dans le château de Versailles.", "h78"),
   Q("d78-7", "ballot", "Quand le département des Yvelines est-il officiellement créé ?", ["1er janvier 1790", "1er janvier 1946", "1er janvier 1968", "1er janvier 1982"], 2, "Issu du découpage de la Seine-et-Oise, le département des Yvelines est officiellement créé le 1er janvier 1968.", "h78"),
+  R("d78-8", "crown", "18 janvier 1871", "L'Empire allemand proclamé à Versailles", "Le 18 janvier 1871, le roi de Prusse Guillaume Ier est proclamé empereur allemand dans la galerie des Glaces du château de Versailles.", "janv1871"),
 ]},
 "91": { cards: [
   R("d91-1", "sword", "604", "La première bataille d'Étampes", "En 604, les rois mérovingiens Clotaire II et Thierry II s'affrontent près d'Étampes : c'est la première bataille d'Étampes.", "d91"),

@@ -9,10 +9,10 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Accueil (15 périodes) | 128 | 84 | 73 |
 | Carte (infobulles, pas de cartes de quiz) | — | — | 90 |
 | Régions : vues d'ensemble des 13 régions | 130 | — | — |
-| Régions : 96 départements sur 96 | 601 | — | — |
+| Régions : 96 départements sur 96 | 605 | — | — |
 | Régions : outre-mer (5 territoires) | 40 | — | — |
-| **Régions, total** | **771** | **397** | **296** |
-| **Total des cartes** | **899** | **481** | |
+| **Régions, total** | **775** | **398** | **300** |
+| **Total des cartes** | **903** | **482** | |
 
 ### Accueil, par période
 
@@ -42,15 +42,15 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 |---|---:|---:|---:|---:|
 | Auvergne-Rhône-Alpes | 10 | 12 | 72 | 41 |
 | Bourgogne-Franche-Comté | 10 | 8 | 48 | 29 |
-| Bretagne | 10 | 4 | 27 | 20 |
+| Bretagne | 10 | 4 | 28 | 20 |
 | Centre-Val de Loire | 10 | 6 | 36 | 23 |
 | Corse | 10 | 2 | 13 | 12 |
 | Grand Est | 10 | 10 | 63 | 37 |
 | Hauts-de-France | 10 | 5 | 34 | 24 |
-| Île-de-France | 10 | 8 | 50 | 31 |
+| Île-de-France | 10 | 8 | 52 | 31 |
 | Normandie | 10 | 5 | 34 | 24 |
 | Nouvelle-Aquitaine | 10 | 12 | 77 | 44 |
-| Occitanie | 10 | 13 | 78 | 44 |
+| Occitanie | 10 | 13 | 79 | 45 |
 | Pays de la Loire | 10 | 5 | 30 | 20 |
 | Provence-Alpes-Côte d'Azur | 10 | 6 | 39 | 26 |
 | Guadeloupe (outre-mer) | 10 | — | — | 6 |
@@ -69,17 +69,22 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
   - chefs-lieux affichés d'après le Code officiel géographique de l'Insee : [Basse-Terre](https://www.insee.fr/fr/metadonnees/geographie/departement/971-guadeloupe), [Fort-de-France](https://www.insee.fr/fr/metadonnees/geographie/departement/972-martinique), [Cayenne](https://www.insee.fr/fr/metadonnees/geographie/departement/973-guyane), [Saint-Denis](https://www.insee.fr/fr/metadonnees/geographie/departement/974-la-reunion), [Mamoudzou](https://www.insee.fr/fr/metadonnees/geographie/departement/976-mayotte) ;
   - plus aucune case vide parmi celles signalées à l'étape 3.
 - **Onglet Carte, premiers préfets de 1800** :
-  - vide : Nord. Charles Cochon de Lapparent n'est confirmé par aucune source comme préfet du Nord. Christophe Dieudonné n'est nommé que le 3 pluviôse an IX (1801), et son prédécesseur n'a pas été identifié ;
+  - vide : Nord, affiché « premier préfet non identifié » pour montrer que la case a été recherchée. Charles Cochon de Lapparent n'est confirmé par aucune source comme préfet du Nord. Christophe Dieudonné n'est nommé que le 3 pluviôse an IX (1801), et son prédécesseur n'a pas été identifié ;
   - Rhône : Raymond de Verninac Saint-Maur, nommé le 11 ventôse an VIII (Académie de Lyon). Champagny n'est pas le premier préfet du Rhône ;
   - Seine-Inférieure : Beugnot, nommé le 11 ventôse an VIII, désormais confirmé ;
-  - partiels (nom connu, date exacte non confirmée) : Côte-d'Or (Guiraudet), Ille-et-Vilaine (Borie), Liamone (Galeazzini), Loire-Inférieure (Étienne-François Letourneur). napoleon.org ne cite pas ces départements.
+  - partiels, affichés avec la mention « date de nomination non confirmée » : Côte-d'Or (Guiraudet), Ille-et-Vilaine (Borie), Liamone (Galeazzini), Loire-Inférieure (Étienne-François Letourneur). napoleon.org ne cite pas ces départements.
   - Le jeu de données des Archives nationales sur data.gouv.fr n'a pas pu être téléchargé : l'hôte est bloqué par le réseau de travail.
 - **Onglet Carte, premiers préfets de région** :
   - vides : Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Corse, Grand Est, Normandie, Occitanie, Pays de la Loire ;
   - déduits d'une liste : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
   - partiel : Île-de-France.
-- **Onglet Carte, préfets de région en poste** : les 13 sont renseignés. Pour l'Île-de-France et PACA, la source est le site de la préfecture de région. Pour les 11 autres, c'est le décret de nomination publié sur Légifrance (titre officiel), recoupé avec la liste de regions-et-departements.fr (mise à jour le 11/12/2026). Deux décrets sont postérieurs à la synchronisation de cette liste et l'emportent sur elle : Bretagne (Emmanuelle Dubée, 24 juin 2026) et Centre-Val de Loire (Pierre Ory, 25 novembre 2026, confirmé par Sud Radio). data.gouv.fr n'a pas été consulté, car l'hôte est bloqué.
-- **Faits écartés pour discordance entre sources** : Labienus (53 av. J.-C.), Empire allemand (« 18 juin 1871 »), chiffre de la traite à Nantes (1 427 ou 1 744), explosion d'Amiens (1944), saint Martin (346), bilan de la Bête du Gévaudan (« 88 à 124 » ou « un peu plus de 80 » : seul le second est retenu), réunion de l'Armagnac à la couronne (1481 ou 1589).
+- **Onglet Carte, préfets de région en poste** : les 13 sont renseignés. L'infobulle précise que les préfets de région sont nommés en Conseil des ministres, avec un lien vers prefectures-regions.gouv.fr (le site « regions-gouv.fr » est introuvable). Pour l'Île-de-France et PACA, la source est le site de la préfecture de région. Pour les 11 autres, c'est le décret de nomination publié sur Légifrance (titre officiel), recoupé avec la liste de regions-et-departements.fr (mise à jour le 11/12/2026). Deux décrets sont postérieurs à la synchronisation de cette liste et l'emportent sur elle : Bretagne (Emmanuelle Dubée, 24 juin 2026) et Centre-Val de Loire (Pierre Ory, 25 novembre 2026, confirmé par Sud Radio). data.gouv.fr n'a pas été consulté, car l'hôte est bloqué.
+- **Faits écartés pour discordance entre sources** : saint Martin (346), explosion d'Amiens (1944), lieu de naissance de Gerbert d'Aurillac, chefs-lieux du Var de 1793 à 1797, faits de la Vienne aux dates incomplètes. Tim a validé ces écarts le 14/12/2026.
+- **Réintégrés sur décision de Tim (14/12/2026)** : bataille de Lutèce (52 av. J.-C., Paris) ; proclamation de l'Empire allemand (18 janvier 1871, Yvelines) ; Armagnac déclaré réuni à la couronne par Louis XI en 1481 (Gers), avec la restitution par Charles VIII et la réunion définitive de 1589, que donne la même source ; renommage en Côtes-d'Armor (décret n° 90-201 du 27 février 1990, et non n° 90-121 du 6 février).
+- **Incohérences tranchées par Tim (14/12/2026)** :
+  - traite nantaise : 1 744 expéditions retenues, avec une note disant que les décomptes varient. La fourchette « 1 700 à 1 800 » n'a été trouvée dans aucune source. Le Musée d'histoire de Nantes donne 43 % des expéditions françaises et 1 710 navires nommés au mémorial ;
+  - Tautavel : « environ 450 000 ans » dans les Pyrénées-Orientales. La carte Aude ne cite pas Tautavel ;
+  - Bête du Gévaudan : « entre 80 et 100 décès en trois ans », d'après Hérodote. Aucune source lue n'attribue ce chiffre à Jean-Marc Moriceau. Wikipédia donne « 88 à 124 morts » selon certaines sources : ce sont des morts, pas des attaques non mortelles.
 - **Tranchés par Tim le 14/12/2026** : Clairvaux (1115), traité de Francfort (signé le 10 mai 1871, ratifié le 18 mai), Vienne (juin 1940 ; créée le 4 mars 1790 à partir du Poitou, de la Touraine et du Berry), Var (Toulon puis Draguignan ; insurrection de 1851 vaincue à Aups).
 
 ## Accueil, sources par période
@@ -462,7 +467,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire du Territoire de Belfort », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Territoire_de_Belfort) — Belfort devient française · Quiz : Combien de jours Belfort résiste-t-elle lors du siège de 1813-1814 ? · Denfert-Rochereau tient Belfort · Quiz : Combien de jours dure la résistance de Belfort en 1870-1871 ? · Le départ des Allemands · Quiz : Quand le Territoire de Belfort devient-il un département à part entière ?
 
-### Bretagne — 37 cartes
+### Bretagne — 38 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -477,11 +482,12 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Incendie du palais du Parlement de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Incendie_du_palais_du_Parlement_de_Bretagne) — L'incendie du parlement de Bretagne
 - [« Château des ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_des_ducs_de_Bretagne) — Quiz : Dans quelle ville, aujourd'hui en Pays de la Loire, se dresse le château des ducs de Bretagne ?
 
-**Côtes-d'Armor (22)** (7 cartes)
+**Côtes-d'Armor (22)** (8 cartes)
 
 - [« Château de la Motte-Broons », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Motte-Broons) — Du Guesclin naît à Broons · Quiz : En quelle année le château natal de Du Guesclin est-il détruit ?
 - [« Saint-Brieuc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/St-Brieuc) — Le monastère de Brioc · Quiz : De quel département Saint-Brieuc devient-il le chef-lieu en 1790 ? · Quiz : Quelle première se déroule à Saint-Brieuc en 1592 ?
 - [« Centre de télécommunication par satellite de Pleumeur-Bodou », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre_de_t%C3%A9l%C3%A9communication_par_satellite_de_Pleumeur-Bodou) — Le radôme de Pleumeur-Bodou · Quiz : Que devient le site de Pleumeur-Bodou après sa fermeture progressive (1999-2003) ?
+- [Décret n° 90-201 du 27 février 1990 portant changement de nom de département, Légifrance](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000707929) — Des Côtes-du-Nord aux Côtes-d'Armor
 
 **Finistère (29)** (7 cartes)
 
@@ -672,7 +678,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Somme) — La bataille de Tertry · Quiz : Quels rois battent les Vikings à Saucourt-en-Vimeu, le 3 août 881 ? · Guillaume à Saint-Valery · Quiz : Quelle bataille de 1346 se déroule dans le Ponthieu ? · Le traité de Picquigny · Quiz : Quelle place forte de la Somme les Espagnols prennent-ils en 1636 ? · Quiz : Dans quelle ville le chevalier de La Barre est-il supplicié le 1er juillet 1766 ?
 
-### Île-de-France — 60 cartes
+### Île-de-France — 62 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -687,17 +693,19 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Exposition universelle de 1889 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889) — La tour Eiffel
 - [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris) — Quiz : Quel jour Paris est-il libéré en 1944 ?
 
-**Paris (75)** (7 cartes)
+**Paris (75)** (8 cartes)
 
 - [« Histoire de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Paris) — Paris, capitale de Clovis · Quiz : En quelle année les Vikings atteignent-ils Paris pour la première fois ? · L'évêque Gozlin défend la ville · Quiz : Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ? · Le Livre des métiers · Quiz : Quelle épidémie décime la population parisienne en 1348 ? · Quiz : Quel roi fixe officiellement sa résidence à Paris en 1528 ?
+- [« Bataille de Lutèce (52 av. J.-C.) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Lut%C3%A8ce_(52_av._J.-C.)) — La bataille de Lutèce
 
 **Seine-et-Marne (77)** (6 cartes)
 
 - [« Histoire de Seine-et-Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Seine-et-Marne) — Les chasseurs de Pincevent · Quiz : Quel mariage fait entrer la Brie dans le domaine royal en 1285 ? · La Jacquerie · Quiz : Quel duc de Bourgogne est assassiné sur le pont de Montereau en 1419 ? · Le siège de Melun · Quiz : Lors de quel événement de 1572 les protestants de Meaux sont-ils massacrés ?
 
-**Yvelines (78)** (7 cartes)
+**Yvelines (78)** (8 cartes)
 
 - [« Histoire des Yvelines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Yvelines) — Le colloque de Poissy · Quiz : Quel édit Catherine de Médicis fait-elle signer à Charles IX le 17 janvier 1562 ? · La Cour s'installe à Versailles · Quiz : Qui crée en 1760 la manufacture de toiles imprimées de Jouy-en-Josas ? · Charles X abdique à Rambouillet · Quiz : Quel roi inaugure le musée historique du château de Versailles le 10 juin 1837 ? · Quiz : Quand le département des Yvelines est-il officiellement créé ?
+- [« Janvier 1871 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Janvier_1871) — L'Empire allemand proclamé à Versailles
 
 **Essonne (91)** (6 cartes)
 
@@ -835,7 +843,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Haute-Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne) — La croisade prêchée à Limoges · Quiz : Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ? · Quiz : Qui met Limoges à sac en 1370 ? · La porcelaine de Limoges · Quiz : Quelle organisation syndicale est créée à Limoges en 1895 ? · Les grèves de Limoges
 
-### Occitanie — 88 cartes
+### Occitanie — 89 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -871,9 +879,9 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · Le futur Capitole · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ?
 - [« Histoire de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne) — Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ? · Onze bataillons
 
-**Gers (32)** (6 cartes)
+**Gers (32)** (7 cartes)
 
-- [« Armagnac (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armagnac_(province)) — Le comté d'Armagnac · Quiz : Quel comté Géraud III réunit-il à l'Armagnac vers 1140 ? · La mort de Jean V
+- [« Armagnac (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armagnac_(province)) — Le comté d'Armagnac · Quiz : Quel comté Géraud III réunit-il à l'Armagnac vers 1140 ? · La mort de Jean V · Quiz : Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?
 - [« Gers (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gers_(d%C3%A9partement)) — Quiz : Quel nom porte d'abord le département du Gers ? · Quiz : Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ? · Six districts
 
 **Hérault (34)** (6 cartes)
@@ -888,7 +896,8 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Lozère (48)** (6 cartes)
 
-- [« Bête du Gévaudan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan) — La première victime · Quiz : Combien de personnes tuées les documents officiels attribuent-ils à la Bête du Gévaudan ? · Quiz : Qui abat l'animal à la Sogne d'Auvers, après quoi les attaques cessent ?
+- [« Bête du Gévaudan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan) — La première victime · Quiz : Qui abat l'animal à la Sogne d'Auvers, après quoi les attaques cessent ?
+- [« 30 juin 1764 : la Bête du Gévaudan fait sa première victime », Hérodote](https://www.herodote.net/30_juin_1764-evenement-17640630.php) — Quiz : Combien de décès attribue-t-on à la Bête du Gévaudan, en trois ans ?
 - [« Histoire de la Lozère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Loz%C3%A8re) — Mende, capitale du Gévaudan · Quiz : Combien de bataillons de volontaires nationaux la Lozère fournit-elle de 1791 à 1793 ? · Le maquis d'Otto Kühne
 
 **Hautes-Pyrénées (65)** (6 cartes)
@@ -897,7 +906,8 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Pyrénées-Orientales (66)** (6 cartes)
 
-- [« Histoire des Pyrénées-Orientales », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Orientales) — L'Homme de Tautavel · Quiz : Quelle abbaye est fondée en 879 ? · Quiz : Quel royaume Jacques II établit-il en 1262 ? · Perpignan prise · Quiz : Que décide Louis XIV en 1660 pour le Roussillon ? · Le catalan interdit
+- [« Homme de Tautavel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Tautavel) — L'Homme de Tautavel
+- [« Histoire des Pyrénées-Orientales », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Orientales) — Quiz : Quelle abbaye est fondée en 879 ? · Quiz : Quel royaume Jacques II établit-il en 1262 ? · Perpignan prise · Quiz : Que décide Louis XIV en 1660 pour le Roussillon ? · Le catalan interdit
 
 **Tarn (81)** (6 cartes)
 

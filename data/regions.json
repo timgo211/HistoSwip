@@ -344,6 +344,10 @@
    "label": "« Débarquement de Normandie », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
   },
+  "decret90201": {
+   "label": "Décret n° 90-201 du 27 février 1990 portant changement de nom de département, Légifrance",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000707929"
+  },
   "dieppe": {
    "label": "« Raid de Dieppe », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Raid_de_Dieppe"
@@ -764,6 +768,10 @@
    "label": "« Transformations de Paris sous le Second Empire », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire"
   },
+  "herodoteGevaudan": {
+   "label": "« 30 juin 1764 : la Bête du Gévaudan fait sa première victime », Hérodote",
+   "url": "https://www.herodote.net/30_juin_1764-evenement-17640630.php"
+  },
   "histHavre": {
    "label": "« Histoire du Havre », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Havre"
@@ -791,6 +799,10 @@
   "jacquesCoeur": {
    "label": "« Jacques Cœur », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Coeur"
+  },
+  "janv1871": {
+   "label": "« Janvier 1871 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Janvier_1871"
   },
   "jeanChouan": {
    "label": "« Jean Chouan », Wikipédia (fr)",
@@ -835,6 +847,10 @@
   "lutece": {
    "label": "« Lutèce », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Lut%C3%A8ce"
+  },
+  "lutece52": {
+   "label": "« Bataille de Lutèce (52 av. J.-C.) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Lut%C3%A8ce_(52_av._J.-C.)"
   },
   "lyonAntique": {
    "label": "« Lyon pendant l'Antiquité », Wikipédia (fr)",
@@ -3239,6 +3255,15 @@
        "answer": 1,
        "explanation": "Le radôme et l'antenne cornet sont classés monuments historiques en 2000 ; le site est transformé en musée, la Cité des Télécoms.",
        "source": "pleumeur"
+      },
+      {
+       "type": "recit",
+       "id": "d22-8",
+       "icon": "ballot",
+       "date": "27 février 1990",
+       "title": "Des Côtes-du-Nord aux Côtes-d'Armor",
+       "text": "Par le décret n° 90-201 du 27 février 1990, le département des Côtes-du-Nord prend le nom de Côtes-d'Armor, après une délibération du conseil général du 22 janvier 1988.",
+       "source": "decret90201"
       }
      ]
     },
@@ -6159,6 +6184,15 @@
        "answer": 1,
        "explanation": "En 1528, François Ier fixe officiellement sa résidence à Paris.",
        "source": "hParis"
+      },
+      {
+       "type": "recit",
+       "id": "d75-8",
+       "icon": "sword",
+       "date": "52 av. J.-C.",
+       "title": "La bataille de Lutèce",
+       "text": "En 52 av. J.-C., pendant la guerre des Gaules, les Romains de Titus Labienus battent près de Lutèce la coalition gauloise du chef Camulogène, qui est tué.",
+       "source": "lutece52"
       }
      ]
     },
@@ -6330,6 +6364,15 @@
        "answer": 2,
        "explanation": "Issu du découpage de la Seine-et-Oise, le département des Yvelines est officiellement créé le 1er janvier 1968.",
        "source": "h78"
+      },
+      {
+       "type": "recit",
+       "id": "d78-8",
+       "icon": "crown",
+       "date": "18 janvier 1871",
+       "title": "L'Empire allemand proclamé à Versailles",
+       "text": "Le 18 janvier 1871, le roi de Prusse Guillaume Ier est proclamé empereur allemand dans la galerie des Glaces du château de Versailles.",
+       "source": "janv1871"
       }
      ]
     },
@@ -9030,6 +9073,21 @@
        "title": "Six districts",
        "text": "Le Gers est divisé en six districts : Auch, Condom, Lectoure, L'Isle-Jourdain, Mirande et Nogaro.",
        "source": "d32"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-7",
+       "icon": "crown",
+       "question": "Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?",
+       "choices": [
+        "Louis XI",
+        "Charles VIII",
+        "François Ier",
+        "Henri IV"
+       ],
+       "answer": 0,
+       "explanation": "Après la mort de Jean V (1473), Louis XI déclare en 1481 l'Armagnac réuni à la couronne. Charles VIII le rend ensuite à Charles Ier, frère de Jean V ; la réunion définitive vient avec l'avènement d'Henri IV en 1589.",
+       "source": "armagnac"
       }
      ]
     },
@@ -9206,16 +9264,16 @@
        "type": "quiz",
        "id": "d48-2",
        "icon": "skull",
-       "question": "Combien de personnes tuées les documents officiels attribuent-ils à la Bête du Gévaudan ?",
+       "question": "Combien de décès attribue-t-on à la Bête du Gévaudan, en trois ans ?",
        "choices": [
         "Une dizaine",
-        "Un peu plus de 80",
+        "Entre 80 et 100",
         "Environ 300",
         "Plus de 1 000"
        ],
        "answer": 1,
-       "explanation": "Les documents qualifiés d'officiels font état d'un peu plus de 80 personnes tuées.",
-       "source": "beteGevaudan"
+       "explanation": "On attribue à la Bête du Gévaudan entre 80 et 100 décès en trois ans. Les bilans varient selon les sources.",
+       "source": "herodoteGevaudan"
       },
       {
        "type": "quiz",
@@ -9353,10 +9411,10 @@
        "type": "recit",
        "id": "d66-1",
        "icon": "biface",
-       "date": "−400 000",
+       "date": "Vers 450 000 ans",
        "title": "L'Homme de Tautavel",
-       "text": "L'Homme de Tautavel, vers −400 000, est présenté comme le premier Européen.",
-       "source": "h66"
+       "text": "Dans la caune de l'Arago, à Tautavel, un crâne humain daté d'environ 450 000 ans est mis au jour en 1971 (datation communément admise ; les estimations varient selon les auteurs).",
+       "source": "tautavel"
       },
       {
        "type": "quiz",
@@ -9690,7 +9748,7 @@
      "icon": "chain",
      "date": "XVIIIe siècle",
      "title": "Nantes et la traite négrière",
-     "text": "Nantes est le premier port négrier français : 1 744 expéditions de traite, soit 41 % du total national. Un mémorial de l'abolition de l'esclavage se dresse quai de la Fosse.",
+     "text": "Nantes est le premier port négrier français : 1 744 expéditions de traite, soit 41 % du total national (les décomptes varient selon les historiens et les périodes retenues). Un mémorial de l'abolition de l'esclavage se dresse quai de la Fosse.",
      "source": "traiteNantes"
     },
     {

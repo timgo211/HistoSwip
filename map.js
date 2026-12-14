@@ -144,14 +144,16 @@
     const p = MAP.prefects[rk];
     if (!p) return "";
     const cell = (x) => {
+      if (x && x.status === "vide" && x.note) return `<span class="tip-empty">${esc(x.note)}</span>`;
       if (!x || x.status === "vide") return `<span class="tip-empty">Case vide : aucune source fiable trouvée</span>`;
-      const badge = x.status === "ok" ? "" : x.status === "deduit" ? ` <span class="tip-badge">déduit de la source</span>` : ` <span class="tip-badge">date non confirmée</span>`;
+      const badge = x.status === "ok" ? "" : x.status === "deduit" ? ` <span class="tip-badge">déduit de la source</span>` : ` <span class="tip-badge">date de nomination non confirmée</span>`;
       return `${esc(x.name)} — ${esc(x.date)}${badge}<br><span class="tip-src">Source : ${srcLink(x.src)}</span>`;
     };
     return `<div class="tip-block"><p class="tip-k">Préfets · région actuelle : ${esc(MAP.regionNames13[rk])}</p>
       <p class="tip-v"><b>Premier préfet du département chef-lieu (${esc(p.clName)}, 1800)</b><br>${cell(p.first1800)}</p>
       <p class="tip-v"><b>Premier préfet de région (${p.regionYear})</b><br>${cell(p.firstRegion)}</p>
-      <p class="tip-v"><b>Préfet de région en poste</b><br>${cell(p.current)}</p></div>`;
+      <p class="tip-v"><b>Préfet de région en poste</b><br>${cell(p.current)}</p>
+      <p class="tip-v tip-src">Les préfets de région sont nommés en Conseil des ministres ; la liste à jour est disponible sur <a href="https://www.prefectures-regions.gouv.fr/" target="_blank" rel="noopener">prefectures-regions.gouv.fr</a>.</p></div>`;
   }
 
   function row(k, v, src, empty) {
