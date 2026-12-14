@@ -1,0 +1,371 @@
+# Audit HistoSwip — 14 décembre 2026
+
+Version auditée : `main` après le lot 4 (PR #25) et les corrections Lascaux II / crédits (PR #26), cache `histoswip-v19` après cette PR.
+Périmètre : 5 onglets + 2 sections de l'Accueil, soit 993 cartes (128 Accueil + 865 Régions), 20 batailles, 178 événements de frise, 31 personnages et 31 lieux, ~1 233 contenus au total.
+
+> ⚠️ Tim indiquait « 903 cartes » : le décompte réel est 993 (128 + 865), vérifié par `tests/lieux.js`. Le total des contenus est donc ~1 233 et non ~1 163.
+
+Environnement de l'audit : Chromium 1243 sans interface (Playwright), Pixel 7 émulé, serveur local `python3 -m http.server` sans compression. Le site en ligne (timgo211.github.io) n'est pas joignable depuis l'environnement d'audit : toutes les mesures portent sur une copie locale identique à `main`.
+**Non testé dans cet environnement** (pas de simulation présentée comme un test) : appareil Android réel, iPhone/iPad, Safari (iOS et macOS), Firefox, BrowserStack, lecteur d'écran réel (VoiceOver, TalkBack), écoute de la synthèse vocale.
+
+## Résumé exécutif
+
+- **Score global : 3,9/5.** Application saine : 0 faille XSS, 0 erreur JavaScript, 0 fuite mémoire, 60 images/s sur 8 écrans sur 9 avec le CPU bridé ×6, 6 suites de tests vertes + 1 nouvelle.
+- **2 problèmes critiques, corrigés dans cette PR** : le focus clavier se perdait à l'ouverture d'une fiche Personnage ; une date fausse dans la Carte (Lille « conquise en 1668 » au lieu de 1667).
+- **9 problèmes majeurs** (V2) : décalage de mise en page au chargement (CLS 0,52), polices Google bloquantes, nom accessible différent du texte visible (902 boutons), un seul `main` et un seul `h1` pour toute l'app, Échap sans effet, carte des batailles à contrôles imbriqués, iOS, Safari et Firefox non testés, appareil Android à reconfirmer, documentation à compléter.
+- **13 problèmes mineurs.**
+- **Liens** : voir section D (Wikimedia ralentit fortement l'IP partagée, une partie des domaines est bloquée par le réseau de l'audit).
+- **Priorités V2** : réserver la place des blocs de l'Accueil (CLS), auto-héberger les polices, aligner les `aria-label` sur le texte visible, ajouter Échap, tester sur iPhone et sous Firefox.
+
+## Scores par section
+
+| Section | Score | Statut | Base de la note |
+|---|---|---|---|
+| A. Accessibilité | 4/5 | ⚠️ | axe-core : 0 violation critique, 2 règles « sérieuses » (hors logo) ; focus visible 100 % ; Lighthouse 96 |
+| B. Performance | 3,5/5 | ⚠️ | Lighthouse Perf 94 / 73 / 73 (CLS), FCP 2,4-2,5 s ; 54-60 im/s à CPU ×6 ; 3,8 Mo de tas stable |
+| C. Compatibilité | 3/5 | ⚠️ | Chromium : 6 largeurs OK, barre à 5 onglets OK à 320 px ; iOS, Safari, Firefox et Android réel non testés |
+| D. Liens et sources | voir D | | |
+| E. Tests | 4,5/5 | ✅ | 6 suites vertes (575 vérifications) + `tests/parcours.js` (12) ; 5 parcours manuels OK |
+| F. Sécurité | 4,5/5 | ✅ | 0 exécution sur 79 727 textes piégés ; aucun secret ; une seule dépendance externe (Google Fonts) |
+| G. PWA | 4/5 | ✅ | Manifest complet, 0 erreur d'installabilité, mise à jour du cache vérifiée ; iOS non testé |
+| H. Relecture humaine | 4,5/5 | ✅ | 28 contenus relus, 1 erreur factuelle (corrigée), 0 faute de frappe |
+| I. Documentation | 3,5/5 | ⚠️ | README solide (installation, déploiement, structure, personnage, lieu) ; manquent bataille, carte, nouvel onglet, CHANGELOG |
+
+## Problèmes critiques (corrigés dans cette PR)
+
+1. **Focus perdu à l'ouverture d'une fiche Personnage** (accessibilité cassée). `personnages.js` appelle `#pe-name.focus()`, mais le `h2` n'était pas focalisable : le focus retombait sur `body`. Un lecteur d'écran n'annonçait pas la fiche, et la touche Tab repartait du haut de la page. La section Lieux avait déjà `tabindex="-1"`. Correction : `tabindex="-1"` sur le titre. Test ajouté : `tests/parcours.js` échoue sans la correction et passe avec.
+2. **Erreur factuelle dans la Carte (infobulle Flandre)** : « 1668 : Lille conquise ». Lille capitule le 27 août 1667 et n'est cédée qu'au traité d'Aix-la-Chapelle de 1668 ([Guerre de Dévolution, Wikipédia](https://fr.wikipedia.org/wiki/Guerre_de_D%C3%A9volution)). Correction : « 1667 : Lille conquise ; 1668 : traité d'Aix-la-Chapelle ; 1678 : traités de Nimègue ». L'année de réunion (1668) utilisée par la Carte ne change pas.
+
+Le cache passe de `histoswip-v18` à `histoswip-v19` pour que les appareils installés reçoivent ces deux corrections.
+
+## Problèmes majeurs (à corriger en V2)
+
+1. **CLS 0,52 sur l'Accueil** (2 mesures sur 3). La section « Progression par période » descend quand les données et les polices arrivent. Le score Performance tombe alors de 94 à 73. Piste : réserver la hauteur des blocs remplis par JavaScript, `font-display: optional` ou polices locales.
+2. **Polices Google bloquantes et externes**. La feuille `fonts.googleapis.com` bloque le premier affichage (environ 1,6 s d'économie estimée par Lighthouse, avec 11 scripts sans `defer` et 6 CSS). C'est aussi la seule ressource tierce : l'adresse IP de chaque visiteur part chez Google à la première visite (sujet RGPD connu en Europe). Piste : auto-héberger les 3 polices en WOFF2 et ajouter `defer` aux scripts.
+3. **Nom accessible différent du texte visible** (WCAG 2.5.3, niveau A). 902 boutons sur 10 écrans (événements de la frise, vignettes Personnages et Lieux) ont un `aria-label` qui ne contient pas le texte affiché. Gêne la commande vocale (« touche Napoléon »). Piste : faire commencer chaque `aria-label` par le texte visible.
+4. **Un seul `main` et un seul `h1`** pour toute l'app. Seul l'Accueil est un `main` avec un `h1`. Les 6 autres sections sont des `section` hors `main`, avec un `h2` comme titre principal (axe : `landmark-one-main` et `page-has-heading-one` sur 66 écrans sur 70). La navigation par repères des lecteurs d'écran ne trouve pas le contenu. Piste : un `main` unique qui contient tous les écrans, et un `h1` par écran.
+5. **Échap sans effet**. Aucun écran ne se ferme avec Échap (flux, fiches, infobulle de la Carte, filtres). Les boutons Retour marchent au clavier. Dans le flux, ↓ et ↑ (et Espace, Page suivante) passent d'une carte à l'autre ; ← et → ne font rien, ce qui est cohérent avec un flux vertical.
+6. **Carte des batailles : contrôles imbriqués** (axe `nested-interactive`, sérieux). Le SVG `#bat-map` est focalisable et contient les marqueurs focalisables. Les lecteurs d'écran peuvent annoncer les marqueurs de manière incohérente.
+7. **iOS / Safari, Firefox et Safari desktop non testés**. Aucun navigateur WebKit ni Firefox n'est installé dans l'environnement d'audit, et BrowserStack n'est pas disponible. Points à vérifier en priorité sur iPhone : synthèse vocale (`speechSynthesis` sous iOS), `content-visibility` de la frise, installation « Sur l'écran d'accueil », mode hors ligne.
+8. **Android réel à reconfirmer après le lot 4** : non testé ici. À faire par Tim : installation, hors ligne, voix française, photos des Lieux.
+9. **Documentation incomplète** (voir I) : manquent l'ajout d'une carte Accueil/Régions pas à pas, l'ajout d'une bataille, l'ajout d'un onglet ou d'une section, et un CHANGELOG.
+
+## Problèmes mineurs (nice to have)
+
+1. Logo « Swip » ambre sur crème : contraste 1,83:1. C'est un logo, exempté par le WCAG (1.4.3). Signalé par axe et Lighthouse.
+2. Personnages et Lieux : les titres d'étape sont des `h3` sous le `h3` « Récit » (ils devraient être des `h4`).
+3. Flux : la barre de progression et le compteur d'XP sont hors de tout repère (axe `region`, 18 nœuds).
+4. Portraits des belligérants dans les fiches de bataille : images sans `width`/`height` (risque de petit décalage), déjà en `loading="lazy"`.
+5. `icons/icon-maskable-512.png` n'est pas mis en cache par le service worker (l'icône est déjà installée, impact nul hors ligne).
+6. iOS : ni `apple-mobile-web-app-capable`, ni `apple-mobile-web-app-status-bar-style`, ni écran de démarrage (`apple-touch-startup-image`). L'icône Apple est en 192 px (180 recommandé).
+7. Pas de Content-Security-Policy (GitHub Pages ne permet pas d'en-têtes ; une balise `<meta http-equiv>` est possible).
+8. Frise en vue liste : 54 im/s en moyenne avec le CPU ×6, contre 59-60 ailleurs (2 images de plus de 50 ms en 3 s). Mesure sans interface, indicative.
+9. Napoléon III : « La France gagne Nice et la Savoie après la victoire de Solférino (1859) ». C'est exact, mais l'annexion date de 1860 (traité de Turin) : ajouter l'année éviterait une confusion.
+10. Haute-Vienne : « Turgot soutient la naissance de l'industrie porcelainière limousine en 1765 » reprend fidèlement la source citée, qui reste vague (gisement de kaolin, première manufacture en 1771). Une source plus précise serait préférable.
+11. README, section Tester : il parle encore du hors ligne « des trois onglets ».
+12. Le compteur « 30 figures de l'Histoire de France » de la tuile Personnages exclut Cro-Magnon (31 fiches) : cohérent avec le choix du lot 3, mais peut surprendre.
+13. Rangées de filtres (frise, Personnages, Lieux) : elles défilent horizontalement par conception, sans indice visuel de débordement à 320-414 px.
+
+## Points forts
+
+- **Sécurité des contenus** : chaque module échappe les textes (`esc()`) avant `innerHTML`. L'injection de balises piégées dans 79 727 textes des 7 fichiers JSON, sur 35 écrans, ne déclenche aucune exécution.
+- **Mouvement réduit** : avec `prefers-reduced-motion`, aucune animation ni transition ne tourne sur les 35 écrans parcourus.
+- **Focus visible** sur 100 % des arrêts de tabulation de 11 écrans (360 arrêts).
+- **Contrastes AA** en clair et en sombre sur tous les écrans (axe-core et `tests/theme-audio.js`), sauf le logo.
+- **Mémoire** : 3,8 Mo de tas JavaScript après 3 tours complets, sans croissance (pas de fuite) ; la frise ne rend pas les événements hors écran (`content-visibility`).
+- **Hors ligne et mises à jour** : 94 fichiers en cache. Le passage à une nouvelle version supprime l'ancien cache et l'app reste utilisable hors ligne.
+- **Sourcing** : chaque carte, étape et fiche cite sa source. La relecture n'a trouvé qu'une erreur sur 28 contenus.
+- **Barre à 5 onglets** : lisible à 320 px (63 px par onglet, aucun libellé coupé).
+
+## Recommandations V2
+
+- Corriger les 9 problèmes majeurs, en commençant par le CLS et les polices (gain Performance immédiat).
+- Faire passer à axe-core 0 violation sérieuse, puis l'ajouter aux tests (dépendance de développement).
+- Campagne de tests sur iPhone (Safari) et Firefox, et sur un lecteur d'écran réel (TalkBack, VoiceOver) pour les 7 parcours.
+- Relecture humaine de l'ensemble par un historien ou un enseignant, et non plus un échantillon.
+- Remplacer progressivement Wikipédia par des sources académiques (Universalis, Larousse, ouvrages), comme déjà fait pour les batailles, les personnages et les lieux.
+- Mode défi (série chronométrée, quiz mélangés entre onglets), révision espacée des quiz manqués.
+- CHANGELOG et guide « ajouter un onglet ».
+
+---
+
+## A. Accessibilité (WCAG 2.1 AA)
+
+### Contrastes automatiques (axe-core 4.11)
+35 écrans (5 par section) × 2 thèmes = 70 analyses, règles WCAG 2.0/2.1 A et AA + bonnes pratiques.
+
+| Règle | Gravité | Écrans | Nœuds | Détail |
+|---|---|---|---|---|
+| `color-contrast` | sérieuse | 5 | 5 | Uniquement le logo « Swip » (exempté) |
+| `label-content-name-mismatch` | sérieuse | 10 | 902 | Majeur n° 3 |
+| `nested-interactive` | sérieuse | 2 | 2 | Majeur n° 6 |
+| `landmark-one-main` | modérée | 66 | 66 | Majeur n° 4 |
+| `page-has-heading-one` | modérée | 66 | 66 | Majeur n° 4 |
+| `region` | modérée | 8 | 18 | Mineur n° 3 |
+
+Aucune violation de contraste hors logo, en clair comme en sombre.
+
+### Contrastes, vérification écran par écran (clair + sombre)
+Les 35 écrans listés ci-dessous ont été analysés dans les deux thèmes ; les captures en clair ont été regardées une à une.
+
+| Section | Écrans |
+|---|---|
+| Accueil | accueil, flux (1re carte), sources, paramètres, filtre Préhistoire |
+| Carte | carte, infobulle Gironde, mode Période, mode Siècle, infobulle en mode Règne |
+| Régions | liste, Occitanie, Ariège (flux), Bretagne, Mayotte |
+| Batailles | carte, liste, Alésia étape 1, Alésia étape 3, filtres ouverts |
+| Frise | liste, vue compacte, filtre XXe, → Austerlitz, → Code civil |
+| Personnages | grille, Napoléon, Jeanne d'Arc, Cro-Magnon, Marie Curie |
+| Lieux | grille, Lascaux, Versailles, Verdun, Alésia |
+
+### Clavier
+
+| Vérification | Résultat |
+|---|---|
+| Tab / Shift+Tab : 11 écrans, 360 arrêts | ✅ ordre logique, aucun élément sans focus visible |
+| Entrée sur une tuile ou une vignette | ✅ ouvre la section ou la fiche |
+| Focus à l'ouverture d'une fiche | ❌ → ✅ Personnages corrigé (critique n° 1) ; Lieux OK |
+| Focus au retour d'une fiche | ✅ revient sur la vignette d'origine |
+| Échap | ❌ sans effet partout (majeur n° 5) |
+| Flèches dans le flux | ✅ ↓ ↑ Espace PgPréc PgSuiv ; ← → sans effet (flux vertical) |
+| Curseur de la Carte, étapes des batailles | ✅ flèches (testé par `tests/batailles.js` et `tests/qa.js`) |
+
+### ARIA, textes alternatifs, rôles
+- 31 portraits et 31 photos : `alt` descriptif propre à chaque image (ex. « Fac-similé de la salle des Taureaux de Lascaux… »), légende avec auteur et licence.
+- Boutons icônes : `aria-label` présents (Retour, Fermer, Écouter, Précédent/Suivant).
+- Étapes de bataille : `tablist` / `tab` avec `aria-selected` ; pas du curseur de la Carte : boutons `aria-pressed`.
+- Flux : `aria-live="polite"`. Quiz : `group "Réponses"` avec lettres A-D lues.
+- Défauts : majeurs n° 3, 4, 6 et mineurs n° 2, 3.
+
+### Lecteur d'écran
+**Non testé avec un vrai lecteur d'écran** (VoiceOver et TalkBack indisponibles). À la place, l'arbre d'accessibilité de Chromium (ce que lit un lecteur d'écran) a été relu sur les 7 parcours : Accueil → flux, Carte → infobulle, Régions → Occitanie, Batailles → Alésia, Frise → Austerlitz, Personnages → Napoléon, Lieux → Lascaux. Les titres, boutons, sources et légendes sont tous nommés. Ce n'est pas un test VoiceOver ni TalkBack.
+
+### Mouvement réduit
+Avec `prefers-reduced-motion: reduce`, `document.getAnimations()` ne renvoie aucune animation de plus de 20 ms sur les 35 écrans. ✅
+
+### Scores par section
+
+| Section | Score | Remarques |
+|---|---|---|
+| Accueil | 4/5 | logo (exempté), repères du flux |
+| Carte | 4,5/5 | RAS hors `main`/`h1` |
+| Régions | 4,5/5 | RAS hors `main`/`h1` |
+| Batailles | 3,5/5 | contrôles imbriqués sur la carte |
+| Frise | 3,5/5 | 178 boutons à nom accessible différent du texte |
+| Personnages | 3,5/5 | focus de fiche (corrigé), noms accessibles, titres h3/h3 |
+| Lieux | 4/5 | noms accessibles, titres h3/h3 |
+
+## B. Performance
+
+### Lighthouse 13 mobile (Moto G Power émulé, 4G lente simulée, CPU ×4), page d'accueil, 3 passages
+
+| Passage | Performance | Accessibilité | Bonnes pratiques | SEO | FCP | LCP | TBT | CLS |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 94 | 96 | 100 | 100 | 2,5 s | 2,5 s | 0 ms | 0 |
+| 2 | 73 | 96 | 100 | 100 | 2,4 s | 2,4 s | 0 ms | 0,522 |
+| 3 | 73 | 96 | 100 | 100 | 2,4 s | 2,4 s | 0 ms | 0,522 |
+
+Cible 90+ : atteinte sauf Performance quand le décalage de mise en page se produit (majeur n° 1). Le serveur local ne compresse pas : GitHub Pages compresse en gzip, ce qui devrait améliorer FCP et LCP en ligne (non mesuré, site inaccessible depuis l'audit). Lighthouse ne mesure que l'URL d'entrée : les autres onglets ne s'ouvrent pas par URL.
+
+### Poids des fichiers (octets bruts / gzip)
+
+| Fichier | Ko | Ko gzip |
+|---|---|---|
+| data/regions.json | 394,1 | 83,3 |
+| data/batailles.json | 231,8 | 41,4 |
+| data/map.json | 157,2 | 20,5 |
+| data/frise.json | 134,4 | 24,9 |
+| data/personnages.json | 114,2 | 30,2 |
+| data/lieux.json | 114,0 | 28,5 |
+| data/batailles-geo.json | 96,3 | 34,3 |
+| data/main.json | 74,5 | 15,9 |
+| batailles.js | 36,2 | 11,4 |
+| app.js | 28,5 | 8,8 |
+| styles.css | 24,7 | 5,5 |
+| index.html | 23,7 | 5,4 |
+| map.js | 18,9 | 6,6 |
+| frise.js | 15,4 | 5,3 |
+| data/map-geo.json | 14,7 | 5,6 |
+| batailles.css | 13,1 | 3,4 |
+| personnages.js | 12,9 | 4,6 |
+| lieux.js | 12,7 | 4,5 |
+| regions.js | 10,9 | 3,6 |
+| audio.js | 10,1 | 3,9 |
+| frise.css | 8,2 | 2,3 |
+| personnages.css | 7,8 | 2,1 |
+| sw.js | 6,2 | 1,8 |
+| icons.js | 5,6 | 2,0 |
+| theme.css | 5,5 | 2,1 |
+| epoques.js, lieux.css, theme.js | 2,7 chacun | 1,1-1,4 |
+
+Totaux : JS 163 Ko (46 Ko gzip), CSS 62 Ko (13 Ko gzip), JSON 1 331 Ko (285 Ko gzip), portraits 337 Ko (31 WEBP ≤ 30 Ko), photos des lieux 611 Ko (31 WEBP ≤ 40 Ko), icônes 38 Ko. Premier chargement de l'Accueil : 395 Ko transférés (les JSON des autres onglets ne se chargent qu'à l'ouverture).
+
+### Chargement différé des images
+- Grilles Personnages et Lieux : 31 images sur 31 en `loading="lazy"`, avec `width`/`height`.
+- Image principale des fiches : `loading="eager"` (voulu : c'est le plus grand élément affiché).
+- Fiches de bataille : portraits en `lazy`, sans dimensions (mineur n° 4).
+
+### Fluidité, CPU bridé ×6 (Chromium sans interface, 3 s de défilement par écran)
+
+| Écran | Images/s | 95e centile | Images > 50 ms |
+|---|---|---|---|
+| Accueil | 60 | 16,7 ms | 0 |
+| Flux | 60 | 16,8 ms | 0 |
+| Carte (curseur) | 60 | 16,7 ms | 0 |
+| Régions | 60 | 16,7 ms | 0 |
+| Batailles (animation d'étape) | 58 | 16,8 ms | 1 |
+| Frise, liste | 54,3 | 33,3 ms | 2 |
+| Frise, vue compacte | 59 | 16,8 ms | 0 |
+| Personnages | 60 | 16,7 ms | 0 |
+| Lieux | 60 | 16,7 ms | 0 |
+
+Mesure indicative : sans interface, sans GPU réel. À confirmer sur un téléphone.
+
+### Mémoire, parcours complet × 3 (Accueil → Carte → Régions → Batailles → Frise → Personnages → Lieux → retour)
+
+| Étape | Tas JS | Nœuds DOM |
+|---|---|---|
+| Accueil (départ) | 0,9 Mo | 1 295 |
+| Tour 1, après la Frise | 3,6 Mo | 13 108 |
+| Tour 1, retour Accueil | 3,7 Mo | 14 723 |
+| Tour 2, retour Accueil | 3,8 Mo | 14 675 |
+| Tour 3, retour Accueil | 3,8 Mo | 14 675 |
+
+Pas de fuite : le tas et le DOM se stabilisent après le premier tour.
+
+## C. Compatibilité
+
+| Cible | Statut |
+|---|---|
+| Android réel | **Non testé dans cet environnement.** Testé par Tim avant le lot 4 ; à reconfirmer (majeur n° 8). |
+| Chrome Android (émulé Pixel 7) | ✅ 7 suites de tests |
+| iOS / Safari | **Non testé** : pas de WebKit, pas de BrowserStack (majeur n° 7) |
+| Chrome desktop (Chromium) | ✅ 768, 1024 et 1920 px |
+| Firefox desktop | **Non testé** : navigateur absent |
+| Safari desktop | **Non testé** : navigateur absent |
+
+### Largeurs d'écran (Chromium, 7 sections, 2 écrans chacune)
+
+| Largeur | Défilement horizontal de la page | Barre d'onglets |
+|---|---|---|
+| 320 px | aucun | 5 × 63 px, aucun libellé coupé ✅ |
+| 375 px | aucun | 5 × 74 px ✅ |
+| 414 px | aucun | 5 × 80 px ✅ |
+| 768 px | aucun | 5 × 150 px ✅ |
+| 1024 px | aucun | 5 × 160 px ✅ |
+| 1920 px | aucun | 5 × 160 px ✅ |
+
+Seules les rangées de filtres débordent, à toutes les largeurs : elles défilent horizontalement par conception (mineur n° 13).
+
+## D. Liens et sources
+
+<!-- liens:start -->
+(résultats en cours de collecte)
+<!-- liens:end -->
+
+## E. Tests
+
+### Suites existantes (toutes vertes le 14/12/2026)
+
+| Suite | Vérifications | Ce qu'elle couvre |
+|---|---|---|
+| `tests/qa.js` | parcours | séries Accueil, Régions, outre-mer, XP et série uniques, persistance, installabilité, hors ligne |
+| `tests/batailles.js` | 212 | données des 20 batailles, carte, filtres, liste, fiche, animations, liens Régions, hors ligne, mouvement réduit |
+| `tests/theme-audio.js` | 137 | clair/sombre/auto, contrastes AA de tous les écrans, audio (synthèse simulée) |
+| `tests/frise.js` | 86 | données, ouverture des 187 liens, filtres, vue compacte, retour « ← Frise », 320 px, CPU ×6 |
+| `tests/personnages.js` | 66 | données, portraits, grille, filtres, fiche, liens croisés, 7 époques, hors ligne |
+| `tests/lieux.js` | 74 | données, crédits, photos, grille, filtres, fiche, liens croisés, frise inchangée, hors ligne |
+| **`tests/parcours.js` (nouveau)** | 12 | voir ci-dessous |
+
+### Parcours non couverts jusqu'ici, et tests ajoutés (`tests/parcours.js`)
+1. Focus clavier sur le titre à l'ouverture d'une fiche Personnage et d'une fiche Lieu (échoue sans la correction critique n° 1).
+2. Retour au focus sur la vignette d'origine en fermant la fiche.
+3. Injection de balises dans tous les textes des 7 JSON : 0 exécution sur 7 sections et 5 fiches, texte affiché échappé.
+4. Aucun défilement horizontal et 5 onglets lisibles à 320, 768 et 1920 px (les suites existantes ne testaient que 320 px pour la frise).
+5. Mémoire stable sur deux tours complets de l'app (tas < 15 Mo, +5 % de nœuds au plus).
+6. Correction factuelle de la Flandre (garde-fou contre une régression des données).
+
+Restent non couverts : Échap (non implémenté), lecteur d'écran réel, iOS, Firefox, voix réelles, Lighthouse en intégration continue.
+
+### Parcours de bout en bout (pilotés par Playwright dans Chromium, Pixel 7 émulé ; captures relues une à une)
+
+| Parcours | Résultat |
+|---|---|
+| Accueil → Commencer → carte Chauvet → quiz → retour Accueil (XP +5) | ✅ |
+| Frise → Austerlitz → fiche bataille → « ← Frise » → même événement | ✅ |
+| Carte → mode Règne → Henri IV → Gironde → infobulle → × | ✅ |
+| Régions → Occitanie → Ariège → flux → retour | ✅ |
+| Accueil → Personnages → Napoléon (clavier) → Retour → focus sur la vignette | ✅ après correction |
+
+## F. Sécurité
+
+- **XSS** : 79 727 chaînes des 7 JSON piégées avec `<img onerror>` et `<svg onload>`, 35 écrans parcourus : 0 exécution, le texte s'affiche tel quel. Les 7 modules qui écrivent du HTML passent par la même fonction `esc()`. Les URL des sources sont échappées dans les attributs. ✅
+- **Secrets** : aucune clé, aucun jeton, aucun mot de passe dans le code, les outils ou les données (recherche `api_key|secret|token|password`). ✅
+- **Dépendances externes** : aucune bibliothèque, aucun CDN de script. Seule ressource tierce : Google Fonts (CSS + 3 polices), mise en cache par le service worker (majeur n° 2). Toutes les images sont locales (0 portrait externe). Le service worker autorise encore `upload.wikimedia.org` en « cache d'abord », sans usage actuel. ✅
+- Pas de CSP (mineur n° 7).
+
+## G. PWA
+
+| Point | Statut |
+|---|---|
+| Manifest : `name`, `short_name`, `description`, `lang`, `start_url`, `scope`, `display: standalone`, `orientation`, `theme_color`, `background_color` | ✅ |
+| Icônes : 192, 512, 512 maskable, SVG | ✅ (la maskable n'est pas en cache : mineur n° 5) |
+| Service worker : réseau d'abord pour l'app (`cache: no-cache`), cache d'abord pour les polices, 94 fichiers mis en cache à l'installation | ✅ |
+| Versionnage : `histoswip-v18` → **`histoswip-v19`** dans cette PR | ✅ |
+| Mise à jour du cache : ancienne version supprimée, nouvelle active, Accueil hors ligne OK (15 chapitres) | ✅ testé (v18 → v99 sur une copie) |
+| Installabilité Chrome : 0 erreur (`tests/qa.js`) | ✅ |
+| Installation Android réelle | **Non retestée ici** (OK avant le lot 4, à reconfirmer) |
+| Installation iOS « Sur l'écran d'accueil » | **Non testé** |
+| Écran de démarrage | Android : généré à partir du manifest (nom, fond crème, icône 512). iOS : aucun (mineur n° 6) |
+
+## H. Relecture humaine (28 contenus, 4 par section, tirés au hasard)
+
+Chaque contenu a été comparé à sa source. Les points douteux ont été vérifiés sur la page citée.
+
+| Section | Contenu | Verdict |
+|---|---|---|
+| Accueil | fra-q6 Pépin le Bref roi en 751 | ✅ |
+| Accueil | sgm-q2 vote des femmes, municipales 1945 | ✅ |
+| Accueil | lum-q2 Encyclopédie, Diderot et d'Alembert, 1751-1772 | ✅ |
+| Accueil | gg-q5 traité de Versailles 1919 | ✅ |
+| Carte | Louis VII 1137-1180 | ✅ |
+| Carte | Jacques Chirac 1995-2007 | ✅ |
+| Carte | Dauphiné, cession de 1349 | ✅ |
+| Carte | Flandre, « 1668 : Lille conquise » | ❌ **corrigé** : 1667 (critique n° 2) |
+| Régions | d28-3 guerres de Religion, Dreux 1562, Auneau 1587 | ✅ |
+| Régions | d21-2 Dijon, préfecture de la Côte-d'Or | ✅ |
+| Régions | bfc-4 Cîteaux 1098 | ✅ |
+| Régions | d87-4 porcelaine de Limoges 1765 | ✅ conforme à la source (mineur n° 10) |
+| Batailles | Iéna 14/10/1806 (Landgrafenberg, Auerstedt) | ✅ |
+| Batailles | Bir Hakeim, 16 jours | ✅ |
+| Batailles | Marignan, col de l'Argentière, arrivée des Vénitiens | ✅ |
+| Batailles | Gergovie, six légions | ✅ |
+| Frise | Struthof, ~17 000 morts | ✅ (chiffre de l'article cité) |
+| Frise | Hugues Capet 987 | ✅ |
+| Frise | Armistice du 11 novembre 1918, Rethondes | ✅ |
+| Frise | Saint-Barthélemy, 24 août 1572 | ✅ |
+| Personnages | Napoléon III | ✅ (mineur n° 9) |
+| Personnages | Joséphine de Beauharnais | ✅ |
+| Personnages | Clovis Ier | ✅ |
+| Personnages | Victor Hugo | ✅ |
+| Lieux | MuCEM, inauguré le 7 juin 2013 | ✅ |
+| Lieux | Arènes de Nîmes, 1840 et 1863 | ✅ (vérifié sur l'article) |
+| Lieux | Panthéon, 1758-1790, Mirabeau, Voltaire, Rousseau | ✅ |
+| Lieux | Château des ducs de Bretagne | ✅ |
+
+Bilan : 1 erreur factuelle sur 28 (corrigée), 2 imprécisions mineures, 0 faute de frappe. Les sources des 28 contenus pointent vers des pages existantes.
+
+## I. Documentation
+
+| Élément | Statut |
+|---|---|
+| README : installation locale | ✅ |
+| README : déploiement GitHub Pages | ✅ |
+| README : structure du projet | ✅ (complétée avec `tests/parcours.js` et `AUDIT.md`) |
+| Ajouter un personnage / un lieu | ✅ pas à pas |
+| Ajouter une carte Accueil / Régions | ⚠️ format décrit, pas de procédure pas à pas |
+| Ajouter une bataille | ⚠️ format décrit, pas de procédure |
+| Ajouter un composant (audio, thème) | ✅ |
+| Ajouter un onglet ou une section | ❌ absent |
+| SOURCES.md : sources par onglet, crédits photo complets | ✅ (vérifié par les tests ; raisons des 5 photos alternatives ajoutées par la PR #26) |
+| CHANGELOG | ❌ absent (optionnel) |

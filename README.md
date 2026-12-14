@@ -406,6 +406,7 @@ node tests/theme-audio.js  # thème clair/sombre/auto, contrastes AA de tous les
 node tests/frise.js        # frise : données, ouverture de chaque fiche, filtres, vue compacte, audio, sombre, 320 px, hors ligne, défilement CPU ×6
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
+node tests/parcours.js     # audit : focus des fiches au clavier, injection HTML, 320-1920 px, mémoire sur 2 tours
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
@@ -413,6 +414,7 @@ node tests/lieux.js        # lieux de mémoire : données, crédits, grille, fil
 ## Structure
 
 ```
+AUDIT.md              rapport d'audit du lot 5 (accessibilité, performance, liens, PWA, relecture)
 index.html            écrans : accueil, flux, fin de session, sources, paramètres, onglets
 theme.css             toutes les couleurs : thème clair (:root) et sombre ([data-theme="dark"])
 theme.js              thème clair / sombre / auto (chargé avant les styles)
