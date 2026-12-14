@@ -101,6 +101,7 @@ const out = fiches.map((l, order) => {
   // Sources : l'article Wikipédia + les références
   const ph = photos.find((x) => x.id === l.id);
   if (!ph) fail(l.id, "absent de tools/lieux/photos.mjs");
+  else if (ph.fichier && !ph.raison) fail(l.id, "photo alternative sans raison (champ raison de tools/lieux/photos.mjs)");
   const w = wiki[l.id] && wiki[l.id].url ? wiki[l.id] : credits[l.id] && credits[l.id].wiki;
   const sources = {};
   if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
@@ -198,6 +199,8 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
     if (c.statut === "svg") return `| ${esc(l.nom)} | Schéma SVG, aucune photo libre retenue | — | — | — | — |`;
     return `| ${esc(l.nom)} | [${esc(c.fichier)}](${c.page}) | ${esc(c.auteur)} | ${esc(c.date || "—")} | ${c.licenceUrl ? `[${esc(c.licence)}](${c.licenceUrl})` : esc(c.licence)} | ${c.statut === "local" ? "`" + c.src + "`" : "⚠️ À VÉRIFIER : URL externe"} |`;
   }),
+  "", "#### Photos alternatives (autre image que celle de l'article Wikipédia)", "",
+  ...photos.filter((x) => x.raison).map((x) => `- **${out.find((l) => l.id === x.id).nom}** : ${x.raison}`),
   "", "### Sources des fiches", "",
   ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}`),
   "<!-- lieux:end -->"];

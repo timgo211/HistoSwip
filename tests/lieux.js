@@ -44,6 +44,8 @@ const before = fs.readFileSync(path.join(root, 'data/lieux.json'), 'utf8');
 execFileSync('node', [path.join(root, 'tools/build-lieux.mjs')], { stdio: 'pipe' });
 ok(fs.readFileSync(path.join(root, 'data/lieux.json'), 'utf8') === before, 'data/lieux.json est à jour (régénéré à l\'identique)');
 const sources = fs.readFileSync(path.join(root, 'SOURCES.md'), 'utf8');
+ok(/Lascaux II \(fac-similé\)/.test(by('lascaux').photo.legende), 'légende de Lascaux : « Lascaux II (fac-similé) »');
+ok(['lascaux', 'alesia', 'memorial-shoah', 'debarquement', 'centre-pompidou', 'mucem'].every((id) => new RegExp(`- \\*\\*${by(id).nom.replace(/[()]/g, '\\$&')}\\*\\* : `).test(sources.split('#### Photos alternatives')[1] || '')), 'SOURCES.md : raison du choix de chaque photo alternative');
 ok(sources.includes('### Crédits photographiques / Lieux') && L.every((l) => l.photo.statut === 'svg' || sources.includes(l.photo.page)), 'SOURCES.md : crédit de chaque photo (auteur, licence, URL)');
 // Frise : option (a), aucun lieu ; volumes inchangés
 const F = readJson('data/frise.json');
