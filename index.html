@@ -10,9 +10,9 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <!-- Polices auto-hébergées (assets/fonts, déclarées dans styles.css) : préchargement des 2 principales -->
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="batailles.css">
@@ -421,15 +421,15 @@
     </button>
   </nav>
 
-  <script src="icons.js"></script>
-  <script src="audio.js"></script>
-  <script src="epoques.js"></script>
-  <script src="map.js"></script>
-  <script src="regions.js"></script>
-  <script src="batailles.js"></script>
-  <script src="frise.js"></script>
-  <script src="personnages.js"></script>
-  <script src="lieux.js"></script>
-  <script src="app.js"></script>
+  <script src="icons.js" defer></script>
+  <script src="audio.js" defer></script>
+  <script src="epoques.js" defer></script>
+  <script src="map.js" defer></script>
+  <script src="regions.js" defer></script>
+  <script src="batailles.js" defer></script>
+  <script src="frise.js" defer></script>
+  <script src="personnages.js" defer></script>
+  <script src="lieux.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>

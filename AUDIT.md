@@ -17,6 +17,30 @@ Environnement de l'audit : Chromium 1243 sans interface (Playwright), Pixel 7 é
 - **Liens** : 0 lien mort ; 532 liens testables sur 532 fonctionnent (100 %), et 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être testés depuis le réseau de l'audit.
 - **Priorités V2** : réserver la place des blocs de l'Accueil (CLS), auto-héberger les polices, aligner les `aria-label` sur le texte visible, ajouter Échap, tester sur iPhone et sous Firefox.
 
+## Suivi V2
+
+### V2.1 — Performance et RGPD (cache `histoswip-v21`)
+
+| Majeur | Statut | Correction | Vérification |
+|---|---|---|---|
+| n° 1 — CLS 0,52 sur l'Accueil | ✅ **résolu** | Place réservée aux blocs remplis par `app.js` : ligne d'amorce (`min-height` 1,5 ligne au lieu de 1em, cause du décalage de 7 px qui faisait descendre « Explorer »), rangée des époques (38 px) et liste des chapitres (`100vh` tant qu'elle est vide, ce qui garde le pied de page hors de l'écran) | CLS mesuré 0,405 → 0,001 (Moto G4, réseau lent). Lighthouse mobile : CLS 0 sur 3 passages. `tests/perf.js` : CLS < 0,1 sur 3 passages à 3 tailles |
+| n° 2 — Polices Google bloquantes | ✅ **résolu** | Space Grotesk (500, 700), IBM Plex Sans (400, 500, 600), IBM Plex Mono (500) auto-hébergées en WOFF2 dans `assets/fonts/` (sous-ensembles `latin` et `latin-ext`), `@font-face` locales en `font-display: swap`, préchargement de Plex Sans 400 et Space Grotesk 700. Feuille `fonts.googleapis.com` et `preconnect` supprimés. `defer` sur 10 scripts | `tests/perf.js` : 0 requête externe au premier chargement, dans les 7 sections et sur toute la visite ; polices rendues ; hors ligne OK. Lighthouse Performance 99 / 99 / 99 |
+
+Lighthouse 13 mobile après V2.1 (mêmes conditions que la section B) :
+
+| Passage | Performance | Accessibilité | Bonnes pratiques | SEO | FCP | LCP | TBT | CLS |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 99 | 96 | 100 | 100 | 1,7 s | 1,7 s | 10 ms | 0 |
+| 2 | 99 | 96 | 100 | 100 | 1,7 s | 1,7 s | 0 ms | 0 |
+| 3 | 99 | 96 | 100 | 100 | 1,7 s | 1,7 s | 0 ms | 0 |
+
+Suites de tests après V2.1 : les 7 suites existantes restent vertes (qa, batailles 212, theme-audio 137, personnages 66, lieux 76, parcours 12, frise 86 vérifications), plus la nouvelle `tests/perf.js` (34 vérifications).
+
+> ⚠️ À VÉRIFIER
+> - **`theme.js` reste sans `defer`** (11e script) : il pose le thème clair/sombre avant le premier affichage. Différé, il provoquerait un flash du mauvais thème. Il pèse moins de 1 Ko. Lighthouse signale encore environ 0,8 s d'économie possible sur les 6 feuilles CSS (contre 1,6 s avant), non traitée dans ce lot.
+> - **À 320 px de large**, le slogan passe sur 2 lignes avec la police de secours puis sur 1 ligne avec IBM Plex Sans : CLS 0,028 (sous le seuil de 0,1). Les autres largeurs mesurées sont à 0,001 ou moins.
+> - **Mesures en local**, sur `python3 -m http.server` sans compression : le site en ligne n'est pas joignable depuis l'environnement de test.
+
 ## Scores par section
 
 | Section | Score | Statut | Base de la note |
@@ -40,8 +64,8 @@ Le cache passe de `histoswip-v19` (PR #26) à `histoswip-v20` pour que les appar
 
 ## Problèmes majeurs (à corriger en V2)
 
-1. **CLS 0,52 sur l'Accueil** (2 mesures sur 3). La section « Progression par période » descend quand les données et les polices arrivent. Le score Performance tombe alors de 94 à 73. Piste : réserver la hauteur des blocs remplis par JavaScript, `font-display: optional` ou polices locales.
-2. **Polices Google bloquantes et externes**. La feuille `fonts.googleapis.com` bloque le premier affichage (environ 1,6 s d'économie estimée par Lighthouse, avec 11 scripts sans `defer` et 6 CSS). C'est aussi la seule ressource tierce : l'adresse IP de chaque visiteur part chez Google à la première visite (sujet RGPD connu en Europe). Piste : auto-héberger les 3 polices en WOFF2 et ajouter `defer` aux scripts.
+1. ✅ **Résolu en V2.1** (voir « Suivi V2 »). **CLS 0,52 sur l'Accueil** (2 mesures sur 3). La section « Progression par période » descend quand les données et les polices arrivent. Le score Performance tombe alors de 94 à 73. Piste : réserver la hauteur des blocs remplis par JavaScript, `font-display: optional` ou polices locales.
+2. ✅ **Résolu en V2.1** (voir « Suivi V2 »). **Polices Google bloquantes et externes**. La feuille `fonts.googleapis.com` bloque le premier affichage (environ 1,6 s d'économie estimée par Lighthouse, avec 11 scripts sans `defer` et 6 CSS). C'est aussi la seule ressource tierce : l'adresse IP de chaque visiteur part chez Google à la première visite (sujet RGPD connu en Europe). Piste : auto-héberger les 3 polices en WOFF2 et ajouter `defer` aux scripts.
 3. **Nom accessible différent du texte visible** (WCAG 2.5.3, niveau A). 902 boutons sur 10 écrans (événements de la frise, vignettes Personnages et Lieux) ont un `aria-label` qui ne contient pas le texte affiché. Gêne la commande vocale (« touche Napoléon »). Piste : faire commencer chaque `aria-label` par le texte visible.
 4. **Un seul `main` et un seul `h1`** pour toute l'app. Seul l'Accueil est un `main` avec un `h1`. Les 6 autres sections sont des `section` hors `main`, avec un `h2` comme titre principal (axe : `landmark-one-main` et `page-has-heading-one` sur 66 écrans sur 70). La navigation par repères des lecteurs d'écran ne trouve pas le contenu. Piste : un `main` unique qui contient tous les écrans, et un `h1` par écran.
 5. **Échap sans effet**. Aucun écran ne se ferme avec Échap (flux, fiches, infobulle de la Carte, filtres). Les boutons Retour marchent au clavier. Dans le flux, ↓ et ↑ (et Espace, Page suivante) passent d'une carte à l'autre ; ← et → ne font rien, ce qui est cohérent avec un flux vertical.
@@ -322,7 +346,7 @@ Restent non couverts : Échap (non implémenté), lecteur d'écran réel, iOS, F
 
 - **XSS** : 79 727 chaînes des 7 JSON piégées avec `<img onerror>` et `<svg onload>`, 35 écrans parcourus : 0 exécution, le texte s'affiche tel quel. Les 7 modules qui écrivent du HTML passent par la même fonction `esc()`. Les URL des sources sont échappées dans les attributs. ✅
 - **Secrets** : aucune clé, aucun jeton, aucun mot de passe dans le code, les outils ou les données (recherche `api_key|secret|token|password`). ✅
-- **Dépendances externes** : aucune bibliothèque, aucun CDN de script. Seule ressource tierce : Google Fonts (CSS + 3 polices), mise en cache par le service worker (majeur n° 2). Toutes les images sont locales (0 portrait externe). Le service worker autorise encore `upload.wikimedia.org` en « cache d'abord », sans usage actuel. ✅
+- **Dépendances externes** : aucune bibliothèque, aucun CDN de script. Seule ressource tierce : Google Fonts (CSS + 3 polices), mise en cache par le service worker (majeur n° 2). **V2.1 : polices auto-hébergées, plus aucune ressource tierce.** Toutes les images sont locales (0 portrait externe). Le service worker autorise encore `upload.wikimedia.org` en « cache d'abord », sans usage actuel. ✅
 - Pas de CSP (mineur n° 7).
 
 ## G. PWA

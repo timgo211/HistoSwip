@@ -407,6 +407,7 @@ node tests/frise.js        # frise : données, ouverture de chaque fiche, filtre
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
 node tests/parcours.js     # audit : focus des fiches au clavier, injection HTML, 320-1920 px, mémoire sur 2 tours
+node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées), CLS de l'Accueil, scripts différés, cache des polices
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
@@ -450,6 +451,9 @@ tests/theme-audio.js  tests du mode sombre et du mode audio (Playwright)
 tests/frise.js        tests de l'onglet Frise (Playwright)
 tests/personnages.js  tests des Personnages et des 7 époques (Playwright)
 tests/lieux.js        tests des Lieux de mémoire (Playwright)
+tests/parcours.js     tests des parcours critiques de l'audit (Playwright)
+tests/perf.js         tests de performance et RGPD : polices locales, 0 requête externe, CLS (Playwright)
+assets/fonts/         polices auto-hébergées en WOFF2 (licence OFL, voir SOURCES.md)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA
