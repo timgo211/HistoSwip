@@ -35,6 +35,8 @@ export const extraUrls = [
   ["dieppe", "Raid de Dieppe", "Raid_de_Dieppe"],
   ["lutece52", "Bataille de Lutèce (52 av. J.-C.)", "Bataille_de_Lut%C3%A8ce_(52_av._J.-C.)"],
   ["janv1871", "Janvier 1871", "Janvier_1871"],
+  ["xAbbSaintMaur", "Abbaye de Saint-Maur", "Abbaye_de_Saint-Maur"],
+  ["xRungis", "Marché d'intérêt national de Rungis", "March%C3%A9_d%27int%C3%A9r%C3%AAt_national_de_Rungis"],
 ];
 export const depts = {
 "75": { cards: [
@@ -90,12 +92,19 @@ export const depts = {
   Q("d93-6", "train", "Quelle ligne de tramway favorise depuis 1992 les liaisons entre banlieues ?", ["T1", "T2", "T3", "T4"], 0, "Le tramway T1 favorise depuis 1992 les liaisons entre banlieues en Seine-Saint-Denis.", "h93"),
 ]},
 "94": { cards: [
+  R("d94-7", "bell", "639", "L'abbaye des Fossés", "En 639, sous la régence de la reine Nanthilde, un diacre de Paris nommé Blidegisilus bâtit l'abbaye qui deviendra Saint-Maur-des-Fossés.", "xAbbSaintMaur"),
+  Q("d94-8", "crown", "Quel roi accorde en 658 l'immunité royale à l'abbaye de Saint-Maur ?", ["Clotaire III", "Dagobert Ier", "Clovis", "Charlemagne"], 0, "En 658, l'abbaye reçoit l'immunité royale de Clotaire III.", "xAbbSaintMaur"),
   R("d94-1", "tower", "XIVe siècle", "Le donjon de Vincennes", "Le donjon de Vincennes, espace d'habitation voulu par Charles V, s'élève à 50 mètres au-dessus de la cour.", "vincennes"),
+  Q("d94-9", "book", "Quel écrivain l'abbaye de Saint-Maur accueille-t-elle en 1536 ?", ["Rabelais", "Montaigne", "Ronsard", "Calvin"], 0, "Le cardinal accueille Rabelais à Saint-Maur en 1536.", "xAbbSaintMaur"),
   Q("d94-2", "crown", "Quel futur roi est détenu au donjon de Vincennes en 1574 ?", ["Louis XIII", "Henri IV", "Henri III", "Louis XIV"], 1, "Parmi les détenus célèbres du donjon figurent Jean Pic de la Mirandole (1488) et Henri IV (1574).", "vincennes"),
+  R("d94-10", "tower", "1751", "La fin de l'abbaye", "En 1751, les bâtiments de l'abbaye de Saint-Maur sont vendus au prince de Condé et démolis. La ville de Saint-Maur rachète le site en 1962.", "xAbbSaintMaur"),
   R("d94-3", "scroll", "1790-1795", "Un territoire partagé", "De 1790 à 1795, le territoire du Val-de-Marne est partagé entre le département de Paris et celui de Seine-et-Oise.", "h94"),
-  Q("d94-4", "ballot", "Quel parti obtient 41,9 % des suffrages aux premières élections cantonales du Val-de-Marne, en 1967 ?", ["La SFIO", "Le PCF", "Les gaullistes", "Le MRP"], 1, "Le premier conseil général est élu en 1967 ; le PCF y obtient 41,9 % des suffrages exprimés.", "h94"),
   R("d94-5", "scale", "1964-1974", "Les premiers préfets", "Paul Camous est préfet délégué du Val-de-Marne de 1964 à 1967, puis Lucien Lanier en est le préfet de 1967 à 1974.", "h94"),
+  Q("d94-4", "ballot", "Quel parti obtient 41,9 % des suffrages aux premières élections cantonales du Val-de-Marne, en 1967 ?", ["La SFIO", "Le PCF", "Les gaullistes", "Le MRP"], 1, "Le premier conseil général est élu en 1967 ; le PCF y obtient 41,9 % des suffrages exprimés.", "h94"),
   Q("d94-6", "ballot", "Qui remplace Gaston Viens à la présidence du conseil général en 1970 ?", ["Michel Germa", "Roland Nungesser", "Lucien Lanier", "Paul Camous"], 1, "En 1970, l'UDR Roland Nungesser devient président du conseil général à la place du communiste Gaston Viens.", "h94"),
+  R("d94-11", "train", "1969", "Les Halles partent à Rungis", "En 1969, les Halles de Paris déménagent au marché d'intérêt national de Rungis, dans le Val-de-Marne.", "xRungis"),
+  Q("d94-12", "coin", "Quels produits rejoignent le marché de Rungis en 1973 ?", ["Les produits carnés", "Les fleurs", "Les fruits et légumes", "Le poisson"], 0, "Les produits carnés rejoignent le marché de Rungis en 1973.", "xRungis"),
+  Q("d94-13", "sun", "À quels produits est consacré le pavillon construit à Rungis en 2016 ?", ["Aux produits de l'agriculture biologique", "Aux vins", "Aux produits de la mer", "Aux fleurs coupées"], 0, "En 2016, un nouveau pavillon est consacré aux produits issus de l'agriculture biologique certifiée.", "xRungis"),
 ]},
 "95": { cards: [
   R("d95-1", "bell", "1228-1235", "L'abbaye de Royaumont", "L'abbaye de Royaumont est construite entre 1228 et 1235 sous l'égide de Saint Louis. Elle reste cistercienne jusqu'à la Révolution.", "royaumont"),
