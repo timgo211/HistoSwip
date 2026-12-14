@@ -6,8 +6,8 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 - **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
-- **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 8 cartes chacun) et 5 territoires d'outre-mer, soit 767 cartes, dont 395 quiz.
-- Au total, 895 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 10 cartes chacun) et 5 territoires d'outre-mer, soit 771 cartes, dont 397 quiz.
+- Au total, 899 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
 ### Format des données (`data/main.json`)
@@ -54,7 +54,7 @@ Carte de France en SVG, sans dépendance externe : elle fonctionne hors ligne ap
 - `map-geo.json` : contours des 96 départements actuels (IGN Admin Express via france-geojson, Licence Ouverte), projetés en Lambert-93 et simplifiés. Ils sont stockés sous forme de **topologie** : chaque morceau de frontière (« arc ») n'existe qu'une fois et chaque département liste ses arcs. Régénération : `tools/build-map-geo.mjs`.
 - `map.json` :
   - `snapshots` : les **tracés clés** (35 dates, de la Préhistoire aux 13 régions de 2016). Chacun attribue chaque département actuel à une zone (province, département historique, région…) avec un statut (domaine royal, grand fief, anglais, hors du royaume, occupé…). Le tracé affiché est le dernier dont la date `from` est passée.
-  - `rulers` : chefs d'État datés ; `fiefs` : titulaires datés de chaque grand fief, date et texte de réunion à la Couronne ; `deptNames` : noms successifs des départements ; `prefects` : pour chaque région actuelle, premier préfet du département chef-lieu (1800) et premier préfet de région (1964, 1970 ou 2016), avec statut (`ok`, `deduit`, `partiel`, `vide`) ; `sources` : toutes les références.
+  - `rulers` : chefs d'État datés ; `fiefs` : titulaires datés de chaque grand fief, date et texte de réunion à la Couronne ; `deptNames` : noms successifs des départements ; `prefects` : pour chaque région actuelle, premier préfet du département chef-lieu (1800) et premier préfet de région (1964, 1970 ou 2016) et préfet de région en poste (`current`), avec statut (`ok`, `deduit`, `partiel`, `vide`) ; `sources` : toutes les références.
 
 **Tracés et infobulles sont indépendants.** Le dessin ne change qu'aux dates clés. Les infobulles et l'encart, eux, sont recalculés à chaque cran du curseur à partir des listes datées : passer d'Henri IV à Louis XIV garde le même tracé mais change le souverain, le titulaire du fief (Béarn, Lorraine, Savoie…) et les dates. Les frontières sont dessinées à partir des arcs : un arc est tracé s'il sépare deux zones, en gras s'il sépare deux pouvoirs différents. Une province dont le titulaire à la date est le roi est dessinée comme domaine royal.
 
