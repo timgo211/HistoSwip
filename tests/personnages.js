@@ -68,7 +68,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   // Navigation : 5 onglets, Personnages en 1 tap depuis l'Accueil
   ok((await p.$$eval('#tabbar [data-tab]', (x) => x.length)) === 5, 'barre du bas : 5 onglets');
   ok(await p.isVisible('#open-personnages'), 'Accueil : tuile Personnages visible');
-  ok(await p.isDisabled('.explore-tile[disabled]'), 'Accueil : tuile Lieux de mémoire « À venir »');
+  ok(await p.isVisible('#open-lieux') && !(await p.isDisabled('#open-lieux')), 'Accueil : tuile Lieux de mémoire active (lot 4)');
   await p.click('#tabbar [data-tab=frise]'); await p.waitForTimeout(500);
   await p.click('#tabbar [data-tab=home]'); await p.waitForTimeout(300);
   await p.click('#open-personnages'); await p.waitForTimeout(800);

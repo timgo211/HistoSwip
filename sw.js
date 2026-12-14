@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v17";
+const CACHE = "histoswip-v18";
 const ASSETS = [
   "./",
   "index.html",
@@ -23,6 +23,9 @@ const ASSETS = [
   "personnages.js",
   "personnages.css",
   "data/personnages.json",
+  "lieux.js",
+  "lieux.css",
+  "data/lieux.json",
   "regions.js",
   "map.js",
   "icons.js",
@@ -63,12 +66,47 @@ const ASSETS = [
   "assets/images/personnages/personnage-mitterrand.webp",
   "assets/images/personnages/personnage-simone-veil.webp",
   // personnages:end
+  // lieux:start (généré par tools/build-lieux.mjs)
+  "assets/images/lieux/lieu-lascaux.webp",
+  "assets/images/lieux/lieu-carnac.webp",
+  "assets/images/lieux/lieu-pont-du-gard.webp",
+  "assets/images/lieux/lieu-arenes-nimes.webp",
+  "assets/images/lieux/lieu-fourviere.webp",
+  "assets/images/lieux/lieu-alesia.webp",
+  "assets/images/lieux/lieu-vezelay.webp",
+  "assets/images/lieux/lieu-cluny.webp",
+  "assets/images/lieux/lieu-chartres.webp",
+  "assets/images/lieux/lieu-carcassonne.webp",
+  "assets/images/lieux/lieu-mont-saint-michel.webp",
+  "assets/images/lieux/lieu-saint-sernin.webp",
+  "assets/images/lieux/lieu-chateau-ducs-bretagne.webp",
+  "assets/images/lieux/lieu-bonifacio.webp",
+  "assets/images/lieux/lieu-chambord.webp",
+  "assets/images/lieux/lieu-chenonceau.webp",
+  "assets/images/lieux/lieu-fontainebleau.webp",
+  "assets/images/lieux/lieu-versailles.webp",
+  "assets/images/lieux/lieu-vaux-le-vicomte.webp",
+  "assets/images/lieux/lieu-pantheon.webp",
+  "assets/images/lieux/lieu-arc-de-triomphe.webp",
+  "assets/images/lieux/lieu-tour-eiffel.webp",
+  "assets/images/lieux/lieu-opera-garnier.webp",
+  "assets/images/lieux/lieu-sacre-coeur.webp",
+  "assets/images/lieux/lieu-familistere-guise.webp",
+  "assets/images/lieux/lieu-verdun.webp",
+  "assets/images/lieux/lieu-memorial-shoah.webp",
+  "assets/images/lieux/lieu-debarquement.webp",
+  "assets/images/lieux/lieu-centre-pompidou.webp",
+  "assets/images/lieux/lieu-mucem.webp",
+  "assets/images/lieux/lieu-memorial-acte.webp",
+  // lieux:end
 ];
 // Portraits servis depuis Wikimedia (statut « externe ») : mis en cache à l'installation,
 // sans bloquer celle-ci si Wikimedia ne répond pas. Liste générée par tools/build-personnages.mjs.
 const EXTERNAL = [
   // externes:start
   // externes:end
+  // externes-lieux:start
+  // externes-lieux:end
 ];
 
 self.addEventListener("install", (event) => {

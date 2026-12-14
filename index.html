@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="batailles.css">
   <link rel="stylesheet" href="frise.css">
   <link rel="stylesheet" href="personnages.css">
+  <link rel="stylesheet" href="lieux.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -55,9 +56,9 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C4 15 20 15 20 21"/></svg>
           <span><b>Personnages</b><small id="explore-pe-sub">30 figures de l'Histoire de France</small></span>
         </button>
-        <button class="explore-tile" type="button" disabled aria-describedby="explore-lieux-sub">
+        <button id="open-lieux" class="explore-tile" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 L20 21 M6 21 L6 10 M18 21 L18 10 M10 21 L10 10 M14 21 L14 10 M3 10 L12 4 L21 10Z"/></svg>
-          <span><b>Lieux de mémoire</b><small id="explore-lieux-sub">À venir</small></span>
+          <span><b>Lieux de mémoire</b><small id="explore-lieux-sub">31 lieux, de Lascaux au MuCEM</small></span>
         </button>
       </div>
     </section>
@@ -360,6 +361,42 @@
     <div id="pe-details"></div>
   </section>
 
+  <!-- Lieux de mémoire (lot 4) : ouverts depuis la tuile de l'Accueil -->
+  <section id="lieux-screen" class="screen pe-screen" hidden aria-labelledby="lieux-h">
+    <div class="sources-top">
+      <button id="close-lieux" class="icon-btn" type="button" aria-label="Retour à l'accueil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <h2 id="lieux-h">Lieux de mémoire</h2>
+    </div>
+    <p class="reg-intro">Des grottes de la Préhistoire aux mémoriaux du XXe siècle, les lieux qui racontent l'Histoire de France. Touchez une photo pour ouvrir la fiche.</p>
+    <p class="map-error" id="lieux-error" hidden>Impossible de charger les lieux. Lancez l'app via un serveur web (voir README).</p>
+    <label class="visually-hidden" for="li-q">Rechercher un lieu par son nom ou sa commune</label>
+    <input type="search" id="li-q" class="pe-search" placeholder="Rechercher un lieu, une ville…" autocomplete="off" enterkeyhint="search">
+    <div class="chip-row" id="li-f-epoques" role="group" aria-label="Filtrer par époque"></div>
+    <div class="chip-row" id="li-f-types" role="group" aria-label="Filtrer par type de lieu"></div>
+    <label class="li-select-label" for="li-region">Région</label>
+    <select id="li-region" class="pe-search li-select"></select>
+    <div class="pe-countrow">
+      <p class="fr-count" id="li-count" role="status" tabindex="-1"></p>
+      <button type="button" class="link-btn muted" id="li-reset" hidden>Effacer les filtres</button>
+    </div>
+    <ul class="pe-grid li-grid" id="li-grid"></ul>
+    <p class="start-hint" id="li-empty" hidden>Aucun lieu ne correspond à ces filtres.</p>
+  </section>
+
+  <section id="lieu-screen" class="screen pe-screen" hidden aria-labelledby="li-name">
+    <div class="sources-top">
+      <button id="close-lieu" class="icon-btn" type="button" aria-label="Retour">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <span class="bat-era" id="li-era"></span>
+    </div>
+    <header class="li-head" id="li-head"></header>
+    <article class="pe-story" id="li-story" data-audio-scope aria-label="Récit"></article>
+    <div id="li-details"></div>
+  </section>
+
   <!-- Barre d'onglets -->
   <nav id="tabbar" class="tabbar" aria-label="Navigation principale" hidden>
     <button type="button" data-tab="home">
@@ -392,6 +429,7 @@
   <script src="batailles.js"></script>
   <script src="frise.js"></script>
   <script src="personnages.js"></script>
+  <script src="lieux.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
