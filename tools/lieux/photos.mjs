@@ -6,12 +6,12 @@
 // Lu par tools/fetch-portraits.mjs --lieux, qui télécharge, compresse en WEBP (400 px, 40 Ko)
 // et note les crédits dans tools/lieux/credits.json. Voir README, section Lieux de mémoire.
 export default [
-  { id: "lascaux", wiki: "Grotte de Lascaux", fichier: "Lascaux II, Salle des taureaux-4970.jpg" },
+  { id: "lascaux", wiki: "Grotte de Lascaux", fichier: "Lascaux II, Salle des taureaux-4970.jpg", raison: "La grotte est fermée au public depuis 1963 et l'image de l'article avait un auteur et une licence ambigus (« X » ; domaine public, mais citation exigée). Retenue : photo du fac-similé Lascaux II, signalé dans la légende." },
   { id: "carnac", wiki: "Alignements de Carnac" },
   { id: "pont-du-gard", wiki: "Pont du Gard" },
   { id: "arenes-nimes", wiki: "Arènes de Nîmes" },
   { id: "fourviere", wiki: "Théâtre antique de Lyon" },
-  { id: "alesia", wiki: "Alésia", fichier: "Alise-Sainte-Reine statue Vercingetorix par Millet large.jpg" },
+  { id: "alesia", wiki: "Alésia", fichier: "Alise-Sainte-Reine statue Vercingetorix par Millet large.jpg", raison: "L'article Wikipédia n'a pas d'image principale. Retenue : photo actuelle de la statue de Vercingétorix (Aimé Millet, 1865), élevée sur le site." },
   { id: "vezelay", wiki: "Basilique Sainte-Marie-Madeleine de Vézelay" },
   { id: "cluny", wiki: "Abbaye de Cluny" },
   { id: "chartres", wiki: "Cathédrale Notre-Dame de Chartres" },
@@ -32,9 +32,9 @@ export default [
   { id: "sacre-coeur", wiki: "Basilique du Sacré-Cœur de Montmartre" },
   { id: "familistere-guise", wiki: "Familistère de Guise" },
   { id: "verdun", wiki: "Mémorial de Verdun" },
-  { id: "memorial-shoah", wiki: "Mémorial de la Shoah", fichier: "Wall of names, Memorial of the Shoah, Paris.jpg" },
-  { id: "debarquement", wiki: "Omaha Beach", fichier: "Omaha Beach secteurs charlie et dog green.JPG" },
-  { id: "centre-pompidou", wiki: "Centre Pompidou", fichier: "Centre Georges Pompidou en 2016.jpg" },
-  { id: "mucem", wiki: "Musée des Civilisations de l'Europe et de la Méditerranée", fichier: "Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg" },
+  { id: "memorial-shoah", wiki: "Mémorial de la Shoah", fichier: "Wall of names, Memorial of the Shoah, Paris.jpg", raison: "L'image de l'article est le logo de l'institution. Retenue : photo actuelle du mur des Noms." },
+  { id: "debarquement", wiki: "Omaha Beach", fichier: "Omaha Beach secteurs charlie et dog green.JPG", raison: "L'image de l'article est une photo d'archive de juin 1944, alors qu'une photo actuelle existe (priorité 1) : vue actuelle d'Omaha Beach (secteurs Charlie et Dog Green). Retenue : photo de l'article est une photo d'archive de juin 1944, alors qu'une photo actuelle existe (priorité 1) : vue actuelle d'Omaha Beach (secteurs Charlie et Dog Green)." },
+  { id: "centre-pompidou", wiki: "Centre Pompidou", fichier: "Centre Georges Pompidou en 2016.jpg", raison: "L'image de l'article est le logo du Centre. Retenue : photo actuelle du bâtiment dans Paris." },
+  { id: "mucem", wiki: "Musée des Civilisations de l'Europe et de la Méditerranée", fichier: "Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg", raison: "Le fichier de l'image de l'article n'existe plus sur Wikimedia Commons. Retenue : photo actuelle du fort Saint-Jean, qui fait partie du musée." },
   { id: "memorial-acte", wiki: "Mémorial ACTe" },
 ];
