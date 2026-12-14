@@ -1990,9 +1990,9 @@
    "contexte": "Le 14 mai 1610, rue de la Ferronnerie à Paris, Henri IV est poignardé dans son carrosse par François Ravaillac. Son fils Louis XIII n'a que huit ans.",
    "source": {
     "fiche": "accueil:rel-3",
-    "cle": "larousse-henri-iv",
-    "label": "« Henri IV », Encyclopédie Larousse",
-    "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595"
+    "cle": "henriIV",
+    "label": "« Assassinat d'Henri IV », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV"
    },
    "icone": "dagger"
   },

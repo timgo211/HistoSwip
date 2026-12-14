@@ -72,10 +72,9 @@
       "url": "https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805",
       "kind": "encyclopédie"
     },
-    "larousse-carolingiens": {
-      "label": "« Carolingiens », Encyclopédie Larousse",
-      "url": "https://www.larousse.fr/encyclopedie/groupe-personnage/Carolingiens/111832",
-      "kind": "encyclopédie"
+    "verdun843": {
+      "label": "« Traité de Verdun », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun"
     },
     "huguesCapet": {
       "label": "« Hugues Capet », Wikipédia (fr)",
@@ -190,6 +189,10 @@
       "label": "« Henri IV », Encyclopédie Larousse",
       "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595",
       "kind": "encyclopédie"
+    },
+    "henriIV": {
+      "label": "« Assassinat d'Henri IV », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV"
     },
     "regnes": {
       "label": "« Liste des règnes français par durée », Wikipédia (fr)",
@@ -721,7 +724,7 @@
           ],
           "answer": 1,
           "explanation": "Le traité de Verdun partage l'empire entre Lothaire, Louis le Germanique et Charles le Chauve, petits-fils de Charlemagne. La part de Charles, à l'ouest, préfigure la France.",
-          "source": "larousse-carolingiens"
+          "source": "verdun843"
         }
       ]
     },
@@ -1270,7 +1273,7 @@
           "date": "1610",
           "title": "La mort d'Henri IV",
           "text": "Le 14 mai 1610, rue de la Ferronnerie à Paris, Henri IV est poignardé dans son carrosse par François Ravaillac. Son fils Louis XIII n'a que huit ans.",
-          "source": "larousse-henri-iv"
+          "source": "henriIV"
         },
         {
           "type": "quiz",
@@ -1285,7 +1288,7 @@
           ],
           "answer": 2,
           "explanation": "Henri IV a été assassiné par François Ravaillac le 14 mai 1610. Jacques Clément avait tué Henri III en 1589.",
-          "source": "larousse-henri-iv"
+          "source": "henriIV"
         }
       ]
     },
@@ -1720,7 +1723,7 @@
           ],
           "answer": 1,
           "explanation": "Le pape Pie VII se déplace à Paris pour le sacre du 2 décembre 1804.",
-          "source": "larousse-napoleon"
+          "source": "sacre"
         },
         {
           "type": "recit",

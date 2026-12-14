@@ -6,7 +6,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 
 | Onglet | Cartes | dont quiz | Sources distinctes |
 |---|---:|---:|---:|
-| Accueil (15 périodes) | 128 | 84 | 84 |
+| Accueil (15 périodes) | 128 | 84 | 85 |
 | Carte (infobulles, pas de cartes de quiz) | — | — | 93 |
 | Régions : vues d'ensemble des 13 régions | 130 | — | — |
 | Régions : 96 départements sur 96 | 695 | — | — |
@@ -125,7 +125,7 @@ Généré par `node tools/build-sources-accueil.mjs` à partir de `data/main.jso
 - [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-q5, fra-q3, fra-q4
 - [« Carolingiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Carolingiens) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-q6, fra-q7
 - [« Charlemagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805) : fra-3
-- [« Carolingiens », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/groupe-personnage/Carolingiens/111832) : fra-q2
+- [« Traité de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-q2
 
 ### Les premiers Capétiens (987 – 1328)
 
@@ -162,7 +162,8 @@ Généré par `node tools/build-sources-accueil.mjs` à partir de `data/main.jso
 - [« la Saint-Barthélemy », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107) : rel-1
 - [« guerres de Religion », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerres_de_Religion/140624) : rel-q3, rel-q4
 - [« édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720) : rel-2, rel-q1
-- [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595) : rel-q5, rel-q6, rel-q7, rel-3, rel-q2
+- [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595) : rel-q5, rel-q6, rel-q7
+- [« Assassinat d'Henri IV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : rel-3, rel-q2
 
 ### Le Grand Siècle (1643 – 1715)
 
@@ -193,8 +194,8 @@ Généré par `node tools/build-sources-accueil.mjs` à partir de `data/main.jso
 ### Napoléon (1799 – 1815)
 
 - [« Code civil (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Code_civil_(France)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-1
-- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) : emp-q3, emp-q4, emp-q1, emp-q2
-- [« Le Sacre de Napoléon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-2
+- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) : emp-q3, emp-q4, emp-q2
+- [« Le Sacre de Napoléon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-2, emp-q1
 - [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-q5
 - [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-3
 
@@ -237,12 +238,12 @@ Méthode : pour chaque carte, la notice Larousse, Universalis ou le site institu
 
 | Onglet | Analysées | Source remplacée | Restées sur Wikipédia | Déjà hors Wikipédia |
 |---|---:|---:|---:|---:|
-| Accueil (cartes) | 128 | 59 | 68 | 1 |
+| Accueil (cartes) | 128 | 55 | 72 | 1 |
 | Batailles (étapes) | 30 sur 100 | 0 | 30 | 70 |
-| Frise (événements issus de l'Accueil, suivent leur fiche) | 35 | 17 | 18 | — |
+| Frise (événements issus de l'Accueil, suivent leur fiche) | 35 | 16 | 19 | — |
 | Personnages, Lieux, Régions | non traités (V3.1b) | — | — | — |
 
-Nouvelles sources (37) :
+Nouvelles sources (36) :
 
 - [Décision 38 COM 8B.32, « Grotte ornée du Pont d'Arc, dite grotte Chauvet-Pont d'Arc, Ardèche », Comité du patrimoine mondial de l'Unesco (en anglais)](https://whc.unesco.org/en/decisions/6118/) (institution) : pre-q1
 - [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715) (encyclopédie) : gau-1
@@ -250,7 +251,6 @@ Nouvelles sources (37) :
 - [« Lyon », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/wd/130800) (encyclopédie) : gau-2
 - [César et Aulus Hirtius, La Guerre des Gaules, livre VIII, préface d'Hirtius (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VIII) (source antique) : gau-q4
 - [« Charlemagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805) (encyclopédie) : fra-3
-- [« Carolingiens », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/groupe-personnage/Carolingiens/111832) (encyclopédie) : fra-q2
 - [« Hugues Ier Capet », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Hugues_I_er_Capet/124401) (encyclopédie) : cap-q1
 - [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899) (encyclopédie) : cap-q2
 - [« Louis IX ou Saint Louis », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_IX/130421) (encyclopédie) : cap-3, cap-q4
@@ -263,7 +263,7 @@ Nouvelles sources (37) :
 - [« François Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/wd/120185) (encyclopédie) : ren-q4
 - [« la Saint-Barthélemy », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107) (encyclopédie) : rel-1
 - [« édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720) (encyclopédie) : rel-2, rel-q1
-- [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595) (encyclopédie) : rel-q5, rel-q6, rel-q7, rel-3, rel-q2
+- [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595) (encyclopédie) : rel-q5, rel-q6, rel-q7
 - [« guerres de Religion », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerres_de_Religion/140624) (encyclopédie) : rel-q3, rel-q4
 - [« Louis XIV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XIV/130427) (encyclopédie) : lxiv-q3
 - [« château de Versailles », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/ch%C3%A2teau_de_Versailles/148666) (encyclopédie) : lxiv-q6
@@ -272,7 +272,7 @@ Nouvelles sources (37) :
 - [« Paris (traité de) [1763] », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/923) (dictionnaire historique) : lum-q3
 - [« Révolution française, 1789-1799 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733) (encyclopédie) : lum-3, rev-q3
 - [« Louis XVI », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XVI/130432) (encyclopédie) : rev-3, rev-q2
-- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) (encyclopédie) : emp-q3, emp-q4, emp-q1, emp-q2
+- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) (encyclopédie) : emp-q3, emp-q4, emp-q2
 - [« journées de juillet 1830 ou les Trois Glorieuses », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/journ%C3%A9es_de_juillet_1830/126253) (encyclopédie) : xix-1, xix-q3
 - [« 9 décembre 1905 : la loi de séparation des Églises et de l'État », Assemblée nationale (histoire et patrimoine)](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-loi-de-separation-des-eglises-et-de-l-etat) (institution) : xix-q2
 - [« Première Guerre mondiale », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Premi%C3%A8re_Guerre_mondiale/122569) (encyclopédie) : gg-q5
@@ -304,6 +304,7 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 - **fra-q3** (quiz : En 486, contre qui Clovis remporte-t-il la bataille de Soissons ?) : Larousse (Clovis) : Soissons (486), mais pas le « contrôle du nord de la Gaule ».
 - **fra-q4** (quiz : Quelle victoire de 507 permet à Clovis de chasser les Wisigoths de la majeure partie de la Gaule ?) : Larousse (Clovis) : Vouillé (507) et Alaric II, mais pas « la majeure partie de la Gaule ».
 - **fra-q7** (quiz : Dans quelle ville Charlemagne avait-il établi sa cour ?) : Larousse (Charlemagne) : cour à Aix-la-Chapelle, sans « aujourd'hui en Allemagne ».
+- **fra-q2** (quiz : En 843, le traité de Verdun partage l'empire carolingien entre…) : Larousse (Carolingiens) : traité de Verdun (843) et les trois parts, mais ni « petits-fils de Charlemagne », ni le lien explicite de Lothaire et de Louis le Germanique avec Louis le Pieux (re-vérifié le 14/12, remis sur Wikipédia).
 - **cap-1** (Hugues Capet) : Larousse (Hugues Capet) : « élu roi » sans « roi des Francs ».
 - **cap-q3** (quiz : Quelle grande province Philippe Auguste rattache-t-il au domaine royal en 1204 ?) : Larousse (Philippe Auguste, Château-Gaillard) : chute de Château-Gaillard (1204), pas la prise de Rouen.
 - **cap-2** (Bouvines) : Larousse (Bouvines) et Universalis : pas « près de Lille ».
@@ -318,6 +319,8 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 - **ren-q6** (quiz : Quelle œuvre célèbre Léonard de Vinci apporte-t-il avec lui en France ?) : Larousse (Léonard de Vinci, François Ier) : la Joconde n'est pas citée.
 - **ren-3** (Le français, langue du droit) : Larousse (Villers-Cotterêts) : rien sur les articles toujours en vigueur ; Légifrance bloqué.
 - **ren-q7** (quiz : Quel roi meurt en 1559 d'une blessure à l'œil reçue lors d'un tournoi ?) : Larousse (Henri II) : coup de lance de Montgomery, sans la blessure à l'œil.
+- **rel-3** (La mort d'Henri IV) : Larousse (Henri IV) : rue de la Ferronnerie, carrosse, Ravaillac, mais l'attentat n'est pas daté (seul « Le 14 mai, Henri IV décide d'aller rendre visite à Sully »), Paris n'est pas écrit et l'âge de Louis XIII se déduit de sa date de naissance (re-vérifié le 14/12, remis sur Wikipédia).
+- **rel-q2** (quiz : Qui a assassiné Henri IV ?) : Larousse (Henri IV) : Ravaillac et Jacques Clément (1589), mais la date du 14 mai 1610 n'est pas donnée pour l'attentat (re-vérifié le 14/12, remis sur Wikipédia).
 - **lxiv-1** (Le plus long règne) : Larousse (Louis XIV) : « roi à cinq ans » (la carte dit 4 ans, exact d'après la date de naissance) et pas « le plus long règne ».
 - **lxiv-q4** (quiz : Quel cardinal gouverne aux côtés de la régente Anne d'Autriche ?) : Larousse (Louis XIV) : Mazarin gouverne de 1643 à 1661, sans Anne d'Autriche ni « Premier ministre ».
 - **lxiv-q1** (quiz : Combien d'années a duré le règne de Louis XIV ?) : Larousse (Louis XIV) : 72 ans, sans le record.
@@ -334,6 +337,7 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 - **emp-1** (Le Code civil) : Larousse (Code civil) : « promulgué en 1804 (30 ventôse an XII) », sans le 21 mars ; Fondation Napoléon : « regroupe », pas « unifie », ni « profondément remanié ».
 - **emp-2** (Le sacre) : Larousse (Napoléon Ier) : le peintre David n'est pas cité.
 - **emp-q5** (quiz : Quelle victoire de 1805 est surnommée la « bataille des Trois Empereurs » ?) : Larousse (Napoléon Ier) : pas l'expression « bataille des Trois Empereurs ».
+- **emp-q1** (quiz : Quel pape assiste au sacre de Napoléon ?) : Larousse (Napoléon Ier) : sacré par Pie VII à Notre-Dame le 2 décembre 1804, mais pas « se déplace à Paris » (re-vérifié le 14/12, remis sur Wikipédia).
 - **emp-3** (Waterloo) : Larousse (Napoléon Ier) : 18 juin 1815, Wellington et Blücher, sans « près de Bruxelles ».
 - **xix-2** (L'abolition de l'esclavage) : Larousse (Schœlcher) et Sénat : décret du 27 avril préparé par Schœlcher, sans « gouvernement provisoire » (titres de Schœlcher divergents, voir « À vérifier »).
 - **xix-q1** (quiz : Quel homme politique a porté le décret d'abolition de l'esclavage de 1848 ?) : Larousse : « sous-secrétaire d'État à la Marine » ; Sénat : « aux colonies, dans le ministère de la Marine » ; aucun ne donne le titre de la carte.
