@@ -51,10 +51,18 @@
     "affichage": "Il y a environ 28 000 ans"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de L'homme de Cro-Magnon",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-cro-magnon.webp",
+    "largeur": 300,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Crâne de l’Homme de Cro-Magnon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A2ne_de_l%E2%80%99Homme_de_Cro-Magnon.jpg",
+    "auteur": "Zpanpana",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "photo 2019",
+    "alt": "Photographie du crâne fossile de Cro-Magnon 1, un Homo sapiens d'il y a environ 28 000 ans",
+    "legende": "Crâne de Cro-Magnon 1, dit « le Vieillard » (Muséum national d'histoire naturelle), Zpanpana, photo 2019 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -132,10 +140,18 @@
     "affichage": "52 av. J.-C."
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Vercingétorix",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-vercingetorix.webp",
+    "largeur": 300,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Vercingétorix statère Gallica avers.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg",
+    "auteur": "Monnayage arverne",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 52 av. J.-C.",
+    "alt": "Pièce d'or gauloise montrant une tête stylisée tournée vers la gauche et l'inscription VERCINGETORIXS",
+    "legende": "Statère d'or au nom de Vercingétorix, Monnayage arverne, vers 52 av. J.-C. (Public domain)"
    },
    "etapes": [
     {
@@ -239,10 +255,18 @@
     "affichage": "Vers 481"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Clovis Ier",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-clovis.webp",
+    "largeur": 177,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Saint Remy baptise Clovis détail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Remy_baptise_Clovis_d%C3%A9tail.jpg",
+    "auteur": "Atelier de Reims",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "IXe siècle",
+    "alt": "Plaque d'ivoire sculptée : un évêque baptise Clovis, debout dans la cuve baptismale, tandis qu'une colombe apporte l'ampoule d'huile sainte",
+    "legende": "Le baptême de Clovis par saint Remi, plaque d'ivoire de Reims, Atelier de Reims, IXe siècle (Public domain)"
    },
    "etapes": [
     {
@@ -338,10 +362,18 @@
     "affichage": "768"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Charlemagne",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-charlemagne.webp",
+    "largeur": 300,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Charlemagne denier Mayence 812 814.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg",
+    "auteur": "Atelier monétaire de Mayence",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "812-814",
+    "alt": "Pièce d'argent montrant le profil de Charlemagne couronné de laurier, à la manière des empereurs romains",
+    "legende": "Denier de Charlemagne frappé à Mayence, Atelier monétaire de Mayence, 812-814 (Public domain)"
    },
    "etapes": [
     {
@@ -428,10 +460,18 @@
     "affichage": "1152"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Aliénor d'Aquitaine",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-alienor.webp",
+    "largeur": 300,
+    "hauteur": 200,
+    "statut": "local",
+    "fichier": "Gisant d'Aliénor d'Aquitaine à l'abbaye de Fontevraud.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gisant_d%27Ali%C3%A9nor_d%27Aquitaine_%C3%A0_l%27abbaye_de_Fontevraud.jpg",
+    "auteur": "ElanorGamgee",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "photo 2007",
+    "alt": "Statue funéraire peinte d'Aliénor d'Aquitaine, allongée, couronnée, tenant un livre ouvert",
+    "legende": "Gisant d'Aliénor d'Aquitaine, abbaye de Fontevraud, ElanorGamgee, photo 2007 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -529,12 +569,12 @@
     "statut": "local",
     "fichier": "Sceau de Philippe Auguste. - Archives Nationales - SC-D157.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
-    "auteur": "This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France .",
+    "auteur": "Archives nationales",
     "licence": "Public domain",
     "licenceUrl": null,
-    "date": "1180 date QS:P571,+1180-00-00T00:00:00Z/9",
-    "alt": "Portrait de Philippe Auguste",
-    "legende": "This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France ., 1180 (Public domain)"
+    "date": "1180",
+    "alt": "Sceau rond en cire montrant le roi assis sur son trône, couronné, tenant un sceptre et une fleur de lys",
+    "legende": "Sceau de Philippe Auguste (moulage, Archives nationales), Archives nationales, 1180 (Public domain)"
    },
    "etapes": [
     {
@@ -637,12 +677,12 @@
     "statut": "local",
     "fichier": "Saintlouis (cropped).jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
-    "auteur": "Anonymous Unknown author",
+    "auteur": "Enlumineur anonyme",
     "licence": "Public domain",
     "licenceUrl": null,
-    "date": "13 th century date QS:P,+1250-00-00T00:00:00Z/7",
-    "alt": "Portrait de Saint Louis",
-    "legende": "Anonymous Unknown author, 1250 (Public domain)"
+    "date": "XIIIe siècle",
+    "alt": "Enluminure médiévale représentant le roi Louis IX couronné",
+    "legende": "Saint Louis dans un manuscrit du XIIIe siècle (Morgan Library), Enlumineur anonyme, XIIIe siècle (Public domain)"
    },
    "etapes": [
     {
@@ -737,9 +777,9 @@
     "auteur": "Clément de Fauquembergue",
     "licence": "Public domain",
     "licenceUrl": null,
-    "date": "1429-05-10",
-    "alt": "Portrait de Jeanne d'Arc",
-    "legende": "Clément de Fauquembergue, 1429 (Public domain)"
+    "date": "10 mai 1429",
+    "alt": "Croquis à la plume d'une jeune femme aux cheveux longs, tenant une épée et un étendard, dessiné en marge d'un registre",
+    "legende": "Dessin en marge du registre du Parlement de Paris, le seul de son vivant (elle n'y a pas posé), Clément de Fauquembergue, 10 mai 1429 (Public domain)"
    },
    "etapes": [
     {
@@ -831,10 +871,18 @@
     "affichage": "1er janvier 1515"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de François Ier",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-francois-ier.webp",
+    "largeur": 300,
+    "hauteur": 388,
+    "statut": "local",
+    "fichier": "François Ier Louvre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg",
+    "auteur": "Jean Clouet",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 1527-1530",
+    "alt": "Portrait peint de François Ier en buste, barbu, coiffé d'un chapeau noir à plumes, vêtu d'un pourpoint richement brodé",
+    "legende": "Portrait de François Ier (musée du Louvre), Jean Clouet, vers 1527-1530 (Public domain)"
    },
    "etapes": [
     {
@@ -931,10 +979,18 @@
     "affichage": "1534"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Jacques Cartier",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-jacques-cartier.webp",
+    "largeur": 298,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Jacques Cartier 1851-1852.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg",
+    "auteur": "Théophile Hamel",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "1844 (aucun portrait de son vivant)",
+    "alt": "Portrait peint d'un homme barbu de profil, coiffé d'une toque, regardant vers la droite",
+    "legende": "Portrait imaginaire de Jacques Cartier, d'après François Riss, Théophile Hamel, 1844 (aucun portrait de son vivant) (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -1018,10 +1074,18 @@
     "affichage": "2 août 1589"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Henri IV",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-henri-iv.webp",
+    "largeur": 300,
+    "hauteur": 386,
+    "statut": "local",
+    "fichier": "Henri IV portant la croix du Saint-Esprit - Frans Pourbus le Jeune.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Henri_IV_portant_la_croix_du_Saint-Esprit_-_Frans_Pourbus_le_Jeune.jpg",
+    "auteur": "Frans Pourbus le Jeune",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "avant 1622",
+    "alt": "Portrait peint d'Henri IV en buste, barbe grise, en armure, portant l'écharpe blanche et la croix de l'ordre du Saint-Esprit",
+    "legende": "Henri IV portant la croix du Saint-Esprit, Frans Pourbus le Jeune, avant 1622 (Public domain)"
    },
    "etapes": [
     {
@@ -1107,10 +1171,18 @@
     "affichage": "1624"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Richelieu",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-richelieu.webp",
+    "largeur": 269,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Cardinal de Richelieu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cardinal_de_Richelieu.jpg",
+    "auteur": "Philippe de Champaigne",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 1633-1640",
+    "alt": "Portrait en pied du cardinal de Richelieu en robe rouge, tenant sa barrette à la main",
+    "legende": "Le cardinal de Richelieu en pied, Philippe de Champaigne, vers 1633-1640 (Public domain)"
    },
    "etapes": [
     {
@@ -1192,10 +1264,18 @@
     "affichage": "1665"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Colbert",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-colbert.webp",
+    "largeur": 300,
+    "hauteur": 383,
+    "statut": "local",
+    "fichier": "Colbert1666.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Colbert1666.jpg",
+    "auteur": "Philippe de Champaigne",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1655",
+    "alt": "Portrait peint de Colbert en buste, cheveux longs bruns, col blanc, vêtu de noir",
+    "legende": "Portrait de Jean-Baptiste Colbert, Philippe de Champaigne, 1655 (Public domain)"
    },
    "etapes": [
     {
@@ -1285,10 +1365,18 @@
     "affichage": "1658"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Molière",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-moliere.webp",
+    "largeur": 300,
+    "hauteur": 375,
+    "statut": "local",
+    "fichier": "Molière - Nicolas Mignard (1658).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moli%C3%A8re_-_Nicolas_Mignard_(1658).jpg",
+    "auteur": "Nicolas Mignard",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1658",
+    "alt": "Portrait peint de Molière, moustache fine, couronné de laurier, vêtu d'un costume à l'antique",
+    "legende": "Molière en costume de César dans La Mort de Pompée (musée Carnavalet), Nicolas Mignard, 1658 (Public domain)"
    },
    "etapes": [
     {
@@ -1371,10 +1459,18 @@
     "affichage": "9 mars 1661"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Louis XIV",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-louis-xiv.webp",
+    "largeur": 287,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Portrait of Louis XIV of France in Coronation Robes (by Hyacinthe Rigaud) - Louvre Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg",
+    "auteur": "Hyacinthe Rigaud",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1701",
+    "alt": "Portrait en pied de Louis XIV âgé, perruque, manteau bleu fleurdelisé doublé d'hermine, épée et sceptre",
+    "legende": "Louis XIV en costume de sacre (musée du Louvre), Hyacinthe Rigaud, 1701 (Public domain)"
    },
    "etapes": [
     {
@@ -1477,10 +1573,18 @@
     "affichage": "1763"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Voltaire",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-voltaire.webp",
+    "largeur": 300,
+    "hauteur": 375,
+    "statut": "local",
+    "fichier": "Atelier de Nicolas de Largillière, portrait de Voltaire, détail (musée Carnavalet) -002.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re,_portrait_de_Voltaire,_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg",
+    "auteur": "Atelier de Nicolas de Largillière",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 1718-1724",
+    "alt": "Portrait peint de Voltaire jeune, perruque poudrée, souriant, en habit rouge",
+    "legende": "Voltaire jeune (musée Carnavalet), Atelier de Nicolas de Largillière, vers 1718-1724 (Public domain)"
    },
    "etapes": [
     {
@@ -1567,10 +1671,18 @@
     "affichage": "15 juillet 1789"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de La Fayette",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-lafayette.webp",
+    "largeur": 284,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Gilbert du Motier Marquis de Lafayette.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.jpg",
+    "auteur": "Joseph-Désiré Court",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1834",
+    "alt": "Portrait peint de La Fayette jeune en uniforme bleu à épaulettes dorées, l'épée au côté",
+    "legende": "Portrait du marquis de La Fayette en uniforme, Joseph-Désiré Court, 1834 (Public domain)"
    },
    "etapes": [
     {
@@ -1652,10 +1764,18 @@
     "affichage": "27 juillet 1793"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Robespierre",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-robespierre.webp",
+    "largeur": 300,
+    "hauteur": 371,
+    "statut": "local",
+    "fichier": "Robespierre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Robespierre.jpg",
+    "auteur": "Peintre non identifié",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "vers 1790",
+    "alt": "Portrait peint de Robespierre en buste, perruque poudrée, habit rayé et jabot blanc",
+    "legende": "Portrait de Robespierre, Peintre non identifié, vers 1790 (CC0)"
    },
    "etapes": [
     {
@@ -1738,10 +1858,18 @@
     "affichage": "Septembre 1791"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Olympe de Gouges",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-olympe-de-gouges.webp",
+    "largeur": 299,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Olympe de Gouges.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png",
+    "auteur": "Alexandre Kucharski",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "XVIIIe siècle",
+    "alt": "Portrait d'une femme aux cheveux poudrés et bouclés, vêtue d'une robe claire, le regard tourné vers le spectateur",
+    "legende": "Portrait d'Olympe de Gouges, Alexandre Kucharski, XVIIIe siècle (Public domain)"
    },
    "etapes": [
     {
@@ -1823,10 +1951,18 @@
     "affichage": "9 mars 1796"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Joséphine de Beauharnais",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-josephine.webp",
+    "largeur": 295,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Baron François Gérard - Joséphine in coronation costume - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baron_Fran%C3%A7ois_G%C3%A9rard_-_Jos%C3%A9phine_in_coronation_costume_-_Google_Art_Project.jpg",
+    "auteur": "François Gérard",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1807-1808",
+    "alt": "Portrait de l'impératrice Joséphine en robe de cour blanche brodée d'or, coiffée d'un diadème, assise",
+    "legende": "Joséphine en costume du sacre, François Gérard, 1807-1808 (Public domain)"
    },
    "etapes": [
     {
@@ -1910,10 +2046,18 @@
     "affichage": "18 brumaire an VIII (9 novembre 1799)"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Napoléon Bonaparte",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-napoleon.webp",
+    "largeur": 240,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project_2.jpg",
+    "auteur": "Jacques-Louis David",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1812",
+    "alt": "Portrait en pied de Napoléon debout en uniforme bleu, la main dans le gilet, près d'un bureau et d'une horloge",
+    "legende": "L'empereur Napoléon dans son cabinet de travail aux Tuileries, Jacques-Louis David, 1812 (Public domain)"
    },
    "etapes": [
     {
@@ -2023,10 +2167,18 @@
     "affichage": "1862"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Victor Hugo",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-victor-hugo.webp",
+    "largeur": 300,
+    "hauteur": 399,
+    "statut": "local",
+    "fichier": "Victor Hugo 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg",
+    "auteur": "Nadar",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 1884",
+    "alt": "Photographie en noir et blanc de Victor Hugo âgé, cheveux et barbe blancs, en buste",
+    "legende": "Portrait de Victor Hugo, Nadar, vers 1884 (Public domain)"
    },
    "etapes": [
     {
@@ -2108,10 +2260,18 @@
     "affichage": "10 décembre 1848"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Napoléon III",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-napoleon-iii.webp",
+    "largeur": 275,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Napoléon III par Jean Hippolyte Flandrin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_III_par_Jean_Hippolyte_Flandrin.jpg",
+    "auteur": "Hippolyte Flandrin",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1862",
+    "alt": "Portrait en pied de Napoléon III en uniforme d'officier général, moustache et barbiche, debout près d'une table",
+    "legende": "Napoléon III dans son grand cabinet des Tuileries, Hippolyte Flandrin, 1862 (Public domain)"
    },
    "etapes": [
     {
@@ -2207,10 +2367,18 @@
     "affichage": "6 juillet 1885"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Louis Pasteur",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-pasteur.webp",
+    "largeur": 284,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Louis Pasteur (1822 - 1895), microbiologist and chemist Wellcome V0026980.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg",
+    "auteur": "Paul Nadar",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": null,
+    "alt": "Photographie en noir et blanc de Louis Pasteur, barbe grise, en costume sombre, regard de face",
+    "legende": "Portrait de Louis Pasteur, Paul Nadar (Public domain)"
    },
    "etapes": [
     {
@@ -2298,12 +2466,12 @@
     "statut": "local",
     "fichier": "Julesferry.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Julesferry.jpg",
-    "auteur": "Auteur inconnu",
+    "auteur": "Photographe inconnu",
     "licence": "Public domain",
     "licenceUrl": null,
     "date": null,
-    "alt": "Portrait de Jules Ferry",
-    "legende": "Auteur inconnu (Public domain)"
+    "alt": "Photographie en noir et blanc de Jules Ferry, favoris épais, en redingote",
+    "legende": "Jules Ferry, ministre de l'Instruction publique, Photographe inconnu (Public domain)"
    },
    "etapes": [
     {
@@ -2389,10 +2557,18 @@
     "affichage": "1898"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Marie Curie",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-marie-curie.webp",
+    "largeur": 295,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Marie Curie c1920.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg",
+    "auteur": "Henri Manuel",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 1920",
+    "alt": "Photographie en noir et blanc de Marie Curie, cheveux gris relevés, robe sombre, de trois quarts",
+    "legende": "Portrait de Marie Curie, Henri Manuel, vers 1920 (Public domain)"
    },
    "etapes": [
     {
@@ -2475,10 +2651,18 @@
     "affichage": "8 janvier 1959"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Charles de Gaulle",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-de-gaulle.webp",
+    "largeur": 296,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "De Gaulle-OWI (3x4 cropped) (2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(3x4_cropped)_(2).jpg",
+    "auteur": "Office of War Information (États-Unis)",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "vers 1942",
+    "alt": "Photographie en noir et blanc du général de Gaulle en uniforme et képi, de trois quarts",
+    "legende": "Le général de Gaulle, chef de la France libre, Office of War Information (États-Unis), vers 1942 (Public domain)"
    },
    "etapes": [
     {
@@ -2595,8 +2779,8 @@
     "licence": "Public domain",
     "licenceUrl": null,
     "date": "1937",
-    "alt": "Portrait de Jean Moulin",
-    "legende": "Studio Harcourt, 1937 (Public domain)"
+    "alt": "Photographie en noir et blanc de Jean Moulin, cheveux plaqués, en costume et cravate",
+    "legende": "Portrait de Jean Moulin, Studio Harcourt, 1937 (Public domain)"
    },
    "etapes": [
     {
@@ -2701,8 +2885,8 @@
     "licence": "Public domain",
     "licenceUrl": null,
     "date": "1940",
-    "alt": "Portrait de Joséphine Baker",
-    "legende": "Studio Harcourt, 1940 (Public domain)"
+    "alt": "Photographie en noir et blanc de Joséphine Baker souriante, cheveux courts gominés",
+    "legende": "Portrait de Joséphine Baker, Studio Harcourt, 1940 (Public domain)"
    },
    "etapes": [
     {
@@ -2785,10 +2969,18 @@
     "affichage": "10 mai 1981"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de François Mitterrand",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-mitterrand.webp",
+    "largeur": 300,
+    "hauteur": 378,
+    "statut": "local",
+    "fichier": "President Mitterand bij slotzitting Europa Congres Mitterand, kop, Bestanddeelnr 934-2444 (portrait crop).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Mitterand_bij_slotzitting_Europa_Congres_Mitterand,_kop,_Bestanddeelnr_934-2444_(portrait_crop).jpg",
+    "auteur": "Rob Croes (Anefo)",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "1988",
+    "alt": "Photographie en couleurs de François Mitterrand en costume sombre, de face",
+    "legende": "François Mitterrand au congrès de l'Europe, La Haye (Nationaal Archief), Rob Croes (Anefo), 1988 (CC0)"
    },
    "etapes": [
     {
@@ -2874,10 +3066,18 @@
     "affichage": "26 novembre 1974"
    },
    "portrait": {
-    "src": null,
-    "statut": "svg",
-    "alt": "Médaillon aux initiales de Simone Veil",
-    "legende": "Médaillon : aucune image libre retenue"
+    "src": "assets/images/personnages/personnage-simone-veil.webp",
+    "largeur": 300,
+    "hauteur": 197,
+    "statut": "local",
+    "fichier": "Simone Veil par Claude Truong-Ngoc 1979.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Simone_Veil_par_Claude_Truong-Ngoc_1979.jpeg",
+    "auteur": "Claude Truong-Ngoc",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "1979",
+    "alt": "Photographie de Simone Veil, cheveux relevés en chignon, regard vers le photographe",
+    "legende": "Simone Veil, présidente du Parlement européen, Claude Truong-Ngoc, 1979 (CC BY-SA 3.0)"
    },
    "etapes": [
     {

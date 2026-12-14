@@ -19,6 +19,7 @@ import f1 from "./personnages/fiches-1.mjs";
 import f2 from "./personnages/fiches-2.mjs";
 import f3 from "./personnages/fiches-3.mjs";
 import portraits from "./personnages/portraits.mjs";
+import legendes from "./personnages/legendes.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -113,11 +114,13 @@ const out = fiches.map((p, order) => {
   } else {
     portrait = { src: null, statut: "svg" };
   }
+  const lg = legendes[p.id] || {};
   if (c) Object.assign(portrait, {
-    fichier: c.file, page: c.page, auteur: c.author || "Auteur inconnu", licence: c.license, licenceUrl: c.licenseUrl || null, date: c.date || null,
+    fichier: c.file, page: c.page, auteur: lg.auteur || (c.author && !/^https?:|provided to Wikimedia|Unknown author/i.test(c.author) ? c.author : "Auteur inconnu"),
+    licence: c.license, licenceUrl: c.licenseUrl || null, date: lg.date || c.date || null,
   });
-  portrait.alt = p.portrait && p.portrait.alt;
-  portrait.legende = p.portrait && p.portrait.legende;
+  portrait.alt = lg.alt || null;
+  portrait.titre = lg.titre || null;
 
   return {
     id: p.id, nom: p.nom, nomComplet: p.nomComplet, dates: p.dates, role: p.role,
@@ -128,18 +131,13 @@ const out = fiches.map((p, order) => {
   };
 });
 
-// Personnages sans légende de portrait : la légende par défaut est construite à partir des crédits.
-const yearOf = (s) => (String(s || "").match(/\b(1\d{3}|20\d\d)\b/) || [])[1] || null;
+// Légende affichée sous le portrait : titre court, auteur, date, licence.
 out.forEach((p) => {
   const c = p.portrait;
-  if (!c.legende) {
-    if (c.statut === "svg") c.legende = "Médaillon : aucune image libre retenue";
-    else {
-      const y = yearOf(c.date);
-      c.legende = `${c.auteur}${y ? `, ${y}` : ""} (${c.licence})`;
-    }
-  }
-  if (!c.alt) c.alt = c.statut === "svg" ? `Médaillon aux initiales de ${p.nom}` : `Portrait de ${p.nom}`;
+  if (c.statut === "svg") c.legende = "Médaillon : aucune image sous licence libre retenue";
+  else c.legende = [c.titre, c.auteur, c.date && !/QS:|\d\d:\d\d/.test(c.date) ? c.date : null].filter(Boolean).join(", ") + ` (${c.licence})`;
+  if (!c.alt) errors.push(`${p.id} : texte alternatif du portrait manquant (tools/personnages/legendes.mjs)`);
+  delete c.titre;
 });
 
 if (out.length !== 31) errors.push(`volume : ${out.length} fiches (30 personnages + 1 figure de la Préhistoire attendus)`);

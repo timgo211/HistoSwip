@@ -1785,43 +1785,43 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.
 
-**Portraits** : 6 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 25 médaillons SVG. Aucune image générée par IA.
+**Portraits** : 31 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 0 médaillons SVG. Aucune image générée par IA.
 
 ### Crédits photographiques / Personnages
 
 | Personnage | Œuvre (fichier Commons) | Auteur | Date | Licence | Fichier |
 |---|---|---|---|---|---|
-| L'homme de Cro-Magnon | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Vercingétorix | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Clovis Ier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Charlemagne | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Aliénor d'Aquitaine | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Philippe Auguste | [Sceau de Philippe Auguste. - Archives Nationales - SC-D157.jpg](https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg) | This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France . | 1180 date QS:P571,+1180-00-00T00:00:00Z/9 | Public domain | `assets/images/personnages/personnage-philippe-auguste.webp` |
-| Saint Louis | [Saintlouis (cropped).jpg](https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg) | Anonymous Unknown author | 13 th century date QS:P,+1250-00-00T00:00:00Z/7 | Public domain | `assets/images/personnages/personnage-saint-louis.webp` |
-| Jeanne d'Arc | [Contemporaine afb jeanne d arc.png](https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png) | Clément de Fauquembergue | 1429-05-10 | Public domain | `assets/images/personnages/personnage-jeanne-darc.webp` |
-| François Ier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Jacques Cartier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Henri IV | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Richelieu | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Colbert | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Molière | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Louis XIV | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Voltaire | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| La Fayette | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Robespierre | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Olympe de Gouges | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Joséphine de Beauharnais | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Napoléon Bonaparte | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Victor Hugo | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Napoléon III | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Louis Pasteur | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Jules Ferry | [Julesferry.jpg](https://commons.wikimedia.org/wiki/File:Julesferry.jpg) | Auteur inconnu | — | Public domain | `assets/images/personnages/personnage-jules-ferry.webp` |
-| Marie Curie | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Charles de Gaulle | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| L'homme de Cro-Magnon | [Crâne de l’Homme de Cro-Magnon.jpg](https://commons.wikimedia.org/wiki/File:Cr%C3%A2ne_de_l%E2%80%99Homme_de_Cro-Magnon.jpg) | Zpanpana | photo 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/personnages/personnage-cro-magnon.webp` |
+| Vercingétorix | [Vercingétorix statère Gallica avers.jpg](https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg) | Monnayage arverne | vers 52 av. J.-C. | Public domain | `assets/images/personnages/personnage-vercingetorix.webp` |
+| Clovis Ier | [Saint Remy baptise Clovis détail.jpg](https://commons.wikimedia.org/wiki/File:Saint_Remy_baptise_Clovis_d%C3%A9tail.jpg) | Atelier de Reims | IXe siècle | Public domain | `assets/images/personnages/personnage-clovis.webp` |
+| Charlemagne | [Charlemagne denier Mayence 812 814.jpg](https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg) | Atelier monétaire de Mayence | 812-814 | Public domain | `assets/images/personnages/personnage-charlemagne.webp` |
+| Aliénor d'Aquitaine | [Gisant d'Aliénor d'Aquitaine à l'abbaye de Fontevraud.jpg](https://commons.wikimedia.org/wiki/File:Gisant_d%27Ali%C3%A9nor_d%27Aquitaine_%C3%A0_l%27abbaye_de_Fontevraud.jpg) | ElanorGamgee | photo 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/personnages/personnage-alienor.webp` |
+| Philippe Auguste | [Sceau de Philippe Auguste. - Archives Nationales - SC-D157.jpg](https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg) | Archives nationales | 1180 | Public domain | `assets/images/personnages/personnage-philippe-auguste.webp` |
+| Saint Louis | [Saintlouis (cropped).jpg](https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg) | Enlumineur anonyme | XIIIe siècle | Public domain | `assets/images/personnages/personnage-saint-louis.webp` |
+| Jeanne d'Arc | [Contemporaine afb jeanne d arc.png](https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png) | Clément de Fauquembergue | 10 mai 1429 | Public domain | `assets/images/personnages/personnage-jeanne-darc.webp` |
+| François Ier | [François Ier Louvre.jpg](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg) | Jean Clouet | vers 1527-1530 | Public domain | `assets/images/personnages/personnage-francois-ier.webp` |
+| Jacques Cartier | [Jacques Cartier 1851-1852.jpg](https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg) | Théophile Hamel | 1844 (aucun portrait de son vivant) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/personnages/personnage-jacques-cartier.webp` |
+| Henri IV | [Henri IV portant la croix du Saint-Esprit - Frans Pourbus le Jeune.jpg](https://commons.wikimedia.org/wiki/File:Henri_IV_portant_la_croix_du_Saint-Esprit_-_Frans_Pourbus_le_Jeune.jpg) | Frans Pourbus le Jeune | avant 1622 | Public domain | `assets/images/personnages/personnage-henri-iv.webp` |
+| Richelieu | [Cardinal de Richelieu.jpg](https://commons.wikimedia.org/wiki/File:Cardinal_de_Richelieu.jpg) | Philippe de Champaigne | vers 1633-1640 | Public domain | `assets/images/personnages/personnage-richelieu.webp` |
+| Colbert | [Colbert1666.jpg](https://commons.wikimedia.org/wiki/File:Colbert1666.jpg) | Philippe de Champaigne | 1655 | Public domain | `assets/images/personnages/personnage-colbert.webp` |
+| Molière | [Molière - Nicolas Mignard (1658).jpg](https://commons.wikimedia.org/wiki/File:Moli%C3%A8re_-_Nicolas_Mignard_(1658).jpg) | Nicolas Mignard | 1658 | Public domain | `assets/images/personnages/personnage-moliere.webp` |
+| Louis XIV | [Portrait of Louis XIV of France in Coronation Robes (by Hyacinthe Rigaud) - Louvre Museum.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg) | Hyacinthe Rigaud | 1701 | Public domain | `assets/images/personnages/personnage-louis-xiv.webp` |
+| Voltaire | [Atelier de Nicolas de Largillière, portrait de Voltaire, détail (musée Carnavalet) -002.jpg](https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re,_portrait_de_Voltaire,_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg) | Atelier de Nicolas de Largillière | vers 1718-1724 | Public domain | `assets/images/personnages/personnage-voltaire.webp` |
+| La Fayette | [Gilbert du Motier Marquis de Lafayette.jpg](https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.jpg) | Joseph-Désiré Court | 1834 | Public domain | `assets/images/personnages/personnage-lafayette.webp` |
+| Robespierre | [Robespierre.jpg](https://commons.wikimedia.org/wiki/File:Robespierre.jpg) | Peintre non identifié | vers 1790 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | `assets/images/personnages/personnage-robespierre.webp` |
+| Olympe de Gouges | [Olympe de Gouges.png](https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png) | Alexandre Kucharski | XVIIIe siècle | Public domain | `assets/images/personnages/personnage-olympe-de-gouges.webp` |
+| Joséphine de Beauharnais | [Baron François Gérard - Joséphine in coronation costume - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Baron_Fran%C3%A7ois_G%C3%A9rard_-_Jos%C3%A9phine_in_coronation_costume_-_Google_Art_Project.jpg) | François Gérard | 1807-1808 | Public domain | `assets/images/personnages/personnage-josephine.webp` |
+| Napoléon Bonaparte | [Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project 2.jpg](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project_2.jpg) | Jacques-Louis David | 1812 | Public domain | `assets/images/personnages/personnage-napoleon.webp` |
+| Victor Hugo | [Victor Hugo 001.jpg](https://commons.wikimedia.org/wiki/File:Victor_Hugo_001.jpg) | Nadar | vers 1884 | Public domain | `assets/images/personnages/personnage-victor-hugo.webp` |
+| Napoléon III | [Napoléon III par Jean Hippolyte Flandrin.jpg](https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_III_par_Jean_Hippolyte_Flandrin.jpg) | Hippolyte Flandrin | 1862 | Public domain | `assets/images/personnages/personnage-napoleon-iii.webp` |
+| Louis Pasteur | [Louis Pasteur (1822 - 1895), microbiologist and chemist Wellcome V0026980.jpg](https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg) | Paul Nadar | — | Public domain | `assets/images/personnages/personnage-pasteur.webp` |
+| Jules Ferry | [Julesferry.jpg](https://commons.wikimedia.org/wiki/File:Julesferry.jpg) | Photographe inconnu | — | Public domain | `assets/images/personnages/personnage-jules-ferry.webp` |
+| Marie Curie | [Marie Curie c1920.jpg](https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg) | Henri Manuel | vers 1920 | Public domain | `assets/images/personnages/personnage-marie-curie.webp` |
+| Charles de Gaulle | [De Gaulle-OWI (3x4 cropped) (2).jpg](https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(3x4_cropped)_(2).jpg) | Office of War Information (États-Unis) | vers 1942 | Public domain | `assets/images/personnages/personnage-de-gaulle.webp` |
 | Jean Moulin | [Moulin Harcourt 1937.jpg](https://commons.wikimedia.org/wiki/File:Moulin_Harcourt_1937.jpg) | Studio Harcourt | 1937 | Public domain | `assets/images/personnages/personnage-jean-moulin.webp` |
 | Joséphine Baker | [Baker Harcourt 1940 2.jpg](https://commons.wikimedia.org/wiki/File:Baker_Harcourt_1940_2.jpg) | Studio Harcourt | 1940 | Public domain | `assets/images/personnages/personnage-josephine-baker.webp` |
-| François Mitterrand | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
-| Simone Veil | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| François Mitterrand | [President Mitterand bij slotzitting Europa Congres Mitterand, kop, Bestanddeelnr 934-2444 (portrait crop).jpg](https://commons.wikimedia.org/wiki/File:President_Mitterand_bij_slotzitting_Europa_Congres_Mitterand,_kop,_Bestanddeelnr_934-2444_(portrait_crop).jpg) | Rob Croes (Anefo) | 1988 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | `assets/images/personnages/personnage-mitterrand.webp` |
+| Simone Veil | [Simone Veil par Claude Truong-Ngoc 1979.jpeg](https://commons.wikimedia.org/wiki/File:Simone_Veil_par_Claude_Truong-Ngoc_1979.jpeg) | Claude Truong-Ngoc | 1979 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | `assets/images/personnages/personnage-simone-veil.webp` |
 
 ### Sources des fiches
 

@@ -135,7 +135,12 @@ async function main() {
   const fetched = missing.length ? await wikiBatch(missing.map((p) => p.wiki)) : {};
   const wiki = Object.fromEntries(todo.map((p) => [p.wiki, wj[p.id] && wj[p.id].url ? wj[p.id] : fetched[p.wiki]]));
   const fileOf = (p) => p.fichier || (wiki[p.wiki] && wiki[p.wiki].image);
-  const files = await commonsBatch([...new Set(todo.map(fileOf).filter(Boolean))]);
+  // Métadonnées Commons gardées dans commons.json (une seule requête groupée par fichier).
+  const cjPath = path.join(root, "tools/personnages/commons.json");
+  const cj = fs.existsSync(cjPath) ? JSON.parse(fs.readFileSync(cjPath, "utf8")) : {};
+  const need = [...new Set(todo.map(fileOf).filter((f) => f && !(cj[f] && !cj[f].error)))];
+  if (need.length) { Object.assign(cj, await commonsBatch(need)); fs.writeFileSync(cjPath, JSON.stringify(cj, null, 1) + "\n"); }
+  const files = cj;
   for (const p of todo) {
     try {
       const w = wiki[p.wiki];

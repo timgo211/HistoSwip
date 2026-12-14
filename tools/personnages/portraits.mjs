@@ -33,5 +33,6 @@ export default [
   { id: "jean-moulin", wiki: "Jean Moulin" },
   { id: "josephine-baker", wiki: "Joséphine Baker" },
   { id: "mitterrand", wiki: "François Mitterrand" },
-  { id: "simone-veil", wiki: "Simone Veil" },
+  // Image principale de l'article sous licence du Parlement européen (non libre au sens CC) : photo CC.
+  { id: "simone-veil", wiki: "Simone Veil", fichier: "Simone Veil par Claude Truong-Ngoc 1979.jpeg" },
 ];
