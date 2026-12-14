@@ -1,0 +1,2056 @@
+{
+ "_comment": "Onglet Batailles (lot 1). Coordonnées tactiques : boîte 100 x 70, schématiques. Positions par phase : [x, y] ou [x, y, \"out\"] (vaincu, pris ou en fuite). Unité absente d'une phase = masquée.",
+ "version": 1,
+ "disclaimer": "Reconstitution schématique à but pédagogique — les tracés ne sont pas à l'échelle et peuvent varier selon les sources.",
+ "epoques": [
+  {
+   "id": "antiquite",
+   "label": "Antiquité"
+  },
+  {
+   "id": "moyen-age",
+   "label": "Moyen Âge"
+  },
+  {
+   "id": "ancien-regime",
+   "label": "Ancien Régime"
+  },
+  {
+   "id": "revolution-empire",
+   "label": "Révolution-Empire"
+  },
+  {
+   "id": "xixe",
+   "label": "XIXe siècle"
+  },
+  {
+   "id": "xxe",
+   "label": "XXe siècle"
+  }
+ ],
+ "types": [
+  {
+   "id": "france",
+   "label": "En France"
+  },
+  {
+   "id": "europe",
+   "label": "En Europe"
+  },
+  {
+   "id": "hors-europe",
+   "label": "Hors Europe"
+  },
+  {
+   "id": "religieuse",
+   "label": "Religieuses"
+  },
+  {
+   "id": "civile",
+   "label": "Civiles"
+  },
+  {
+   "id": "navale",
+   "label": "Navales"
+  },
+  {
+   "id": "coloniale",
+   "label": "Coloniales"
+  }
+ ],
+ "results": [
+  {
+   "id": "victoire",
+   "label": "Victoire"
+  },
+  {
+   "id": "defaite",
+   "label": "Défaite"
+  },
+  {
+   "id": "indecise",
+   "label": "Issue indécise"
+  }
+ ],
+ "resultNote": "Résultat vu du camp « français » : pour l'Antiquité, celui des Gaulois.",
+ "stepKinds": {
+  "contexte": "Contexte",
+  "deroulement": "Déroulement",
+  "issue": "Issue",
+  "consequences": "Conséquences"
+ },
+ "sources": {
+  "wp-alesia": {
+   "label": "« Siège d'Alésia », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia",
+   "kind": "encyclopédie"
+  },
+  "wp-alesia-loc": {
+   "label": "« Historiographie du débat sur la localisation d'Alésia », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Historiographie_du_d%C3%A9bat_sur_la_localisation_d%27Al%C3%A9sia",
+   "kind": "encyclopédie"
+  },
+  "cesar-bg7": {
+   "label": "César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)",
+   "url": "https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII",
+   "kind": "source antique"
+  },
+  "univ-alesia": {
+   "label": "Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/alesia/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "larousse-alesia": {
+   "label": "« Alésia », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715",
+   "kind": "encyclopédie"
+  },
+  "wp-bouvines": {
+   "label": "« Bataille de Bouvines », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines",
+   "kind": "encyclopédie"
+  },
+  "univ-bouvines": {
+   "label": "Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-de-bouvines/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "larousse-bouvines": {
+   "label": "« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899",
+   "kind": "encyclopédie"
+  },
+  "wp-austerlitz": {
+   "label": "« Bataille d'Austerlitz », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz",
+   "kind": "encyclopédie"
+  },
+  "univ-austerlitz": {
+   "label": "Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "fn-austerlitz-chrono": {
+   "label": "« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/",
+   "kind": "fondation de recherche"
+  },
+  "fn-austerlitz-dossier": {
+   "label": "« La victoire d'Austerlitz, 2 décembre 1805 » (dossier), Fondation Napoléon",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-victoire-dausterlitz-2-decembre-1805/",
+   "kind": "fondation de recherche"
+  }
+ },
+ "battles": [
+  {
+   "id": "alesia",
+   "name": "Siège d'Alésia",
+   "short": "Alésia",
+   "year": -52,
+   "date": "52 av. J.-C.",
+   "dateNote": "Le mois exact est discuté : l'assaut final est parfois daté du 26 septembre 52 av. J.-C. (Wikipédia).",
+   "epoque": "antiquite",
+   "types": [
+    "france"
+   ],
+   "result": "defaite",
+   "resultLabel": "Victoire romaine : défaite des Gaulois",
+   "place": {
+    "label": "Alise-Sainte-Reine (mont Auxois), Côte-d'Or",
+    "lat": 47.537,
+    "lon": 4.5,
+    "dept": "21",
+    "deptName": "Côte-d'Or",
+    "region": "bfc",
+    "regionName": "Bourgogne-Franche-Comté",
+    "note": "Localisation retenue par le consensus archéologique (fouilles de 1861-1865, puis franco-allemandes à partir de 1991). Une thèse minoritaire la place dans le Jura (Chaux-des-Crotenay)."
+   },
+   "placeSources": [
+    "univ-alesia",
+    "wp-alesia-loc"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Coalition gauloise",
+     "color": "blue",
+     "leaders": [
+      "Vercingétorix",
+      "Vercassivellaunos",
+      "Commios"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "République romaine",
+     "color": "red",
+     "leaders": [
+      "Jules César",
+      "Labiénus"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-alesia",
+    "cesar-bg7"
+   ],
+   "strength": "Selon César : environ 80 000 hommes dans la place, 8 000 cavaliers et 240 000 fantassins dans l'armée de secours. Ces chiffres sont invérifiables. Côté romain, on estime 10 à 12 légions.",
+   "strengthSources": [
+    "cesar-bg7",
+    "wp-alesia"
+   ],
+   "summary": "En 52 av. J.-C., Jules César assiège Vercingétorix dans l'oppidum d'Alésia, qu'il enferme dans une double ligne de fortifications. L'armée de secours gauloise ne parvient pas à briser le siège et Vercingétorix se rend.",
+   "summarySources": [
+    "univ-alesia",
+    "larousse-alesia"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Le repli dans Alésia",
+     "text": "En 52 av. J.-C., après son échec devant Gergovie, César se replie. Vercingétorix attaque l'armée romaine en marche, mais sa cavalerie est repoussée. Il s'enferme alors avec son armée dans Alésia, ville des Mandubiens, sur le mont Auxois.",
+     "sources": [
+      "wp-alesia",
+      "larousse-alesia",
+      "cesar-bg7"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Une double ligne de siège",
+     "text": "César entoure la ville d'une ligne de fortifications tournée vers l'oppidum, puis d'une seconde ligne, longue de 14 000 pas selon lui, tournée vers l'extérieur. Fossés, pièges et tours complètent le dispositif. Vercingétorix renvoie de nuit sa cavalerie chercher du secours.",
+     "sources": [
+      "cesar-bg7",
+      "univ-alesia"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "L'armée de secours",
+     "text": "Une armée de secours levée dans toute la Gaule s'installe sur une colline, à mille pas au plus des lignes romaines. Dans la plaine, la cavalerie germanique de César repousse la cavalerie gauloise ; une attaque de nuit contre les lignes échoue ensuite.",
+     "sources": [
+      "cesar-bg7",
+      "wp-alesia"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "L'assaut du camp nord",
+     "text": "Vercassivellaunos attaque avec 60 000 hommes, selon César, le camp romain établi au nord, au mont Réa, pendant que Vercingétorix attaque de l'intérieur. César envoie Labiénus avec six cohortes, puis fait sortir sa cavalerie, qui prend les assaillants à revers. Vercassivellaunos est pris.",
+     "sources": [
+      "cesar-bg7",
+      "wp-alesia",
+      "larousse-alesia"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La reddition",
+     "text": "Vercingétorix se livre à César. Les prisonniers, sauf les Éduens et les Arvernes, sont distribués aux soldats comme butin. César reçoit ensuite la soumission des Éduens.",
+     "sources": [
+      "cesar-bg7",
+      "wp-alesia"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après César, Guerre des Gaules VII, 69-88 (oppidum entre deux rivières, plaine d'environ 3 000 pas, deux lignes romaines, attaque du camp situé au nord) et la notice de Michel Reddé (Universalis). Emplacement de l'armée de secours, des légions et tracé des lignes : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "cesar-bg7",
+     "univ-alesia",
+     "wp-alesia"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M0 22 C25 23 45 19 100 17",
+      "label": "rivière",
+      "lx": 90,
+      "ly": 15
+     },
+     {
+      "t": "river",
+      "d": "M0 50 C30 48 55 52 100 54",
+      "label": "rivière",
+      "lx": 90,
+      "ly": 58
+     },
+     {
+      "t": "plain",
+      "x": 14,
+      "y": 31,
+      "label": "plaine"
+     },
+     {
+      "t": "hill",
+      "cx": 58,
+      "cy": 36,
+      "rx": 14,
+      "ry": 7.5,
+      "label": "Alésia (mont Auxois)",
+      "lx": 58,
+      "ly": 29
+     },
+     {
+      "t": "hill",
+      "cx": 31,
+      "cy": 14,
+      "rx": 7,
+      "ry": 3.2,
+      "label": "mont Réa",
+      "lx": 38,
+      "ly": 10
+     },
+     {
+      "t": "line",
+      "cx": 56,
+      "cy": 36,
+      "rx": 27,
+      "ry": 18,
+      "from": 1,
+      "label": "ligne tournée vers la ville",
+      "lx": 72,
+      "ly": 52.5
+     },
+     {
+      "t": "line",
+      "cx": 55,
+      "cy": 35,
+      "rx": 41,
+      "ry": 29.5,
+      "from": 1,
+      "outer": true,
+      "label": "ligne tournée vers l'extérieur",
+      "lx": 74,
+      "ly": 67
+     }
+    ],
+    "units": [
+     {
+      "id": "vg",
+      "side": "a",
+      "kind": "inf",
+      "label": "Vercingétorix"
+     },
+     {
+      "id": "sec",
+      "side": "a",
+      "kind": "inf",
+      "label": "Armée de secours",
+      "lp": "b"
+     },
+     {
+      "id": "gcav",
+      "side": "a",
+      "kind": "cav",
+      "label": "Cavalerie gauloise",
+      "lp": "b"
+     },
+     {
+      "id": "verc",
+      "side": "a",
+      "kind": "inf",
+      "label": "Vercassivellaunos",
+      "lp": "t"
+     },
+     {
+      "id": "leg1",
+      "side": "b",
+      "kind": "inf",
+      "label": "Légions",
+      "lp": "b"
+     },
+     {
+      "id": "leg2",
+      "side": "b",
+      "kind": "inf",
+      "label": "Légions",
+      "lp": "b"
+     },
+     {
+      "id": "nord",
+      "side": "b",
+      "kind": "camp",
+      "label": "Camp nord",
+      "lp": "b"
+     },
+     {
+      "id": "germ",
+      "side": "b",
+      "kind": "cav",
+      "label": "Cavaliers germains",
+      "lp": "t"
+     },
+     {
+      "id": "lab",
+      "side": "b",
+      "kind": "inf",
+      "label": "Labiénus",
+      "lp": "r"
+     },
+     {
+      "id": "ces",
+      "side": "b",
+      "kind": "cav",
+      "label": "César",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Repli dans la place",
+      "pos": {
+       "vg": [
+        60,
+        36
+       ],
+       "leg1": [
+        90,
+        52
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          98,
+          44
+         ],
+         [
+          80,
+          41
+         ],
+         [
+          65,
+          37
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          99,
+          62
+         ],
+         [
+          92,
+          55
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Encerclement",
+      "pos": {
+       "vg": [
+        60,
+        36
+       ],
+       "leg1": [
+        56,
+        58
+       ],
+       "leg2": [
+        86,
+        36
+       ],
+       "nord": [
+        31,
+        15
+       ],
+       "germ": [
+        26,
+        40
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Combats dans la plaine",
+      "pos": {
+       "vg": [
+        60,
+        36
+       ],
+       "leg1": [
+        56,
+        58
+       ],
+       "leg2": [
+        86,
+        36
+       ],
+       "nord": [
+        31,
+        15
+       ],
+       "germ": [
+        26,
+        42
+       ],
+       "sec": [
+        11,
+        29
+       ],
+       "gcav": [
+        17,
+        47
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          0,
+          22
+         ],
+         [
+          8,
+          27
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          11,
+          33
+         ],
+         [
+          16,
+          44
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          44
+         ],
+         [
+          21,
+          47
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Assaut du camp nord",
+      "pos": {
+       "vg": [
+        52,
+        28
+       ],
+       "leg1": [
+        56,
+        58
+       ],
+       "leg2": [
+        86,
+        36
+       ],
+       "nord": [
+        31,
+        15
+       ],
+       "germ": [
+        26,
+        42
+       ],
+       "sec": [
+        11,
+        29
+       ],
+       "verc": [
+        19,
+        8
+       ],
+       "lab": [
+        50,
+        16
+       ],
+       "ces": [
+        8,
+        15
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          11,
+          26
+         ],
+         [
+          12,
+          14
+         ],
+         [
+          16,
+          9
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          23,
+          9
+         ],
+         [
+          29,
+          12
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          54,
+          31
+         ],
+         [
+          47,
+          21
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          70,
+          18
+         ],
+         [
+          55,
+          16
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          52,
+          65
+         ],
+         [
+          16,
+          61
+         ],
+         [
+          3,
+          42
+         ],
+         [
+          4,
+          24
+         ],
+         [
+          7,
+          18
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Reddition",
+      "pos": {
+       "vg": [
+        60,
+        36,
+        "out"
+       ],
+       "leg1": [
+        56,
+        58
+       ],
+       "leg2": [
+        86,
+        36
+       ],
+       "nord": [
+        31,
+        15
+       ],
+       "germ": [
+        26,
+        42
+       ],
+       "sec": [
+        10,
+        34,
+        "out"
+       ],
+       "verc": [
+        19,
+        8,
+        "out"
+       ],
+       "lab": [
+        46,
+        17
+       ],
+       "ces": [
+        10,
+        11
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          8,
+          31
+         ],
+         [
+          1,
+          29
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Date exacte : non affichée sur la carte. L'assaut final est « parfois daté du 26 septembre », Camille Jullian proposait le 27 août (Wikipédia).",
+    "Effectifs : ceux de César (80 000 assiégés, 248 000 hommes de secours) sont invérifiables ; ils ne sont pas représentés à l'échelle.",
+    "Longueur de la ligne intérieure : 11 000 pas dans la traduction Wikisource, environ 10 000 pas dans Wikipédia, environ 12 km selon des estimations modernes. Seuls les 14 000 pas de la ligne extérieure sont cités dans le récit.",
+    "Emplacement de la colline de l'armée de secours : César le situe « à mille pas au plus » des lignes, sans orientation. Il est placé à l'ouest, côté plaine, de façon schématique.",
+    "Noms des deux rivières : non cartographiés (aucune des sources lues ne les nomme).",
+    "Localisation : la thèse jurassienne (Chaux-des-Crotenay) reste minoritaire ; la carte suit le consensus (Alise-Sainte-Reine)."
+   ],
+   "sources": [
+    "univ-alesia",
+    "cesar-bg7",
+    "wp-alesia",
+    "larousse-alesia",
+    "wp-alesia-loc"
+   ],
+   "notConsulted": [
+    "Michel Reddé, Alésia. L'archéologie face à l'imaginaire, Errance, 2003 (cité par Wikipédia)",
+    "M. Reddé et S. von Schnurbein (dir.), Alésia. Fouilles et recherches franco-allemandes… (1991-1997), Académie des inscriptions et belles-lettres, 2001 (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "bouvines",
+   "name": "Bataille de Bouvines",
+   "short": "Bouvines",
+   "year": 1214,
+   "date": "27 juillet 1214",
+   "dateNote": "Un dimanche (Wikipédia, Universalis).",
+   "epoque": "moyen-age",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Bouvines, Nord (alors comté de Flandre)",
+    "lat": 50.578,
+    "lon": 3.188,
+    "dept": "59",
+    "deptName": "Nord",
+    "region": "hdf",
+    "regionName": "Hauts-de-France",
+    "note": "En 1214, Bouvines est en Flandre ; le site est aujourd'hui dans le département du Nord."
+   },
+   "placeSources": [
+    "wp-bouvines",
+    "univ-bouvines"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "Philippe Auguste",
+      "Eudes de Bourgogne",
+      "Robert de Dreux"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Coalition",
+     "color": "red",
+     "leaders": [
+      "Otton IV",
+      "Ferrand, comte de Flandre",
+      "Renaud de Dammartin, comte de Boulogne",
+      "Guillaume de Longue-Épée, comte de Salisbury"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-bouvines",
+    "univ-bouvines"
+   ],
+   "strength": "Environ 7 000 combattants français et 9 000 coalisés selon Wikipédia. L'estimation est controversée : l'historiographie classique avançait une supériorité de trois contre un, que Philippe Contamine réfute.",
+   "strengthSources": [
+    "wp-bouvines"
+   ],
+   "summary": "Le dimanche 27 juillet 1214, Philippe Auguste bat près de Bouvines la coalition de l'empereur Otton IV, du comte de Flandre et du comte de Boulogne, financée par Jean sans Terre. Otton s'enfuit, les deux comtes sont faits prisonniers.",
+   "summarySources": [
+    "univ-bouvines",
+    "larousse-bouvines"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Une coalition contre Philippe Auguste",
+     "text": "Philippe Auguste a pris la Normandie à Jean sans Terre en 1204. En 1214, Jean attaque depuis la Saintonge pendant qu'Otton IV, Ferrand de Flandre et Renaud de Boulogne, qu'il finance, attaquent par le nord. Après la victoire de La Roche-aux-Moines sur la Loire, Philippe se porte au nord.",
+     "sources": [
+      "wp-bouvines",
+      "univ-bouvines"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Le dimanche 27 juillet",
+     "text": "Le roi, qui répugne à rompre la paix du dimanche imposée par l'Église, marche vers Lille et franchit la Marque au pont de Bouvines, poursuivi par les coalisés. Averti, il fait demi-tour et range son armée en trois corps ; des sergents d'armes gardent le pont.",
+     "sources": [
+      "wp-bouvines",
+      "univ-bouvines"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Trois combats en un",
+     "text": "À droite, les chevaliers champenois et bourguignons d'Eudes de Bourgogne affrontent les Flamands de Ferrand. Au centre, le roi, avec ses chevaliers et les milices communales, est mis en difficulté face à Otton. À gauche, Robert de Dreux et Guillaume de Ponthieu font face à Renaud et aux Anglais de Salisbury.",
+     "sources": [
+      "wp-bouvines",
+      "larousse-bouvines"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La victoire",
+     "text": "L'aile droite française prend Ferrand à revers ; il se rend. Otton, presque tué par Guillaume des Barres, s'enfuit. Salisbury est capturé, et Renaud de Dammartin, qui a longtemps résisté, se rend à son tour.",
+     "sources": [
+      "wp-bouvines",
+      "univ-bouvines"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Les conséquences",
+     "text": "Otton IV perd la couronne impériale au profit de Frédéric II. Jean sans Terre rentre en Angleterre, où ses barons lui imposent la Grande Charte en 1215. En France, la victoire renforce le pouvoir royal face aux grands vassaux.",
+     "sources": [
+      "univ-bouvines",
+      "larousse-bouvines"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après la disposition décrite par l'article Wikipédia « Bataille de Bouvines » (trois corps de chaque côté, chacun face à un adversaire nommé ; pont gardé par des sergents). Orientation, distances et mouvements : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-bouvines"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M9 0 C13 20 6 45 11 70",
+      "label": "la Marque",
+      "lx": 12,
+      "ly": 66,
+      "anchor": "start"
+     },
+     {
+      "t": "bridge",
+      "x": 9.6,
+      "y": 35,
+      "label": "pont de Bouvines",
+      "lx": 1.5,
+      "ly": 41.5,
+      "anchor": "start"
+     },
+     {
+      "t": "plain",
+      "x": 52,
+      "y": 66,
+      "label": "plaine"
+     },
+     {
+      "t": "town",
+      "x": 3,
+      "y": 8,
+      "label": "vers Lille",
+      "lx": 3,
+      "ly": 4,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 97,
+      "y": 62,
+      "label": "vers Tournai",
+      "lx": 97,
+      "ly": 58,
+      "anchor": "end"
+     }
+    ],
+    "units": [
+     {
+      "id": "fg",
+      "side": "a",
+      "kind": "cav",
+      "label": "Dreux, Ponthieu",
+      "lp": "t"
+     },
+     {
+      "id": "fc",
+      "side": "a",
+      "kind": "inf",
+      "label": "Philippe Auguste",
+      "lp": "b"
+     },
+     {
+      "id": "fd",
+      "side": "a",
+      "kind": "cav",
+      "label": "Eudes de Bourgogne",
+      "lp": "b"
+     },
+     {
+      "id": "pont",
+      "side": "a",
+      "kind": "inf",
+      "label": "sergents",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "cd",
+      "side": "b",
+      "kind": "inf",
+      "label": "Renaud, Salisbury",
+      "lp": "b"
+     },
+     {
+      "id": "cc",
+      "side": "b",
+      "kind": "inf",
+      "label": "Otton IV",
+      "lp": "t"
+     },
+     {
+      "id": "cg",
+      "side": "b",
+      "kind": "cav",
+      "label": "Ferrand",
+      "lp": "t"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Marche vers le pont",
+      "pos": {
+       "fg": [
+        21,
+        18
+       ],
+       "fc": [
+        27,
+        27
+       ],
+       "fd": [
+        29,
+        44
+       ],
+       "pont": [
+        12,
+        35
+       ],
+       "cd": [
+        78,
+        27
+       ],
+       "cc": [
+        87,
+        38
+       ],
+       "cg": [
+        78,
+        50
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          58,
+          46
+         ],
+         [
+          42,
+          44
+         ],
+         [
+          33,
+          36
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          99,
+          46
+         ],
+         [
+          88,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Demi-tour et déploiement",
+      "pos": {
+       "fg": [
+        36,
+        18
+       ],
+       "fc": [
+        36,
+        35
+       ],
+       "fd": [
+        36,
+        52
+       ],
+       "pont": [
+        12,
+        35
+       ],
+       "cd": [
+        64,
+        18
+       ],
+       "cc": [
+        64,
+        35
+       ],
+       "cg": [
+        64,
+        52
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          23,
+          22
+         ],
+         [
+          33,
+          19
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          31,
+          46
+         ],
+         [
+          34,
+          50
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          82,
+          30
+         ],
+         [
+          66,
+          19
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          82,
+          46
+         ],
+         [
+          66,
+          51
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La mêlée",
+      "pos": {
+       "fg": [
+        42,
+        18
+       ],
+       "fc": [
+        36,
+        35
+       ],
+       "fd": [
+        46,
+        52
+       ],
+       "pont": [
+        12,
+        35
+       ],
+       "cd": [
+        58,
+        18
+       ],
+       "cc": [
+        50,
+        35
+       ],
+       "cg": [
+        58,
+        52
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          52
+         ],
+         [
+          55,
+          52
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          18
+         ],
+         [
+          55,
+          18
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          63,
+          35
+         ],
+         [
+          56,
+          35
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Ferrand pris, Otton en fuite",
+      "pos": {
+       "fg": [
+        44,
+        18
+       ],
+       "fc": [
+        42,
+        35
+       ],
+       "fd": [
+        68,
+        58
+       ],
+       "pont": [
+        12,
+        35
+       ],
+       "cd": [
+        58,
+        18
+       ],
+       "cc": [
+        92,
+        30,
+        "out"
+       ],
+       "cg": [
+        62,
+        52,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          46,
+          56
+         ],
+         [
+          60,
+          62
+         ],
+         [
+          68,
+          59
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          52,
+          34
+         ],
+         [
+          90,
+          30
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Renaud se rend",
+      "pos": {
+       "fg": [
+        48,
+        18
+       ],
+       "fc": [
+        42,
+        35
+       ],
+       "fd": [
+        68,
+        58
+       ],
+       "pont": [
+        12,
+        35
+       ],
+       "cd": [
+        58,
+        18,
+        "out"
+       ],
+       "cc": [
+        92,
+        30,
+        "out"
+       ],
+       "cg": [
+        62,
+        52,
+        "out"
+       ]
+      },
+      "arrows": []
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs : controversés (voir ci-dessus) ; les unités ne sont pas à l'échelle.",
+    "Orientation du champ de bataille et distances : non documentées dans les sources lues ; le schéma place la Marque à l'ouest et les coalisés à l'est.",
+    "Rôle de Waléran de Limbourg : l'anonyme de Béthune affirme que frère Guérin aurait obtenu son retrait contre de l'argent ; non retenu (Wikipédia note que la trêve « semble ne pas avoir été respectée »).",
+    "Épisodes individuels (désarçonnements, bannières prises) : non cartographiés."
+   ],
+   "sources": [
+    "univ-bouvines",
+    "wp-bouvines",
+    "larousse-bouvines"
+   ],
+   "notConsulted": [
+    "Georges Duby, Le Dimanche de Bouvines, Gallimard, 1973 (cité par Wikipédia ; seul l'article Universalis de Duby a été lu)",
+    "Dominique Barthélemy, La Bataille de Bouvines. Histoire et légendes, Perrin, 2018 (cité par Wikipédia ; page Cairn non lisible)",
+    "Guillaume le Breton, La Philippide (source médiévale citée par Wikipédia)"
+   ]
+  },
+  {
+   "id": "austerlitz",
+   "name": "Bataille d'Austerlitz",
+   "short": "Austerlitz",
+   "year": 1805,
+   "date": "2 décembre 1805",
+   "dateNote": "11 frimaire an XIV (Wikipédia).",
+   "epoque": "revolution-empire",
+   "types": [
+    "europe"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Près d'Austerlitz (Slavkov u Brna), Moravie, aujourd'hui en Tchéquie",
+    "lat": 49.128,
+    "lon": 16.762,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "wp-austerlitz"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Empire français",
+     "color": "blue",
+     "leaders": [
+      "Napoléon Ier",
+      "Soult",
+      "Davout",
+      "Lannes",
+      "Murat"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Russie et Autriche",
+     "color": "red",
+     "leaders": [
+      "Alexandre Ier",
+      "François II",
+      "Koutouzov",
+      "Bagration"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-austerlitz",
+    "univ-austerlitz"
+   ],
+   "strength": "Entre 68 000 et 73 000 Français et entre 85 000 et 89 000 Austro-Russes, selon les passages de Wikipédia. Pertes selon Universalis : moins de 2 000 tués côté français ; 16 000 tués et blessés et plus de 10 000 prisonniers côté coalisé. Jean Tulard pense que les coalisés ont gonflé leurs pertes.",
+   "strengthSources": [
+    "wp-austerlitz",
+    "univ-austerlitz"
+   ],
+   "summary": "Le 2 décembre 1805, en Moravie, Napoléon laisse les Austro-Russes attaquer son aile droite affaiblie, puis s'empare du plateau de Pratzen qu'ils ont dégarni. Les coalisés reculent en désordre ; l'Autriche signe le traité de Presbourg le 26 décembre.",
+   "summarySources": [
+    "univ-austerlitz",
+    "fn-austerlitz-chrono"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Le piège du Pratzen",
+     "text": "Après la capitulation autrichienne à Ulm et la prise de Vienne, Napoléon affronte en Moravie les armées russe et autrichienne. Il feint l'hésitation et abandonne aux coalisés le plateau de Pratzen, en espérant qu'ils attaquent son aile droite, volontairement dégarnie.",
+     "sources": [
+      "univ-austerlitz",
+      "wp-austerlitz"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "L'attaque au sud",
+     "text": "Le 2 décembre, vers 7 heures, Kienmayer attaque Telnitz ; vers 8 heures, Langeron quitte le plateau pour attaquer Sokolnitz. Davout, arrivé de Vienne à marche forcée, permet à l'aile droite française de tenir.",
+     "sources": [
+      "fn-austerlitz-chrono",
+      "univ-austerlitz",
+      "wp-austerlitz"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Soult prend le Pratzen",
+     "text": "Pour attaquer au sud, les coalisés ont dégarni leur centre. Vers 9 heures, le corps de Soult, dissimulé par la brume, monte à l'assaut du plateau avec les divisions Vandamme et Saint-Hilaire et s'en empare.",
+     "sources": [
+      "univ-austerlitz",
+      "wp-austerlitz",
+      "fn-austerlitz-dossier"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 3,
+     "title": "Contre-attaques au centre, combat au nord",
+     "text": "Koutouzov engage la Garde impériale russe pour reprendre le plateau ; elle est repoussée, et la cavalerie russe qui suit est rejetée par Rapp et Bessières. Au nord, Lannes et la cavalerie de Murat retiennent Bagration, qui se retire en bon ordre.",
+     "sources": [
+      "wp-austerlitz",
+      "fn-austerlitz-chrono",
+      "univ-austerlitz"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 4,
+     "title": "Déroute et paix de Presbourg",
+     "text": "L'aile gauche alliée, prise entre Soult et Davout, recule vers les marais et les étangs, pendant que le reste de l'armée se replie vers Austerlitz. L'Autriche signe un armistice le 6 décembre, puis le traité de Presbourg le 26 ; la Troisième Coalition se dissout.",
+     "sources": [
+      "fn-austerlitz-chrono",
+      "wp-austerlitz"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après les chronologies de la Fondation Napoléon (heures et noms des chefs), l'article de Pascal Le Pautremat (Universalis) et l'article Wikipédia (divisions, villages, étangs). Emplacements du plateau, des villages et des étangs, et tracé des flèches : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "fn-austerlitz-chrono",
+     "univ-austerlitz",
+     "wp-austerlitz"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M38 0 C42 20 36 40 41 70",
+      "label": "ruisseau",
+      "lx": 34,
+      "ly": 4
+     },
+     {
+      "t": "hill",
+      "cx": 63,
+      "cy": 38,
+      "rx": 13,
+      "ry": 9,
+      "label": "plateau de Pratzen",
+      "lx": 63,
+      "ly": 49.6
+     },
+     {
+      "t": "town",
+      "x": 40,
+      "y": 47,
+      "label": "Sokolnitz",
+      "lx": 37,
+      "ly": 45,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 39.5,
+      "y": 59,
+      "label": "Telnitz",
+      "lx": 36.5,
+      "ly": 57,
+      "anchor": "end"
+     },
+     {
+      "t": "water",
+      "cx": 66,
+      "cy": 65,
+      "rx": 10,
+      "ry": 3.5,
+      "label": "étangs",
+      "lx": 84,
+      "ly": 66
+     },
+     {
+      "t": "town",
+      "x": 97,
+      "y": 13,
+      "label": "Austerlitz",
+      "lx": 97,
+      "ly": 9.5,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 3,
+      "y": 18,
+      "label": "vers Brünn",
+      "lx": 3,
+      "ly": 14,
+      "anchor": "start"
+     }
+    ],
+    "units": [
+     {
+      "id": "lm",
+      "side": "a",
+      "kind": "cav",
+      "label": "Lannes, Murat",
+      "lp": "b"
+     },
+     {
+      "id": "so",
+      "side": "a",
+      "kind": "inf",
+      "label": "Soult",
+      "lp": "b"
+     },
+     {
+      "id": "lg",
+      "side": "a",
+      "kind": "inf",
+      "label": "Legrand",
+      "lp": "l",
+      "small": true
+     },
+     {
+      "id": "dv",
+      "side": "a",
+      "kind": "inf",
+      "label": "Davout",
+      "lp": "b"
+     },
+     {
+      "id": "gd",
+      "side": "a",
+      "kind": "inf",
+      "label": "Garde, Bernadotte",
+      "lp": "t"
+     },
+     {
+      "id": "bg",
+      "side": "b",
+      "kind": "inf",
+      "label": "Bagration",
+      "lp": "t"
+     },
+     {
+      "id": "ct",
+      "side": "b",
+      "kind": "inf",
+      "label": "Koutouzov",
+      "lp": "t"
+     },
+     {
+      "id": "lc",
+      "side": "b",
+      "kind": "inf",
+      "label": "Langeron",
+      "lp": "t"
+     },
+     {
+      "id": "km",
+      "side": "b",
+      "kind": "inf",
+      "label": "Kienmayer",
+      "lp": "r"
+     },
+     {
+      "id": "gr",
+      "side": "b",
+      "kind": "inf",
+      "label": "Garde russe",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Le Pratzen abandonné",
+      "pos": {
+       "lm": [
+        26,
+        12
+       ],
+       "so": [
+        28,
+        34
+       ],
+       "lg": [
+        31,
+        50
+       ],
+       "gd": [
+        16,
+        30
+       ],
+       "bg": [
+        58,
+        10
+       ],
+       "ct": [
+        62,
+        36
+       ],
+       "lc": [
+        68,
+        44
+       ],
+       "km": [
+        74,
+        54
+       ],
+       "gr": [
+        84,
+        32
+       ],
+       "dv": [
+        14,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          2,
+          69
+         ],
+         [
+          9,
+          65
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Attaque alliée au sud",
+      "pos": {
+       "lm": [
+        26,
+        12
+       ],
+       "so": [
+        28,
+        34
+       ],
+       "lg": [
+        31,
+        50
+       ],
+       "gd": [
+        16,
+        30
+       ],
+       "bg": [
+        58,
+        10
+       ],
+       "ct": [
+        62,
+        36
+       ],
+       "lc": [
+        47,
+        46
+       ],
+       "km": [
+        46,
+        59
+       ],
+       "gr": [
+        84,
+        32
+       ],
+       "dv": [
+        31,
+        61
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          72,
+          56
+         ],
+         [
+          50,
+          59
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          66,
+          44
+         ],
+         [
+          51,
+          46
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          16,
+          62
+         ],
+         [
+          27,
+          61
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Soult sur le plateau",
+      "pos": {
+       "lm": [
+        26,
+        12
+       ],
+       "so": [
+        60,
+        35
+       ],
+       "lg": [
+        31,
+        50
+       ],
+       "gd": [
+        16,
+        30
+       ],
+       "bg": [
+        58,
+        10
+       ],
+       "ct": [
+        75,
+        33
+       ],
+       "lc": [
+        47,
+        46
+       ],
+       "km": [
+        46,
+        59
+       ],
+       "gr": [
+        84,
+        32
+       ],
+       "dv": [
+        31,
+        61
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          30,
+          31
+         ],
+         [
+          42,
+          28
+         ],
+         [
+          56,
+          32
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          31,
+          38
+         ],
+         [
+          45,
+          42
+         ],
+         [
+          57,
+          39
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Garde russe repoussée",
+      "pos": {
+       "lm": [
+        44,
+        12
+       ],
+       "so": [
+        60,
+        35
+       ],
+       "lg": [
+        31,
+        50
+       ],
+       "gd": [
+        48,
+        27
+       ],
+       "bg": [
+        72,
+        8
+       ],
+       "ct": [
+        84,
+        38
+       ],
+       "lc": [
+        47,
+        46
+       ],
+       "km": [
+        46,
+        59
+       ],
+       "gr": [
+        71,
+        30
+       ],
+       "dv": [
+        31,
+        61
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          84,
+          30
+         ],
+         [
+          75,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          20,
+          29
+         ],
+         [
+          44,
+          27
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          30,
+          12
+         ],
+         [
+          50,
+          11
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          60,
+          9
+         ],
+         [
+          70,
+          8
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Déroute alliée",
+      "pos": {
+       "lm": [
+        52,
+        10
+       ],
+       "so": [
+        58,
+        44
+       ],
+       "lg": [
+        34,
+        50
+       ],
+       "gd": [
+        62,
+        32
+       ],
+       "bg": [
+        80,
+        8,
+        "out"
+       ],
+       "ct": [
+        86,
+        22,
+        "out"
+       ],
+       "lc": [
+        56,
+        56,
+        "out"
+       ],
+       "km": [
+        60,
+        63,
+        "out"
+       ],
+       "gr": [
+        86,
+        34,
+        "out"
+       ],
+       "dv": [
+        40,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          60,
+          40
+         ],
+         [
+          56,
+          52
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          49,
+          49
+         ],
+         [
+          58,
+          58
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          76,
+          30
+         ],
+         [
+          90,
+          27
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Heure de la prise du Pratzen : « vers 9 heures » (Universalis, Wikipédia), 8 h 30 selon la chronologie de la Fondation Napoléon.",
+    "Noyades dans les étangs gelés : Wikipédia rapporte le débat sur les « 10 000 Russes » engloutis ; Suchet n'y aurait trouvé que trois cadavres, et les étangs ne faisaient qu'un mètre de profondeur environ selon Castelot. Non représenté sur la carte.",
+    "Effectifs et pertes : chiffres variables selon les sources (voir ci-dessus).",
+    "Butte du Santon et nom du ruisseau : absents des sources consultées, donc non nommés."
+   ],
+   "sources": [
+    "univ-austerlitz",
+    "fn-austerlitz-chrono",
+    "fn-austerlitz-dossier",
+    "wp-austerlitz"
+   ],
+   "notConsulted": [
+    "Jacques Garnier, Austerlitz, 2 décembre 1805, Fayard, 2005 (cité par Wikipédia)",
+    "David G. Chandler, The Campaigns of Napoleon (cité par Wikipédia)"
+   ]
+  }
+ ]
+}

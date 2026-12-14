@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="batailles.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -160,8 +161,65 @@
     <p id="region-sub" class="reg-intro"></p>
     <button id="region-overview" class="btn-primary" type="button">Vue d'ensemble régionale</button>
     <p id="region-overview-hint" class="start-hint"></p>
+    <div id="region-battles" class="reg-battles" hidden></div>
     <h3 id="dept-h3" class="reg-h3">Départements</h3>
     <ol id="dept-list" class="chapter-list"></ol>
+  </section>
+
+  <!-- Onglet Batailles : carte du monde ou liste, filtres -->
+  <section id="battles-screen" class="screen bat-screen" hidden aria-labelledby="battles-h">
+    <header class="reg-head">
+      <h2 id="battles-h">Grandes batailles</h2>
+      <p class="reg-intro">Touchez un marqueur pour ouvrir la bataille. XP et série sont communs à toute l'app.</p>
+    </header>
+    <p class="map-error" id="battles-error" hidden>Impossible de charger les batailles. Lancez l'app via un serveur web (voir README).</p>
+    <div class="seg bat-views" id="bat-views" role="group" aria-label="Affichage">
+      <button type="button" data-view="carte" aria-pressed="true">Carte</button>
+      <button type="button" data-view="liste" aria-pressed="false">Liste</button>
+    </div>
+    <details class="bat-filters" id="bat-filters">
+      <summary><span>Filtres</span> <span class="bat-filter-count" id="bat-filter-count"></span></summary>
+      <div id="bat-filter-groups"></div>
+      <button type="button" class="link-btn muted" id="bat-filter-reset">Effacer les filtres</button>
+    </details>
+    <div class="bat-mapwrap" id="bat-mapwrap">
+      <svg id="bat-map" role="img" aria-label="Carte du monde des batailles. Touchez un marqueur pour ouvrir la bataille. Glissez pour déplacer, pincez pour zoomer."></svg>
+      <div class="bat-zoom" role="group" aria-label="Cadrage de la carte">
+        <button type="button" data-zoom="france">France</button>
+        <button type="button" data-zoom="europe">Europe</button>
+        <button type="button" data-zoom="monde">Monde</button>
+      </div>
+    </div>
+    <ol class="chapter-list bat-list" id="bat-list" hidden></ol>
+    <p class="start-hint bat-empty" id="bat-empty" hidden>Aucune bataille ne correspond à ces filtres.</p>
+    <p class="map-snap" id="bat-count"></p>
+  </section>
+
+  <!-- Fiche d'une bataille : animation A (ambiance), B (récit), C (tactique) -->
+  <section id="battle-screen" class="screen bat-screen" hidden aria-labelledby="bat-name">
+    <div class="sources-top">
+      <button id="close-battle" class="icon-btn" type="button" aria-label="Retour">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <span class="bat-era" id="bat-era"></span>
+    </div>
+    <header class="bat-head" id="bat-head"></header>
+    <figure class="bat-tac">
+      <p class="bat-phase" id="bat-phase"></p>
+      <svg id="bat-tac" viewBox="0 0 100 70" role="img" aria-labelledby="bat-phase"></svg>
+      <figcaption>
+        <p class="bat-disclaimer" id="bat-disclaimer"></p>
+      </figcaption>
+    </figure>
+    <div class="bat-stepper">
+      <button type="button" class="step" id="bat-prev" aria-label="Étape précédente">‹</button>
+      <div class="bat-dots" id="bat-dots" role="tablist" aria-label="Étapes du récit"></div>
+      <button type="button" class="step" id="bat-next" aria-label="Étape suivante">›</button>
+    </div>
+    <article class="bat-step" id="bat-step" aria-live="polite"></article>
+    <button type="button" class="link-btn bat-auto" id="bat-auto" aria-pressed="false">▶ Lecture automatique</button>
+    <div id="bat-details"></div>
+    <div id="bat-toast" class="toast" aria-hidden="true"></div>
   </section>
 
   <!-- Barre d'onglets -->
@@ -178,11 +236,16 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C12 21 5 14 5 9 A7 7 0 0 1 19 9 C19 14 12 21 12 21Z"/><circle cx="12" cy="9" r="2.5"/></svg>
       <span>Régions</span>
     </button>
+    <button type="button" data-tab="batailles">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4 L15 14 M4 4 L5 4 L5 5 M13 16 L16 13 M15 15 L19 19 M19 4 L9 14 M20 4 L19 4 L19 5 M11 16 L8 13 M9 15 L5 19"/></svg>
+      <span>Batailles</span>
+    </button>
   </nav>
 
   <script src="icons.js"></script>
   <script src="map.js"></script>
   <script src="regions.js"></script>
+  <script src="batailles.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

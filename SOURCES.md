@@ -2,7 +2,7 @@
 
 ## Récapitulatif global
 
-Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les sources par onglet : l'accueil par période, la carte par période, les régions par région puis département.
+Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les sources par onglet : l'accueil par période, la carte par période, les régions par région puis département, les batailles par bataille.
 
 | Onglet | Cartes | dont quiz | Sources distinctes |
 |---|---:|---:|---:|
@@ -13,6 +13,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Régions : outre-mer (5 territoires) | 40 | — | — |
 | **Régions, total** | **775** | **398** | **300** |
 | **Total des cartes** | **903** | **482** | |
+| Batailles (lot 1) : 3 batailles, 15 étapes | — | — | 12 |
 
 ### Accueil, par période
 
@@ -1044,3 +1045,75 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Mayotte », ministère des Outre-mer](https://www.outre-mer.gouv.fr/territoires/mayotte) — La vente de Mayotte · Quiz : Lors du référendum du 22 décembre 1974 sur l'indépendance des Comores, que choisit Mayotte ? · La confirmation de 1976 · Quiz : Quelle part des Mahorais vote pour la départementalisation en mars 2009 ? · Quiz : Quand Mayotte devient-elle officiellement le 101e département français ? · L'île aux parfums
 
 <!-- regions:end -->
+
+<!-- batailles:start -->
+## Onglet Batailles (lot 1)
+
+3 batailles pilotes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
+
+Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatique. Les ouvrages universitaires cités par les articles ont donc été listés comme « non consultés directement ». En revanche, les articles de l'Encyclopædia Universalis signés par des universitaires (Michel Reddé, Georges Duby, Pascal Le Pautremat) ont été lus dans leur partie en accès libre.
+
+### Siège d'Alésia (52 av. J.-C.)
+
+- **Lieu** : Alise-Sainte-Reine (mont Auxois), Côte-d'Or — [Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/alesia/), [« Historiographie du débat sur la localisation d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Historiographie_du_d%C3%A9bat_sur_la_localisation_d%27Al%C3%A9sia)
+- **Résumé** : [Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/alesia/), [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715)
+- **Étape 1, Le repli dans Alésia** : [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia), [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715), [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII)
+- **Étape 2, Une double ligne de siège** : [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII), [Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/alesia/)
+- **Étape 3, L'armée de secours** : [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII), [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia)
+- **Étape 4, L'assaut du camp nord** : [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII), [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia), [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715)
+- **Étape 5, La reddition** : [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII), [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia)
+- **Effectifs** : [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII), [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia)
+- **Tracé tactique** : D'après César, Guerre des Gaules VII, 69-88 (oppidum entre deux rivières, plaine d'environ 3 000 pas, deux lignes romaines, attaque du camp situé au nord) et la notice de Michel Reddé (Universalis). Emplacement de l'armée de secours, des légions et tracé des lignes : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Date exacte : non affichée sur la carte. L'assaut final est « parfois daté du 26 septembre », Camille Jullian proposait le 27 août (Wikipédia).
+  - Effectifs : ceux de César (80 000 assiégés, 248 000 hommes de secours) sont invérifiables ; ils ne sont pas représentés à l'échelle.
+  - Longueur de la ligne intérieure : 11 000 pas dans la traduction Wikisource, environ 10 000 pas dans Wikipédia, environ 12 km selon des estimations modernes. Seuls les 14 000 pas de la ligne extérieure sont cités dans le récit.
+  - Emplacement de la colline de l'armée de secours : César le situe « à mille pas au plus » des lignes, sans orientation. Il est placé à l'ouest, côté plaine, de façon schématique.
+  - Noms des deux rivières : non cartographiés (aucune des sources lues ne les nomme).
+  - Localisation : la thèse jurassienne (Chaux-des-Crotenay) reste minoritaire ; la carte suit le consensus (Alise-Sainte-Reine).
+- **Ouvrages de référence non consultés directement** : Michel Reddé, Alésia. L'archéologie face à l'imaginaire, Errance, 2003 (cité par Wikipédia) ; M. Reddé et S. von Schnurbein (dir.), Alésia. Fouilles et recherches franco-allemandes… (1991-1997), Académie des inscriptions et belles-lettres, 2001 (cité par Wikipédia)
+
+### Bataille de Bouvines (27 juillet 1214)
+
+- **Lieu** : Bouvines, Nord (alors comté de Flandre) — [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
+- **Résumé** : [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/), [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899)
+- **Étape 1, Une coalition contre Philippe Auguste** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
+- **Étape 2, Le dimanche 27 juillet** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
+- **Étape 3, Trois combats en un** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899)
+- **Étape 4, La victoire** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
+- **Étape 5, Les conséquences** : [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/), [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899)
+- **Effectifs** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines)
+- **Tracé tactique** : D'après la disposition décrite par l'article Wikipédia « Bataille de Bouvines » (trois corps de chaque côté, chacun face à un adversaire nommé ; pont gardé par des sergents). Orientation, distances et mouvements : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs : controversés (voir ci-dessus) ; les unités ne sont pas à l'échelle.
+  - Orientation du champ de bataille et distances : non documentées dans les sources lues ; le schéma place la Marque à l'ouest et les coalisés à l'est.
+  - Rôle de Waléran de Limbourg : l'anonyme de Béthune affirme que frère Guérin aurait obtenu son retrait contre de l'argent ; non retenu (Wikipédia note que la trêve « semble ne pas avoir été respectée »).
+  - Épisodes individuels (désarçonnements, bannières prises) : non cartographiés.
+- **Ouvrages de référence non consultés directement** : Georges Duby, Le Dimanche de Bouvines, Gallimard, 1973 (cité par Wikipédia ; seul l'article Universalis de Duby a été lu) ; Dominique Barthélemy, La Bataille de Bouvines. Histoire et légendes, Perrin, 2018 (cité par Wikipédia ; page Cairn non lisible) ; Guillaume le Breton, La Philippide (source médiévale citée par Wikipédia)
+
+### Bataille d'Austerlitz (2 décembre 1805)
+
+- **Lieu** : Près d'Austerlitz (Slavkov u Brna), Moravie, aujourd'hui en Tchéquie — [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
+- **Résumé** : [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/)
+- **Étape 1, Le piège du Pratzen** : [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
+- **Étape 2, L'attaque au sud** : [« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/), [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
+- **Étape 3, Soult prend le Pratzen** : [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz), [« La victoire d'Austerlitz, 2 décembre 1805 » (dossier), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-victoire-dausterlitz-2-decembre-1805/)
+- **Étape 4, Contre-attaques au centre, combat au nord** : [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz), [« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/), [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/)
+- **Étape 5, Déroute et paix de Presbourg** : [« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/), [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
+- **Effectifs** : [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz), [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/)
+- **Tracé tactique** : D'après les chronologies de la Fondation Napoléon (heures et noms des chefs), l'article de Pascal Le Pautremat (Universalis) et l'article Wikipédia (divisions, villages, étangs). Emplacements du plateau, des villages et des étangs, et tracé des flèches : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Heure de la prise du Pratzen : « vers 9 heures » (Universalis, Wikipédia), 8 h 30 selon la chronologie de la Fondation Napoléon.
+  - Noyades dans les étangs gelés : Wikipédia rapporte le débat sur les « 10 000 Russes » engloutis ; Suchet n'y aurait trouvé que trois cadavres, et les étangs ne faisaient qu'un mètre de profondeur environ selon Castelot. Non représenté sur la carte.
+  - Effectifs et pertes : chiffres variables selon les sources (voir ci-dessus).
+  - Butte du Santon et nom du ruisseau : absents des sources consultées, donc non nommés.
+- **Ouvrages de référence non consultés directement** : Jacques Garnier, Austerlitz, 2 décembre 1805, Fayard, 2005 (cité par Wikipédia) ; David G. Chandler, The Campaigns of Napoleon (cité par Wikipédia)
+
+### Cases sans source (lot 1)
+
+- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces trois batailles. Les trois schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
+- **Noms des rivières d'Alésia, du ruisseau d'Austerlitz, butte du Santon** : absents des sources lues, donc non nommés.
+- **Effectifs** : seuls les chiffres des sources sont donnés, avec leurs incertitudes ; les unités du schéma ne sont pas à l'échelle.
+- **Fond de carte** : Natural Earth 1:50m (domaine public), via le paquet world-atlas.
+
+<!-- batailles:end -->
