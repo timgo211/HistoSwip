@@ -95,11 +95,31 @@ window.HistoBatailles = (() => {
       svg.querySelectorAll(".bat-mk").forEach((g) => {
         g.setAttribute("transform", `translate(${g.dataset.x} ${g.dataset.y}) scale(${k})`);
       });
+      placeLabels(svg, k, px);
       svg.querySelector(".bat-borders").style.strokeWidth = (0.9 * k).toFixed(3);
       svg.querySelector(".bat-land").style.strokeWidth = (0.9 * k).toFixed(3);
       svg.querySelector(".bat-fr").style.strokeWidth = (1.4 * k).toFixed(3);
       document.querySelectorAll(".bat-zoom [data-zoom]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.zoom === currentPreset)));
     });
+  }
+  // Étiquettes des marqueurs : à droite si la place est libre, sinon à gauche, sinon masquée
+  // (le nom reste lisible en zoomant ; un toucher sur un groupe zoome dessus).
+  function placeLabels(svg, k, W) {
+    const mks = [...svg.querySelectorAll(".bat-mk")].map((g) => ({ g, x: (+g.dataset.x - vb.x) / k, y: (+g.dataset.y - vb.y) / k }));
+    const boxes = mks.map((m) => [m.x - 9, m.y - 9, m.x + 9, m.y + 9]);
+    const free = (b) => b[0] >= 2 && b[2] <= W - 2 && !boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+    for (const m of mks) {
+      const t = m.g.querySelector(".bat-mk-label");
+      let tw = +m.g.dataset.tw || 0;
+      if (!tw) { t.style.display = ""; tw = t.getComputedTextLength(); if (tw) m.g.dataset.tw = tw; else continue; }
+      const right = [m.x + 12, m.y - 9, m.x + 14 + tw, m.y + 6], left = [m.x - 14 - tw, m.y - 9, m.x - 12, m.y + 6];
+      const side = free(right) ? right : free(left) ? left : null;
+      t.style.display = side ? "" : "none";
+      if (!side) continue;
+      boxes.push(side);
+      t.setAttribute("x", side === right ? 13 : -13);
+      t.setAttribute("text-anchor", side === right ? "start" : "end");
+    }
   }
   let currentPreset = "europe";
   function setPreset(name, animate = true) {
@@ -197,7 +217,7 @@ window.HistoBatailles = (() => {
       start = null;
       if (wasTap && e.type === "pointerup") {
         const mk = e.target.closest && e.target.closest("[data-battle]");
-        if (mk) zoomInto(mk.dataset.battle);
+        if (mk) tapMarker(mk.dataset.battle, e.clientX, e.clientY);
       }
     };
     svg.addEventListener("pointerup", end);
@@ -214,6 +234,28 @@ window.HistoBatailles = (() => {
       const mk = e.target.closest && e.target.closest("[data-battle]");
       if (mk && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); zoomInto(mk.dataset.battle); }
     });
+  }
+
+  // Marqueurs proches (nord de la France, vue Europe ou Monde) : un toucher qui en couvre
+  // plusieurs zoome d'abord sur le groupe ; un second toucher ouvre la fiche.
+  function tapMarker(id, cx, cy) {
+    const svg = $("#bat-map"), r = svg.getBoundingClientRect();
+    const px = vb.w / r.width;
+    const ux = vb.x + (cx - r.left) * px, uy = vb.y + (cy - r.top) * px;
+    const near = [...svg.querySelectorAll(".bat-mk")].map((g) => ({ id: g.dataset.battle, x: +g.dataset.x, y: +g.dataset.y }))
+      .map((m) => ({ ...m, d: Math.hypot(m.x - ux, m.y - uy) / px })).filter((m) => m.d <= 18).sort((m, n) => m.d - n.d);
+    // Un seul marqueur sous le doigt, ou zoom maximal atteint : on ouvre le plus proche.
+    if (near.length < 2 || vb.w <= 61) { zoomInto(near.length ? near[0].id : id); return; }
+    id = near[0].id;
+    // Zoom sur le groupe : tous ses marqueurs visibles (marge de 70 px), au moins deux fois plus près.
+    const a = aspect();
+    const xs = near.map((m) => m.x), ys = near.map((m) => m.y);
+    const bw = Math.max(...xs) - Math.min(...xs), bh = Math.max(...ys) - Math.min(...ys);
+    const w = Math.max(60, Math.min(vb.w / 2.5, Math.max(bw, bh * a) / (1 - 140 / r.width)));
+    const h = w / a;
+    const mx = (Math.max(...xs) + Math.min(...xs)) / 2, my = (Math.max(...ys) + Math.min(...ys)) / 2;
+    currentPreset = null;
+    animateTo(clamp({ x: mx - w / 2, y: my - h / 2, w, h }), 420);
   }
 
   // Clic sur un marqueur : zoom sur le lieu, puis ouverture de la fiche.
@@ -251,7 +293,7 @@ window.HistoBatailles = (() => {
   }
 
   function renderBrowse() {
-    const list = DATA.battles.filter(matches).sort((a, b) => a.year - b.year);
+    const list = DATA.battles.filter(matches).sort((a, b) => a.year - b.year || (a.month || 0) - (b.month || 0));
     renderFilters();
     document.querySelectorAll("#bat-views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === ui.view)));
     $("#bat-mapwrap").hidden = ui.view !== "carte";
@@ -276,7 +318,7 @@ window.HistoBatailles = (() => {
   function thumb(b) {
     const t = b.tactical;
     const last = t.phases[t.phases.length - 1];
-    return `<svg viewBox="0 0 100 70" aria-hidden="true">${terrainSvg(t, 99, false)}${t.units.map((u) => {
+    return `<svg viewBox="0 0 100 70" aria-hidden="true">${terrainSvg(t, t.phases.length - 1, false)}${t.units.map((u) => {
       const p = last.pos[u.id]; if (!p) return "";
       return `<rect x="${p[0] - 6}" y="${p[1] - 3.5}" width="12" height="7" rx="1" class="side-${sideColor(b, u.side)} ${p[2] === "out" ? "is-out" : ""}"/>`;
     }).join("")}</svg>`;
@@ -330,20 +372,32 @@ window.HistoBatailles = (() => {
   }
 
   /* ---------- Niveau C : schéma tactique ---------- */
+  // Chaque élément de terrain peut n'exister que sur une plage de phases (from / to) :
+  // lignes de siège, lignes de front successives…
+  const inRange = (x, phase) => !((x.from != null && phase < x.from) || (x.to != null && phase > x.to));
   function terrainSvg(t, phase, labels = true) {
     return t.terrain.map((x) => {
-      const hidden = x.from != null && phase < x.from ? " is-hidden" : "";
-      const lab = labels && x.label ? `<text class="tac-label tac-${x.t}-label${hidden}" x="${x.lx ?? x.x ?? x.cx}" y="${x.ly ?? x.y ?? x.cy}" text-anchor="${x.anchor || "middle"}">${esc(x.label)}</text>` : "";
+      const lab = labels && x.label ? `<text class="tac-label tac-${x.t}-label" x="${x.lx ?? x.x ?? x.cx}" y="${x.ly ?? x.y ?? x.cy}" text-anchor="${x.anchor || "middle"}">${esc(x.label)}</text>` : "";
+      let body = "";
       switch (x.t) {
-        case "river": return `<path class="tac-river" d="${x.d}"/>${lab}`;
-        case "hill": return `<ellipse class="tac-hill" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}"/>${lab}`;
-        case "water": return `<ellipse class="tac-water" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}"/>${lab}`;
-        case "line": return `<ellipse class="tac-line${x.outer ? " outer" : ""}${hidden}" data-from="${x.from ?? 0}" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}" pathLength="1"/>${lab.replace("<text", `<text data-from="${x.from ?? 0}"`)}`;
-        case "town": return `<rect class="tac-town" x="${x.x - 1.2}" y="${x.y - 1.2}" width="2.4" height="2.4"/>${lab}`;
-        case "bridge": return `<path class="tac-bridge" d="M${x.x - 2.4} ${x.y - 1.4}h4.8M${x.x - 2.4} ${x.y + 1.4}h4.8"/>${lab}`;
-        case "plain": return labels ? `<text class="tac-label tac-plain" x="${x.x}" y="${x.y}" text-anchor="middle">${esc(x.label)}</text>` : "";
+        case "river": body = `<path class="tac-river" d="${x.d}"/>`; break;
+        case "hill": body = `<ellipse class="tac-hill" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}"/>`; break;
+        case "wood": body = `<ellipse class="tac-wood" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}"/>`; break;
+        case "water": body = `<ellipse class="tac-water" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}"/>`; break;
+        case "sea": body = `<path class="tac-sea" d="${x.d || "M0 0H100V70H0Z"}"/>`; break;
+        case "land": body = `<path class="tac-landp" d="${x.d}"/>`; break;
+        case "road": body = `<path class="tac-road" d="${x.d}"/>`; break;
+        case "front": body = `<path class="tac-front" d="${x.d}"/>`; break;
+        case "line": body = `<ellipse class="tac-line${x.outer ? " outer" : ""}" cx="${x.cx}" cy="${x.cy}" rx="${x.rx}" ry="${x.ry}" pathLength="1"/>`; break;
+        case "town": body = `<rect class="tac-town" x="${x.x - 1.2}" y="${x.y - 1.2}" width="2.4" height="2.4"/>`; break;
+        case "fort": body = `<path class="tac-fort" d="M${x.x} ${x.y - 1.8}L${x.x + 1.8} ${x.y}L${x.x} ${x.y + 1.8}L${x.x - 1.8} ${x.y}Z"/>`; break;
+        case "bridge": body = `<path class="tac-bridge" d="M${x.x - 2.4} ${x.y - 1.4}h4.8M${x.x - 2.4} ${x.y + 1.4}h4.8"/>`; break;
+        case "plain": if (!labels) return ""; body = `<text class="tac-label tac-plain" x="${x.x}" y="${x.y}" text-anchor="${x.anchor || "middle"}">${esc(x.label)}</text>`; break;
         default: return "";
       }
+      const ranged = x.from != null || x.to != null;
+      if (x.t === "plain") return `<g class="tac-t${inRange(x, phase) ? "" : " is-hidden"}"${x.from != null || x.to != null ? ` data-from="${x.from ?? 0}" data-to="${x.to ?? 99}"` : ""}>${body}</g>`;
+      return `<g class="tac-t${inRange(x, phase) ? "" : " is-hidden"}"${ranged ? ` data-from="${x.from ?? 0}" data-to="${x.to ?? 99}"` : ""}>${body}${lab}</g>`;
     }).join("");
   }
 
@@ -353,10 +407,14 @@ window.HistoBatailles = (() => {
     let mark = "";
     if (u.kind === "cav") mark = `<path class="tac-mark" d="M${-w / 2} ${h / 2}L${w / 2} ${-h / 2}"/>`;
     else if (u.kind === "inf") mark = `<path class="tac-mark" d="M${-w / 2} ${h / 2}L${w / 2} ${-h / 2}M${-w / 2} ${-h / 2}L${w / 2} ${h / 2}"/>`;
+    else if (u.kind === "art") mark = `<circle class="tac-mark" cx="0" cy="0" r="${h / 4}"/>`;
+    else if (u.kind === "ship") return `<path class="tac-unit" d="M${-w / 2} ${-h / 3}H${w / 2}L${w / 2 - 2} ${h / 2}H${-w / 2 + 2}Z"/><path class="tac-mark" d="M0 ${-h / 3}V${-h - .6}"/>${unitLabel(u, w, h)}`;
     else if (u.kind === "camp") mark = `<path class="tac-mark" d="M${-w / 2 + 1} ${h / 2 - .8}L0 ${-h / 2 + .8}L${w / 2 - 1} ${h / 2 - .8}"/>`;
-    const lp = u.lp || "b";
-    const L = { t: [0, -h / 2 - 1.3, "middle"], b: [0, h / 2 + 3.4, "middle"], l: [-w / 2 - 1.2, 1, "end"], r: [w / 2 + 1.2, 1, "start"] }[lp];
-    return `${box}${mark}<text class="tac-ulabel" x="${L[0]}" y="${L[1]}" text-anchor="${L[2]}">${esc(u.label)}</text>`;
+    return `${box}${mark}${unitLabel(u, w, h)}`;
+  }
+  function unitLabel(u, w, h) {
+    const L = { t: [0, -h / 2 - 1.3, "middle"], b: [0, h / 2 + 3.4, "middle"], l: [-w / 2 - 1.2, 1, "end"], r: [w / 2 + 1.2, 1, "start"] }[u.lp || "b"];
+    return `<text class="tac-ulabel" x="${L[0]}" y="${L[1]}" text-anchor="${L[2]}">${esc(u.label)}</text>`;
   }
 
   function buildTactical(b) {
@@ -394,7 +452,7 @@ window.HistoBatailles = (() => {
     const svg = $("#bat-tac");
     svg.classList.toggle("no-anim", !animate || reduced());
     $("#bat-phase").textContent = `Phase ${i + 1}/${t.phases.length} · ${ph.label}`;
-    svg.querySelectorAll("[data-from]").forEach((el) => el.classList.toggle("is-hidden", i < Number(el.dataset.from)));
+    svg.querySelectorAll("[data-from]").forEach((el) => el.classList.toggle("is-hidden", i < Number(el.dataset.from) || i > Number(el.dataset.to)));
     svg.querySelectorAll(".tac-u").forEach((g) => {
       const p = ph.pos[g.dataset.unit];
       if (!p) { g.classList.add("is-hidden"); return; }
@@ -406,7 +464,7 @@ window.HistoBatailles = (() => {
     });
     $("#tac-arrows").innerHTML = ph.arrows.map((a, k) => {
       const c = sideColor(b, a.side);
-      return `<g class="tac-arrow side-${c} ${a.kind === "retreat" ? "retreat" : ""}" style="--i:${k}">
+      return `<g class="tac-arrow side-${c} ${a.kind === "retreat" || a.kind === "fire" ? a.kind : ""}" style="--i:${k}">
         <path class="tac-arrow-line" d="${arrowPath(a.pts)}" pathLength="1"/><path class="tac-arrow-head" d="${arrowHead(a.pts)}"/></g>`;
     }).join("");
     svg.setAttribute("aria-label", `Schéma tactique, étape ${i + 1} : ${ph.label}. ${DATA.disclaimer}`);

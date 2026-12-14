@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v11";
+const CACHE = "histoswip-v12";
 const ASSETS = [
   "./",
   "index.html",

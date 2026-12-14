@@ -13,7 +13,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Régions : outre-mer (5 territoires) | 40 | — | — |
 | **Régions, total** | **775** | **398** | **300** |
 | **Total des cartes** | **903** | **482** | |
-| Batailles (lot 1) : 3 batailles, 15 étapes | — | — | 12 |
+| Batailles (lots 1 et 2) : 13 batailles, 65 étapes | — | — | 32 |
 
 ### Accueil, par période
 
@@ -1047,15 +1047,16 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 <!-- regions:end -->
 
 <!-- batailles:start -->
-## Onglet Batailles (lot 1)
+## Onglet Batailles (lots 1 et 2)
 
-3 batailles pilotes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
+13 batailles, 65 étapes, 32 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
 
-Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatique. Les ouvrages universitaires cités par les articles ont donc été listés comme « non consultés directement ». En revanche, les articles de l'Encyclopædia Universalis signés par des universitaires (Michel Reddé, Georges Duby, Pascal Le Pautremat) ont été lus dans leur partie en accès libre.
+Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatique. Les ouvrages universitaires cités par les articles ont donc été listés comme « non consultés directement ». Certaines notices de l'Encyclopædia Universalis (Azincourt, Rocroi) refusent aussi la lecture automatique ; elles sont signalées dans la fiche concernée. Les autres articles Universalis signés par des universitaires ont été lus dans leur partie en accès libre.
 
 ### Siège d'Alésia (52 av. J.-C.)
 
 - **Lieu** : Alise-Sainte-Reine (mont Auxois), Côte-d'Or — [Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/alesia/), [« Historiographie du débat sur la localisation d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Historiographie_du_d%C3%A9bat_sur_la_localisation_d%27Al%C3%A9sia)
+- **Camps** : [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia), [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII)
 - **Résumé** : [Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/alesia/), [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715)
 - **Étape 1, Le repli dans Alésia** : [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia), [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715), [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII)
 - **Étape 2, Une double ligne de siège** : [César, Guerre des Gaules, livre VII, chap. 68-90 (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VII), [Michel Reddé (EPHE), « Alésia », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/alesia/)
@@ -1076,6 +1077,7 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
 ### Bataille de Bouvines (27 juillet 1214)
 
 - **Lieu** : Bouvines, Nord (alors comté de Flandre) — [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
+- **Camps** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
 - **Résumé** : [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/), [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899)
 - **Étape 1, Une coalition contre Philippe Auguste** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
 - **Étape 2, Le dimanche 27 juillet** : [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines), [Georges Duby, « Bataille de Bouvines », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-bouvines/)
@@ -1091,9 +1093,124 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Épisodes individuels (désarçonnements, bannières prises) : non cartographiés.
 - **Ouvrages de référence non consultés directement** : Georges Duby, Le Dimanche de Bouvines, Gallimard, 1973 (cité par Wikipédia ; seul l'article Universalis de Duby a été lu) ; Dominique Barthélemy, La Bataille de Bouvines. Histoire et légendes, Perrin, 2018 (cité par Wikipédia ; page Cairn non lisible) ; Guillaume le Breton, La Philippide (source médiévale citée par Wikipédia)
 
+### Bataille d'Azincourt (25 octobre 1415)
+
+- **Lieu** : Azincourt, Pas-de-Calais — [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt)
+- **Camps** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt), [« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/80)
+- **Résumé** : [« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/80), [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt)
+- **Étape 1, La marche vers Calais** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt)
+- **Étape 2, Un champ étroit et boueux** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt), [« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/80)
+- **Étape 3, La charge brisée** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt)
+- **Étape 4, L'avant-garde à pied taillée en pièces** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt), [« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/80)
+- **Étape 5, Un désastre pour la noblesse** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt), [« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/80)
+- **Effectifs** : [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt), [« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/80)
+- **Tracé tactique** : D'après l'article Wikipédia (clairière entre les bois d'Azincourt et de Tramecourt, archers protégés par des pieux, charges successives) et la notice du Larousse (archers en première ligne). Orientation, distances et emplacements des unités : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs et pertes : très divergents selon les sources (voir ci-dessus) ; unités non représentées à l'échelle.
+  - Orientation du champ de bataille : non donnée par les sources lues ; le schéma place les Anglais au sud et les Français au nord, de façon schématique.
+  - Attaque des bagages anglais par Ysembart d'Azincourt et des paysans : emplacement inconnu, non cartographiée.
+  - Rôle de l'absence de Jean sans Peur et lecture d'Azincourt comme « fin de la chevalerie » : débattus, non retenus.
+- **Ouvrages de référence non consultés directement** : Anne Curry, travaux sur Azincourt (cités par Wikipédia) ; Article « Bataille d'Azincourt » de l'Encyclopædia Universalis : refuse la lecture automatique (seule la date du titre a été vue)
+
+### Bataille de Marignan (13 et 14 septembre 1515)
+
+- **Lieu** : Marignan (Melegnano), près de Milan, Lombardie, Italie — [« Marignan », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Marignan/131893), [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Camps** : [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Résumé** : [« Marignan », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Marignan/131893), [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Étape 1, La reconquête du Milanais** : [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Étape 2, Le 13 septembre** : [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Étape 3, Le 14 au matin** : [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Étape 4, L'arrivée des Vénitiens** : [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Étape 5, Milan et la paix avec les Suisses** : [« Marignan », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Marignan/131893), [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Effectifs** : [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
+- **Tracé tactique** : D'après l'article Wikipédia (attaque suisse venue de Milan, première ligne enfoncée, artillerie, aile gauche d'Alençon, arrivée des Vénitiens sur l'aile). Emplacements, orientation et côté d'arrivée des Vénitiens : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs et pertes : chiffres divergents (voir ci-dessus).
+  - Côté par lequel arrivent les Vénitiens : Wikipédia dit seulement « sur l'aile » ; le schéma les fait arriver sur l'aile gauche, celle qui fléchit, sans source plus précise.
+  - Adoubement de François Ier par Bayard : rapporté par le Larousse, considéré comme une légende par plusieurs auteurs (Wikipédia).
+  - Nuit passée par le roi près d'une pièce d'artillerie : récit non confirmé, non retenu.
+  - Époque : la bataille est classée « Ancien Régime » (après 1492), selon le découpage de l'onglet Carte.
+- **Ouvrages de référence non consultés directement** : P. de Vallière (cité par Wikipédia pour les effectifs suisses) ; Aucun article universitaire en accès libre trouvé (pas de notice Universalis « Bataille de Marignan »)
+
+### Bataille de Rocroi (19 mai 1643)
+
+- **Lieu** : Rocroi, Ardennes — [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi), [« Rocroi », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Rocroi_08230/141264)
+- **Camps** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Résumé** : [« Rocroi », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Rocroi_08230/141264), [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Étape 1, Rocroi assiégée** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Étape 2, Les deux armées face à face** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Étape 3, L'aile gauche française enfoncée** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Étape 4, La manœuvre d'Enghien** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Étape 5, La chute du tercio** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi), [« Rocroi », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Rocroi_08230/141264)
+- **Effectifs** : [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi)
+- **Tracé tactique** : D'après la disposition décrite par l'article Wikipédia (ailes, centre, réserve de chaque armée ; manœuvre d'Enghien derrière le centre espagnol). Orientation et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs et pertes : le texte et l'encadré de Wikipédia ne concordent pas.
+  - Épisode du quartier refusé après la reddition (tirs, cris de trahison) : responsabilité confuse selon Wikipédia, non cartographié.
+  - Orientation du champ de bataille : non donnée par les sources lues ; schéma libre (Rocroi au nord).
+  - Date : 19 mai selon Wikipédia ; la notice Larousse de la ville indique « du 10 au 19 mai ».
+- **Ouvrages de référence non consultés directement** : Article « Bataille de Rocroi » de l'Encyclopædia Universalis : refuse la lecture automatique
+
+### Bataille de Fontenoy (11 mai 1745)
+
+- **Lieu** : Fontenoy (Antoing), près de Tournai, Hainaut, Belgique — [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy), [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/)
+- **Camps** : [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy), [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/)
+- **Résumé** : [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/), [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy)
+- **Étape 1, Le siège de Tournai** : [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy), [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/)
+- **Étape 2, Les attaques hollandaises échouent** : [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy)
+- **Étape 3, La colonne anglo-hanovrienne** : [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy), [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/)
+- **Étape 4, Le feu de Saxe** : [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/), [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy)
+- **Étape 5, Tournai et les Pays-Bas** : [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy), [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/)
+- **Effectifs** : [« Bataille de Fontenoy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy), [Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/)
+- **Tracé tactique** : D'après l'article Wikipédia (villages de Fontenoy et d'Antoing, bois de Barry, redoutes, attaque de la colonne au nord de Fontenoy, retraite vers Vezon et Ath) et l'article de Pierre Gobert (Universalis). Distances et positions exactes : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - « Messieurs les Anglais, tirez les premiers ! » : formule tirée du récit de Voltaire, invérifiable (Wikipédia) ; Universalis y voit un échange de politesses réglementaire plutôt qu'une courtoisie. Non retenu dans le récit.
+  - Effectifs et pertes : écarts importants entre Wikipédia et Universalis.
+  - Orientation et distances : schématiques ; seule la position relative des villages et du bois suit Wikipédia.
+- **Ouvrages de référence non consultés directement** : Alain Tripnaux (cité par Wikipédia pour les pertes)
+
+### Bataille de Valmy (20 septembre 1792)
+
+- **Lieu** : Valmy, Marne — [« Valmy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/valmy-bataille-de), [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Camps** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy), [« Valmy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/valmy-bataille-de)
+- **Résumé** : [« Valmy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/valmy-bataille-de), [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Étape 1, La route de Paris** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy), [« Valmy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/valmy-bataille-de)
+- **Étape 2, Le matin du 20 septembre** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Étape 3, La canonnade** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Étape 4, « Vive la nation ! »** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Étape 5, Naissance de la République** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Effectifs** : [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy)
+- **Tracé tactique** : D'après l'article Wikipédia (accrochage des avant-gardes vers Hans, canonnade, trois colonnes prussiennes vers 11 h, retraite) . Emplacements, orientation et position de Dumouriez : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Raisons de la retraite prussienne : Wikipédia évoque des hypothèses de négociation secrète, présentées comme des suppositions ; non retenues.
+  - Pertes : chiffres incohérents entre le texte et l'encadré de Wikipédia.
+  - Phrase de Goethe (« De ce jour et de ce lieu date une ère nouvelle… ») : peut-être apocryphe, non retenue.
+  - Le moulin et la butte de Valmy, la position de Dumouriez et le contingent autrichien de Clairfayt : non situés par les sources lues, schématisés ou absents.
+- **Ouvrages de référence non consultés directement** : Article « Guerres de la Révolution française » de l'Encyclopædia Universalis (non lu) ; Suite de la notice Universalis Junior réservée aux abonnés
+
+### Bataille de Trafalgar (21 octobre 1805)
+
+- **Lieu** : Au large du cap de Trafalgar, Andalousie, Espagne — [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar), [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/)
+- **Camps** : [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar), [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/)
+- **Résumé** : [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/), [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar)
+- **Étape 1, Le projet d'invasion** : [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar), [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/)
+- **Étape 2, Demi-tour vers Cadix** : [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar), [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/)
+- **Étape 3, Deux colonnes contre une ligne** : [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar), [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/)
+- **Étape 4, La mort de Nelson** : [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar)
+- **Étape 5, La maîtrise des mers** : [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar), [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/)
+- **Effectifs** : [« Bataille de Trafalgar », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/), [« Bataille de Trafalgar », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar)
+- **Tracé tactique** : D'après l'article Wikipédia et l'article Universalis (ligne franco-espagnole virant vers Cadix, deux colonnes britanniques perpendiculaires, Nelson au nord, Collingwood au sud, percée derrière le Bucentaure). Nombre de navires réduit, distances et côte : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Nombre de navires : 33 contre 27 selon Universalis ; Wikipédia ne donne pas de décompte clair. Le schéma ne montre que quelques navires représentatifs.
+  - Pertes humaines : chiffres variables selon les sources.
+  - Rôle de l'avant-garde de Dumanoir, qui ne participe pas au combat selon Universalis : son trajet exact n'est pas tracé.
+  - Tempête après la bataille et naufrages (Bucentaure, Indomptable) : non cartographiés.
+- **Ouvrages de référence non consultés directement** : aucun signalé par les articles lus
+
 ### Bataille d'Austerlitz (2 décembre 1805)
 
 - **Lieu** : Près d'Austerlitz (Slavkov u Brna), Moravie, aujourd'hui en Tchéquie — [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
+- **Camps** : [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz), [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/)
 - **Résumé** : [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/)
 - **Étape 1, Le piège du Pratzen** : [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
 - **Étape 2, L'attaque au sud** : [« Autour de la bataille d'Austerlitz. 2 décembre 1805 » (chronologie), Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/chronologies/austerlitz-2-decembre-1805/), [Pascal Le Pautremat (docteur en histoire), « Bataille d'Austerlitz », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-d-austerlitz/), [« Bataille d'Austerlitz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz)
@@ -1109,9 +1226,85 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Butte du Santon et nom du ruisseau : absents des sources consultées, donc non nommés.
 - **Ouvrages de référence non consultés directement** : Jacques Garnier, Austerlitz, 2 décembre 1805, Fayard, 2005 (cité par Wikipédia) ; David G. Chandler, The Campaigns of Napoleon (cité par Wikipédia)
 
-### Cases sans source (lot 1)
+### Bataille de Waterloo (18 juin 1815)
 
-- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces trois batailles. Les trois schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
+- **Lieu** : Au sud de Waterloo (Lasne, Braine-l'Alleud, Genappe), Brabant wallon, Belgique — [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo)
+- **Camps** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo), [Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-waterloo/)
+- **Résumé** : [Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-waterloo/), [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo)
+- **Étape 1, Les Cent-Jours** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo), [Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-waterloo/)
+- **Étape 2, Hougoumont et l'attaque de d'Erlon** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo)
+- **Étape 3, Les charges de Ney** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo), [Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-waterloo/)
+- **Étape 4, Les Prussiens arrivent** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo)
+- **Étape 5, La Garde recule** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo), [Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-waterloo/)
+- **Effectifs** : [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo), [Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-waterloo/)
+- **Tracé tactique** : D'après la chronologie de l'article Wikipédia (Hougoumont, plateau de Mont-Saint-Jean, Haye-Sainte, Plancenoit, heures des attaques) et l'article de Pierre Gobert (Universalis). Positions relatives et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Grouchy : sa marche et les ordres reçus restent débattus (Wikipédia) ; il n'est pas représenté.
+  - Effectifs : écart très important entre Wikipédia et Universalis.
+  - Réplique de Cambronne (« La Garde meurt mais ne se rend pas ! ») : jugée apocryphe, non retenue. Hypothèse du laudanum : non confirmée, non retenue.
+  - Positions et distances : schématiques.
+- **Ouvrages de référence non consultés directement** : Jacques Logie (cité par Wikipédia pour les pertes)
+
+### Bataille de Verdun (21 février – décembre 1916)
+
+- **Lieu** : Verdun et ses environs, Meuse — [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun)
+- **Camps** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun), [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/)
+- **Résumé** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun), [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/)
+- **Étape 1, L'offensive du 21 février** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun), [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/)
+- **Étape 2, Douaumont tombe, Pétain arrive** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun)
+- **Étape 3, Rive gauche et fort de Vaux** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun), [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/)
+- **Étape 4, Fleury et Souville** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun), [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/)
+- **Étape 5, La reprise des forts** : [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun), [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/)
+- **Effectifs** : [Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-verdun/), [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun)
+- **Tracé tactique** : D'après l'article Wikipédia (rives droite et gauche de la Meuse, bois des Caures, Douaumont, Vaux, Fleury, Souville, Mort-Homme, cote 304, Voie sacrée) et l'article de Pierre Gobert (Universalis). Tracé des lignes de front successives et emplacements : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Date de fin : non précisée au jour près dans les passages lus (voir « Date et lieu »).
+  - Intention de Falkenhayn (« saigner à blanc ») : contestée par Holger Afflerbach (Wikipédia).
+  - Lignes de front : tracés approximatifs, aucune carte de référence consultée.
+  - Pertes : plusieurs estimations, chiffres d'époque surévalués.
+- **Ouvrages de référence non consultés directement** : Holger Afflerbach (cité par Wikipédia)
+
+### Bataille de la Somme (1er juillet – novembre 1916)
+
+- **Lieu** : Entre Albert, Bapaume et Péronne, Somme — [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme)
+- **Camps** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme)
+- **Résumé** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Étape 1, Une offensive réduite par Verdun** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Étape 2, Le 1er juillet** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Étape 3, L'été de l'usure** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Étape 4, Les premiers chars** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Étape 5, L'arrêt dans la boue** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Effectifs** : [« Bataille de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_Somme), [« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/)
+- **Tracé tactique** : D'après l'article Wikipédia (front nord-sud proche de la Somme, Britanniques au nord du fleuve, Français de part et d'autre, objectifs Bapaume et Péronne, avance de 12 km au nord et 8 km au sud) et la notice Universalis. Tracé des lignes de front successives : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Dates : 13 novembre (Universalis) ou vers le 18 novembre (Wikipédia, 141 jours).
+  - Lignes de front : tracés approximatifs, aucune carte de référence consultée ; l'avance (12 km au nord, 8 km au sud selon Wikipédia, environ 8 km selon Universalis) n'est pas à l'échelle.
+  - Date exacte du premier engagement des chars : absente des passages lus (« septembre » selon Universalis).
+  - Pertes : les chiffres varient selon les sources.
+- **Ouvrages de référence non consultés directement** : aucun signalé par les articles lus
+
+### Débarquement de Normandie (6 juin 1944)
+
+- **Lieu** : Côtes du Calvados et de la Manche (Cotentin), Normandie — [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie), [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/)
+- **Camps** : [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie), [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/)
+- **Résumé** : [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/), [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
+- **Étape 1, Overlord** : [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
+- **Étape 2, La nuit des parachutistes** : [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/), [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
+- **Étape 3, 6 h 30 : Utah et Omaha** : [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/)
+- **Étape 4, 7 h 25 : Gold, Juno, Sword** : [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/), [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
+- **Étape 5, La tête de pont** : [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/), [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
+- **Effectifs** : [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/), [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
+- **Tracé tactique** : D'après l'article de Jean-Luc Leleu (Universalis) et l'article Wikipédia (ordre des plages d'ouest en est, heures des débarquements, zones de parachutage). Trait de côte, distances et progression à l'intérieur des terres : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Profondeur des têtes de pont le soir du 6 juin : non décrite dans les passages lus ; le schéma n'est pas à l'échelle.
+  - Position et réaction des divisions blindées allemandes : non décrites dans les sources lues, non cartographiées.
+  - Pertes : l'estimation initiale (10 000 pertes, 2 500 tués) a été revue à la hausse (Wikipédia).
+- **Ouvrages de référence non consultés directement** : Histoire officielle britannique (citée par Wikipédia pour les effectifs)
+
+### Cases sans source (lots 1 et 2)
+
+- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 13 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
+- **Lignes de front de Verdun et de la Somme** : approximatives, aucune carte de référence consultée.
 - **Noms des rivières d'Alésia, du ruisseau d'Austerlitz, butte du Santon** : absents des sources lues, donc non nommés.
 - **Effectifs** : seuls les chiffres des sources sont donnés, avec leurs incertitudes ; les unités du schéma ne sont pas à l'échelle.
 - **Fond de carte** : Natural Earth 1:50m (domaine public), via le paquet world-atlas.
