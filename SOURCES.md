@@ -1946,3 +1946,15 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 - **MuCEM** : [« Musée des civilisations de l'Europe et de la Méditerranée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e) ; Ministère de la Culture, présentation du MuCEM, musée national (service à compétence nationale).
 - **Mémorial ACTe** : [« Mémorial ACTe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/M%C3%A9morial_ACTe) ; Loi n° 2001-434 du 21 mai 2001 tendant à la reconnaissance de la traite et de l'esclavage en tant que crime contre l'humanité (loi Taubira).
 <!-- lieux:end -->
+
+## Polices (auto-hébergées depuis la V2.1)
+
+Les trois polices de l'app sont servies depuis le dépôt (`assets/fonts/`), en WOFF2. Plus aucune requête ne part vers Google Fonts : l'adresse IP des visiteurs n'est plus transmise à un tiers (RGPD). `tests/perf.js` vérifie qu'aucune requête externe n'est faite au chargement ni dans les 5 onglets et les 2 sections.
+
+| Police | Graisses | Fichiers | Licence |
+|---|---|---|---|
+| Space Grotesk (titres) | 500, 700 | `space-grotesk-latin(-ext)-{500,700}-normal.woff2` | SIL Open Font License 1.1 (`assets/fonts/LICENSE-Space-Grotesk.txt`) |
+| IBM Plex Sans (texte) | 400, 500, 600 | `ibm-plex-sans-latin(-ext)-{400,500,600}-normal.woff2` | SIL Open Font License 1.1 (`assets/fonts/LICENSE-IBM-Plex.txt`) |
+| IBM Plex Mono (dates, chiffres) | 500 | `ibm-plex-mono-latin(-ext)-500-normal.woff2` | SIL Open Font License 1.1 (`assets/fonts/LICENSE-IBM-Plex.txt`) |
+
+Origine des fichiers : paquets npm [Fontsource](https://fontsource.org/) `@fontsource/space-grotesk`, `@fontsource/ibm-plex-sans` et `@fontsource/ibm-plex-mono` (version 5), mêmes découpages `latin` et `latin-ext` que Google Fonts. Le sous-ensemble `latin-ext` ne se télécharge que si un caractère de ce jeu s'affiche (par exemple le « ł » de Skłodowska).

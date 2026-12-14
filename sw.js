@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v20";
+const CACHE = "histoswip-v21";
 const ASSETS = [
   "./",
   "index.html",
@@ -33,6 +33,19 @@ const ASSETS = [
   "icons/icon.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",
+  // Polices auto-hébergées (V2.1)
+  "assets/fonts/ibm-plex-mono-latin-500-normal.woff2",
+  "assets/fonts/ibm-plex-mono-latin-ext-500-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-400-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-500-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-600-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-ext-400-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-ext-500-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-ext-600-normal.woff2",
+  "assets/fonts/space-grotesk-latin-500-normal.woff2",
+  "assets/fonts/space-grotesk-latin-700-normal.woff2",
+  "assets/fonts/space-grotesk-latin-ext-500-normal.woff2",
+  "assets/fonts/space-grotesk-latin-ext-700-normal.woff2",
   // personnages:start (généré par tools/build-personnages.mjs)
   "assets/images/personnages/personnage-cro-magnon.webp",
   "assets/images/personnages/personnage-vercingetorix.webp",
@@ -125,16 +138,15 @@ self.addEventListener("activate", (event) => {
 });
 
 // Fichiers de l'app : réseau d'abord (pour recevoir les mises à jour), cache en secours.
-// Polices Google et portraits Wikimedia : cache d'abord.
+// Portraits Wikimedia (aucun en usage) : cache d'abord. Les polices sont locales depuis la V2.1.
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
-  const isFont = url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com"
-    || url.hostname === "upload.wikimedia.org"; // portraits externes : même stratégie, cache d'abord
-  if (url.origin !== location.origin && !isFont) return;
+  const isExternal = url.hostname === "upload.wikimedia.org"; // portraits externes : cache d'abord
+  if (url.origin !== location.origin && !isExternal) return;
 
-  if (isFont) {
+  if (isExternal) {
     event.respondWith(
       caches.match(request).then((hit) => hit || fetch(request).then((res) => {
         const copy = res.clone();
