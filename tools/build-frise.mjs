@@ -96,7 +96,9 @@ function resolve(id, ref) {
   if (tab === "personnages") {
     const p = pers.personnages.find((x) => x.id === key);
     if (!p) return fail(id, `personnage introuvable ${ref}`);
-    if (!p.sources.wp) return fail(id, `source absente pour ${ref}`);
+    const cle = p.principale || "wp"; // source principale de la fiche (lot V3.1b)
+    const ps = p.sources[cle];
+    if (!ps || !ps.url) return fail(id, `source absente pour ${ref}`);
     // Région : celle de la première fiche Régions liée (lieu de naissance ou lieu marquant).
     let region = null;
     for (const { lien } of p.liens) {
@@ -107,7 +109,7 @@ function resolve(id, ref) {
     }
     return {
       tab, lien: `personnage-${key}`, titre: `${p.nom} (${p.dates})`, contexte: p.resume,
-      source: { fiche: ref, cle: "wp", label: p.sources.wp.label, url: p.sources.wp.url }, icone: "person", region,
+      source: { fiche: ref, cle, label: ps.label, url: ps.url }, icone: "person", region,
     };
   }
   if (tab === "carte") {

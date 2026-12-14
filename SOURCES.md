@@ -6,7 +6,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 
 | Onglet | Cartes | dont quiz | Sources distinctes |
 |---|---:|---:|---:|
-| Accueil (15 périodes) | 128 | 84 | 73 |
+| Accueil (15 périodes) | 128 | 84 | 85 |
 | Carte (infobulles, pas de cartes de quiz) | — | — | 93 |
 | Régions : vues d'ensemble des 13 régions | 130 | — | — |
 | Régions : 96 départements sur 96 | 695 | — | — |
@@ -96,128 +96,290 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
   - Bête du Gévaudan : « entre 80 et 100 décès en trois ans », d'après Hérodote. Aucune source lue n'attribue ce chiffre à Jean-Marc Moriceau. Wikipédia donne « 88 à 124 morts » selon certaines sources : ce sont des morts, pas des attaques non mortelles.
 - **Tranchés par Tim le 14/12/2026** : Clairvaux (1115), traité de Francfort (signé le 10 mai 1871, ratifié le 18 mai), Vienne (juin 1940 ; créée le 4 mars 1790 à partir du Poitou, de la Touraine et du Berry), Var (Toulon puis Draguignan ; insurrection de 1851 vaincue à Aups).
 
+<!-- accueil:start -->
 ## Accueil, sources par période
 
-Récapitulatif généré à partir de `data/main.json`, par période. Chaque carte de l’app affiche aussi sa source.
+Généré par `node tools/build-sources-accueil.mjs` à partir de `data/main.json` et de `tools/sources/accueil-v31.mjs`. Chaque carte de l'app affiche aussi sa source.
 
-## Préhistoire (Jusqu'au IIIe millénaire av. J.-C.)
+### Préhistoire (Jusqu'au IIIe millénaire av. J.-C.)
 
-- [« Grotte Chauvet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_Chauvet)
-- [« Grotte de Lascaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_de_Lascaux)
-- [« Alignements de Carnac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Alignements_de_Carnac)
+- [« Grotte Chauvet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_Chauvet) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : pre-1
+- [Décision 38 COM 8B.32, « Grotte ornée du Pont d'Arc, dite grotte Chauvet-Pont d'Arc, Ardèche », Comité du patrimoine mondial de l'Unesco (en anglais)](https://whc.unesco.org/en/decisions/6118/) : pre-q1
+- [« Grotte de Lascaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_de_Lascaux) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : pre-2, pre-q3, pre-q2
+- [« Alignements de Carnac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Alignements_de_Carnac) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : pre-3, pre-q4
 
-## Gaule et Rome (Ier siècle av. J.-C. – Ve siècle)
+### Gaule et Rome (Ier siècle av. J.-C. – Ve siècle)
 
-- [« Siège d'Alésia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia)
-- [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix)
-- [« Commentaires sur la guerre des Gaules », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Commentaires_sur_la_guerre_des_Gaules)
-- [« Lyon pendant l'Antiquité », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9)
-- [« Gaule romaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gaule_romaine)
+- [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715) : gau-1
+- [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : gau-q3, gau-q5
+- [César et Aulus Hirtius, La Guerre des Gaules, livre VIII, préface d'Hirtius (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VIII) : gau-q4
+- [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580) : gau-q1
+- [« Lyon », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/wd/130800) : gau-2
+- [« Gaule romaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gaule_romaine) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : gau-3
+- [« Lyon pendant l'Antiquité », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : gau-q2
 
-## Les rois francs (Ve – IXe siècle)
+### Les rois francs (Ve – IXe siècle)
 
-- [« Baptême de Clovis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis)
-- [« Bataille de Poitiers (732) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732))
-- [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier)
-- [« Carolingiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Carolingiens)
-- [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne)
-- [« Traité de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun)
+- [« Baptême de Clovis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-1, fra-q1
+- [« Bataille de Poitiers (732) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-2
+- [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-q5, fra-q3, fra-q4
+- [« Carolingiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Carolingiens) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-q6, fra-q7
+- [« Charlemagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805) : fra-3
+- [« Traité de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : fra-q2
 
-## Les premiers Capétiens (987 – 1328)
+### Les premiers Capétiens (987 – 1328)
 
-- [« Hugues Capet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hugues_Capet)
-- [« Siège de Rouen (1204) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204))
-- [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines)
-- [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX)
-- [« Philippe IV le Bel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel)
-- [« Capétiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cap%C3%A9tiens)
-- [« Blanche de Castille », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Blanche_de_Castille)
+- [« Hugues Capet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hugues_Capet) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cap-1
+- [« Hugues Ier Capet », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Hugues_I_er_Capet/124401) : cap-q1
+- [« Siège de Rouen (1204) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cap-q3
+- [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cap-2
+- [« Louis IX ou Saint Louis », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_IX/130421) : cap-3, cap-q4
+- [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cap-q5
+- [« Philippe IV le Bel », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Philippe_IV_le_Bel/137969) : cap-q6
+- [« Capétiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cap%C3%A9tiens) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cap-q7
+- [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899) : cap-q2
 
-## La guerre de Cent Ans (1337 – 1453)
+### La guerre de Cent Ans (1337 – 1453)
 
-- [« Guerre de Cent Ans », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans)
-- [« Peste noire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Peste_noire)
-- [« Siège d'Orléans (1428-1429) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429))
-- [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc)
+- [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327) : cen-1, cen-q4, cen-q6, cen-q1
+- [« Guerre de Cent Ans », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cen-q3, cen-q5, cen-q7
+- [« Peste noire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Peste_noire) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : cen-2
+- [« sainte Jeanne d'Arc », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788) : cen-3, cen-q2
 
-## La Renaissance (1494 – 1559)
+### La Renaissance (1494 – 1559)
 
-- [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
-- [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord)
-- [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France))
-- [« Léonard de Vinci », Wikipédia (fr)](https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci)
-- [« Ordonnance de Villers-Cotterêts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts)
-- [« Henri II (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_II_(roi_de_France))
+- [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ren-1
+- [« Chambord », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Chambord_41250/112584) : ren-q3
+- [« François Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/wd/120185) : ren-q4
+- [« Léonard de Vinci », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493) : ren-2, ren-q1
+- [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ren-q5, ren-q6
+- [« Ordonnance de Villers-Cotterêts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ren-3
+- [« ordonnance de Villers-Cotterêts, août 1539 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/oeuvre/ordonnance_de_Villers-Cotter%C3%AAts/149015) : ren-q2
+- [« Henri II (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_II_(roi_de_France)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ren-q7
 
-## Les guerres de Religion (1562 – 1610)
+### Les guerres de Religion (1562 – 1610)
 
-- [« Massacre de la Saint-Barthélemy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy)
-- [« Guerres de Religion (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerres_de_Religion_(France))
-- [« Édit de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes)
-- [« Henri IV (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France))
-- [« Assassinat d'Henri IV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV)
+- [« la Saint-Barthélemy », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107) : rel-1
+- [« guerres de Religion », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerres_de_Religion/140624) : rel-q3, rel-q4
+- [« édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720) : rel-2, rel-q1
+- [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595) : rel-q5, rel-q6, rel-q7
+- [« Assassinat d'Henri IV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : rel-3, rel-q2
 
-## Le Grand Siècle (1643 – 1715)
+### Le Grand Siècle (1643 – 1715)
 
-- [« Liste des règnes français par durée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_r%C3%A8gnes_fran%C3%A7ais_par_dur%C3%A9e)
-- [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV)
-- [« Château de Versailles », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles)
-- [« Révocation de l'édit de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l'%C3%A9dit_de_Nantes)
+- [« Liste des règnes français par durée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_r%C3%A8gnes_fran%C3%A7ais_par_dur%C3%A9e) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : lxiv-1, lxiv-q1
+- [« Louis XIV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XIV/130427) : lxiv-q3
+- [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : lxiv-q4, lxiv-q5
+- [« Château de Versailles », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : lxiv-2
+- [« château de Versailles », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/ch%C3%A2teau_de_Versailles/148666) : lxiv-q6
+- [« révocation de l'édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/r%C3%A9vocation_de_l%C3%A9dit_de_Nantes/186072) : lxiv-3, lxiv-q2
 
-## Le siècle des Lumières (1715 – 1789)
+### Le siècle des Lumières (1715 – 1789)
 
-- [« Louis XV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XV)
-- [« Encyclopédie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Encyclop%C3%A9die)
-- [« Guerre de Sept Ans », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Sept_Ans)
-- [« Formation territoriale de la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France)
-- [« Révolution française », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise)
+- [« Louis XV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430) : lum-1, lum-q1
+- [« Encyclopédie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Encyclop%C3%A9die) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : lum-2, lum-q2
+- [« Paris (traité de) [1763] », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/923) : lum-q3
+- [« Formation territoriale de la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : lum-q4, lum-q5
+- [« Révolution française, 1789-1799 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733) : lum-3
 
-## La Révolution (1789 – 1799)
+### La Révolution (1789 – 1799)
 
-- [« Prise de la Bastille », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prise_de_la_Bastille)
-- [« Révolution française », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise)
-- [« Décrets des 4, 6, 7, 8 et 11 août 1789 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9crets_des_4,_6,_7,_8_et_11_ao%C3%BBt_1789)
-- [Déclaration des droits de l'homme et du citoyen de 1789, Conseil constitutionnel](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789)
-- [« Procès de Louis XVI », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Louis_XVI)
+- [« Prise de la Bastille », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prise_de_la_Bastille) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : rev-1
+- [« Révolution française, 1789-1799 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733) : rev-q3
+- [« Décrets des 4, 6, 7, 8 et 11 août 1789 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9crets_des_4,_6,_7,_8_et_11_ao%C3%BBt_1789) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : rev-2
+- [Déclaration des droits de l'homme et du citoyen de 1789, Conseil constitutionnel](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789) : rev-q1
+- [« Louis XVI », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XVI/130432) : rev-3, rev-q2
+- [« Révolution française », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : rev-q4, rev-q5
 
-## Napoléon (1799 – 1815)
+### Napoléon (1799 – 1815)
 
-- [« Code civil (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Code_civil_(France))
-- [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier)
-- [« Le Sacre de Napoléon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on)
-- [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo)
+- [« Code civil (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Code_civil_(France)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-1
+- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) : emp-q3, emp-q4, emp-q2
+- [« Le Sacre de Napoléon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Le_Sacre_de_Napol%C3%A9on) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-2, emp-q1
+- [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-q5
+- [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : emp-3
 
-## Le XIXe siècle (1815 – 1914)
+### Le XIXe siècle (1815 – 1914)
 
-- [« Trois Glorieuses », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trois_Glorieuses)
-- [« Décret d'abolition de l'esclavage du 27 avril 1848 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9cret_d'abolition_de_l'esclavage_du_27_avril_1848)
-- [« Élection présidentielle française de 1848 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848)
-- [« Lois Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lois_Jules_Ferry)
-- [« Commune de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Commune_de_Paris)
-- [« Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l%27%C3%89tat)
+- [« journées de juillet 1830 ou les Trois Glorieuses », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/journ%C3%A9es_de_juillet_1830/126253) : xix-1, xix-q3
+- [« Décret d'abolition de l'esclavage du 27 avril 1848 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9cret_d'abolition_de_l'esclavage_du_27_avril_1848) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : xix-2, xix-q1
+- [« Élection présidentielle française de 1848 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : xix-q4
+- [« Lois Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lois_Jules_Ferry) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : xix-3
+- [« Commune de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Commune_de_Paris) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : xix-q5
+- [« 9 décembre 1905 : la loi de séparation des Églises et de l'État », Assemblée nationale (histoire et patrimoine)](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-loi-de-separation-des-eglises-et-de-l-etat) : xix-q2
 
-## La Grande Guerre (1914 – 1918)
+### La Grande Guerre (1914 – 1918)
 
-- [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun)
-- [« Première Guerre mondiale », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_mondiale)
-- [« Armistice du 11 novembre 1918 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918)
+- [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : gg-1, gg-q1
+- [« Première Guerre mondiale », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_mondiale) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : gg-q3, gg-q4
+- [« Armistice du 11 novembre 1918 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : gg-2, gg-q2
+- [« Première Guerre mondiale », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Premi%C3%A8re_Guerre_mondiale/122569) : gg-q5
 
-## La Seconde Guerre mondiale (1939 – 1945)
+### La Seconde Guerre mondiale (1939 – 1945)
 
-- [« Appel du 18 Juin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Appel_du_18_Juin)
-- [« Armistice du 22 juin 1940 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_22_juin_1940)
-- [« Conseil national de la Résistance », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Conseil_national_de_la_R%C3%A9sistance)
-- [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie)
-- [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris)
-- [« Ordonnance portant organisation des pouvoirs publics en France après la Libération », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordonnance_portant_organisation_des_pouvoirs_publics_en_France_apr%C3%A8s_la_Lib%C3%A9ration)
-- [« Élections municipales françaises de 1945 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89lections_municipales_fran%C3%A7aises_de_1945)
+- [« L'appel du 18 juin du général de Gaulle », Fondation Charles de Gaulle](https://www.charles-de-gaulle.org/dossiers-thematiques/refus-de-larmistice-lappel-18-juin/) : sgm-1, sgm-q1
+- [« Armistice du 22 juin 1940 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_22_juin_1940) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : sgm-q3
+- [« Jean Moulin », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/_/126779) : sgm-q4
+- [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : sgm-2
+- [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : sgm-q5
+- [« Chronologie du droit de vote et d'éligibilité des femmes », Assemblée nationale](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-conquete-de-la-citoyennete-politique-des-femmes/chronologie-du-droit-de-vote-et-d-eligibilite-des-femmes) : sgm-3, sgm-q2
 
-## La Ve République (Depuis 1958)
+### La Ve République (Depuis 1958)
 
-- [« Constitution française du 4 octobre 1958 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise)
-- [« Cinquième République (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France))
-- [« Abolition de la peine de mort en France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France)
-- [« Euro en France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Euro_en_France)
+- [« Constitution française du 4 octobre 1958 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ve-1, ve-q1
+- [« Cinquième République (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France)) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ve-q3, ve-q4
+- [« L'interdiction de la peine de mort », Conseil constitutionnel](https://www.conseil-constitutionnel.fr/la-constitution/l-interdiction-de-la-peine-de-mort) : ve-2
+- [« Euro en France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Euro_en_France) — *Wikipédia : source secondaire, aucune source académique accessible trouvée* : ve-3
+- [« Abolition de la peine de mort », Assemblée nationale (histoire)](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/abolition-de-la-peine-de-mort) : ve-q2
+
+### Bilan du lot V3.1 (sources académiques, 14/12/2026)
+
+Méthode : pour chaque carte, la notice Larousse, Universalis ou le site institutionnel correspondant a été lu (partie en accès libre). La carte ne change de source que si cette page contient **tous** ses faits (dates, lieux, acteurs, chiffres ; pour un quiz, la question, la bonne réponse et l'explication). Une source qui couvre seulement une partie de la carte n'a pas été retenue : la carte garde Wikipédia. Aucun texte de carte n'a été modifié. Le passage qui couvre chaque carte remplacée est noté dans `tools/sources/accueil-v31.mjs`.
+
+| Onglet | Analysées | Source remplacée | Restées sur Wikipédia | Déjà hors Wikipédia |
+|---|---:|---:|---:|---:|
+| Accueil (cartes) | 128 | 55 | 72 | 1 |
+| Batailles (étapes) | 30 sur 100 | 0 | 30 | 70 |
+| Frise (événements issus de l'Accueil, suivent leur fiche) | 35 | 16 | 19 | — |
+| Personnages (V3.1b, voir section Personnages) | 31 fiches | 1 | 30 | 0 |
+| Lieux, Régions | non traités (V3.1b-suite, V3.1c) | — | — | — |
+
+Nouvelles sources (36) :
+
+- [Décision 38 COM 8B.32, « Grotte ornée du Pont d'Arc, dite grotte Chauvet-Pont d'Arc, Ardèche », Comité du patrimoine mondial de l'Unesco (en anglais)](https://whc.unesco.org/en/decisions/6118/) (institution) : pre-q1
+- [« Alésia », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Al%C3%A9sia/104715) (encyclopédie) : gau-1
+- [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580) (encyclopédie) : gau-q1
+- [« Lyon », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/wd/130800) (encyclopédie) : gau-2
+- [César et Aulus Hirtius, La Guerre des Gaules, livre VIII, préface d'Hirtius (trad. française, Wikisource)](https://fr.wikisource.org/wiki/La_Guerre_des_Gaules/Livre_VIII) (source antique) : gau-q4
+- [« Charlemagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805) (encyclopédie) : fra-3
+- [« Hugues Ier Capet », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Hugues_I_er_Capet/124401) (encyclopédie) : cap-q1
+- [« Bataille de Bouvines, 27 juillet 1214 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Bouvines/109899) (encyclopédie) : cap-q2
+- [« Louis IX ou Saint Louis », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_IX/130421) (encyclopédie) : cap-3, cap-q4
+- [« Philippe IV le Bel », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Philippe_IV_le_Bel/137969) (encyclopédie) : cap-q6
+- [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327) (encyclopédie) : cen-1, cen-q4, cen-q6, cen-q1
+- [« sainte Jeanne d'Arc », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788) (encyclopédie) : cen-3, cen-q2
+- [« Léonard de Vinci », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493) (encyclopédie) : ren-2, ren-q1
+- [« ordonnance de Villers-Cotterêts, août 1539 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/oeuvre/ordonnance_de_Villers-Cotter%C3%AAts/149015) (encyclopédie) : ren-q2
+- [« Chambord », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Chambord_41250/112584) (encyclopédie) : ren-q3
+- [« François Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/wd/120185) (encyclopédie) : ren-q4
+- [« la Saint-Barthélemy », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107) (encyclopédie) : rel-1
+- [« édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720) (encyclopédie) : rel-2, rel-q1
+- [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595) (encyclopédie) : rel-q5, rel-q6, rel-q7
+- [« guerres de Religion », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerres_de_Religion/140624) (encyclopédie) : rel-q3, rel-q4
+- [« Louis XIV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XIV/130427) (encyclopédie) : lxiv-q3
+- [« château de Versailles », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/ch%C3%A2teau_de_Versailles/148666) (encyclopédie) : lxiv-q6
+- [« révocation de l'édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/r%C3%A9vocation_de_l%C3%A9dit_de_Nantes/186072) (encyclopédie) : lxiv-3, lxiv-q2
+- [« Louis XV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430) (encyclopédie) : lum-1, lum-q1
+- [« Paris (traité de) [1763] », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/923) (dictionnaire historique) : lum-q3
+- [« Révolution française, 1789-1799 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733) (encyclopédie) : lum-3, rev-q3
+- [« Louis XVI », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XVI/130432) (encyclopédie) : rev-3, rev-q2
+- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) (encyclopédie) : emp-q3, emp-q4, emp-q2
+- [« journées de juillet 1830 ou les Trois Glorieuses », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/journ%C3%A9es_de_juillet_1830/126253) (encyclopédie) : xix-1, xix-q3
+- [« 9 décembre 1905 : la loi de séparation des Églises et de l'État », Assemblée nationale (histoire et patrimoine)](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-loi-de-separation-des-eglises-et-de-l-etat) (institution) : xix-q2
+- [« Première Guerre mondiale », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Premi%C3%A8re_Guerre_mondiale/122569) (encyclopédie) : gg-q5
+- [« L'appel du 18 juin du général de Gaulle », Fondation Charles de Gaulle](https://www.charles-de-gaulle.org/dossiers-thematiques/refus-de-larmistice-lappel-18-juin/) (fondation de recherche) : sgm-1, sgm-q1
+- [« Jean Moulin », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/_/126779) (encyclopédie) : sgm-q4
+- [« Chronologie du droit de vote et d'éligibilité des femmes », Assemblée nationale](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-conquete-de-la-citoyennete-politique-des-femmes/chronologie-du-droit-de-vote-et-d-eligibilite-des-femmes) (institution) : sgm-3, sgm-q2
+- [« L'interdiction de la peine de mort », Conseil constitutionnel](https://www.conseil-constitutionnel.fr/la-constitution/l-interdiction-de-la-peine-de-mort) (institution) : ve-2
+- [« Abolition de la peine de mort », Assemblée nationale (histoire)](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/abolition-de-la-peine-de-mort) (institution) : ve-q2
+
+#### Cartes de l'Accueil restées sur Wikipédia, et pourquoi
+
+Wikipédia : source secondaire, aucune source académique accessible ne couvre la carte en entier. Ce qui manque dans la meilleure source lue :
+
+- **pre-1** (La grotte Chauvet) : Larousse (grotte Chauvet) : pas le mois de décembre ; Universalis : ne cite pas les trois spéléologues.
+- **pre-2** (Lascaux, trouvée par des adolescents) : Larousse (Lascaux) : ni mois, ni découvreurs, ni ouverture de 1948 ; Universalis Junior : 4 « enfants », et fermeture « 43 ans » après la découverte.
+- **pre-q3** (quiz : Dans quel département se trouve la grotte de Lascaux ?) : Larousse (Lascaux) : « découverte en 1940 », sans le mois.
+- **pre-3** (Les alignements de Carnac) : Larousse (Carnac) et Centre des monuments nationaux : ni files parallèles, ni agriculteurs, ni Celtes.
+- **pre-q4** (quiz : À quelle période les menhirs de Carnac ont-ils été dressés ?) : Larousse : « près de 2 800 menhirs », pas de date ; CMN : « 4 800 à 3 500 av. J.-C. », pas « vers 4 500 ».
+- **pre-q2** (quiz : En quelle année la grotte de Lascaux a-t-elle été fermée au public ?) : Larousse (Lascaux) : fermeture depuis 1963, mais sans le gaz carbonique ni l'humidité.
+- **gau-q3** (quiz : Avant Alésia, quelle victoire Vercingétorix remporte-t-il face à César en 52 av. J.-C. ?) : Larousse (Vercingétorix) : Gergovie et Alésia, mais « en pays arverne » non vérifié.
+- **gau-3** (La Gaule romaine) : Larousse (Gaule) : villes, routes, aqueducs, amphithéâtres, latin, mais pas la naissance du français.
+- **gau-q2** (quiz : Quel est le nom antique de Lyon ?) : Larousse (Lyon) : Lugdunum, mais pas Lutèce, Burdigala ni Massalia (explication).
+- **gau-q5** (quiz : Sur quelle commune actuelle situe-t-on généralement le site d'Alésia ?) : Larousse (Alésia) : Alise-Sainte-Reine (Côte-d'Or), sans « Bourgogne ».
+- **fra-1** (Le baptême de Clovis) : Larousse (Clovis) : année incertaine (498, 499 ou 506), ne cite pas 496 ni le lieu du baptême.
+- **fra-2** (Poitiers) : Larousse (Charles Martel) : octobre 732, mais ni Omeyyades, ni al-Andalus, ni la datation de 733.
+- **fra-q5** (quiz : Comment appelle-t-on la dynastie de Clovis ?) : Larousse : Mérovingiens jusqu'en 751 et Clovis mérovingien sont sur deux pages différentes.
+- **fra-q6** (quiz : Quel fils de Charles Martel devient roi des Francs en 751 ?) : Larousse (Carolingiens) : Pépin roi en 751, mais ni novembre, ni « fonde la dynastie » (attribué à la lignée de Charles Martel).
+- **fra-q1** (quiz : Dans quelle ville Clovis a-t-il été baptisé ?) : Larousse (Clovis) : Remi, évêque de Reims, sans le lieu du baptême ni Reims ville du sacre.
+- **fra-q3** (quiz : En 486, contre qui Clovis remporte-t-il la bataille de Soissons ?) : Larousse (Clovis) : Soissons (486), mais pas le « contrôle du nord de la Gaule ».
+- **fra-q4** (quiz : Quelle victoire de 507 permet à Clovis de chasser les Wisigoths de la majeure partie de la Gaule ?) : Larousse (Clovis) : Vouillé (507) et Alaric II, mais pas « la majeure partie de la Gaule ».
+- **fra-q7** (quiz : Dans quelle ville Charlemagne avait-il établi sa cour ?) : Larousse (Charlemagne) : cour à Aix-la-Chapelle, sans « aujourd'hui en Allemagne ».
+- **fra-q2** (quiz : En 843, le traité de Verdun partage l'empire carolingien entre…) : Larousse (Carolingiens) : traité de Verdun (843) et les trois parts, mais ni « petits-fils de Charlemagne », ni le lien explicite de Lothaire et de Louis le Germanique avec Louis le Pieux (re-vérifié le 14/12, remis sur Wikipédia).
+- **cap-1** (Hugues Capet) : Larousse (Hugues Capet) : « élu roi » sans « roi des Francs ».
+- **cap-q3** (quiz : Quelle grande province Philippe Auguste rattache-t-il au domaine royal en 1204 ?) : Larousse (Philippe Auguste, Château-Gaillard) : chute de Château-Gaillard (1204), pas la prise de Rouen.
+- **cap-2** (Bouvines) : Larousse (Bouvines) et Universalis : pas « près de Lille ».
+- **cap-q5** (quiz : Quel roi fait construire la Sainte-Chapelle pour abriter les reliques de la Passion ?) : Larousse (Louis IX) : Sainte-Chapelle et reliques, sans l'île de la Cité.
+- **cap-q7** (quiz : Quelle branche succède aux Capétiens directs en 1328 ?) : Larousse (Capétiens) : avènement de Philippe VI en 1328, sans « sans héritier mâle ».
+- **cen-q3** (quiz : Quelle bataille de 1346 tourne au désastre pour la chevalerie française face aux archers anglais ?) : Larousse (guerre de Cent Ans) : Crécy, sans les archers anglais.
+- **cen-2** (La peste noire) : Larousse (peste noire) : arrivée par la Sicile, « le tiers » de la population ; ni Marseille, ni 30 à 50 %.
+- **cen-q5** (quiz : Quelle bataille de 1415 est un désastre pour l'armée française ?) : Larousse (guerre de Cent Ans) : Azincourt, sans Henri V nommé.
+- **cen-q7** (quiz : Quelle victoire française de 1453 est décisive à la fin de la guerre ?) : Larousse (guerre de Cent Ans) : après Castillon, Calais seule anglaise, sans la Guyenne.
+- **ren-1** (Marignan) : Dictionnaire de l'Histoire de France (Marignan) : « près de Milan », « la Lombardie redevient française » ; ni sud-est, ni duché.
+- **ren-q5** (quiz : À quelle bataille de 1525 François Ier est-il fait prisonnier ?) : Larousse (François Ier) : Pavie et captivité en Espagne, sans les troupes de Charles Quint.
+- **ren-q6** (quiz : Quelle œuvre célèbre Léonard de Vinci apporte-t-il avec lui en France ?) : Larousse (Léonard de Vinci, François Ier) : la Joconde n'est pas citée.
+- **ren-3** (Le français, langue du droit) : Larousse (Villers-Cotterêts) : rien sur les articles toujours en vigueur ; Légifrance bloqué.
+- **ren-q7** (quiz : Quel roi meurt en 1559 d'une blessure à l'œil reçue lors d'un tournoi ?) : Larousse (Henri II) : coup de lance de Montgomery, sans la blessure à l'œil.
+- **rel-3** (La mort d'Henri IV) : Larousse (Henri IV) : rue de la Ferronnerie, carrosse, Ravaillac, mais l'attentat n'est pas daté (seul « Le 14 mai, Henri IV décide d'aller rendre visite à Sully »), Paris n'est pas écrit et l'âge de Louis XIII se déduit de sa date de naissance (re-vérifié le 14/12, remis sur Wikipédia).
+- **rel-q2** (quiz : Qui a assassiné Henri IV ?) : Larousse (Henri IV) : Ravaillac et Jacques Clément (1589), mais la date du 14 mai 1610 n'est pas donnée pour l'attentat (re-vérifié le 14/12, remis sur Wikipédia).
+- **lxiv-1** (Le plus long règne) : Larousse (Louis XIV) : « roi à cinq ans » (la carte dit 4 ans, exact d'après la date de naissance) et pas « le plus long règne ».
+- **lxiv-q4** (quiz : Quel cardinal gouverne aux côtés de la régente Anne d'Autriche ?) : Larousse (Louis XIV) : Mazarin gouverne de 1643 à 1661, sans Anne d'Autriche ni « Premier ministre ».
+- **lxiv-q1** (quiz : Combien d'années a duré le règne de Louis XIV ?) : Larousse (Louis XIV) : 72 ans, sans le record.
+- **lxiv-q5** (quiz : Quel surintendant des finances Louis XIV fait-il arrêter en 1661 ?) : Larousse (Louis XIV) : Fouquet éliminé en 1661, sans d'Artagnan.
+- **lxiv-2** (La cour à Versailles) : Larousse (Versailles, Louis XIV) : installation en 1682, sans le 6 mai.
+- **lum-2** (L'Encyclopédie) : Larousse (Encyclopédie) : 1751-1772, mais « emblématique » des Lumières, pas « diffuse ».
+- **lum-q2** (quiz : Quels philosophes dirigent l'Encyclopédie ?) : Larousse (Encyclopédie) : dirigée par Diderot, d'Alembert n'aurait écrit que le Discours préliminaire (voir « À vérifier »).
+- **lum-q4** (quiz : Quelle région est rattachée à la France en 1766, à la mort de Stanislas Leszczynski ?) : Larousse (Louis XV) : Lorraine réunie en 1766, mais Stanislas « beau-père de Louis XV » non vérifié.
+- **lum-q5** (quiz : Par le traité de Versailles de 1768, que cède Gênes à la France ?) : Larousse (Louis XV) : Corse « achetée à Gênes (1768) », pas « l'administration » ni le traité de Versailles.
+- **rev-1** (La prise de la Bastille) : Larousse (Révolution) : prise de la Bastille, sans le « symbole de la fin de l'absolutisme ».
+- **rev-2** (La fin des privilèges) : Larousse (nuit du 4 août) : abolition votée, sans les décrets des jours suivants.
+- **rev-q4** (quiz : Où la fuite de Louis XVI s'achève-t-elle en juin 1791 ?) : Larousse (Révolution, Louis XVI) : fuite arrêtée à Varennes, sans le retour à Paris.
+- **rev-q5** (quiz : Quelle assemblée abolit la royauté le 21 septembre 1792 ?) : Larousse (Révolution) : royauté abolie le 21 septembre 1792, sans « dès sa première séance ».
+- **emp-1** (Le Code civil) : Larousse (Code civil) : « promulgué en 1804 (30 ventôse an XII) », sans le 21 mars ; Fondation Napoléon : « regroupe », pas « unifie », ni « profondément remanié ».
+- **emp-2** (Le sacre) : Larousse (Napoléon Ier) : le peintre David n'est pas cité.
+- **emp-q5** (quiz : Quelle victoire de 1805 est surnommée la « bataille des Trois Empereurs » ?) : Larousse (Napoléon Ier) : pas l'expression « bataille des Trois Empereurs ».
+- **emp-q1** (quiz : Quel pape assiste au sacre de Napoléon ?) : Larousse (Napoléon Ier) : sacré par Pie VII à Notre-Dame le 2 décembre 1804, mais pas « se déplace à Paris » (re-vérifié le 14/12, remis sur Wikipédia).
+- **emp-3** (Waterloo) : Larousse (Napoléon Ier) : 18 juin 1815, Wellington et Blücher, sans « près de Bruxelles ».
+- **xix-2** (L'abolition de l'esclavage) : Larousse (Schœlcher) et Sénat : décret du 27 avril préparé par Schœlcher, sans « gouvernement provisoire » (titres de Schœlcher divergents, voir « À vérifier »).
+- **xix-q1** (quiz : Quel homme politique a porté le décret d'abolition de l'esclavage de 1848 ?) : Larousse : « sous-secrétaire d'État à la Marine » ; Sénat : « aux colonies, dans le ministère de la Marine » ; aucun ne donne le titre de la carte.
+- **xix-q4** (quiz : Qui remporte la première élection présidentielle de l'histoire de France, en 1848 ?) : Assemblée nationale : « écrasante majorité » au suffrage universel masculin, sans 74,2 %.
+- **xix-3** (L'école de Jules Ferry) : Sénat (lois Ferry) : gratuité 1881, obligation 1882, mais laïcisation du personnel datée de 1886.
+- **xix-q5** (quiz : Comment appelle-t-on l'insurrection parisienne de 1871 écrasée lors de la « Semaine sanglante » ?) : Larousse (la Commune) : 18 mars-27 mai 1871 et Semaine sanglante, sans la durée de 72 jours.
+- **gg-1** (Verdun) : Larousse (Verdun) : 360 000 Français et 330 000 Allemands tués ou disparus, mais pas le « symbole » ; chronologie interne contradictoire (fin le 1er août).
+- **gg-q3** (quiz : Quel événement de 1914 sert de détonateur à la guerre ?) : Larousse (Première Guerre mondiale) : l'attentat est présenté comme « un simple fait divers », c'est l'ultimatum qui déclenche les alliances.
+- **gg-q4** (quiz : Quelle bataille de septembre 1914 stoppe l'avance allemande vers Paris ?) : Larousse (Première Guerre mondiale) : repli allemand de 70 km, sans « stoppe l'avance vers Paris ».
+- **gg-q1** (quiz : En quelle année a lieu la bataille de Verdun ?) : Larousse (Verdun) : titre « février-décembre 1916 », mais chronologie « 21 février-1er août » (voir « À vérifier »).
+- **gg-2** (L'armistice) : Larousse (armistice de Rethondes) : clairière de Compiègne, 11 heures, sans le wagon.
+- **gg-q2** (quiz : Où l'armistice du 11 novembre 1918 est-il signé ?) : Larousse (armistice de Rethondes) : pas le wagon.
+- **sgm-q3** (quiz : Où l'armistice du 22 juin 1940 est-il signé ?) : Larousse (armistice du 22 juin 1940) : wagon de 1918, mais ni le choix imposé par Hitler, ni les deux zones.
+- **sgm-2** (Le Débarquement) : Universalis (J.-L. Leleu) : cinq zones d'assaut, sans « plus grande opération amphibie de l'histoire ».
+- **sgm-q5** (quiz : Quelle unité française entre la première dans Paris en août 1944 ?) : Larousse (Libération de Paris) : chars de la 2e DB à l'Hôtel de Ville le 24 août, sans les portes d'Italie et d'Orléans ; page Chemins de mémoire illisible (JavaScript).
+- **ve-1** (Une nouvelle constitution) : Assemblée nationale : référendum du 28 septembre et promulgation du 4 octobre 1958, mais pas « renforce le pouvoir exécutif ».
+- **ve-q1** (quiz : Quelle est la date de la Constitution de la Ve République ?) : Assemblée nationale : promulgation le 4 octobre 1958, sans « porte la date de sa promulgation ».
+- **ve-q3** (quiz : Qui est le premier président élu de la Ve République ?) : Assemblée nationale : de Gaulle élu le 21 décembre 1958, sans René Coty.
+- **ve-q4** (quiz : En quelle année l'élection du président au suffrage universel direct est-elle adoptée ?) : Conseil constitutionnel : référendum du 28 octobre 1962 sur l'élection au suffrage universel direct, sans l'attribuer à de Gaulle.
+- **ve-3** (Le passage à l'euro) : Banque de France : billets et pièces le 1er janvier 2002, mais ni la France en particulier, ni le 17 février ; economie.gouv.fr en erreur.
+
+#### Étapes de bataille restées sur Wikipédia seule
+
+30 étapes sur 100. Les sources académiques déjà citées par chaque bataille ont été relues pour ces étapes : aucune ne les couvre en entier (horaires, noms d'unités, manœuvres).
+
+- **Bataille d'Azincourt** (« La marche vers Calais », « La charge brisée ») : Dictionnaire de l'Histoire de France (Larousse) : récit sans la dysenterie, le siège d'Harfleur ni les pieux (Universalis refuse la lecture automatique).
+- **Bataille de Marignan** (« La reconquête du Milanais », « Le 13 septembre », « Le 14 au matin », « L'arrivée des Vénitiens ») : Larousse (Marignan) et Dictionnaire de l'Histoire de France : ni le col de l'Argentière, ni Schiner, ni les horaires, ni d'Alviano (« renforts vénitiens » sans détail).
+- **Bataille de Rocroi** (« Rocroi assiégée », « Les deux armées face à face », « L'aile gauche française enfoncée », « La manœuvre d'Enghien ») : Larousse (Rocroi) : une phrase sur la victoire d'Enghien (10-19 mai 1643) ; ni l'ordre de bataille, ni les manœuvres.
+- **Bataille de Fontenoy** (« Les attaques hollandaises échouent ») : Universalis (P. Gobert) : décrit l'attaque anglaise ; ni les Hollandais à Fontenoy et Antoing, ni le bois de Barry.
+- **Bataille de Valmy** (« Le matin du 20 septembre », « La canonnade », « « Vive la nation ! » », « Naissance de la République ») : Universalis Junior : seul le début est lisible (contexte, Dumouriez et Kellermann) ; le déroulement est réservé aux abonnés.
+- **Bataille de Trafalgar** (« La mort de Nelson ») : Universalis : Nelson « tué sur le Victory », sans le Redoutable, Lucas ni le Temeraire.
+- **Bataille de Waterloo** (« Hougoumont et l'attaque de d'Erlon », « Les Prussiens arrivent ») : Universalis (P. Gobert) : ni Hougoumont, ni d'Erlon, ni Plancenoit, ni la Haye-Sainte, ni les horaires.
+- **Bataille de Verdun** (« Douaumont tombe, Pétain arrive ») : Universalis : noria, mais ni Douaumont ni la Voie sacrée ; Larousse : Douaumont et Voie sacrée, sans la rotation des divisions ; Chemins de mémoire : Voie sacrée organisée par le service automobile (voir « À vérifier »).
+- **Débarquement de Normandie** (« Overlord ») : Universalis (J.-L. Leleu) : Neptune phase initiale d'Overlord, sans Eisenhower, Fortitude, Rommel ni Rundstedt.
+- **Siège de Gergovie** (« Les Éduens vacillent », « L'assaut manqué ») : Universalis (V. Guichard) et Larousse (Vercingétorix) : siège levé en juin 52, sans Litaviccos, Fabius ni les légions VIII et X.
+- **Bataille de Castillon** (« Talbot accourt », « L'assaut du camp ») : Larousse et Universalis (guerre de Cent Ans) : Castillon citée, sans les Carmes, les francs-archers ni le tir en enfilade.
+- **Bataille de Denain** (« Marche de nuit et passage de l'Escaut ») : Larousse (Denain) : Villars fait passer l'Escaut, sans la marche de nuit ni les horaires.
+- **Bataille d'Iéna** (« Six heures, dans le brouillard », « Vierzehnheiligen ») : Larousse (Iéna) : Landgrafenberg et victoire sur Hohenlohe, sans Closewitz, Vierzehnheiligen, Lannes, Augereau ni Ney.
+- **Bataille de Diên Biên Phu** (« Gabrielle, puis la piste ») : Larousse : « deux CR du Nord enlevés » les 13 et 14 mars, le troisième le 16 ; ni Gabrielle, ni le dernier avion ; Chemins de mémoire injoignable.
+- **Bataille de Bir Hakeim** (« 27 mai : l'Ariete repoussée », « Encerclés et bombardés ») : Larousse : encerclement de 16 jours, sans l'Ariete, les Stukas, les obus ni le convoi d'eau ; Chemins de mémoire injoignable.
+<!-- accueil:end -->
 
 ## Carte interactive
 
@@ -1784,7 +1946,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 <!-- personnages:start -->
 ## Personnages
 
-Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.
+Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.
 
 **Portraits** : 31 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 0 médaillons SVG. Aucune image générée par IA.
 
@@ -1826,37 +1988,85 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 
 ### Sources des fiches
 
-- **L'homme de Cro-Magnon** : [« Homme de Cro-Magnon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon)
-- **Vercingétorix** : [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix) ; Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001.
-- **Clovis Ier** : [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) ; Michel Rouche, Clovis, Fayard, 1996.
-- **Charlemagne** : [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne) ; Jean Favier, Charlemagne, Fayard, 1999.
-- **Aliénor d'Aquitaine** : [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) ; Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004.
-- **Philippe Auguste** : [« Philippe II Auguste », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_II_Auguste) ; John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991.
-- **Saint Louis** : [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX) ; Jacques Le Goff, Saint Louis, Gallimard, 1996.
-- **Jeanne d'Arc** : [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d%27Arc) ; Colette Beaune, Jeanne d'Arc, Perrin, 2004.
-- **François Ier** : [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)) ; Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998.
-- **Jacques Cartier** : [« Jacques Cartier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Cartier) ; Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966.
-- **Henri IV** : [« Henri IV (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)) ; Jean-Pierre Babelon, Henri IV, Fayard, 1982.
-- **Richelieu** : [« Armand Jean du Plessis de Richelieu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu) ; Françoise Hildesheimer, Richelieu, Flammarion, 2004.
-- **Colbert** : [« Jean-Baptiste Colbert », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert) ; Inès Murat, Colbert, Fayard, 1980.
-- **Molière** : [« Molière », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Moli%C3%A8re) ; Georges Forestier, Molière, Gallimard, 2018.
-- **Louis XIV** : [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV) ; François Bluche, Louis XIV, Fayard, 1986.
-- **Voltaire** : [« Voltaire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Voltaire) ; René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes).
-- **La Fayette** : [« Gilbert du Motier de La Fayette », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette) ; Étienne Taillemite, La Fayette, Fayard, 1989.
-- **Robespierre** : [« Maximilien de Robespierre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre) ; Hervé Leuwers, Robespierre, Fayard, 2014.
-- **Olympe de Gouges** : [« Olympe de Gouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Olympe_de_Gouges) ; Olivier Blanc, Olympe de Gouges, Syros, 1981.
-- **Joséphine de Beauharnais** : [« Joséphine de Beauharnais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais) ; Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016.
-- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) ; Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977.
-- **Victor Hugo** : [« Victor Hugo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Victor_Hugo) ; Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus).
-- **Napoléon III** : [« Napoléon III », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_III) ; Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008.
-- **Louis Pasteur** : [« Louis Pasteur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Pasteur) ; Patrice Debré, Louis Pasteur, Flammarion, 1994.
-- **Jules Ferry** : [« Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jules_Ferry) ; Jean-Michel Gaillard, Jules Ferry, Fayard, 1989.
-- **Marie Curie** : [« Marie Curie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marie_Curie) ; Susan Quinn, Marie Curie, Odile Jacob, 1996.
-- **Charles de Gaulle** : [« Charles de Gaulle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Gaulle) ; Éric Roussel, Charles de Gaulle, Gallimard, 2002.
-- **Jean Moulin** : [« Jean Moulin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Moulin) ; Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999.
-- **Joséphine Baker** : [« Joséphine Baker », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker) ; Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs).
-- **François Mitterrand** : [« François Mitterrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) ; Michel Winock, François Mitterrand, Gallimard, 2015.
-- **Simone Veil** : [« Simone Veil », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Simone_Veil) ; Simone Veil, Une vie, Stock, 2007 (autobiographie).
+- **L'homme de Cro-Magnon** : [« Homme de Cro-Magnon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Vercingétorix** : [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix) ; Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Clovis Ier** : [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) ; Michel Rouche, Clovis, Fayard, 1996. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Charlemagne** : [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne) ; Jean Favier, Charlemagne, Fayard, 1999. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Aliénor d'Aquitaine** : [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) ; Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Philippe Auguste** : [« Philippe II Auguste », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_II_Auguste) ; John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Saint Louis** : [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX) ; Jacques Le Goff, Saint Louis, Gallimard, 1996. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jeanne d'Arc** : [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d%27Arc) ; Colette Beaune, Jeanne d'Arc, Perrin, 2004. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **François Ier** : [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)) ; Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jacques Cartier** : [« Jacques Cartier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Cartier) ; Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Henri IV** : [« Henri IV (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)) ; Jean-Pierre Babelon, Henri IV, Fayard, 1982. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Richelieu** : [« Armand Jean du Plessis de Richelieu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu) ; Françoise Hildesheimer, Richelieu, Flammarion, 2004. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Colbert** : [« Jean-Baptiste Colbert », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert) ; Inès Murat, Colbert, Fayard, 1980. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Molière** : [« Molière », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Moli%C3%A8re) ; Georges Forestier, Molière, Gallimard, 2018. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Louis XIV** : [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV) ; François Bluche, Louis XIV, Fayard, 1986. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Voltaire** : [« Voltaire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Voltaire) ; René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes). — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **La Fayette** : [« Gilbert du Motier de La Fayette », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette) ; Étienne Taillemite, La Fayette, Fayard, 1989. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Robespierre** : [« Maximilien de Robespierre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre) ; Hervé Leuwers, Robespierre, Fayard, 2014. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Olympe de Gouges** : [« Olympe de Gouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Olympe_de_Gouges) ; Olivier Blanc, Olympe de Gouges, Syros, 1981. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Joséphine de Beauharnais** : [« Joséphine de Beauharnais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais) ; Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) ; Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Victor Hugo** : [« Victor Hugo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Victor_Hugo) ; Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus). — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Napoléon III** : [« Napoléon III », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_III) ; Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Louis Pasteur** : [« Louis Pasteur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Pasteur) ; Patrice Debré, Louis Pasteur, Flammarion, 1994. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jules Ferry** : [« Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jules_Ferry) ; Jean-Michel Gaillard, Jules Ferry, Fayard, 1989. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Marie Curie** : [« Marie Curie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marie_Curie) ; Susan Quinn, Marie Curie, Odile Jacob, 1996. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Charles de Gaulle** : [« Charles de Gaulle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Gaulle) ; Éric Roussel, Charles de Gaulle, Gallimard, 2002. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jean Moulin** : [« Jean Moulin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Moulin) ; Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Joséphine Baker** : [« Joséphine Baker », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker) ; Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs). — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **François Mitterrand** : [« François Mitterrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) ; Michel Winock, François Mitterrand, Gallimard, 2015. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Simone Veil** : [« 1927-2017 : c'était Simone Veil », info.gouv.fr (Service d'information du Gouvernement), 2024](https://www.info.gouv.fr/actualite/1927-2017-cetait-simone-veil) ; [« Simone Veil (1927-2017), un parcours d'engagement », Assemblée nationale](https://www2.assemblee-nationale.fr/17/evenements/2024/cinquantenaire-de-la-loi-veil-relative-a-l-ivg/simone-veil-1927-2017-un-parcours-d-engagement) ; Simone Veil, Une vie, Stock, 2007 (autobiographie).
+
+### Bilan du lot V3.1b (Personnages)
+
+Règle : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). Aucun texte n'a été modifié. Décisions et passages cités : `tools/sources/personnages-lieux-v31b.mjs`. Les liens institutionnels et Larousse sont « non testables » depuis l'environnement de test (proxy), mais lus en entier par WebFetch le 14/12/2026.
+
+| Personnages | Fiches | Remplacées | Restées sur Wikipédia | Étapes couvertes dans les fiches restées |
+|---|---|---|---|---|
+| Personnages | 31 | 1 | 30 | 9 |
+
+**Fiches remplacées**
+
+- **Simone Veil** : [« 1927-2017 : c'était Simone Veil », info.gouv.fr (Service d'information du Gouvernement), 2024](https://www.info.gouv.fr/actualite/1927-2017-cetait-simone-veil) ; [« Simone Veil (1927-2017), un parcours d'engagement », Assemblée nationale](https://www2.assemblee-nationale.fr/17/evenements/2024/cinquantenaire-de-la-loi-veil-relative-a-l-ivg/simone-veil-1927-2017-un-parcours-d-engagement)
+
+**Fiches restées sur Wikipédia** (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la fiche)
+
+- **L'homme de Cro-Magnon** : Larousse : notice brève ; aucune étape couverte (ni Louis Lartet, ni « Cro-Magnon 1 », ni datation, ni lieu de conservation). Pages lues : [« homme de Cro-Magnon », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/homme_de_Cro-Magnon/38643).
+- **Vercingétorix** : Larousse : aucune étape couverte en entier ; Avaricum, « près de Clermont-Ferrand », « six ans » absents ou divergents. Pages lues : [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580).
+- **Clovis Ier** : Larousse : aucune étape couverte ; « vers 465 », coutume « germanique », baptême non situé à Reims. Pages lues : [« Clovis Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Clovis/187404).
+- **Charlemagne** : Larousse : 2 étapes sur 5 ; manquent « premier roi carolingien », la résidence « favorite », le 28 janvier 814 et le partage « entre ses petits-fils ». Étapes couvertes : 2, 3. Pages lues : [« Charlemagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805).
+- **Aliénor d'Aquitaine** : Larousse : 1 étape sur 5 ; divergences sur la captivité (« seize ans ») et la date de mort (« 31 mars 1204 »). Étape couverte : 2. Pages lues : [« Aliénor d'Aquitaine », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Ali%C3%A9nor_dAquitaine/104832).
+- **Philippe Auguste** : Larousse : aucune étape couverte en entier ; naissance « Paris 1165 » (fiche : Gonesse, 21 août), Rouen absent, jour de la mort absent. Pages lues : [« Philippe II Auguste », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Philippe_II_Auguste/137967).
+- **Saint Louis** : Larousse : 1 étape sur 5 ; Sainte-Chapelle « entre 1241 et 1248 » sans consécration, séjour en Terre sainte non écrit, chêne de Vincennes absent, mort de la « peste ». Étape couverte : 1. Pages lues : [« Louis IX ou Saint Louis », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_IX/130421).
+- **Jeanne d'Arc** : Larousse : aucune étape couverte en entier ; présence au sacre attestée seulement par une légende de tableau, « procès en nullité » non écrit (« réhabilitation »), commandement officiel confié au duc d'Alençon. Pages lues : [« sainte Jeanne d'Arc », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788).
+- **François Ier** : Larousse : aucune étape couverte ; « cousin » de Louis XII, 14 septembre, Clos Lucé, 31 mars 1547 absents. Pages lues : [« François Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/wd/120185).
+- **Jacques Cartier** : Larousse : aucune étape couverte ; remède « tisane de feuilles de cèdre blanc », « pyrites et des micas », naissance « 1491 ? ». Pages lues : [« Jacques Cartier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jacques_Cartier/111926).
+- **Henri IV** : Larousse : aucune étape couverte ; « liberté de conscience », « places de sûreté », « moine » et date de l'attentat non écrits. Pages lues : [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595).
+- **Richelieu** : Larousse : 1 étape sur 5 ; Luçon « de 1608 à 1623 », journée des Dupes « 10 novembre 1630 », Académie française non datée. Étape couverte : 2. Pages lues : [« Richelieu », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Armand_Jean_du_Plessis_cardinal_de_Richelieu/140941).
+- **Colbert** : Larousse : aucune étape couverte ; date de naissance, drapiers, canal du Midi, Saint-Gobain, 1685 absents. Pages lues : [« Jean-Baptiste Colbert », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Colbert/114048).
+- **Molière** : Larousse : aucune étape couverte ; baptême du 15 janvier, Pézenas, Louvre, Lully hors Bourgeois gentilhomme absents. Pages lues : [« Molière », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Poquelin_dit_Moli%C3%A8re/133609).
+- **Louis XIV** : Larousse : 1 étape sur 5 ; « roi à cinq ans » (fiche : quatre ans), Flandre et édit de Fontainebleau absents. Étape couverte : 5. Pages lues : [« Louis XIV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XIV/130427).
+- **Voltaire** : Larousse : aucune étape couverte ; affaire Calas non détaillée, transfert de 1791 non attribué à la Révolution, sortie de la Bastille en 1718 absente. Pages lues : [« Voltaire », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Fran%C3%A7ois_Marie_Arouet_dit_Voltaire/149270).
+- **La Fayette** : Larousse : aucune étape couverte ; Chavaniac, Brandywine, 11 juillet 1789, terre d'Amérique absents ; cocarde « remise » au roi. Pages lues : [« La Fayette », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Marie_Joseph_Paul_Yves_Roch_Gilbert_Motier_marquis_de_La_Fayette/128396).
+- **Robespierre** : Larousse : aucune étape couverte en entier ; « grand-père maternel », fête de l'Être suprême « réglée par David », arrestation et non mise en accusation. Pages lues : [« Maximilien de Robespierre », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Maximilien_de_Robespierre/141190).
+- **Olympe de Gouges** : Larousse : notice brève ; Déclaration datée de 1792 (fiche : septembre 1791). Pages lues : [« Olympe de Gouges », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Marie_Gouze_dite_Olympe_de_Gouges/121930).
+- **Joséphine de Beauharnais** : Larousse : notice brève ; aucune date précise, prison des Carmes et roseraie absentes. Pages lues : [« Joséphine », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jos%C3%A9phine/126125).
+- **Napoléon Bonaparte** : Larousse : 1 étape sur 5 ; « sacré par le pape Pie VII » (fiche : « il se sacre »), préfets et date de naissance absents. Étape couverte : 5. Pages lues : [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747).
+- **Victor Hugo** : Larousse : 1 étape sur 5 ; Notre-Dame de Paris datée « (1831-1832) », « élu député après 1848 », 26 février et septembre 1870 absents. Étape couverte : 4. Pages lues : [« Victor Hugo », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Victor_Hugo/124393).
+- **Napoléon III** : Larousse : 1 étape sur 5 ; « neveu », « trois quarts des voix », traité de 1860 et date du 4 septembre non écrits. Étape couverte : 2. Pages lues : [« Napoléon III », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_III/134750).
+- **Louis Pasteur** : Larousse : aucune étape couverte ; Pouilly-le-Fort daté de « juin 1882 » (fiche : 1881), « ballons », pasteurisation du lait absente. Site de l'Institut Pasteur en erreur. Pages lues : [« Louis Pasteur », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_Pasteur/137210).
+- **Jules Ferry** : Larousse : notice brève ; lois de 1881-1882, Tunisie, Tonkin, discours de 1885 absents. Pages lues : [« Jules Ferry », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jules_Fran%C3%A7ois_Camille_Ferry/119381).
+- **Marie Curie** : Larousse : notice brève ; site du prix Nobel en erreur. Pages lues : [« Marie Curie », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Marie_Curie/111228).
+- **Charles de Gaulle** : Larousse et Élysée : aucune étape couverte en entier ; Douaumont, « trois fois », 8 janvier 1959, « entre dans Paris » le 25 août absents. Pages lues : [« Charles de Gaulle », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charles_de_Gaulle/120946) ; [« Charles de Gaulle », portrait officiel, Élysée](https://www.elysee.fr/la-presidence/charles-de-gaulle/).
+- **Jean Moulin** : Larousse et musée de la Libération : aucune étape couverte ; Aveyron, nuit du 1er au 2 janvier, partis et syndicats, « cendres présumées » absents ; « Romanin » = galerie, pas pseudonyme (Larousse). Pages lues : [« Jean Moulin », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/_/126779) ; [« Jean Moulin (1899-1943) », musée de la Libération de Paris – musée du Général Leclerc – musée Jean Moulin (en anglais)](https://www.museeliberation-leclerc-moulin.paris.fr/en/museum/jean-moulin).
+- **Joséphine Baker** : Larousse et ministère de la Culture : aucune étape couverte en entier ; nom de naissance, 1937, sous-lieutenant, 28 août 1963, 12 avril 1975 absents. Pages lues : [« Joséphine Baker », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jos%C3%A9phine_Baker/98787) ; [« Joséphine Baker, un destin français », ministère de la Culture](https://www.culture.gouv.fr/Actualites/Josephine-Baker-un-destin-francais).
+- **François Mitterrand** : Larousse et Élysée : aucune étape couverte ; « dix fois ministre » (fiche : onze), loi du 9 octobre 1981, Badinter absents. Pages lues : [« François Mitterrand », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Fran%C3%A7ois_Mitterrand/133465) ; [« François Mitterrand », portrait officiel, Élysée](https://www.elysee.fr/francois-mitterrand).
+
+**Lieux de mémoire** : Analyse des 31 fiches Lieux reportée au lot V3.1b-suite (consigne de Tim : limiter la PR aux Personnages si besoin).
+
 <!-- personnages:end -->
 
 <!-- lieux:start -->

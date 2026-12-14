@@ -12,7 +12,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
 - **Lieux de mémoire** : 31 lieux, de Lascaux au MuCEM, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
-- Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
+- Chaque carte cite sa source, avec un lien : encyclopédie Larousse, sites institutionnels (Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle, info.gouv.fr), textes antiques (Wikisource) et articles de Wikipédia en français. Depuis la V3.1, 55 des 128 cartes de l'Accueil citent une source académique ou institutionnelle ; les autres restent sur Wikipédia, faute de source accessible qui couvre toute la carte. Depuis la V3.1b, la même règle s'applique aux fiches Personnages (décisions dans `tools/sources/personnages-lieux-v31b.mjs`). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période, avec le bilan carte par carte.
 
 ### Format des données (`data/main.json`)
 
@@ -228,8 +228,9 @@ Le script refuse un identifiant en double, une époque ou un type inconnus, moin
 1. Ajoutez sa fiche dans `tools/personnages/fiches-*.mjs` (copiez une fiche existante) : 4 à 6 étapes, chacune avec ses clés de sources (`wp` = son article de Wikipédia, `ref1`… = les ouvrages de `refs`), ses points débattus, ses batailles (`id` de `batailles.json`) et ses fiches liées.
 2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/personnages/portraits.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image).
 3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --wiki` et `node tools/fetch-portraits.mjs <id>` (télécharge l'image, la réduit à 300 px de large et 30 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
-4. `node tools/build-personnages.mjs`, puis `node tools/build-frise.mjs` (la frise reprend le personnage), et augmentez `CACHE` dans `sw.js`.
-5. `node tests/personnages.js`.
+4. Ajoutez sa décision de source dans `tools/sources/personnages-lieux-v31b.mjs` : dans `conservees` (raison du maintien de Wikipédia), ou dans `remplacees` si une source académique couvre tout le résumé et chaque étape (clé de la source et passage cité par étape). Le script refuse une fiche sans décision.
+5. `node tools/build-personnages.mjs`, puis `node tools/build-frise.mjs` (la frise reprend le personnage et sa source principale), et augmentez `CACHE` dans `sw.js`.
+6. `node tests/personnages.js`.
 
 Choix des images : photo ou portrait réel d'abord (après 1820 environ) ; sinon portrait d'époque, enluminure, sceau ou portrait posthume du domaine public ; à défaut, médaillon SVG aux initiales. Jamais d'image générée par IA. Les portraits ne sont jamais filtrés en mode sombre : seuls fonds et textes changent.
 
@@ -371,9 +372,9 @@ Règle commune : chaque information a une source vérifiable. Sans source fiable
 L'époque n'est pas portée par la carte : elle vient du chapitre (`epoque` du chapitre dans `main.json`) ou de la région. Les 7 époques sont listées dans `epoques.js`.
 
 **Pas à pas (Accueil).**
-1. Ajoutez la source dans `sources` si elle n'existe pas : `"cle": { "label": "« Titre exact de l'article », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }`. Utilisez l'adresse finale de l'article, pas une redirection.
+1. Ajoutez la source dans `sources` si elle n'existe pas. Préférez une source académique ou institutionnelle (Larousse, Universalis, site d'une institution) qui contient **tous** les faits de la carte : déclarez-la dans `sources` de `tools/sources/accueil-v31.mjs` et la carte dans `remplacements`, avec le passage qui la couvre. À défaut, Wikipédia : `"cle": { "label": "« Titre exact de l'article », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }` (adresse finale de l'article, pas une redirection), et une ligne dans `conservees` qui dit ce qui manque dans la meilleure source académique lue.
 2. Ajoutez la carte dans `cards` du chapitre, à sa place chronologique.
-3. Mettez à jour le tableau de l'Accueil dans `SOURCES.md` (nombre de cartes et de quiz) et la source dans la section de la période.
+3. `node tools/build-sources-accueil.mjs` : le script refuse une carte Wikipédia sans décision, applique les remplacements à `data/main.json` et régénère la section Accueil de `SOURCES.md` (sources par période et bilan). Mettez à jour à la main le tableau de l'Accueil (nombre de cartes et de quiz), puis `node tools/build-frise.mjs` si la carte est dans la frise.
 
 **Pas à pas (Régions).**
 1. Si la source est nouvelle, ajoutez-la à `tools/regions/urls.txt` (`clé|Titre de l'article|Slug_Wikipédia`) ou au tableau `extraUrls` du lot.
