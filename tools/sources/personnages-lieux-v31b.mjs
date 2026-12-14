@@ -9,7 +9,7 @@
 // Méthode : 31 pages Larousse lues paragraphe par paragraphe, puis pages institutionnelles
 // (Élysée, Assemblée nationale, info.gouv.fr, ministère de la Culture, musée de la
 // Libération) pour les fiches contemporaines ; passages relus mot pour mot.
-// Lieux de mémoire : non analysés dans ce lot (V3.1b-suite), voir `lieux` en bas.
+// Lieux de mémoire : analysés au lot V3.1b-suite (tools/sources/lieux-v31b-suite.mjs).
 // `node tools/build-personnages.mjs` applique ce fichier et refuse une fiche sans décision.
 
 const L = (titre, url) => ({ label: `« ${titre} », Encyclopédie Larousse`, url, kind: "encyclopédie" });
@@ -141,4 +141,29 @@ export const divergences = [
 ];
 
 // Lieux de mémoire : reportés (lot V3.1b-suite), faute de pouvoir les analyser dans cette PR.
-export const lieux = { statut: "reporté", raison: "Analyse des 31 fiches Lieux reportée au lot V3.1b-suite (consigne de Tim : limiter la PR aux Personnages si besoin)." };
+export const lieux = { statut: "traité", raison: "Analysés au lot V3.1b-suite : voir la section Lieux de mémoire, « Bilan du lot V3.1b-suite », et `tools/sources/lieux-v31b-suite.mjs`." };
+
+// V3.1b-suite (B) : re-vérification des 18 divergences sur des sources indépendantes de Larousse,
+// méthode fixée par Tim : corriger seulement si 2 sources indépendantes confirment Larousse ;
+// sinon garder la fiche (« maintenue » : fiche confirmée, ou Larousse seule à diverger) ou
+// documenter la divergence (« non tranchée » : sources partagées). Aucune fiche corrigée.
+export const verdictsDivergences = {
+  "cro-magnon": ["maintenue", "Wikipédia (gravettien, 27 680 ± 270 ans BP pour Cro-Magnon 1) s'appuie en note sur D. Henry-Gambier, Bulletins et Mémoires de la Société d'Anthropologie de Paris, 2002 ; Larousse seule dit « aurignacien ». Article de 2002 non lu (OpenEdition refuse la lecture automatique)."],
+  vercingetorix: ["non tranchée", "Naissance : « vers 72 » pour Larousse et Universalis (« VERCINGÉTORIX (env. 72-46 av. J.-C.) », « Né vers ~ 72 ») ; « vers 82 » pour Wikipédia (date « retenue par convention », naissance « autour de -80 » d'après Goudineau) et World History Encyclopedia (« 82-46 av. J.-C. »). Date estimée, déjà signalée sur la fiche. Gergovie au printemps : Universalis (« au printemps de 52 avant J.-C. ») confirme la fiche. Six ans de captivité : Larousse seule diverge."],
+  clovis: ["maintenue", "Universalis : « CLOVIS Ier (466 env.-511) » ; Wikipédia : « né vers 466 ». « Coutume germanique » (Larousse) et « coutume franque » (fiche) ne se contredisent pas : les Francs sont un peuple germanique."],
+  alienor: ["non tranchée", "Wikipédia elle-même donne « le 31 mars ou le 1er avril 1204 » : les deux dates sont citables (avis de Tim). « Seize ans » (Larousse) et « une quinzaine d'années » (fiche) : Larousse seule."],
+  "philippe-auguste": ["maintenue", "Larousse seule donne « Paris 1165 » ; Universalis ne donne pas le lieu. Fiche gardée (règle : une seule source divergente)."],
+  "saint-louis": ["maintenue", "Traité de Paris : Larousse donne « 28 mai 1258, ratifié en décembre 1259 », compatible avec « traité de Paris (1259) ». « Peste » (Larousse) ne contredit pas « maladie » ; la fiche signale déjà l'incertitude (dysenterie ou typhus)."],
+  "jeanne-darc": ["maintenue", "Le rôle militaire exact est déjà signalé comme discuté sur la fiche. Capture : Jean de Luxembourg, du camp bourguignon, la livre ensuite aux Anglais, ce que dit la fiche."],
+  "francois-ier": ["maintenue", "La notice Larousse « ordonnance de Villers-Cotterêts » (citée en V3.1) dit « français imposé dans les actes judiciaires », comme la fiche ; la notice François Ier dit « actes officiels »."],
+  "jacques-cartier": ["maintenue", "Dictionnaire biographique du Canada (Marcel Trudel), biographi.ca : « the gold ore was nothing but iron pyrites, and the diamonds were quartz » ; « an infusion made from annedda (white cedar) ». Le « cèdre blanc » de Larousse est l'annedda de la fiche. Le mica de Larousse : Larousse seule."],
+  richelieu: ["maintenue", "Larousse seule (Luçon « de 1608 à 1623 », Dupes « 10 novembre 1630 ») ; Universalis refuse la lecture automatique (robots). À revoir en V3.3 avec une seconde source."],
+  "louis-xiv": ["maintenue", "Décision de Tim (V3.1) ; Larousse elle-même donne la naissance (5 septembre 1638) et le début du règne (14 mai 1643), soit quatre ans."],
+  "olympe-de-gouges": ["maintenue", "Assemblée nationale (plaquette Olympe de Gouges) : « 14 septembre 1791 : publication de sa brochure « Les Droits de la femme » » ; « 7 mai 1748 : naissance de Marie Gouze à Montauban » ; Wikipédia concorde. Larousse (1792 ; 1748 ou 1755) seule."],
+  robespierre: ["maintenue", "Larousse seule (« par son grand-père maternel »)."],
+  napoleon: ["non tranchée", "Larousse : « sacré par le pape Pie VII à Notre-Dame » ; Fondation Napoléon : le couple « est conduit devant l'autel pour recevoir les onctions » puis Napoléon « se saisit de la couronne […] et la pose sur sa tête ». La formule de la fiche « il se sacre empereur » mêle sacre (onction par le pape) et couronnement : reformulation à étudier en V3.3."],
+  "victor-hugo": ["maintenue", "Universalis : « À la mi-mars 1831, lorsque paraît […] Notre-Dame de Paris, 1482 » ; Wikipédia concorde. Larousse (« 1831-1832 ») seule."],
+  pasteur: ["maintenue", "Universalis : « l'expérience publique de vaccination anticharbonneuse menée en 1881 par Pasteur à Pouilly-le-Fort » (moutons) ; Yale Journal of Biology and Medicine, « Summary report of the experiments conducted at Pouilly-le-Fort […] 1881 ». Larousse (1882) seule."],
+  "jean-moulin": ["maintenue", "J.-L. Panicacci, « La Galerie Romanin », Études héraultaises, 2001 : « des œuvres signées Romanin » (le pseudonyme et la galerie existent tous deux) ; Wikipédia concorde. Parachutage : Larousse seule (« le 1er janvier »)."],
+  mitterrand: ["non tranchée", "Wikipédia : « onze fois ministre sous la IVe République » ; Larousse : « Nommé dix fois ministre » ; Universalis : « Plusieurs fois ministre » ; Élysée : liste partielle. Aucune seconde source ne départage."],
+};

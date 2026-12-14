@@ -6,7 +6,9 @@
 //  - tools/lieux/photos.mjs : l'article Wikipédia de chaque lieu (et l'image Commons choisie) ;
 //  - tools/lieux/wiki.json : URL canonique des articles (node tools/fetch-portraits.mjs --lieux --wiki) ;
 //  - tools/lieux/credits.json : crédits des photos (node tools/fetch-portraits.mjs --lieux) ;
-//  - tools/lieux/legendes.mjs : titre court et texte alternatif de chaque photo.
+//  - tools/lieux/legendes.mjs : titre court et texte alternatif de chaque photo ;
+//  - tools/sources/lieux-v31b-suite.mjs : décisions du lot V3.1b-suite (source académique
+//    qui couvre toute la fiche, ou raison du maintien sur Wikipédia, pages consultées).
 //
 // Le script refuse : un identifiant en double, une époque, un type, un département ou une
 // région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une clé de source
@@ -21,6 +23,7 @@ import f1 from "./lieux/fiches-1.mjs";
 import f2 from "./lieux/fiches-2.mjs";
 import photos from "./lieux/photos.mjs";
 import legendes from "./lieux/legendes.mjs";
+import * as v31bs from "./sources/lieux-v31b-suite.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -119,6 +122,16 @@ const out = fiches.map((l, order) => {
   const bibliographie = l.refs.slice();
   Object.keys(sources).filter((k) => /^ref\d+$/.test(k)).forEach((k) => delete sources[k]);
   etapes.forEach((e) => { e.sources = e.sources.filter((k) => !/^ref\d+$/.test(k)); if (!e.sources.length) fail(l.id, "étape sans source consultée"); });
+  // Lot V3.1b-suite : une décision par fiche. Une fiche remplacée (couverte à 100 %)
+  // quitte Wikipédia ; ses étapes citent la nouvelle source.
+  const rep = v31bs.remplacees[l.id];
+  if (!rep && !v31bs.conservees[l.id]) fail(l.id, "aucune décision V3.1b-suite (tools/sources/lieux-v31b-suite.mjs)");
+  if (!v31bs.consultees[l.id]) fail(l.id, "aucune page consultée notée (tools/sources/lieux-v31b-suite.mjs)");
+  if (rep) {
+    delete sources.wp;
+    rep.forEach((s, i) => { sources[`src${i + 1}`] = { label: s.label, url: s.url }; });
+    etapes.forEach((e) => { e.sources = rep.map((s, i) => `src${i + 1}`); });
+  }
 
   const batailles = l.batailles.map(([id, role]) => {
     const b = bat.battles.find((x) => x.id === id);
@@ -209,7 +222,25 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   ...photos.filter((x) => x.raison).map((x) => `- **${out.find((l) => l.id === x.id).nom}** : ${x.raison}`),
   "", "### Sources des fiches", "",
   ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${l.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${l.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${l.bibliographie.join(" ; ")}` : ""}`),
+  ...bilanV31bs(),
   "<!-- lieux:end -->"];
+function bilanV31bs() {
+  const lien = (s) => (s.url ? `[${s.label}](${s.url})` : s.label);
+  const rem = out.filter((l) => !l.sources.wp);
+  const cons = out.filter((l) => l.sources.wp);
+  const nbEt = Object.values(v31bs.conservees).reduce((n, c) => n + Object.keys(c.couvertes || {}).length, 0);
+  return ["", "### Bilan du lot V3.1b-suite (Lieux de mémoire)", "",
+    "Règle : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). Aucun texte n'a été modifié. Pages consultées : sites des gestionnaires (CMN, musées, châteaux), UNESCO, ministère de la Culture (POP), Larousse, Universalis. Décisions et passages cités : `tools/sources/lieux-v31b-suite.mjs` ; écarts relevés : AUDIT.md (V3.3). Liens lus par WebFetch le 14/12/2026 ; ceux que le proxy de test bloque sont « non testables ».", "",
+    "| Lieux | Fiches | Remplacées | Restées sur Wikipédia | Étapes couvertes dans les fiches restées |", "|---|---|---|---|---|",
+    `| Lieux de mémoire | ${out.length} | ${rem.length} | ${cons.length} | ${nbEt} |`, "",
+    ...(rem.length ? ["**Fiches remplacées**", "", ...rem.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map(lien).join(" ; ")}`), ""] : ["**Fiches remplacées** : aucune (aucune page consultée ne couvre une fiche entière).", ""]),
+    "**Fiches restées sur Wikipédia** (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la fiche)", "",
+    ...cons.map((l) => {
+      const c = v31bs.conservees[l.id];
+      const et = Object.keys(c.couvertes || {});
+      return `- **${l.nom}** : ${c.raison}${et.length ? ` Étape${et.length > 1 ? "s" : ""} couverte${et.length > 1 ? "s" : ""} : ${et.join(", ")}.` : ""} Pages lues : ${(v31bs.consultees[l.id] || []).map(lien).join(" ; ")}.`;
+    }), ""];
+}
 const sp = path.join(root, "SOURCES.md");
 let src = fs.readFileSync(sp, "utf8");
 const block = md.join("\n");
