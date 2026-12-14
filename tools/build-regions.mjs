@@ -70,7 +70,7 @@ const regions = Object.entries(map.regionNames13).map(([id, name]) => {
     .map((code) => {
       const dc = deptCards[code] || [];
       check(dc, code);
-      if (dc.length && (dc.length < 6 || dc.length > 10)) errors.push(`${code}: ${dc.length} cartes (6 à 10 attendues)`);
+      if (dc.length && (dc.length < 6 || dc.length > 16)) errors.push(`${code}: ${dc.length} cartes (6 à 16 attendues)`);
       if (dc.length && dc.filter((c) => c.type === "quiz").length * 2 < dc.length) errors.push(`${code}: moins de 50 % de quiz`);
       return { code, name: deptName(code), cards: dc };
     });

@@ -7,12 +7,12 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Onglet | Cartes | dont quiz | Sources distinctes |
 |---|---:|---:|---:|
 | Accueil (15 périodes) | 128 | 84 | 73 |
-| Carte (infobulles, pas de cartes de quiz) | — | — | 90 |
+| Carte (infobulles, pas de cartes de quiz) | — | — | 93 |
 | Régions : vues d'ensemble des 13 régions | 130 | — | — |
-| Régions : 96 départements sur 96 | 605 | — | — |
+| Régions : 96 départements sur 96 | 695 | — | — |
 | Régions : outre-mer (5 territoires) | 40 | — | — |
-| **Régions, total** | **775** | **398** | **300** |
-| **Total des cartes** | **903** | **482** | |
+| **Régions, total** | **865** | **447** | **323** |
+| **Total des cartes** | **993** | **531** | |
 | Batailles (lots 1 à 3) : 20 batailles, 100 étapes | — | — | 51 |
 
 ### Accueil, par période
@@ -41,19 +41,19 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 
 | Région | Vue d'ensemble | Départements | Cartes départements | Quiz (total) |
 |---|---:|---:|---:|---:|
-| Auvergne-Rhône-Alpes | 10 | 12 | 72 | 41 |
-| Bourgogne-Franche-Comté | 10 | 8 | 48 | 29 |
+| Auvergne-Rhône-Alpes | 10 | 12 | 103 | 57 |
+| Bourgogne-Franche-Comté | 10 | 8 | 56 | 34 |
 | Bretagne | 10 | 4 | 28 | 20 |
 | Centre-Val de Loire | 10 | 6 | 36 | 23 |
 | Corse | 10 | 2 | 13 | 12 |
 | Grand Est | 10 | 10 | 63 | 37 |
 | Hauts-de-France | 10 | 5 | 34 | 24 |
-| Île-de-France | 10 | 8 | 52 | 31 |
+| Île-de-France | 10 | 8 | 59 | 35 |
 | Normandie | 10 | 5 | 34 | 24 |
 | Nouvelle-Aquitaine | 10 | 12 | 77 | 44 |
-| Occitanie | 10 | 13 | 79 | 45 |
+| Occitanie | 10 | 13 | 115 | 65 |
 | Pays de la Loire | 10 | 5 | 30 | 20 |
-| Provence-Alpes-Côte d'Azur | 10 | 6 | 39 | 26 |
+| Provence-Alpes-Côte d'Azur | 10 | 6 | 47 | 30 |
 | Guadeloupe (outre-mer) | 10 | — | — | 6 |
 | Martinique (outre-mer) | 10 | — | — | 6 |
 | Guyane (outre-mer) | 7 | — | — | 3 |
@@ -64,7 +64,7 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 
 Aucune de ces cases n'a été comblée par approximation. Elles restent vides dans l'app.
 
-- **Onglet Régions** : les 96 départements ont des cartes. Les Deux-Sèvres et les Bouches-du-Rhône ont été ajoutés le 14/12/2026.
+- **Onglet Régions** : les 96 départements ont des cartes. Au lot 0 (14/12/2026), 90 cartes ont été ajoutées à 12 départements à couverture mince : 8 cartes pour le Vaucluse, la Côte-d'Or, le Gers, le Cantal, la Loire et le Puy-de-Dôme ; 7 pour le Val-de-Marne, le Lot, la Haute-Garonne, le Tarn-et-Garonne, l'Hérault et l'Allier. Les cartes de ces départements sont classées par ordre chronologique. Les Deux-Sèvres et les Bouches-du-Rhône ont été ajoutés le 14/12/2026.
   - Deux-Sèvres, complété le 14/12/2026 : Louis Tardy (Wikipédia), comtes de Poitiers (Encyclopædia Universalis, notice « Poitou »), Niort ville protestante (Universalis Junior, « Niort »), « Vendée militaire » (Wikipédia, « Guerre de Vendée »). Le livre de Jean-Clément Martin, *La Vendée et la France*, n'a pas pu être consulté. La notice Universalis « Guerres de religion » ne cite pas le Poitou dans sa partie lisible.
 - **Outre-mer** :
   - chefs-lieux affichés d'après le Code officiel géographique de l'Insee : [Basse-Terre](https://www.insee.fr/fr/metadonnees/geographie/departement/971-guadeloupe), [Fort-de-France](https://www.insee.fr/fr/metadonnees/geographie/departement/972-martinique), [Cayenne](https://www.insee.fr/fr/metadonnees/geographie/departement/973-guyane), [Saint-Denis](https://www.insee.fr/fr/metadonnees/geographie/departement/974-la-reunion), [Mamoudzou](https://www.insee.fr/fr/metadonnees/geographie/departement/976-mayotte) ;
@@ -76,7 +76,14 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
   - partiels, affichés avec la mention « date de nomination non confirmée » : Côte-d'Or (Guiraudet), Ille-et-Vilaine (Borie), Liamone (Galeazzini), Loire-Inférieure (Étienne-François Letourneur). napoleon.org ne cite pas ces départements.
   - Le jeu de données des Archives nationales sur data.gouv.fr n'a pas pu être téléchargé : l'hôte est bloqué par le réseau de travail.
 - **Onglet Carte, premiers préfets de région** :
-  - vides : Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Corse, Grand Est, Normandie, Occitanie, Pays de la Loire ;
+  - comblés au lot 0 (14/12/2026), pour les régions créées le 1er janvier 2016 :
+    - Bourgogne-Franche-Comté : Christiane Barret ;
+    - Normandie : Nicole Klein ;
+    - Grand Est : Stéphane Fratacci ;
+    - Occitanie : Pascal Mailhos.
+
+    Ces nominations datent du Conseil des ministres du 16 décembre 2015 (Weka) ; pour Fratacci et Mailhos, les décrets du 17 décembre 2015 sont sur Légifrance.
+  - vides, affichés « premier préfet de région non identifié » : Bretagne, Centre-Val de Loire et Pays de la Loire (1964), et Corse (1970). Les listes de préfets de Wikipédia et de ses miroirs ont été cherchées, mais leurs tableaux sont illisibles ou vides pour ces années. Les décrets de 1964 et de 1970 ne sont pas en ligne sur Légifrance, et la liste des préfets de Corse-du-Sud est inaccessible. Aucune source ne nomme ces premiers préfets ;
   - déduits d'une liste : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
   - partiel : Île-de-France.
 - **Onglet Carte, préfets de région en poste** : les 13 sont renseignés. L'infobulle précise que les préfets de région sont nommés en Conseil des ministres, avec un lien vers prefectures-regions.gouv.fr (le site « regions-gouv.fr » est introuvable). Pour l'Île-de-France et PACA, la source est le site de la préfecture de région. Pour les 11 autres, c'est le décret de nomination publié sur Légifrance (titre officiel), recoupé avec la liste de regions-et-departements.fr (mise à jour le 11/12/2026). Deux décrets sont postérieurs à la synchronisation de cette liste et l'emportent sur elle : Bretagne (Emmanuelle Dubée, 24 juin 2026) et Centre-Val de Loire (Pierre Ory, 25 novembre 2026, confirmé par Sud Radio). data.gouv.fr n'a pas été consulté, car l'hôte est bloqué.
@@ -328,6 +335,9 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [« Liste des préfets de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_de_la_Haute-Garonne)
 - [« Liste des préfets de la Loire-Atlantique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_de_la_Loire-Atlantique)
 - [« Liste des préfets des Bouches-du-Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_des_Bouches-du-Rh%C3%B4ne)
+- [« Vaste mouvement et nomination de préfets pour les nouvelles régions en Conseil des ministres » (16 décembre 2015), Weka](https://www.weka.fr/actualite/?p=33962)
+- [Décret du 17 décembre 2015 portant nomination du préfet de la région Alsace-Champagne-Ardenne-Lorraine – Stéphane Fratacci, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031645111)
+- [Décret du 17 décembre 2015 portant nomination du préfet de la région Languedoc-Roussillon-Midi-Pyrénées – Pascal Mailhos, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031645151)
 - [Jacques-Olivier Boudon, « La création du corps préfectoral en l'an VIII », Revue du Souvenir napoléonien n° 428 (napoleon.org)](https://www.napoleon.org/histoire-des-2-empires/articles/la-creation-du-corps-prefectoral-en-lan-viii/)
 - [« Le préfet de la région d'Île-de-France, préfet de Paris en fonction », préfecture de région](https://www.prefectures-regions.gouv.fr/ile-de-france/Region-et-institutions/La-prefecture-de-Paris-et-d-Ile-de-France/Le-role-du-prefet/Le-prefet-de-la-region-d-Ile-de-France-prefet-de-Paris-en-fonction)
 - [« Le préfet et ses missions », préfecture de la région Provence-Alpes-Côte d'Azur](https://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/Region-et-institutions/Organisation-administrative-de-la-region/Le-prefet-et-ses-missions)
@@ -352,7 +362,7 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 
 Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, puis départements. Chaque source est suivie des cartes qui l'utilisent.
 
-### Auvergne-Rhône-Alpes — 82 cartes
+### Auvergne-Rhône-Alpes — 113 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -371,19 +381,24 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de l'Ain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Ain) — Les Helvètes arrêtés · Quiz : Par quel mariage Amédée V de Savoie reçoit-il la Bresse en 1272 ? · L'église de Brou · Quiz : Quel traité met fin en 1601 à la guerre entre Henri IV et le duc de Savoie ? · Quiz : À quel roi le comte d'Eu cède-t-il la Dombes en 1762 ? · De la Bresse à l'Ain
 
-**Allier (03)** (6 cartes)
+**Allier (03)** (13 cartes)
 
+- [« Moulins (Allier) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Moulins_(Allier)) — « In villa Molinis » · La charte de Moulins · Quiz : Quel ordre le duc Louis II le Bon crée-t-il à Moulins en 1369 ? · Quiz : Pourquoi Moulins devient-elle en 1494 « la véritable capitale du pays » ?
 - [« Histoire de l'Allier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Allier) — Le sire de Bourbon · Quiz : Où s'installe le gouvernement du maréchal Pétain en 1940 ?
 - [« Duché de Bourbon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Duch%C3%A9_de_Bourbon) — Quiz : Quel roi érige le Bourbonnais en duché-pairie en 1327 ? · Un mariage à Moulins · Quiz : En quelle année le duché de Bourbonnais est-il rattaché à la couronne ? · Du duché à l'Allier
+- [« Vichy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vichy) — Quiz : Quelle épistolière prend les eaux de Vichy en 1676 et 1677 ? · Napoléon III à Vichy · Quiz : Combien de parlementaires s'opposent, à l'opéra de Vichy en 1940, aux pleins pouvoirs du maréchal Pétain ?
 
 **Ardèche (07)** (6 cartes)
 
 - [« Histoire de l'Ardèche », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Ard%C3%A8che) — Les grottes de Soyons · Quiz : Qui assiège Privas en 1629 ? · Les camps de Jalès · Quiz : Sous quel nom le département de l'Ardèche est-il d'abord créé ? · Quiz : Combien de soldats ardéchois ne reviennent pas du front en 1918 ? · L'industrie passe devant
 
-**Cantal (15)** (6 cartes)
+**Cantal (15)** (14 cartes)
 
+- [« Aurillac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Aurillac) — L'abbaye de Géraud · Quiz : Que se passe-t-il à Aurillac en 1569 ? · Le train à Aurillac
 - [« Sylvestre II », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gerbert_d%27Aurillac) — Un élève d'Aurillac · Quiz : Quel nom prend Gerbert d'Aurillac en devenant pape en 999 ? · Quiz : Quel titre la page Wikipédia attribue-t-elle à Sylvestre II ?
+- [« Saint-Flour (Cantal) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Saint-Flour_(Cantal)) — Quiz : Quel pape consacre la cathédrale romane de Saint-Flour, le 7 décembre 1095 ? · Quiz : Que devient Saint-Flour en 1317, lorsque le pape Jean XXII divise le diocèse de Clermont ? · Une ville frontière
 - [« Cantal (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cantal_(d%C3%A9partement)) — Deux chefs-lieux en alternance · Quiz : Quelle ville la loi du 19 messidor an II fixe-t-elle comme chef-lieu du Cantal ? · Le pic de population
+- [« Viaduc de Garabit », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Viaduc_de_Garabit) — Le viaduc de Garabit · Quiz : À qui l'ingénieur Léon Boyer confie-t-il la réalisation du viaduc de Garabit ?
 
 **Drôme (26)** (6 cartes)
 
@@ -393,9 +408,11 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de l'Isère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Is%C3%A8re) — La Grande Chartreuse · Quiz : Qui s'empare de Grenoble en 1590 ? · Quiz : Quel événement a lieu à Grenoble en juin 1788 ? · La première conduite forcée · Quiz : Qui installe en 1886, à Froges, le premier four électrique ? · L'exposition de la houille blanche
 
-**Loire (42)** (6 cartes)
+**Loire (42)** (14 cartes)
 
-- [« Révolution française dans la Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise_dans_la_Loire) — Rhône-et-Loire · Quiz : En quelle année le département de la Loire est-il créé, par démembrement de Rhône-et-Loire ? · Quiz : Quel député du Forez à la Convention est rappelé en 1794 par le Comité de salut public ? · La chapelle des martyrs · L'armurerie stéphanoise
+- [« Montbrison (Loire) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Montbrison_(Loire)) — Notre-Dame de Montbrison · Quiz : En quelle année le comté de Forez est-il rattaché au domaine royal ? · Quiz : Qui s'empare de Montbrison dans la nuit du 14 juillet 1562 ? · Quiz : Quelle première française relie Montrond-les-Bains à Montbrison en 1838 ?
+- [« Révolution française dans la Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise_dans_la_Loire) — Rhône-et-Loire · Quiz : En quelle année le département de la Loire est-il créé, par démembrement de Rhône-et-Loire ? · Quiz : Quel député du Forez à la Convention est rappelé en 1794 par le Comité de salut public ? · L'armurerie stéphanoise · La chapelle des martyrs
+- [« Saint-Étienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Saint-%C3%89tienne) — L'école des mines · Le premier chemin de fer français · Quiz : Qui fonde en 1885, avec Pierre Blachon, la manufacture qui deviendra Manufrance ? · La fermeture du puits Couriot
 - [« Histoire du Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne) — Quiz : Quelle ville devient chef-lieu de la Loire en 1855 ?
 
 **Haute-Loire (43)** (6 cartes)
@@ -403,9 +420,11 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Histoire de la Haute-Loire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Loire) — Le Velay franc · Quiz : Quel évêque du Puy conduit la première croisade, en 1095 ? · Quiz : À quel siège participe le 1er bataillon de volontaires de la Haute-Loire en 1793 ? · Yssingeaux
 - [« Lieu de mémoire du Chambon-sur-Lignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lieu_de_m%C3%A9moire_du_Chambon-sur-Lignon) — La désobéissance du Plateau · Quiz : Combien de personnes du Chambon et du Plateau sont proclamées Justes par Yad Vashem, selon le lieu de mémoire ?
 
-**Puy-de-Dôme (63)** (6 cartes)
+**Puy-de-Dôme (63)** (14 cartes)
 
 - [« Chronologie de Clermont-Ferrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_Clermont-Ferrand) — Augustonemetum · Quiz : En quelle année apparaît pour la première fois le nom de Clermont (Clarus Mons) ? · Quiz : Quel événement de 1095 fait la célébrité du concile de Clermont ? · Blaise Pascal · Quiz : Quelles villes fusionnent en 1731 ? · Michelin
+- [« Puy de Dôme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Puy_de_D%C3%B4me) — Le temple de Mercure · Quiz : Qui réalise pour Blaise Pascal l'expérience dite « du puy de Dôme » ? · Quiz : Que devait-on organiser au puy de Dôme en 1862 pour saluer la venue de Napoléon III ? · L'observatoire du sommet · Le puy de Dôme à vélo · Le Panoramique des Dômes
+- [« Thiers », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Thiers) — Quiz : Quel roi franc attaque vers 530 la forteresse de Thigernum, l'actuelle Thiers ? · Quiz : Sous le contrôle de quelle abbaye passe le monastère du Moûtier de Thiers en 1011 ?
 
 **Rhône (69)** (6 cartes)
 
@@ -420,7 +439,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Histoire de la Haute-Savoie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Savoie) — Le département du Léman · Quiz : Qui choisit les noms des deux départements savoyards créés en 1860, selon la Gazette de Savoie ? · Le prix de la Grande Guerre
 - [« Plateau des Glières », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Plateau_des_Gli%C3%A8res) — Quiz : Combien de maquisards compte environ le plateau des Glières en mars 1944 ? · Quiz : Qui commande d'abord le maquis des Glières ? · Le monument des Glières
 
-### Bourgogne-Franche-Comté — 58 cartes
+### Bourgogne-Franche-Comté — 66 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -435,9 +454,11 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Point de vue du Gras », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras) — Niépce invente la photographie
 - [« Maison de Louis Pasteur à Dole », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_de_Louis_Pasteur_%C3%A0_Dole) — Quiz : Dans quelle ville du Jura naît Louis Pasteur en 1822 ?
 
-**Côte-d'Or (21)** (6 cartes)
+**Côte-d'Or (21)** (14 cartes)
 
-- [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or) — Une côte sur les cartes · Quiz : Quelle ville est la préfecture de la Côte-d'Or ? · L'occupation autrichienne · Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? · La Cité de la gastronomie · Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ?
+- [« État bourguignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89tat_bourguignon) — L'État bourguignon · Quiz : Quelle prisonnière les troupes bourguignonnes capturent-elles en 1430 ? · Quiz : Où meurt Charles le Téméraire, dernier duc Valois de Bourgogne, en 1477 ?
+- [« Palais des ducs et des États de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_ducs_de_Bourgogne) — Le palais des ducs à Dijon · Quiz : Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ? · Quiz : Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ? · Les états de Bourgogne au palais · Quiz : Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ?
+- [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or) — Une côte sur les cartes · Quiz : Quelle ville est la préfecture de la Côte-d'Or ? · L'occupation autrichienne · Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? · Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ? · La Cité de la gastronomie
 
 **Doubs (25)** (6 cartes)
 
@@ -679,7 +700,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Somme », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Somme) — La bataille de Tertry · Quiz : Quels rois battent les Vikings à Saucourt-en-Vimeu, le 3 août 881 ? · Guillaume à Saint-Valery · Quiz : Quelle bataille de 1346 se déroule dans le Ponthieu ? · Le traité de Picquigny · Quiz : Quelle place forte de la Somme les Espagnols prennent-ils en 1636 ? · Quiz : Dans quelle ville le chevalier de La Barre est-il supplicié le 1er juillet 1766 ?
 
-### Île-de-France — 62 cartes
+### Île-de-France — 69 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -720,10 +741,12 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Seine-Saint-Denis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Seine-Saint-Denis) — La foire du Lendit · Quiz : Quel roi fait placer vers 630 les reliques de saint Denis dans l'église ? · Suger transforme l'abbatiale · Quiz : Quel sarcophage royal découvre-t-on à Saint-Denis en 1959 ? · La fin du Lendit · Quiz : Quelle ligne de tramway favorise depuis 1992 les liaisons entre banlieues ?
 
-**Val-de-Marne (94)** (6 cartes)
+**Val-de-Marne (94)** (13 cartes)
 
+- [« Abbaye de Saint-Maur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Maur) — L'abbaye des Fossés · Quiz : Quel roi accorde en 658 l'immunité royale à l'abbaye de Saint-Maur ? · Quiz : Quel écrivain l'abbaye de Saint-Maur accueille-t-elle en 1536 ? · La fin de l'abbaye
 - [« Donjon de Vincennes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Donjon_de_Vincennes) — Le donjon de Vincennes · Quiz : Quel futur roi est détenu au donjon de Vincennes en 1574 ?
-- [« Histoire du Val-de-Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Val-de-Marne) — Un territoire partagé · Quiz : Quel parti obtient 41,9 % des suffrages aux premières élections cantonales du Val-de-Marne, en 1967 ? · Les premiers préfets · Quiz : Qui remplace Gaston Viens à la présidence du conseil général en 1970 ?
+- [« Histoire du Val-de-Marne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Val-de-Marne) — Un territoire partagé · Les premiers préfets · Quiz : Quel parti obtient 41,9 % des suffrages aux premières élections cantonales du Val-de-Marne, en 1967 ? · Quiz : Qui remplace Gaston Viens à la présidence du conseil général en 1970 ?
+- [« Marché d'intérêt national de Rungis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/March%C3%A9_d%27int%C3%A9r%C3%AAt_national_de_Rungis) — Les Halles partent à Rungis · Quiz : Quels produits rejoignent le marché de Rungis en 1973 ? · Quiz : À quels produits est consacré le pavillon construit à Rungis en 2016 ?
 
 **Val-d'Oise (95)** (6 cartes)
 
@@ -844,7 +867,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Haute-Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne) — La croisade prêchée à Limoges · Quiz : Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ? · Quiz : Qui met Limoges à sac en 1370 ? · La porcelaine de Limoges · Quiz : Quelle organisation syndicale est créée à Limoges en 1895 ? · Les grèves de Limoges
 
-### Occitanie — 89 cartes
+### Occitanie — 125 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -875,24 +898,30 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire du Gard », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Gard) — Nîmes livrée à Pépin · Quiz : Quelle ville du Gard est érigée en duché en 1556 ? · Quiz : À quelle date l'édit de Nantes est-il révoqué ? · La guerre des Camisards · Quiz : Quel mouvement religieux est fondé à Congénies en mai 1788, une première en Europe continentale ? · Le phylloxéra à Pujaut
 
-**Haute-Garonne (31)** (6 cartes)
+**Haute-Garonne (31)** (13 cartes)
 
-- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · Le futur Capitole · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ?
-- [« Histoire de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne) — Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ? · Onze bataillons
+- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Quiz : Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ? · Saint Saturnin · Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · Le futur Capitole · La croisade des Albigeois · Quiz : Qui échoue en 1211 dans un premier siège de Toulouse ? · Quiz : Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ? · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ? · Le grand incendie · Quiz : Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ?
+- [« Histoire de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne) — Onze bataillons · Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ?
 
-**Gers (32)** (7 cartes)
+**Gers (32)** (15 cartes)
 
+- [« Auch », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Auch) — Augusta Auscorum · Quiz : Quel titre le diocèse d'Auch hérite-t-il en 856 ? · Le collège d'Auch · Quiz : De quelle généralité celle d'Auch est-elle séparée en 1715 ? · Quiz : Quel chant est imprimé pour la première fois en France à Auch, le 25 septembre 1943 ? · Auch libérée
 - [« Armagnac (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armagnac_(province)) — Le comté d'Armagnac · Quiz : Quel comté Géraud III réunit-il à l'Armagnac vers 1140 ? · La mort de Jean V · Quiz : Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?
-- [« Gers (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gers_(d%C3%A9partement)) — Quiz : Quel nom porte d'abord le département du Gers ? · Quiz : Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ? · Six districts
+- [« Charles de Batz de Castelmore d'Artagnan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Batz_de_Castelmore_d%27Artagnan) — D'Artagnan, le Gascon · Quiz : Devant quelle ville d'Artagnan est-il tué, le 25 juin 1673 ?
+- [« Gers (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gers_(d%C3%A9partement)) — Six districts · Quiz : Quel nom porte d'abord le département du Gers ? · Quiz : Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ?
 
-**Hérault (34)** (6 cartes)
+**Hérault (34)** (13 cartes)
 
 - [« Chronologie de l'Hérault », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_l%27H%C3%A9rault) — Saint-Guilhem-le-Désert · Quiz : Quel pape crée officiellement l'université de Montpellier, le 26 octobre 1289 ? · Quiz : Dans quelle ville naît Pierre-Paul Riquet, en 1609 ? · Molière à Pézenas · Quiz : Quel résistant naît à Béziers le 20 juin 1899 ? · La révolte des vignerons
+- [« Montpellier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Montpellier) — Montepestellario · Quiz : Quelle liberté le seigneur Guilhem VIII proclame-t-il à Montpellier en 1181 ? · Quiz : À quel roi Jacques III de Majorque vend-il Montpellier en 1349 ? · Le jardin des Plantes · Quiz : Quel roi assiège Montpellier en 1622 ? · Quiz : Quelle assemblée se fixe à Montpellier en 1737 ?
+- [« Sète », Wikipédia (fr)](https://fr.wikipedia.org/wiki/S%C3%A8te) — Le port de Sète
 
-**Lot (46)** (6 cartes)
+**Lot (46)** (13 cartes)
 
-- [« Cadurques », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cadurques) — Divona Cadurcorum
 - [« Siège d'Uxellodunum », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Uxellodunum) — Le siège d'Uxellodunum · Quiz : Comment les Romains obtiennent-ils la reddition d'Uxellodunum ? · Quiz : Quel châtiment César inflige-t-il aux défenseurs d'Uxellodunum ? · Quiz : Sur quel site situe-t-on aujourd'hui Uxellodunum ?
+- [« Cadurques », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cadurques) — Divona Cadurcorum
+- [« Rocamadour », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Rocamadour) — Le corps de saint Amadour · Quiz : Qui pille le sanctuaire de Rocamadour en 1183 ?
+- [« Cahors », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cahors) — Le pont Valentré · Quiz : Quel pape, né Jacques Duèze à Cahors, est élu en 1316 ? · Quiz : Que fonde le pape Jean XXII à Cahors en 1331 ? · Henri de Navarre prend Cahors · Quiz : Quel homme politique naît à Cahors en 1838 ?
 - [« Lot (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lot_(d%C3%A9partement)) — Montauban quitte le Lot
 
 **Lozère (48)** (6 cartes)
@@ -914,11 +943,13 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire du Tarn », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Tarn) — La nécropole de Gourjade · Quiz : Où est créé en 614 le premier monastère bénédictin de Gaule ? · Quiz : Quel concile de 1165 est la première joute théologique entre cathares et catholiques ? · Le siège de Lavaur · Quiz : En quelle année est créé l'évêché de Castres ? · Le Tarn partagé
 
-**Tarn-et-Garonne (82)** (6 cartes)
+**Tarn-et-Garonne (82)** (13 cartes)
 
+- [« Abbaye Saint-Pierre de Moissac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_Saint-Pierre_de_Moissac) — Moissac et Cluny · Quiz : Comment le cloître de Moissac est-il daté précisément de l'année 1100 ?
+- [« Montauban », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Montauban) — La fondation de Montauban · Quiz : Quel ouvrage est bâti à Montauban de 1304 à 1335 ? · Quiz : Quel pape crée le diocèse de Montauban en 1317 ? · Quiz : Qui tente en vain d'assiéger Montauban à trois reprises en 1562 ? · L'académie protestante
+- [« Siège de Montauban », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Montauban) — Le siège de Montauban · Quiz : Quel duc protestant défend Montauban en 1621 ? · Montauban se rend
 - [« Histoire du Lot-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Lot-et-Garonne) — Un département impérial
 - [« Histoire du Tarn-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Tarn-et-Garonne) — Quiz : De quel département la ville de Montauban n'était-elle qu'une sous-préfecture avant 1808 ? · Quiz : Quel canton est pris au Lot-et-Garonne pour former le Tarn-et-Garonne ?
-- [« Siège de Montauban », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Montauban) — Le siège de Montauban · Quiz : Quel duc protestant défend Montauban en 1621 ? · Montauban se rend
 
 ### Pays de la Loire — 40 cartes
 
@@ -962,7 +993,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Bataille de La Chabotterie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_La_Chabotterie) — Charette capturé · Quiz : Sur quelle place de Nantes Charette est-il fusillé en 1796 ?
 - [« Musée national Clemenceau-de-Lattre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Clemenceau-de-Lattre) — Un village, deux grands hommes · Quiz : Quels deux grands personnages sont nés à Mouilleron-en-Pareds ?
 
-### Provence-Alpes-Côte d'Azur — 49 cartes
+### Provence-Alpes-Côte d'Azur — 57 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -1000,9 +1031,11 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Histoire du Var », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Var) — Les volontaires du Var · Quiz : Quelle ville devient chef-lieu du Var en 1797 ? · Le soulèvement de 1851 · Quiz : Quel arrondissement le Var perd-il en 1860 au profit des Alpes-Maritimes ? · Quiz : Quel homme politique se fait connaître lors de l'épidémie de choléra de Toulon, en 1884 ? · Le rail à Toulon · Toulon puis Draguignan
 - [Paul Maurel, « L'insurrection dans le Var contre le coup d'État du 2 décembre 1851 », Association 1851](https://1851.fr/auteurs/maurel/) — Quiz : Où l'insurrection varoise contre le coup d'État de 1851 est-elle vaincue, le 10 décembre ?
 
-**Vaucluse (84)** (6 cartes)
+**Vaucluse (84)** (14 cartes)
 
-- [« Histoire du Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse) — Le Mourre de Pradel · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ? · La voie Domitienne
+- [« Histoire du Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse) — Le Mourre de Pradel · La voie Domitienne · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ?
+- [« Palais des papes d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_papes_d%27Avignon) — Le palais de Benoît XII · Quiz : À qui le pape Clément VI achète-t-il Avignon, pour 80 000 florins ? · Quiz : Quel pape ramène la papauté d'Avignon à Rome, où il meurt en 1378 ? · Le palais caserne · Quiz : En quelle année le palais des papes est-il classé au patrimoine mondial, avec le centre historique d'Avignon ?
+- [« Légation d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/L%C3%A9gation_d%27Avignon) — Des Avignonnais régnicoles · Quiz : Combien de temps durent les troubles de la « Fronde avignonnaise » ? · Avignon et le Comtat deviennent français
 
 ### Guadeloupe (outre-mer) — 10 cartes
 

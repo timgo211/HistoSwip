@@ -31,6 +31,8 @@ export const extraUrls = [
   ["peste1720", "Peste de Marseille (1720)", "Peste_de_Marseille_(1720)"],
   ["elyseeMarseillaise", "« La Marseillaise by Rouget de Lisle », présidence de la République (elysee.fr)", "", "https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle"],
   ["lambesc", "« Répression du maquis de Sainte-Anne, 12 juin 1944 », Musée de la Résistance en ligne", "", "https://museedelaresistanceenligne.org/media7676-Rpression-du-maquis-de-Sainte-Anne-12-juin-1944"],
+  ["xPalaisPapes", "Palais des papes d'Avignon", "Palais_des_papes_d%27Avignon"],
+  ["xLegationAvignon", "Légation d'Avignon", "L%C3%A9gation_d%27Avignon"],
 ];
 export const depts = {
 "16": { cards: [
@@ -132,11 +134,19 @@ export const depts = {
 ]},
 "84": { cards: [
   R("d84-1", "menhir", "1971", "Le Mourre de Pradel", "En 1971 est découvert, au Mourre de Pradel à Courthézon, le plus ancien site néolithique de France.", "h84"),
+  R("d84-6", "column", "120 av. J.-C.", "La voie Domitienne", "En 120 av. J.-C. est construite la voie Domitienne, qui relie notamment Apt à Cavaillon.", "h84"),
   Q("d84-2", "sword", "Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ?", ["Les Teutons et les Cimbres", "Les Allobroges", "Les Carthaginois d'Hannibal", "Les Salyens"], 0, "En 105 av. J.-C., les Teutons, les Cimbres et leurs alliés écrasent les légions romaines à la bataille d'Orange (Arausio).", "h84"),
   Q("d84-3", "column", "Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ?", ["Orange", "Carpentras", "Vaison-la-Romaine", "Apt"], 2, "Vaison-la-Romaine (Vasio), fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée.", "h84"),
   R("d84-4", "column", "35 av. J.-C.", "La colonie d'Orange", "Orange est fondée en 35 av. J.-C. par des vétérans de la IIe légion gallica, sous le nom de Colonia Julia Secundanorum Arausio.", "h84"),
   Q("d84-5", "column", "Sur quelle rivière est construit le pont Julien, près d'Apt ?", ["La Durance", "Le Calavon", "L'Ouvèze", "La Sorgue"], 1, "Le pont Julien est construit près d'Apt, sur le Calavon, lors de la réfection de la voie Domitienne en 3 av. J.-C.", "h84"),
-  R("d84-6", "column", "120 av. J.-C.", "La voie Domitienne", "En 120 av. J.-C. est construite la voie Domitienne, qui relie notamment Apt à Cavaillon.", "h84"),
+  R("d84-7", "palace", "Printemps 1335", "Le palais de Benoît XII", "Au printemps 1335, le pape Benoît XII fait venir Pierre Peysson pour diriger les travaux de son palais à Avignon. Dès l'été 1342, son successeur Clément VI ouvre un nouveau chantier.", "xPalaisPapes"),
+  Q("d84-8", "coin", "À qui le pape Clément VI achète-t-il Avignon, pour 80 000 florins ?", ["À la reine Jeanne", "Au roi de France", "Au comte de Toulouse", "À l'empereur"], 0, "Clément VI achète Avignon à la reine Jeanne pour 80 000 florins.", "xPalaisPapes"),
+  Q("d84-9", "crown", "Quel pape ramène la papauté d'Avignon à Rome, où il meurt en 1378 ?", ["Grégoire XI", "Clément VI", "Benoît XII", "Jean XXII"], 0, "Grégoire XI ramène la papauté à Rome, où il meurt en 1378 ; le Grand Schisme commence alors.", "xPalaisPapes"),
+  R("d84-10", "scroll", "1535", "Des Avignonnais régnicoles", "En 1535, des lettres patentes de François Ier accordent aux Avignonnais le statut de « régnicole » : ils sont traités comme des sujets du roi, alors qu'Avignon reste terre pontificale.", "xLegationAvignon"),
+  Q("d84-11", "banner", "Combien de temps durent les troubles de la « Fronde avignonnaise » ?", ["De 1652 à 1659", "De 1562 à 1598", "De 1789 à 1791", "De 1309 à 1377"], 0, "Les troubles de la Fronde avignonnaise durent de 1652 à 1659.", "xLegationAvignon"),
+  R("d84-12", "cockade", "1791", "Avignon et le Comtat deviennent français", "La vice-légation, qui représente le pape à Avignon et dans le Comtat, dure jusqu'au rattachement de ces États à la France, en 1791.", "xLegationAvignon"),
+  R("d84-13", "helmet", "1881-1900", "Le palais caserne", "Après la Révolution, une partie du palais des papes devient une caserne du génie militaire. Un régiment y stationne de 1881 à 1900.", "xPalaisPapes"),
+  Q("d84-14", "palace", "En quelle année le palais des papes est-il classé au patrimoine mondial, avec le centre historique d'Avignon ?", ["1995", "1947", "1962", "2008"], 0, "En 1995, le palais des papes est classé en même temps que le centre historique d'Avignon.", "xPalaisPapes"),
 ]},
 "05": { cards: [
   R("d05-1", "ballot", "4 mars 1790", "Naissance des Hautes-Alpes", "Le département des Hautes-Alpes est créé le 4 mars 1790, avec Gap pour chef-lieu.", "h05"),

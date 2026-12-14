@@ -24,6 +24,8 @@ export const extraUrls = [
   ["h90", "Histoire du Territoire de Belfort", "Histoire_du_Territoire_de_Belfort"],
   ["clairvaux", "Histoire de Clairvaux", "", "https://www.abbayedeclairvaux.com/presentation-de-clairvaux/histoire-de-clairvaux/"],
   ["mai1871", "Mai 1871", "Mai_1871"],
+  ["xPalaisDucs", "Palais des ducs et des États de Bourgogne", "Palais_des_ducs_de_Bourgogne"],
+  ["xEtatBourg", "État bourguignon", "%C3%89tat_bourguignon"],
 ];
 export const depts = {
 "08": { cards: [
@@ -110,12 +112,20 @@ export const depts = {
   Q("d88-6", "book", "Quelle superficie le département des Vosges compte-t-il en 1877 ?", ["Environ 300 000 ha", "Environ 587 000 ha", "Environ 900 000 ha", "Environ 1,2 million d'ha"], 1, "En 1877, le département a une superficie de 587 656 ha.", "h88"),
 ]},
 "21": { cards: [
+  R("d21-7", "crown", "1363-1477", "L'État bourguignon", "Les historiens appellent « État bourguignon » l'ensemble réuni par les ducs de Bourgogne de la maison de Valois, de 1363 à 1477. En 1384, Philippe le Hardi reçoit le comté de Flandre.", "xEtatBourg"),
+  R("d21-8", "palace", "1365", "Le palais des ducs à Dijon", "Le palais des ducs de Dijon est entièrement reconstruit à partir de 1365. Philippe le Hardi y fait construire la tour Neuve, en 1365.", "xPalaisDucs"),
+  Q("d21-10", "sword", "Quelle prisonnière les troupes bourguignonnes capturent-elles en 1430 ?", ["Jeanne d'Arc", "Marguerite d'Anjou", "Isabeau de Bavière", "Christine de Pizan"], 0, "Ce sont des troupes bourguignonnes qui capturent Jeanne d'Arc en 1430.", "xEtatBourg"),
+  Q("d21-9", "tower", "Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ?", ["René d'Anjou", "Jean sans Peur", "Charles d'Orléans", "Louis XI"], 0, "René d'Anjou, duc de Bar, se constitue prisonnier en 1435 dans la tour qui porte depuis le nom de Bar.", "xPalaisDucs"),
+  Q("d21-11", "tower", "Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ?", ["Philippe le Bon", "Philippe le Hardi", "Jean sans Peur", "Charles le Téméraire"], 0, "La tour Philippe le Bon est construite vers 1460 par ce duc.", "xPalaisDucs"),
+  Q("d21-12", "skull", "Où meurt Charles le Téméraire, dernier duc Valois de Bourgogne, en 1477 ?", ["À la bataille de Nancy", "À Dijon", "À Péronne", "À la bataille de Montereau"], 0, "En 1477, Charles le Téméraire meurt à la bataille de Nancy.", "xEtatBourg"),
   R("d21-1", "scroll", "1584", "Une côte sur les cartes", "La « côte » qui donne son nom au département est figurée par les géographes sur les cartes depuis 1584.", "d21"),
   Q("d21-2", "ballot", "Quelle ville est la préfecture de la Côte-d'Or ?", ["Beaune", "Dijon", "Montbard", "Semur-en-Auxois"], 1, "La préfecture de la Côte-d'Or est Dijon.", "d21"),
+  R("d21-13", "ballot", "1679", "Les états de Bourgogne au palais", "À partir de 1679, le palais de Dijon reçoit les états de Bourgogne. Un musée réservé aux élèves y ouvre en 1787.", "xPalaisDucs"),
   R("d21-3", "helmet", "1815-1818", "L'occupation autrichienne", "Après la victoire des coalisés à Waterloo, le 18 juin 1815, la Côte-d'Or est occupée par les troupes autrichiennes jusqu'en novembre 1818.", "d21"),
+  Q("d21-14", "palace", "Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ?", ["La mairie", "La préfecture", "Une caserne", "Le tribunal"], 0, "La ville acquiert le reste des bâtiments en 1831 pour y installer la mairie.", "xPalaisDucs"),
   Q("d21-4", "ballot", "Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ?", ["Beaune", "Montbard", "Dijon", "Châtillon-sur-Seine"], 1, "Le 10 septembre 1926, deux arrondissements sont supprimés au bénéfice de Montbard.", "d21"),
-  R("d21-5", "coin", "Mai 2022", "La Cité de la gastronomie", "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.", "d21"),
   Q("d21-6", "coin", "Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ?", ["Liernais", "Vézelay", "Nuits-Saint-Georges", "Auxonne"], 0, "En 2010, le centre géographique de la zone euro se situe près de la commune de Liernais.", "d21"),
+  R("d21-5", "coin", "Mai 2022", "La Cité de la gastronomie", "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.", "d21"),
 ]},
 "25": { cards: [
   R("d25-1", "bell", "212", "Ferréol et Ferjeux", "Les saints Ferréol et Ferjeux, évangélisateurs de la région de Besançon, sont martyrisés en 212.", "h25"),

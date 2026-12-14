@@ -1211,6 +1211,98 @@
   "vincennes": {
    "label": "« Donjon de Vincennes », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Donjon_de_Vincennes"
+  },
+  "xAbbSaintMaur": {
+   "label": "« Abbaye de Saint-Maur », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Maur"
+  },
+  "xArtagnan": {
+   "label": "« Charles de Batz de Castelmore d'Artagnan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Charles_de_Batz_de_Castelmore_d%27Artagnan"
+  },
+  "xAuch": {
+   "label": "« Auch », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Auch"
+  },
+  "xAurillac": {
+   "label": "« Aurillac », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Aurillac"
+  },
+  "xCahors": {
+   "label": "« Cahors », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Cahors"
+  },
+  "xEtatBourg": {
+   "label": "« État bourguignon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89tat_bourguignon"
+  },
+  "xGarabit": {
+   "label": "« Viaduc de Garabit », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Viaduc_de_Garabit"
+  },
+  "xLegationAvignon": {
+   "label": "« Légation d'Avignon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/L%C3%A9gation_d%27Avignon"
+  },
+  "xMoissac": {
+   "label": "« Abbaye Saint-Pierre de Moissac », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Pierre_de_Moissac"
+  },
+  "xMontauban": {
+   "label": "« Montauban », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Montauban"
+  },
+  "xMontbrison": {
+   "label": "« Montbrison (Loire) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Montbrison_(Loire)"
+  },
+  "xMontpellier": {
+   "label": "« Montpellier », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Montpellier"
+  },
+  "xMoulins": {
+   "label": "« Moulins (Allier) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Moulins_(Allier)"
+  },
+  "xPalaisDucs": {
+   "label": "« Palais des ducs et des États de Bourgogne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Palais_des_ducs_de_Bourgogne"
+  },
+  "xPalaisPapes": {
+   "label": "« Palais des papes d'Avignon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Palais_des_papes_d%27Avignon"
+  },
+  "xPuyDome": {
+   "label": "« Puy de Dôme », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Puy_de_D%C3%B4me"
+  },
+  "xRocamadour": {
+   "label": "« Rocamadour », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Rocamadour"
+  },
+  "xRungis": {
+   "label": "« Marché d'intérêt national de Rungis », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/March%C3%A9_d%27int%C3%A9r%C3%AAt_national_de_Rungis"
+  },
+  "xSaintFlour": {
+   "label": "« Saint-Flour (Cantal) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Saint-Flour_(Cantal)"
+  },
+  "xSete": {
+   "label": "« Sète », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A8te"
+  },
+  "xStEtienne": {
+   "label": "« Saint-Étienne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Saint-%C3%89tienne"
+  },
+  "xThiers": {
+   "label": "« Thiers », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Thiers"
+  },
+  "xVichy": {
+   "label": "« Vichy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Vichy"
   }
  },
  "regions": [
@@ -1427,6 +1519,24 @@
      "cards": [
       {
        "type": "recit",
+       "id": "d03-7",
+       "icon": "scroll",
+       "date": "990",
+       "title": "« In villa Molinis »",
+       "text": "Moulins est mentionnée pour la première fois en 990, « in villa Molinis », dans un acte qui donne une chapelle à l'abbaye de Cluny.",
+       "source": "xMoulins"
+      },
+      {
+       "type": "recit",
+       "id": "d03-8",
+       "icon": "scroll",
+       "date": "1232",
+       "title": "La charte de Moulins",
+       "text": "En 1232, Archambaud VIII accorde aux habitants de Moulins une charte de franchises, contre une rente annuelle de 200 livres.",
+       "source": "xMoulins"
+      },
+      {
+       "type": "recit",
        "id": "d03-1",
        "icon": "crown",
        "date": "1283",
@@ -1448,6 +1558,36 @@
        "answer": 1,
        "explanation": "En 1327, le Bourbonnais est érigé en duché-pairie par le roi Charles IV.",
        "source": "ducheBourbon"
+      },
+      {
+       "type": "quiz",
+       "id": "d03-9",
+       "icon": "shield",
+       "question": "Quel ordre le duc Louis II le Bon crée-t-il à Moulins en 1369 ?",
+       "choices": [
+        "L'ordre de l'Écu d'or",
+        "L'ordre de la Toison d'or",
+        "L'ordre de Saint-Michel",
+        "L'ordre du Saint-Esprit"
+       ],
+       "answer": 0,
+       "explanation": "En 1369, Louis II le Bon crée à Moulins l'ordre de l'Écu d'or.",
+       "source": "xMoulins"
+      },
+      {
+       "type": "quiz",
+       "id": "d03-10",
+       "icon": "crown",
+       "question": "Pourquoi Moulins devient-elle en 1494 « la véritable capitale du pays » ?",
+       "choices": [
+        "Pierre II gouverne la France pendant que Charles VIII est en Italie",
+        "Le roi y fait construire un palais",
+        "Le pape s'y installe",
+        "Les états généraux s'y réunissent"
+       ],
+       "answer": 0,
+       "explanation": "En 1494, pendant que Charles VIII est en Italie, Pierre II gouverne la France et Moulins devient la véritable capitale du pays.",
+       "source": "xMoulins"
       },
       {
        "type": "recit",
@@ -1475,6 +1615,39 @@
       },
       {
        "type": "quiz",
+       "id": "d03-11",
+       "icon": "quill",
+       "question": "Quelle épistolière prend les eaux de Vichy en 1676 et 1677 ?",
+       "choices": [
+        "Madame de Sévigné",
+        "Madame de La Fayette",
+        "Madame de Staël",
+        "Madame de Maintenon"
+       ],
+       "answer": 0,
+       "explanation": "Madame de Sévigné est curiste à Vichy en 1676 et 1677 ; ses lettres contribuent à faire connaître les cures.",
+       "source": "xVichy"
+      },
+      {
+       "type": "recit",
+       "id": "d03-6",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Du duché à l'Allier",
+       "text": "En 1790, le duché de Bourbonnais est remplacé par le département de l'Allier.",
+       "source": "ducheBourbon"
+      },
+      {
+       "type": "recit",
+       "id": "d03-12",
+       "icon": "palace",
+       "date": "1861-1866",
+       "title": "Napoléon III à Vichy",
+       "text": "Les séjours de Napoléon III à Vichy, entre 1861 et 1866, entraînent de grands travaux : endiguement de la rivière et nouveaux parcs.",
+       "source": "xVichy"
+      },
+      {
+       "type": "quiz",
        "id": "d03-5",
        "icon": "palace",
        "question": "Où s'installe le gouvernement du maréchal Pétain en 1940 ?",
@@ -1489,13 +1662,19 @@
        "source": "h03"
       },
       {
-       "type": "recit",
-       "id": "d03-6",
+       "type": "quiz",
+       "id": "d03-13",
        "icon": "ballot",
-       "date": "1790",
-       "title": "Du duché à l'Allier",
-       "text": "En 1790, le duché de Bourbonnais est remplacé par le département de l'Allier.",
-       "source": "ducheBourbon"
+       "question": "Combien de parlementaires s'opposent, à l'opéra de Vichy en 1940, aux pleins pouvoirs du maréchal Pétain ?",
+       "choices": [
+        "80",
+        "8",
+        "200",
+        "400"
+       ],
+       "answer": 0,
+       "explanation": "Seuls 80 parlementaires, sur 649 suffrages exprimés, s'opposent aux pleins pouvoirs donnés au maréchal Pétain.",
+       "source": "xVichy"
       }
      ]
     },
@@ -1583,6 +1762,15 @@
      "cards": [
       {
        "type": "recit",
+       "id": "d15-7",
+       "icon": "bell",
+       "date": "Vers 885",
+       "title": "L'abbaye de Géraud",
+       "text": "Vers 885, le comte Géraud, né en 856, fonde à Aurillac une abbaye bénédictine qui porte son nom.",
+       "source": "xAurillac"
+      },
+      {
+       "type": "recit",
        "id": "d15-1",
        "icon": "book",
        "date": "Xe siècle",
@@ -1621,6 +1809,60 @@
        "source": "gerbert"
       },
       {
+       "type": "quiz",
+       "id": "d15-8",
+       "icon": "bell",
+       "question": "Quel pape consacre la cathédrale romane de Saint-Flour, le 7 décembre 1095 ?",
+       "choices": [
+        "Urbain II",
+        "Grégoire VII",
+        "Sylvestre II",
+        "Innocent III"
+       ],
+       "answer": 0,
+       "explanation": "Le pape Urbain II consacre lui-même la cathédrale le 7 décembre 1095.",
+       "source": "xSaintFlour"
+      },
+      {
+       "type": "quiz",
+       "id": "d15-9",
+       "icon": "crown",
+       "question": "Que devient Saint-Flour en 1317, lorsque le pape Jean XXII divise le diocèse de Clermont ?",
+       "choices": [
+        "Le siège de l'évêché de Haute-Auvergne",
+        "La capitale de l'Auvergne",
+        "Une ville anglaise",
+        "Une ville d'université"
+       ],
+       "answer": 0,
+       "explanation": "En 1317, Saint-Flour devient le siège de l'évêché de la Haute-Auvergne.",
+       "source": "xSaintFlour"
+      },
+      {
+       "type": "recit",
+       "id": "d15-10",
+       "icon": "scroll",
+       "date": "8 mai 1360",
+       "title": "Une ville frontière",
+       "text": "Après le traité de Brétigny du 8 mai 1360, qui cède de vastes territoires à l'Angleterre, Saint-Flour devient une ville frontière.",
+       "source": "xSaintFlour"
+      },
+      {
+       "type": "quiz",
+       "id": "d15-11",
+       "icon": "dagger",
+       "question": "Que se passe-t-il à Aurillac en 1569 ?",
+       "choices": [
+        "La ville est livrée par trahison aux protestants",
+        "Le pape y est élu",
+        "Le roi y tient les états généraux",
+        "Une crue détruit la ville"
+       ],
+       "answer": 0,
+       "explanation": "En 1569, la ville est livrée par trahison aux protestants et l'abbaye est saccagée.",
+       "source": "xAurillac"
+      },
+      {
        "type": "recit",
        "id": "d15-4",
        "icon": "ballot",
@@ -1652,6 +1894,39 @@
        "title": "Le pic de population",
        "text": "La population du Cantal culmine à 262 117 habitants en 1836.",
        "source": "d15"
+      },
+      {
+       "type": "recit",
+       "id": "d15-12",
+       "icon": "train",
+       "date": "1866",
+       "title": "Le train à Aurillac",
+       "text": "L'arrivée de la voie ferrée, en 1866, accélère le développement d'Aurillac.",
+       "source": "xAurillac"
+      },
+      {
+       "type": "recit",
+       "id": "d15-13",
+       "icon": "train",
+       "date": "1888",
+       "title": "Le viaduc de Garabit",
+       "text": "Le viaduc de Garabit est mis en service en 1888. Son arc a été, jusqu'en 1886, celui de plus grande portée au monde.",
+       "source": "xGarabit"
+      },
+      {
+       "type": "quiz",
+       "id": "d15-14",
+       "icon": "tower",
+       "question": "À qui l'ingénieur Léon Boyer confie-t-il la réalisation du viaduc de Garabit ?",
+       "choices": [
+        "À Gustave Eiffel et sa société",
+        "À Ferdinand de Lesseps",
+        "À Paul Séjourné",
+        "À Marc Seguin"
+       ],
+       "answer": 0,
+       "explanation": "Léon Boyer confie la finalisation et la réalisation à Gustave Eiffel et sa société.",
+       "source": "xGarabit"
       }
      ]
     },
@@ -1817,6 +2092,45 @@
      "cards": [
       {
        "type": "recit",
+       "id": "d42-7",
+       "icon": "bell",
+       "date": "Juillet 1205",
+       "title": "Notre-Dame de Montbrison",
+       "text": "En juillet 1205, le comte de Forez Guigues IV fonde le chapitre de Notre-Dame de Montbrison.",
+       "source": "xMontbrison"
+      },
+      {
+       "type": "quiz",
+       "id": "d42-8",
+       "icon": "crown",
+       "question": "En quelle année le comté de Forez est-il rattaché au domaine royal ?",
+       "choices": [
+        "1531",
+        "1229",
+        "1362",
+        "1789"
+       ],
+       "answer": 0,
+       "explanation": "Le comté de Forez est rattaché au domaine royal en 1531.",
+       "source": "xMontbrison"
+      },
+      {
+       "type": "quiz",
+       "id": "d42-9",
+       "icon": "sword",
+       "question": "Qui s'empare de Montbrison dans la nuit du 14 juillet 1562 ?",
+       "choices": [
+        "Le baron des Adrets",
+        "L'amiral de Coligny",
+        "Henri de Navarre",
+        "Le duc de Guise"
+       ],
+       "answer": 0,
+       "explanation": "Pendant les guerres de Religion, le baron des Adrets s'empare de Montbrison dans la nuit du 14 juillet 1562.",
+       "source": "xMontbrison"
+      },
+      {
+       "type": "recit",
        "id": "d42-1",
        "icon": "ballot",
        "date": "1790",
@@ -1856,12 +2170,54 @@
       },
       {
        "type": "recit",
+       "id": "d42-6",
+       "icon": "sword",
+       "date": "1799",
+       "title": "L'armurerie stéphanoise",
+       "text": "À partir de 1799, l'armurerie de Saint-Étienne développe ses débouchés.",
+       "source": "revLoire"
+      },
+      {
+       "type": "recit",
+       "id": "d42-10",
+       "icon": "school",
+       "date": "2 août 1816",
+       "title": "L'école des mines",
+       "text": "Une ordonnance de Louis XVIII officialise le 2 août 1816 la création de l'école des mines de Saint-Étienne.",
+       "source": "xStEtienne"
+      },
+      {
+       "type": "recit",
        "id": "d42-4",
        "icon": "bell",
        "date": "1826",
        "title": "La chapelle des martyrs",
        "text": "En 1826, le maire de Feurs fait ériger la chapelle des martyrs, en mémoire des 80 morts du tribunal révolutionnaire.",
        "source": "revLoire"
+      },
+      {
+       "type": "recit",
+       "id": "d42-11",
+       "icon": "train",
+       "date": "1827",
+       "title": "Le premier chemin de fer français",
+       "text": "En 1827, le premier chemin de fer français, de Saint-Étienne à Andrézieux, est mis en service.",
+       "source": "xStEtienne"
+      },
+      {
+       "type": "quiz",
+       "id": "d42-12",
+       "icon": "train",
+       "question": "Quelle première française relie Montrond-les-Bains à Montbrison en 1838 ?",
+       "choices": [
+        "Un tramway à chevaux",
+        "Une ligne télégraphique",
+        "Un canal",
+        "Une route pavée"
+       ],
+       "answer": 0,
+       "explanation": "En 1838, le premier tramway à chevaux de France est construit entre Montrond-les-Bains et Montbrison.",
+       "source": "xMontbrison"
       },
       {
        "type": "quiz",
@@ -1879,13 +2235,28 @@
        "source": "h69"
       },
       {
+       "type": "quiz",
+       "id": "d42-13",
+       "icon": "coin",
+       "question": "Qui fonde en 1885, avec Pierre Blachon, la manufacture qui deviendra Manufrance ?",
+       "choices": [
+        "Étienne Mimard",
+        "Marc Seguin",
+        "Benoît Fourneyron",
+        "Jean-Baptiste Say"
+       ],
+       "answer": 0,
+       "explanation": "En 1885, Étienne Mimard fonde avec un autre armurier, Pierre Blachon, la manufacture devenue Manufrance.",
+       "source": "xStEtienne"
+      },
+      {
        "type": "recit",
-       "id": "d42-6",
-       "icon": "sword",
-       "date": "1799",
-       "title": "L'armurerie stéphanoise",
-       "text": "À partir de 1799, l'armurerie de Saint-Étienne développe ses débouchés.",
-       "source": "revLoire"
+       "id": "d42-14",
+       "icon": "coin",
+       "date": "1973",
+       "title": "La fermeture du puits Couriot",
+       "text": "Le puits Couriot, à Saint-Étienne, ferme ses portes en 1973.",
+       "source": "xStEtienne"
       }
      ]
     },
@@ -1981,6 +2352,30 @@
        "source": "cClermont"
       },
       {
+       "type": "recit",
+       "id": "d63-7",
+       "icon": "column",
+       "date": "Ier ou IIe siècle",
+       "title": "Le temple de Mercure",
+       "text": "Au Ier ou au IIe siècle, les Gallo-Romains installent au sommet du puy de Dôme un temple dédié à Mercure.",
+       "source": "xPuyDome"
+      },
+      {
+       "type": "quiz",
+       "id": "d63-8",
+       "icon": "tower",
+       "question": "Quel roi franc attaque vers 530 la forteresse de Thigernum, l'actuelle Thiers ?",
+       "choices": [
+        "Thierry Ier",
+        "Clovis",
+        "Dagobert Ier",
+        "Pépin le Bref"
+       ],
+       "answer": 0,
+       "explanation": "La forteresse de Thigernum est attaquée vers 530 par Thierry Ier.",
+       "source": "xThiers"
+      },
+      {
        "type": "quiz",
        "id": "d63-2",
        "icon": "scroll",
@@ -1994,6 +2389,21 @@
        "answer": 1,
        "explanation": "La première mention du nom Clermont (Clarus Mons) date de 848.",
        "source": "cClermont"
+      },
+      {
+       "type": "quiz",
+       "id": "d63-9",
+       "icon": "bell",
+       "question": "Sous le contrôle de quelle abbaye passe le monastère du Moûtier de Thiers en 1011 ?",
+       "choices": [
+        "Cluny",
+        "Cîteaux",
+        "Saint-Denis",
+        "La Chaise-Dieu"
+       ],
+       "answer": 0,
+       "explanation": "Le monastère du Moûtier passe sous le contrôle de l'abbaye de Cluny en 1011.",
+       "source": "xThiers"
       },
       {
        "type": "quiz",
@@ -2021,6 +2431,21 @@
       },
       {
        "type": "quiz",
+       "id": "d63-10",
+       "icon": "book",
+       "question": "Qui réalise pour Blaise Pascal l'expérience dite « du puy de Dôme » ?",
+       "choices": [
+        "Son beau-frère Perier",
+        "Descartes",
+        "Torricelli",
+        "Son père Étienne"
+       ],
+       "answer": 0,
+       "explanation": "Pascal fait réaliser par son beau-frère Perier l'expérience dite du puy de Dôme.",
+       "source": "xPuyDome"
+      },
+      {
+       "type": "quiz",
        "id": "d63-5",
        "icon": "ballot",
        "question": "Quelles villes fusionnent en 1731 ?",
@@ -2035,6 +2460,30 @@
        "source": "cClermont"
       },
       {
+       "type": "quiz",
+       "id": "d63-11",
+       "icon": "torch",
+       "question": "Que devait-on organiser au puy de Dôme en 1862 pour saluer la venue de Napoléon III ?",
+       "choices": [
+        "Une éruption artificielle",
+        "Un feu d'artifice",
+        "Une course de chevaux",
+        "Une ascension en ballon"
+       ],
+       "answer": 0,
+       "explanation": "En 1862, une éruption artificielle devait saluer la venue de Napoléon III.",
+       "source": "xPuyDome"
+      },
+      {
+       "type": "recit",
+       "id": "d63-12",
+       "icon": "sun",
+       "date": "1872",
+       "title": "L'observatoire du sommet",
+       "text": "En 1872, la construction d'un observatoire au sommet du puy de Dôme fait redécouvrir le temple de Mercure.",
+       "source": "xPuyDome"
+      },
+      {
        "type": "recit",
        "id": "d63-6",
        "icon": "coin",
@@ -2042,6 +2491,24 @@
        "title": "Michelin",
        "text": "En 1889, Michelin commence ses activités à Clermont-Ferrand.",
        "source": "cClermont"
+      },
+      {
+       "type": "recit",
+       "id": "d63-13",
+       "icon": "radio",
+       "date": "1892",
+       "title": "Le puy de Dôme à vélo",
+       "text": "La première ascension du puy de Dôme à vélo est réalisée en 1892 par Fernand Ladoux.",
+       "source": "xPuyDome"
+      },
+      {
+       "type": "recit",
+       "id": "d63-14",
+       "icon": "train",
+       "date": "2012",
+       "title": "Le Panoramique des Dômes",
+       "text": "Depuis 2012, le train à crémaillère du Panoramique des Dômes permet un accès motorisé au sommet.",
+       "source": "xPuyDome"
       }
      ]
     },
@@ -2416,6 +2883,84 @@
      "cards": [
       {
        "type": "recit",
+       "id": "d21-7",
+       "icon": "crown",
+       "date": "1363-1477",
+       "title": "L'État bourguignon",
+       "text": "Les historiens appellent « État bourguignon » l'ensemble réuni par les ducs de Bourgogne de la maison de Valois, de 1363 à 1477. En 1384, Philippe le Hardi reçoit le comté de Flandre.",
+       "source": "xEtatBourg"
+      },
+      {
+       "type": "recit",
+       "id": "d21-8",
+       "icon": "palace",
+       "date": "1365",
+       "title": "Le palais des ducs à Dijon",
+       "text": "Le palais des ducs de Dijon est entièrement reconstruit à partir de 1365. Philippe le Hardi y fait construire la tour Neuve, en 1365.",
+       "source": "xPalaisDucs"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-10",
+       "icon": "sword",
+       "question": "Quelle prisonnière les troupes bourguignonnes capturent-elles en 1430 ?",
+       "choices": [
+        "Jeanne d'Arc",
+        "Marguerite d'Anjou",
+        "Isabeau de Bavière",
+        "Christine de Pizan"
+       ],
+       "answer": 0,
+       "explanation": "Ce sont des troupes bourguignonnes qui capturent Jeanne d'Arc en 1430.",
+       "source": "xEtatBourg"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-9",
+       "icon": "tower",
+       "question": "Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ?",
+       "choices": [
+        "René d'Anjou",
+        "Jean sans Peur",
+        "Charles d'Orléans",
+        "Louis XI"
+       ],
+       "answer": 0,
+       "explanation": "René d'Anjou, duc de Bar, se constitue prisonnier en 1435 dans la tour qui porte depuis le nom de Bar.",
+       "source": "xPalaisDucs"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-11",
+       "icon": "tower",
+       "question": "Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ?",
+       "choices": [
+        "Philippe le Bon",
+        "Philippe le Hardi",
+        "Jean sans Peur",
+        "Charles le Téméraire"
+       ],
+       "answer": 0,
+       "explanation": "La tour Philippe le Bon est construite vers 1460 par ce duc.",
+       "source": "xPalaisDucs"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-12",
+       "icon": "skull",
+       "question": "Où meurt Charles le Téméraire, dernier duc Valois de Bourgogne, en 1477 ?",
+       "choices": [
+        "À la bataille de Nancy",
+        "À Dijon",
+        "À Péronne",
+        "À la bataille de Montereau"
+       ],
+       "answer": 0,
+       "explanation": "En 1477, Charles le Téméraire meurt à la bataille de Nancy.",
+       "source": "xEtatBourg"
+      },
+      {
+       "type": "recit",
        "id": "d21-1",
        "icon": "scroll",
        "date": "1584",
@@ -2440,12 +2985,36 @@
       },
       {
        "type": "recit",
+       "id": "d21-13",
+       "icon": "ballot",
+       "date": "1679",
+       "title": "Les états de Bourgogne au palais",
+       "text": "À partir de 1679, le palais de Dijon reçoit les états de Bourgogne. Un musée réservé aux élèves y ouvre en 1787.",
+       "source": "xPalaisDucs"
+      },
+      {
+       "type": "recit",
        "id": "d21-3",
        "icon": "helmet",
        "date": "1815-1818",
        "title": "L'occupation autrichienne",
        "text": "Après la victoire des coalisés à Waterloo, le 18 juin 1815, la Côte-d'Or est occupée par les troupes autrichiennes jusqu'en novembre 1818.",
        "source": "d21"
+      },
+      {
+       "type": "quiz",
+       "id": "d21-14",
+       "icon": "palace",
+       "question": "Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ?",
+       "choices": [
+        "La mairie",
+        "La préfecture",
+        "Une caserne",
+        "Le tribunal"
+       ],
+       "answer": 0,
+       "explanation": "La ville acquiert le reste des bâtiments en 1831 pour y installer la mairie.",
+       "source": "xPalaisDucs"
       },
       {
        "type": "quiz",
@@ -2463,15 +3032,6 @@
        "source": "d21"
       },
       {
-       "type": "recit",
-       "id": "d21-5",
-       "icon": "coin",
-       "date": "Mai 2022",
-       "title": "La Cité de la gastronomie",
-       "text": "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.",
-       "source": "d21"
-      },
-      {
        "type": "quiz",
        "id": "d21-6",
        "icon": "coin",
@@ -2484,6 +3044,15 @@
        ],
        "answer": 0,
        "explanation": "En 2010, le centre géographique de la zone euro se situe près de la commune de Liernais.",
+       "source": "d21"
+      },
+      {
+       "type": "recit",
+       "id": "d21-5",
+       "icon": "coin",
+       "date": "Mai 2022",
+       "title": "La Cité de la gastronomie",
+       "text": "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.",
        "source": "d21"
       }
      ]
@@ -6616,12 +7185,51 @@
      "cards": [
       {
        "type": "recit",
+       "id": "d94-7",
+       "icon": "bell",
+       "date": "639",
+       "title": "L'abbaye des Fossés",
+       "text": "En 639, sous la régence de la reine Nanthilde, un diacre de Paris nommé Blidegisilus bâtit l'abbaye qui deviendra Saint-Maur-des-Fossés.",
+       "source": "xAbbSaintMaur"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-8",
+       "icon": "crown",
+       "question": "Quel roi accorde en 658 l'immunité royale à l'abbaye de Saint-Maur ?",
+       "choices": [
+        "Clotaire III",
+        "Dagobert Ier",
+        "Clovis",
+        "Charlemagne"
+       ],
+       "answer": 0,
+       "explanation": "En 658, l'abbaye reçoit l'immunité royale de Clotaire III.",
+       "source": "xAbbSaintMaur"
+      },
+      {
+       "type": "recit",
        "id": "d94-1",
        "icon": "tower",
        "date": "XIVe siècle",
        "title": "Le donjon de Vincennes",
        "text": "Le donjon de Vincennes, espace d'habitation voulu par Charles V, s'élève à 50 mètres au-dessus de la cour.",
        "source": "vincennes"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-9",
+       "icon": "book",
+       "question": "Quel écrivain l'abbaye de Saint-Maur accueille-t-elle en 1536 ?",
+       "choices": [
+        "Rabelais",
+        "Montaigne",
+        "Ronsard",
+        "Calvin"
+       ],
+       "answer": 0,
+       "explanation": "Le cardinal accueille Rabelais à Saint-Maur en 1536.",
+       "source": "xAbbSaintMaur"
       },
       {
        "type": "quiz",
@@ -6640,11 +7248,29 @@
       },
       {
        "type": "recit",
+       "id": "d94-10",
+       "icon": "tower",
+       "date": "1751",
+       "title": "La fin de l'abbaye",
+       "text": "En 1751, les bâtiments de l'abbaye de Saint-Maur sont vendus au prince de Condé et démolis. La ville de Saint-Maur rachète le site en 1962.",
+       "source": "xAbbSaintMaur"
+      },
+      {
+       "type": "recit",
        "id": "d94-3",
        "icon": "scroll",
        "date": "1790-1795",
        "title": "Un territoire partagé",
        "text": "De 1790 à 1795, le territoire du Val-de-Marne est partagé entre le département de Paris et celui de Seine-et-Oise.",
+       "source": "h94"
+      },
+      {
+       "type": "recit",
+       "id": "d94-5",
+       "icon": "scale",
+       "date": "1964-1974",
+       "title": "Les premiers préfets",
+       "text": "Paul Camous est préfet délégué du Val-de-Marne de 1964 à 1967, puis Lucien Lanier en est le préfet de 1967 à 1974.",
        "source": "h94"
       },
       {
@@ -6663,15 +7289,6 @@
        "source": "h94"
       },
       {
-       "type": "recit",
-       "id": "d94-5",
-       "icon": "scale",
-       "date": "1964-1974",
-       "title": "Les premiers préfets",
-       "text": "Paul Camous est préfet délégué du Val-de-Marne de 1964 à 1967, puis Lucien Lanier en est le préfet de 1967 à 1974.",
-       "source": "h94"
-      },
-      {
        "type": "quiz",
        "id": "d94-6",
        "icon": "ballot",
@@ -6685,6 +7302,45 @@
        "answer": 1,
        "explanation": "En 1970, l'UDR Roland Nungesser devient président du conseil général à la place du communiste Gaston Viens.",
        "source": "h94"
+      },
+      {
+       "type": "recit",
+       "id": "d94-11",
+       "icon": "train",
+       "date": "1969",
+       "title": "Les Halles partent à Rungis",
+       "text": "En 1969, les Halles de Paris déménagent au marché d'intérêt national de Rungis, dans le Val-de-Marne.",
+       "source": "xRungis"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-12",
+       "icon": "coin",
+       "question": "Quels produits rejoignent le marché de Rungis en 1973 ?",
+       "choices": [
+        "Les produits carnés",
+        "Les fleurs",
+        "Les fruits et légumes",
+        "Le poisson"
+       ],
+       "answer": 0,
+       "explanation": "Les produits carnés rejoignent le marché de Rungis en 1973.",
+       "source": "xRungis"
+      },
+      {
+       "type": "quiz",
+       "id": "d94-13",
+       "icon": "sun",
+       "question": "À quels produits est consacré le pavillon construit à Rungis en 2016 ?",
+       "choices": [
+        "Aux produits de l'agriculture biologique",
+        "Aux vins",
+        "Aux produits de la mer",
+        "Aux fleurs coupées"
+       ],
+       "answer": 0,
+       "explanation": "En 2016, un nouveau pavillon est consacré aux produits issus de l'agriculture biologique certifiée.",
+       "source": "xRungis"
       }
      ]
     },
@@ -8925,6 +9581,30 @@
      "name": "Haute-Garonne",
      "cards": [
       {
+       "type": "quiz",
+       "id": "d31-7",
+       "icon": "coin",
+       "question": "Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ?",
+       "choices": [
+        "Cépion",
+        "César",
+        "Marius",
+        "Pompée"
+       ],
+       "answer": 0,
+       "explanation": "En 106 av. J.-C., Cépion prend Toulouse par traîtrise et la pille ; la légende parle de l'« or de Toulouse ».",
+       "source": "hToulouse"
+      },
+      {
+       "type": "recit",
+       "id": "d31-8",
+       "icon": "bell",
+       "date": "250",
+       "title": "Saint Saturnin",
+       "text": "En 250, saint Saturnin, premier évêque de Toulouse, subit le martyre.",
+       "source": "hToulouse"
+      },
+      {
        "type": "recit",
        "id": "d31-1",
        "icon": "crown",
@@ -8958,6 +9638,45 @@
        "source": "hToulouse"
       },
       {
+       "type": "recit",
+       "id": "d31-9",
+       "icon": "sword",
+       "date": "1209",
+       "title": "La croisade des Albigeois",
+       "text": "La croisade des Albigeois commence en 1209, après le meurtre du légat du pape Pierre de Castelnau.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "quiz",
+       "id": "d31-10",
+       "icon": "tower",
+       "question": "Qui échoue en 1211 dans un premier siège de Toulouse ?",
+       "choices": [
+        "Simon de Montfort",
+        "Philippe Auguste",
+        "Raymond VI",
+        "Louis VIII"
+       ],
+       "answer": 0,
+       "explanation": "En 1211, le premier siège de Toulouse par Simon de Montfort échoue.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "quiz",
+       "id": "d31-11",
+       "icon": "scale",
+       "question": "Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ?",
+       "choices": [
+        "Grégoire IX",
+        "Innocent III",
+        "Jean XXII",
+        "Boniface VIII"
+       ],
+       "answer": 0,
+       "explanation": "En 1233-1234, des tribunaux d'Inquisition sont installés par le pape Grégoire IX.",
+       "source": "hToulouse"
+      },
+      {
        "type": "quiz",
        "id": "d31-4",
        "icon": "crown",
@@ -8971,6 +9690,24 @@
        "answer": 2,
        "explanation": "En 1271, à la mort d'Alphonse de Poitiers et de Jeanne, le domaine toulousain est intégré au domaine royal.",
        "source": "hToulouse"
+      },
+      {
+       "type": "recit",
+       "id": "d31-12",
+       "icon": "torch",
+       "date": "22 mai 1463",
+       "title": "Le grand incendie",
+       "text": "Le 22 mai 1463, un grand incendie ravage Toulouse : les deux tiers de la cité sont détruits.",
+       "source": "hToulouse"
+      },
+      {
+       "type": "recit",
+       "id": "d31-6",
+       "icon": "cockade",
+       "date": "1791-1793",
+       "title": "Onze bataillons",
+       "text": "De 1791 à 1793, les huit districts de la Haute-Garonne fournissent onze bataillons de volontaires.",
+       "source": "h31"
       },
       {
        "type": "quiz",
@@ -8988,13 +9725,19 @@
        "source": "h31"
       },
       {
-       "type": "recit",
-       "id": "d31-6",
-       "icon": "cockade",
-       "date": "1791-1793",
-       "title": "Onze bataillons",
-       "text": "De 1791 à 1793, les huit districts de la Haute-Garonne fournissent onze bataillons de volontaires.",
-       "source": "h31"
+       "type": "quiz",
+       "id": "d31-13",
+       "icon": "boat",
+       "question": "Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ?",
+       "choices": [
+        "200",
+        "20",
+        "2 000",
+        "20 000"
+       ],
+       "answer": 0,
+       "explanation": "En 1875, la crue de la Garonne et de l'Ariège détruit plus de 1 000 maisons et fait 200 morts.",
+       "source": "hToulouse"
       }
      ]
     },
@@ -9002,6 +9745,30 @@
      "code": "32",
      "name": "Gers",
      "cards": [
+      {
+       "type": "recit",
+       "id": "d32-8",
+       "icon": "column",
+       "date": "Ier siècle",
+       "title": "Augusta Auscorum",
+       "text": "Au Ier siècle, Elimberri devient le chef-lieu de la cité des Ausques, officiellement appelée Augusta Auscorum : c'est l'actuelle Auch.",
+       "source": "xAuch"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-9",
+       "icon": "bell",
+       "question": "Quel titre le diocèse d'Auch hérite-t-il en 856 ?",
+       "choices": [
+        "Celui de métropole",
+        "Celui de comté",
+        "Celui de principauté",
+        "Celui d'abbaye royale"
+       ],
+       "answer": 0,
+       "explanation": "Le diocèse d'Auch hérite du titre de métropole en 856.",
+       "source": "xAuch"
+      },
       {
        "type": "recit",
        "id": "d32-1",
@@ -9037,6 +9804,78 @@
       },
       {
        "type": "quiz",
+       "id": "d32-7",
+       "icon": "crown",
+       "question": "Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?",
+       "choices": [
+        "Louis XI",
+        "Charles VIII",
+        "François Ier",
+        "Henri IV"
+       ],
+       "answer": 0,
+       "explanation": "Après la mort de Jean V (1473), Louis XI déclare en 1481 l'Armagnac réuni à la couronne. Charles VIII le rend ensuite à Charles Ier, frère de Jean V ; la réunion définitive vient avec l'avènement d'Henri IV en 1589.",
+       "source": "armagnac"
+      },
+      {
+       "type": "recit",
+       "id": "d32-10",
+       "icon": "school",
+       "date": "1543",
+       "title": "Le collège d'Auch",
+       "text": "En 1543, un collège humaniste est créé à Auch grâce à un don du cardinal François de Tournon.",
+       "source": "xAuch"
+      },
+      {
+       "type": "recit",
+       "id": "d32-11",
+       "icon": "sword",
+       "date": "1611-1615",
+       "title": "D'Artagnan, le Gascon",
+       "text": "Le vrai d'Artagnan, Charles de Batz de Castelmore, naît entre 1611 et 1615 au château de Castelmore, près de Lupiac, dans l'actuel Gers.",
+       "source": "xArtagnan"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-12",
+       "icon": "helmet",
+       "question": "Devant quelle ville d'Artagnan est-il tué, le 25 juin 1673 ?",
+       "choices": [
+        "Maastricht",
+        "Namur",
+        "Lille",
+        "Turin"
+       ],
+       "answer": 0,
+       "explanation": "D'Artagnan est tué le 25 juin 1673 devant Maastricht.",
+       "source": "xArtagnan"
+      },
+      {
+       "type": "quiz",
+       "id": "d32-13",
+       "icon": "scroll",
+       "question": "De quelle généralité celle d'Auch est-elle séparée en 1715 ?",
+       "choices": [
+        "Celle de Montauban",
+        "Celle de Bordeaux",
+        "Celle de Toulouse",
+        "Celle de Pau"
+       ],
+       "answer": 0,
+       "explanation": "En 1715, la généralité d'Auch est séparée de celle de Montauban.",
+       "source": "xAuch"
+      },
+      {
+       "type": "recit",
+       "id": "d32-6",
+       "icon": "ballot",
+       "date": "1790",
+       "title": "Six districts",
+       "text": "Le Gers est divisé en six districts : Auch, Condom, Lectoure, L'Isle-Jourdain, Mirande et Nogaro.",
+       "source": "d32"
+      },
+      {
+       "type": "quiz",
        "id": "d32-4",
        "icon": "ballot",
        "question": "Quel nom porte d'abord le département du Gers ?",
@@ -9066,28 +9905,28 @@
        "source": "d32"
       },
       {
-       "type": "recit",
-       "id": "d32-6",
-       "icon": "ballot",
-       "date": "1790",
-       "title": "Six districts",
-       "text": "Le Gers est divisé en six districts : Auch, Condom, Lectoure, L'Isle-Jourdain, Mirande et Nogaro.",
-       "source": "d32"
-      },
-      {
        "type": "quiz",
-       "id": "d32-7",
-       "icon": "crown",
-       "question": "Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?",
+       "id": "d32-14",
+       "icon": "radio",
+       "question": "Quel chant est imprimé pour la première fois en France à Auch, le 25 septembre 1943 ?",
        "choices": [
-        "Louis XI",
-        "Charles VIII",
-        "François Ier",
-        "Henri IV"
+        "Le Chant des partisans",
+        "La Marseillaise",
+        "Le Chant du départ",
+        "Le Temps des cerises"
        ],
        "answer": 0,
-       "explanation": "Après la mort de Jean V (1473), Louis XI déclare en 1481 l'Armagnac réuni à la couronne. Charles VIII le rend ensuite à Charles Ier, frère de Jean V ; la réunion définitive vient avec l'avènement d'Henri IV en 1589.",
-       "source": "armagnac"
+       "explanation": "C'est à Auch qu'est imprimé pour la première fois en France le Chant des partisans, le 25 septembre 1943.",
+       "source": "xAuch"
+      },
+      {
+       "type": "recit",
+       "id": "d32-15",
+       "icon": "banner",
+       "date": "19 août 1944",
+       "title": "Auch libérée",
+       "text": "La libération d'Auch a lieu le 19 août 1944, le jour où la garnison allemande quitte la ville.",
+       "source": "xAuch"
       }
      ]
     },
@@ -9103,6 +9942,30 @@
        "title": "Saint-Guilhem-le-Désert",
        "text": "En 804 débute la construction de l'abbaye de Saint-Guilhem-le-Désert.",
        "source": "c34"
+      },
+      {
+       "type": "recit",
+       "id": "d34-7",
+       "icon": "scroll",
+       "date": "985",
+       "title": "Montepestellario",
+       "text": "Le nom de Montpellier, Montepestellario, apparaît pour la première fois en 985, dans une donation du comte Bernard de Melgueil à Guilhem.",
+       "source": "xMontpellier"
+      },
+      {
+       "type": "quiz",
+       "id": "d34-8",
+       "icon": "book",
+       "question": "Quelle liberté le seigneur Guilhem VIII proclame-t-il à Montpellier en 1181 ?",
+       "choices": [
+        "La liberté d'enseigner la médecine",
+        "La liberté de culte",
+        "La liberté du commerce du sel",
+        "La liberté de la presse"
+       ],
+       "answer": 0,
+       "explanation": "En 1181, Guilhem VIII édicte une loi proclamant la liberté d'enseigner la médecine.",
+       "source": "xMontpellier"
       },
       {
        "type": "quiz",
@@ -9121,6 +9984,30 @@
       },
       {
        "type": "quiz",
+       "id": "d34-9",
+       "icon": "coin",
+       "question": "À quel roi Jacques III de Majorque vend-il Montpellier en 1349 ?",
+       "choices": [
+        "Philippe VI de Valois",
+        "Jean le Bon",
+        "Charles V",
+        "Louis IX"
+       ],
+       "answer": 0,
+       "explanation": "En 1349, Jacques III de Majorque, endetté, vend la ville à Philippe VI de Valois pour 120 000 écus d'or.",
+       "source": "xMontpellier"
+      },
+      {
+       "type": "recit",
+       "id": "d34-10",
+       "icon": "sun",
+       "date": "1593",
+       "title": "Le jardin des Plantes",
+       "text": "En 1593, la faculté de médecine de Montpellier bénéficie de la création d'un jardin des Plantes.",
+       "source": "xMontpellier"
+      },
+      {
+       "type": "quiz",
        "id": "d34-3",
        "icon": "boat",
        "question": "Dans quelle ville naît Pierre-Paul Riquet, en 1609 ?",
@@ -9135,6 +10022,21 @@
        "source": "c34"
       },
       {
+       "type": "quiz",
+       "id": "d34-11",
+       "icon": "tower",
+       "question": "Quel roi assiège Montpellier en 1622 ?",
+       "choices": [
+        "Louis XIII",
+        "Henri IV",
+        "Louis XIV",
+        "François Ier"
+       ],
+       "answer": 0,
+       "explanation": "En 1622, Louis XIII assiège Montpellier, qui capitule après deux mois de bombardement.",
+       "source": "xMontpellier"
+      },
+      {
        "type": "recit",
        "id": "d34-4",
        "icon": "quill",
@@ -9142,6 +10044,30 @@
        "title": "Molière à Pézenas",
        "text": "Entre 1646 et 1657, Molière séjourne à plusieurs reprises à Pézenas.",
        "source": "c34"
+      },
+      {
+       "type": "recit",
+       "id": "d34-12",
+       "icon": "boat",
+       "date": "1666",
+       "title": "Le port de Sète",
+       "text": "En 1666, sous Louis XIV, commence la construction du port de Sète, confiée à Pierre-Paul Riquet, créateur du canal du Midi.",
+       "source": "xSete"
+      },
+      {
+       "type": "quiz",
+       "id": "d34-13",
+       "icon": "ballot",
+       "question": "Quelle assemblée se fixe à Montpellier en 1737 ?",
+       "choices": [
+        "Les états de Languedoc",
+        "Le parlement de Toulouse",
+        "Les états généraux",
+        "Le concile de la province"
+       ],
+       "answer": 0,
+       "explanation": "En 1737, le siège de réunion des états de Languedoc, jusqu'alors tournant, se fixe à Montpellier.",
+       "source": "xMontpellier"
       },
       {
        "type": "quiz",
@@ -9173,15 +10099,6 @@
      "code": "46",
      "name": "Lot",
      "cards": [
-      {
-       "type": "recit",
-       "id": "d46-1",
-       "icon": "column",
-       "date": "Époque gallo-romaine",
-       "title": "Divona Cadurcorum",
-       "text": "À l'époque gallo-romaine, la capitale des Cadurques est Divona Cadurcorum, l'actuelle Cahors.",
-       "source": "cadurques"
-      },
       {
        "type": "recit",
        "id": "d46-2",
@@ -9238,12 +10155,108 @@
       },
       {
        "type": "recit",
+       "id": "d46-1",
+       "icon": "column",
+       "date": "Époque gallo-romaine",
+       "title": "Divona Cadurcorum",
+       "text": "À l'époque gallo-romaine, la capitale des Cadurques est Divona Cadurcorum, l'actuelle Cahors.",
+       "source": "cadurques"
+      },
+      {
+       "type": "recit",
+       "id": "d46-7",
+       "icon": "bell",
+       "date": "1166",
+       "title": "Le corps de saint Amadour",
+       "text": "En 1166, on découvre à Rocamadour un corps intact, présenté comme celui de saint Amadour. Le sanctuaire devient un lieu de pèlerinage.",
+       "source": "xRocamadour"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-8",
+       "icon": "dagger",
+       "question": "Qui pille le sanctuaire de Rocamadour en 1183 ?",
+       "choices": [
+        "Henri le Jeune",
+        "Simon de Montfort",
+        "Du Guesclin",
+        "Richard Cœur de Lion"
+       ],
+       "answer": 0,
+       "explanation": "En 1183, Henri le Jeune pille le sanctuaire de Rocamadour ; il meurt peu après d'une maladie soudaine.",
+       "source": "xRocamadour"
+      },
+      {
+       "type": "recit",
+       "id": "d46-9",
+       "icon": "tower",
+       "date": "1308",
+       "title": "Le pont Valentré",
+       "text": "Le pont Valentré, à Cahors, est bâti à partir de 1308.",
+       "source": "xCahors"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-10",
+       "icon": "crown",
+       "question": "Quel pape, né Jacques Duèze à Cahors, est élu en 1316 ?",
+       "choices": [
+        "Jean XXII",
+        "Clément V",
+        "Benoît XII",
+        "Urbain V"
+       ],
+       "answer": 0,
+       "explanation": "Né Jacques Duèze à Cahors, il est élu pape en 1316 sous le nom de Jean XXII.",
+       "source": "xCahors"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-11",
+       "icon": "school",
+       "question": "Que fonde le pape Jean XXII à Cahors en 1331 ?",
+       "choices": [
+        "Une université",
+        "Une abbaye",
+        "Un hôpital",
+        "Un pont"
+       ],
+       "answer": 0,
+       "explanation": "Jean XXII fonde en 1331 l'université de Cahors ; elle est fusionnée avec celle de Toulouse en 1751.",
+       "source": "xCahors"
+      },
+      {
+       "type": "recit",
+       "id": "d46-12",
+       "icon": "sword",
+       "date": "Mai 1580",
+       "title": "Henri de Navarre prend Cahors",
+       "text": "En mai 1580, les troupes d'Henri de Navarre prennent Cahors après trois jours et trois nuits de combats de rue.",
+       "source": "xCahors"
+      },
+      {
+       "type": "recit",
        "id": "d46-6",
        "icon": "ballot",
        "date": "1808",
        "title": "Montauban quitte le Lot",
        "text": "En 1808, l'arrondissement de Montauban passe au Tarn-et-Garonne, lors de sa création.",
        "source": "d46"
+      },
+      {
+       "type": "quiz",
+       "id": "d46-13",
+       "icon": "ballot",
+       "question": "Quel homme politique naît à Cahors en 1838 ?",
+       "choices": [
+        "Léon Gambetta",
+        "Jean Jaurès",
+        "Jules Ferry",
+        "Georges Clemenceau"
+       ],
+       "answer": 0,
+       "explanation": "Léon Gambetta naît à Cahors en 1838.",
+       "source": "xCahors"
       }
      ]
     },
@@ -9565,6 +10578,126 @@
      "cards": [
       {
        "type": "recit",
+       "id": "d82-7",
+       "icon": "bell",
+       "date": "1047",
+       "title": "Moissac et Cluny",
+       "text": "L'abbaye Saint-Pierre de Moissac, qui remonterait au milieu du VIIe siècle, est rattachée en 1047 à la puissante abbaye de Cluny.",
+       "source": "xMoissac"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-8",
+       "icon": "book",
+       "question": "Comment le cloître de Moissac est-il daté précisément de l'année 1100 ?",
+       "choices": [
+        "Par une inscription",
+        "Par une charte royale",
+        "Par la dendrochronologie",
+        "Par une chronique anglaise"
+       ],
+       "answer": 0,
+       "explanation": "Une inscription permet de dater le cloître très précisément de l'année 1100.",
+       "source": "xMoissac"
+      },
+      {
+       "type": "recit",
+       "id": "d82-9",
+       "icon": "tower",
+       "date": "Octobre 1144",
+       "title": "La fondation de Montauban",
+       "text": "En octobre 1144, le comte de Toulouse Alphonse Jourdain fonde une ville nouvelle près de l'abbaye de Montauriol : Montauban.",
+       "source": "xMontauban"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-10",
+       "icon": "tower",
+       "question": "Quel ouvrage est bâti à Montauban de 1304 à 1335 ?",
+       "choices": [
+        "Le pont Vieux",
+        "La cathédrale",
+        "Le cloître",
+        "Les remparts de Vauban"
+       ],
+       "answer": 0,
+       "explanation": "Le pont Vieux est bâti de 1304 à 1335.",
+       "source": "xMontauban"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-11",
+       "icon": "crown",
+       "question": "Quel pape crée le diocèse de Montauban en 1317 ?",
+       "choices": [
+        "Jean XXII",
+        "Clément V",
+        "Benoît XII",
+        "Innocent VI"
+       ],
+       "answer": 0,
+       "explanation": "En 1317, le pape Jean XXII crée le diocèse de Montauban.",
+       "source": "xMontauban"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-12",
+       "icon": "sword",
+       "question": "Qui tente en vain d'assiéger Montauban à trois reprises en 1562 ?",
+       "choices": [
+        "Blaise de Monluc",
+        "Henri de Navarre",
+        "Simon de Montfort",
+        "Richelieu"
+       ],
+       "answer": 0,
+       "explanation": "En 1562, Montauban résiste à trois tentatives de siège de Blaise de Monluc.",
+       "source": "xMontauban"
+      },
+      {
+       "type": "recit",
+       "id": "d82-13",
+       "icon": "school",
+       "date": "1598",
+       "title": "L'académie protestante",
+       "text": "En 1598, une université protestante, l'académie de Montauban, s'établit dans la ville.",
+       "source": "xMontauban"
+      },
+      {
+       "type": "recit",
+       "id": "d82-4",
+       "icon": "tower",
+       "date": "22 août - 9 novembre 1621",
+       "title": "Le siège de Montauban",
+       "text": "Du 22 août au 9 novembre 1621, l'armée de Louis XIII assiège Montauban, ville protestante.",
+       "source": "siegeMontauban"
+      },
+      {
+       "type": "quiz",
+       "id": "d82-5",
+       "icon": "shield",
+       "question": "Quel duc protestant défend Montauban en 1621 ?",
+       "choices": [
+        "Le duc de Rohan",
+        "Le duc de La Force",
+        "Le duc de Luynes",
+        "Le duc de Mayenne"
+       ],
+       "answer": 1,
+       "explanation": "Jacques Nompar de Caumont, duc de La Force, défend la ville avec ses deux fils, tandis que Rohan harcèle l'armée royale de l'extérieur.",
+       "source": "siegeMontauban"
+      },
+      {
+       "type": "recit",
+       "id": "d82-6",
+       "icon": "scroll",
+       "date": "1629",
+       "title": "Montauban se rend",
+       "text": "Le roi lève le siège de 1621 sans prendre la ville. Montauban se rend au cardinal de Richelieu en 1629, après la paix d'Alès.",
+       "source": "siegeMontauban"
+      },
+      {
+       "type": "recit",
        "id": "d82-1",
        "icon": "ballot",
        "date": "1808",
@@ -9601,39 +10734,6 @@
        "answer": 0,
        "explanation": "Le canton de Valence est pris au Lot-et-Garonne, celui de Lavit au Gers et Saint-Antonin à l'Aveyron.",
        "source": "h82"
-      },
-      {
-       "type": "recit",
-       "id": "d82-4",
-       "icon": "tower",
-       "date": "22 août - 9 novembre 1621",
-       "title": "Le siège de Montauban",
-       "text": "Du 22 août au 9 novembre 1621, l'armée de Louis XIII assiège Montauban, ville protestante.",
-       "source": "siegeMontauban"
-      },
-      {
-       "type": "quiz",
-       "id": "d82-5",
-       "icon": "shield",
-       "question": "Quel duc protestant défend Montauban en 1621 ?",
-       "choices": [
-        "Le duc de Rohan",
-        "Le duc de La Force",
-        "Le duc de Luynes",
-        "Le duc de Mayenne"
-       ],
-       "answer": 1,
-       "explanation": "Jacques Nompar de Caumont, duc de La Force, défend la ville avec ses deux fils, tandis que Rohan harcèle l'armée royale de l'extérieur.",
-       "source": "siegeMontauban"
-      },
-      {
-       "type": "recit",
-       "id": "d82-6",
-       "icon": "scroll",
-       "date": "1629",
-       "title": "Montauban se rend",
-       "text": "Le roi lève le siège de 1621 sans prendre la ville. Montauban se rend au cardinal de Richelieu en 1629, après la paix d'Alès.",
-       "source": "siegeMontauban"
       }
      ]
     }
@@ -10738,6 +11838,15 @@
        "source": "h84"
       },
       {
+       "type": "recit",
+       "id": "d84-6",
+       "icon": "column",
+       "date": "120 av. J.-C.",
+       "title": "La voie Domitienne",
+       "text": "En 120 av. J.-C. est construite la voie Domitienne, qui relie notamment Apt à Cavaillon.",
+       "source": "h84"
+      },
+      {
        "type": "quiz",
        "id": "d84-2",
        "icon": "sword",
@@ -10793,12 +11902,99 @@
       },
       {
        "type": "recit",
-       "id": "d84-6",
-       "icon": "column",
-       "date": "120 av. J.-C.",
-       "title": "La voie Domitienne",
-       "text": "En 120 av. J.-C. est construite la voie Domitienne, qui relie notamment Apt à Cavaillon.",
-       "source": "h84"
+       "id": "d84-7",
+       "icon": "palace",
+       "date": "Printemps 1335",
+       "title": "Le palais de Benoît XII",
+       "text": "Au printemps 1335, le pape Benoît XII fait venir Pierre Peysson pour diriger les travaux de son palais à Avignon. Dès l'été 1342, son successeur Clément VI ouvre un nouveau chantier.",
+       "source": "xPalaisPapes"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-8",
+       "icon": "coin",
+       "question": "À qui le pape Clément VI achète-t-il Avignon, pour 80 000 florins ?",
+       "choices": [
+        "À la reine Jeanne",
+        "Au roi de France",
+        "Au comte de Toulouse",
+        "À l'empereur"
+       ],
+       "answer": 0,
+       "explanation": "Clément VI achète Avignon à la reine Jeanne pour 80 000 florins.",
+       "source": "xPalaisPapes"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-9",
+       "icon": "crown",
+       "question": "Quel pape ramène la papauté d'Avignon à Rome, où il meurt en 1378 ?",
+       "choices": [
+        "Grégoire XI",
+        "Clément VI",
+        "Benoît XII",
+        "Jean XXII"
+       ],
+       "answer": 0,
+       "explanation": "Grégoire XI ramène la papauté à Rome, où il meurt en 1378 ; le Grand Schisme commence alors.",
+       "source": "xPalaisPapes"
+      },
+      {
+       "type": "recit",
+       "id": "d84-10",
+       "icon": "scroll",
+       "date": "1535",
+       "title": "Des Avignonnais régnicoles",
+       "text": "En 1535, des lettres patentes de François Ier accordent aux Avignonnais le statut de « régnicole » : ils sont traités comme des sujets du roi, alors qu'Avignon reste terre pontificale.",
+       "source": "xLegationAvignon"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-11",
+       "icon": "banner",
+       "question": "Combien de temps durent les troubles de la « Fronde avignonnaise » ?",
+       "choices": [
+        "De 1652 à 1659",
+        "De 1562 à 1598",
+        "De 1789 à 1791",
+        "De 1309 à 1377"
+       ],
+       "answer": 0,
+       "explanation": "Les troubles de la Fronde avignonnaise durent de 1652 à 1659.",
+       "source": "xLegationAvignon"
+      },
+      {
+       "type": "recit",
+       "id": "d84-12",
+       "icon": "cockade",
+       "date": "1791",
+       "title": "Avignon et le Comtat deviennent français",
+       "text": "La vice-légation, qui représente le pape à Avignon et dans le Comtat, dure jusqu'au rattachement de ces États à la France, en 1791.",
+       "source": "xLegationAvignon"
+      },
+      {
+       "type": "recit",
+       "id": "d84-13",
+       "icon": "helmet",
+       "date": "1881-1900",
+       "title": "Le palais caserne",
+       "text": "Après la Révolution, une partie du palais des papes devient une caserne du génie militaire. Un régiment y stationne de 1881 à 1900.",
+       "source": "xPalaisPapes"
+      },
+      {
+       "type": "quiz",
+       "id": "d84-14",
+       "icon": "palace",
+       "question": "En quelle année le palais des papes est-il classé au patrimoine mondial, avec le centre historique d'Avignon ?",
+       "choices": [
+        "1995",
+        "1947",
+        "1962",
+        "2008"
+       ],
+       "answer": 0,
+       "explanation": "En 1995, le palais des papes est classé en même temps que le centre historique d'Avignon.",
+       "source": "xPalaisPapes"
       }
      ]
     }
