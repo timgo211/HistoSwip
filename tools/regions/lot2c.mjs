@@ -22,6 +22,8 @@ export const extraUrls = [
   ["d71", "Saône-et-Loire", "Sa%C3%B4ne-et-Loire"],
   ["h89", "Histoire de l'Yonne", "Histoire_de_l%27Yonne"],
   ["h90", "Histoire du Territoire de Belfort", "Histoire_du_Territoire_de_Belfort"],
+  ["clairvaux", "Histoire de Clairvaux", "", "https://www.abbayedeclairvaux.com/presentation-de-clairvaux/histoire-de-clairvaux/"],
+  ["mai1871", "Mai 1871", "Mai_1871"],
 ];
 export const depts = {
 "08": { cards: [
@@ -39,6 +41,8 @@ export const depts = {
   Q("d10-4", "coin", "En quelle année un décret autorise-t-il pour la première fois l'Aube à produire du champagne ?", ["1889", "1911", "1919", "1936"], 2, "En 1919, un décret autorise pour la première fois le département de l'Aube à produire du champagne.", "h10"),
   R("d10-5", "skull", "24 août 1944", "Le massacre de Buchères", "Le 24 août 1944, lors de représailles allemandes, 67 habitants de Buchères sont massacrés et le village est presque entièrement rasé.", "h10"),
   Q("d10-6", "helmet", "Par les troupes de quel général Troyes est-elle délivrée le 26 août 1944 ?", ["Leclerc", "Patton", "de Lattre", "Montgomery"], 1, "Le 26 août 1944, Troyes est délivrée par les troupes du général Patton.", "h10"),
+  R("d10-7", "bell", "1115", "La fondation de Clairvaux", "Saint Bernard fonde l'abbaye de Clairvaux en 1115 (date précise non établie ; le 25 juin relève de la tradition).", "clairvaux"),
+  Q("d10-8", "bell", "Qui fonde l'abbaye de Clairvaux en 1115 ?", ["Saint Bernard", "Robert de Molesme", "Saint Benoît", "Pierre le Vénérable"], 0, "L'abbaye de Clairvaux est fondée par saint Bernard en 1115.", "clairvaux"),
 ]},
 "51": { cards: [
   R("d51-1", "crown", "1284", "La Champagne à la couronne", "En 1284, Jeanne, héritière du comté de Champagne, épouse Philippe le Bel : la Champagne est rattachée à la couronne de France.", "h51"),
@@ -85,8 +89,9 @@ export const depts = {
   Q("d67-2", "book", "En 1806, quelle part des Bas-Rhinois est germanophone ?", ["Environ un quart", "Environ la moitié", "Plus de 95 %", "Moins de 10 %"], 2, "En 1806, 493 432 Bas-Rhinois sur 509 926 sont germanophones, soit plus de 95 %.", "h67"),
   R("d67-3", "crown", "1793", "Le comté de Sarrewerden", "En 1793, le comté de Sarrewerden est rattaché au Bas-Rhin ; un décret du 14 mars 1793 y réunit aussi 32 communes.", "h67"),
   Q("d67-4", "scroll", "Combien de communes le traité de Paris de 1815 enlève-t-il au Bas-Rhin ?", ["7", "23", "70", "120"], 2, "Après la perte de 23 communes de l'arrondissement de Wissembourg en 1814, le traité de 1815 enlève 70 communes au département.", "h67"),
-  R("d67-5", "scroll", "Traité de Francfort", "Le Bas-Rhin allemand", "Le traité de Francfort, qui suit la guerre de 1870, attribue la totalité du département du Bas-Rhin à l'Empire allemand.", "h67"),
+  R("d67-5", "scroll", "10 mai 1871", "Le Bas-Rhin allemand", "Le traité de Francfort, qui suit la guerre de 1870, attribue la totalité du département du Bas-Rhin à l'Empire allemand.", "h67"),
   Q("d67-6", "helmet", "Quels départements le régime nazi annexe-t-il de fait entre 1940 et 1944 ?", ["Moselle, Bas-Rhin et Haut-Rhin", "Nord et Pas-de-Calais", "Meuse et Vosges", "Savoie et Alpes-Maritimes"], 0, "La Moselle, le Bas-Rhin et le Haut-Rhin sont annexés de fait par le régime nazi entre 1940 et 1944.", "h54"),
+  Q("d67-7", "scroll", "Signé le 10 mai 1871, le traité de Francfort est ratifié par l'Assemblée nationale à Versailles. Quand ?", ["Le 18 mai 1871", "Le 28 janvier 1871", "Le 1er mars 1871", "Le 28 juin 1919"], 0, "Le 18 mai 1871, l'Assemblée nationale, réunie à Versailles, ratifie le traité de Francfort, qui met fin à la guerre franco-prussienne et enlève à la France l'Alsace et une partie de la Lorraine.", "mai1871"),
 ]},
 "68": { cards: [
   R("d68-1", "ballot", "1798", "Mulhouse choisit la France", "En 1798, Mulhouse, alors alliée à la Confédération suisse, vote sa réunion à la France.", "h68"),
