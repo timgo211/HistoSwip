@@ -122,7 +122,7 @@ window.HistoPersonnages = (() => {
         <figcaption>${credit}${c.statut === "externe" ? ' <span class="pe-warn">⚠️ À VÉRIFIER : image servie depuis Wikimedia</span>' : ""}</figcaption>
       </figure>
       <div class="pe-id">
-        <h2 id="pe-name">${esc(p.nom)}</h2>
+        <h2 id="pe-name" tabindex="-1">${esc(p.nom)}</h2>
         ${p.nomComplet !== p.nom ? `<p class="pe-full">${esc(p.nomComplet)}</p>` : ""}
         <p class="pe-life">${esc(p.dates)}</p>
         <p class="pe-role">${esc(p.role)}</p>
