@@ -76,7 +76,8 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   ok(await p.evaluate(() => document.querySelector('#tabbar [data-tab=home]').classList.contains('active')), 'onglet Accueil actif sur l\'écran Personnages');
   ok((await count(p)) === 31, 'grille : 31 vignettes');
   const labels = await p.$$eval('#pe-grid .pe-card', (x) => x.map((n) => n.getAttribute('aria-label')));
-  ok(labels.every((l) => /^Portrait de .+, .+, .+/.test(l)), 'aria-label de chaque vignette (« Portrait de …, rôle, dates »)');
+  // V2.2 : le nom accessible commence par le texte visible (nom, dates, époque), puis le rôle.
+  ok(labels.includes('Napoléon Bonaparte, 1769 – 1821, Révolution-Empire, Premier consul (1799-1804), puis empereur des Français (1804-1814 et 1815)') && labels.every((l) => l.split(', ').length >= 4), 'aria-label de chaque vignette (« nom, dates, époque, rôle »)');
   const alts = await p.$$eval('#pe-grid img', (x) => x.map((n) => n.alt));
   ok(alts.every((a) => a && a.length > 10), 'texte alternatif sur chaque photo');
   ok(await p.$$eval('#pe-grid img', (x) => x.every((n) => n.loading === 'lazy')), 'vignettes en chargement différé (lazy)');

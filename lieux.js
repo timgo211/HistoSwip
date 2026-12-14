@@ -81,8 +81,8 @@ window.HistoLieux = (() => {
       : `${list.length} résultat${list.length > 1 ? "s" : ""} sur ${DATA.lieux.length}`;
     $("#li-empty").hidden = list.length > 0;
     $("#li-grid").innerHTML = list.map((l) => `<li>
-      <button type="button" class="li-card era-${l.epoque}" data-li="${l.id}" aria-label="${esc(`${l.nom}, ${where(l)}, ${E().label(l.epoque)}`)}">
-        <span class="li-thumb">${photoHtml(l)}</span>
+      <button type="button" class="li-card era-${l.epoque}" data-li="${l.id}" aria-label="${esc(`${l.nom}, ${l.commune.replace(/ \(.*\)$/, "")} · ${l.dept ? l.dept.nom : l.region.nom}, ${E().label(l.epoque)}, ${where(l)}`)}">
+        <span class="li-thumb" aria-hidden="true">${photoHtml(l)}</span>
         <span class="li-name">${esc(l.nom)}</span>
         <span class="li-where">${esc(l.commune.replace(/ \(.*\)$/, ""))} · ${esc(l.dept ? l.dept.nom : l.region.nom)}</span>
         <span class="pe-era">${esc(E().label(l.epoque))}</span>
@@ -113,7 +113,7 @@ window.HistoLieux = (() => {
   function srcRefs(l, keys) {
     return keys.map((k) => {
       const i = Object.keys(l.sources).indexOf(k) + 1;
-      return `<a href="#li-src-${k}" class="pe-ref" aria-label="Source ${i} : ${esc(l.sources[k].label)}">[${i}]</a>`;
+      return `<a href="#li-src-${k}" class="pe-ref" aria-label="[${i}] Source : ${esc(l.sources[k].label)}">[${i}]</a>`;
     }).join(" ");
   }
   const linkBtn = (attr, val, title, sub) => `<button type="button" class="pe-link" ${attr}="${esc(val)}"><b>${esc(title)}</b><small>${esc(sub)}</small></button>`;
@@ -130,7 +130,7 @@ window.HistoLieux = (() => {
         <figcaption>${credit}${c.statut === "externe" ? ' <span class="pe-warn">⚠️ À VÉRIFIER : image servie depuis Wikimedia</span>' : ""}</figcaption>
       </figure>
       <div class="li-id">
-        <h2 id="li-name" tabindex="-1">${esc(l.nom)}</h2>
+        <h1 id="li-name" tabindex="-1">${esc(l.nom)}</h1>
         <p class="li-loc">📍 ${esc(l.commune)}, ${esc(where(l))}, ${esc(l.region.nom)}</p>
         <p class="pe-life">${esc(l.dates)}</p>
         <p class="pe-tags"><span class="pe-tag">${esc(typeLabel(l.type))}</span></p>
@@ -141,7 +141,7 @@ window.HistoLieux = (() => {
         <div><h3 data-speak>${esc(s.titre)}</h3><p data-speak>${esc(s.texte)}</p>
         <p class="pe-srcline">Sources : ${srcRefs(l, s.sources)}</p></div></li>`).join("");
     $("#li-story").innerHTML = `
-      <div class="pe-story-head"><h3 class="reg-h3">Récit</h3>${window.HistoAudio ? window.HistoAudio.button() : ""}</div>
+      <div class="pe-story-head"><h2 class="reg-h3">Récit</h2>${window.HistoAudio ? window.HistoAudio.button() : ""}</div>
       <span class="visually-hidden" data-speak>${esc(`${l.nom}, ${l.commune}. ${l.dates}.`)}</span>
       <ol class="pe-steps">${steps}</ol>`;
     $("#li-story").dataset.audioKey = "lieu:" + l.id;

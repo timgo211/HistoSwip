@@ -93,7 +93,8 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   ok((await visible(p)) === 'lieux-screen', 'Accueil → tuile Lieux de mémoire : 2 taps depuis un autre onglet');
   ok((await count(p)) === 31, 'grille : 31 vignettes');
   const labels = await p.$$eval('#li-grid .li-card', (x) => x.map((n) => n.getAttribute('aria-label')));
-  ok(labels.includes('Château de Chambord, Loir-et-Cher (41), Ancien Régime'), 'aria-label « Château de Chambord, Loir-et-Cher (41), Ancien Régime »');
+  // V2.2 : le nom accessible commence par le texte visible (nom, commune · département, époque).
+  ok(labels.includes('Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41)'), 'aria-label « Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41) »');
   ok(labels.every((l) => l.split(', ').length >= 3), 'aria-label de chaque vignette (nom, lieu, époque)');
   ok(await p.$$eval('#li-grid img', (x) => x.every((n) => n.loading === 'lazy' && n.alt.length > 15)), 'vignettes : chargement différé et texte alternatif');
   await scrollAll(p); await p.waitForTimeout(1200);

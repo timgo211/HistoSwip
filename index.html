@@ -9,7 +9,11 @@
   <script src="theme.js"></script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png" sizes="180x180">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="HistoSwip">
   <!-- Polices auto-hébergées (assets/fonts, déclarées dans styles.css) : préchargement des 2 principales -->
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,7 +26,9 @@
 </head>
 <body>
   <!-- Accueil -->
-  <main id="home" class="screen">
+  <!-- Un seul <main> pour tous les écrans (V2.2) ; un seul h1 visible par écran. -->
+  <main id="app-main">
+  <section id="home" class="screen" aria-labelledby="home-h">
     <header class="home-head">
       <div class="home-tools">
         <button id="theme-toggle" class="icon-btn" type="button" aria-label="Changer de thème"></button>
@@ -30,7 +36,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5 L13.6 5.2 L16.7 4.4 L17.3 7.5 L20.2 8.7 L18.9 11.6 L20.9 14 L18.3 15.8 L18.4 19 L15.3 19 L13.7 21.6 L12 20.2 L10.3 21.6 L8.7 19 L5.6 19 L5.7 15.8 L3.1 14 L5.1 11.6 L3.8 8.7 L6.7 7.5 L7.3 4.4 L10.4 5.2Z"/></svg>
         </button>
       </div>
-      <h1 class="logo">Histo<span>Swip</span></h1>
+      <h1 class="logo" id="home-h">Histo<span>Swip</span></h1>
       <p class="tagline">L'Histoire de France, une carte à la fois.</p>
     </header>
 
@@ -73,11 +79,12 @@
       <button id="open-sources" class="link-btn" type="button">Voir toutes les sources</button>
       <button id="reset-btn" class="link-btn muted" type="button">Réinitialiser ma progression</button>
     </footer>
-  </main>
+  </section>
 
   <!-- Flux de cartes -->
-  <section id="feed-screen" class="screen" hidden>
-    <div class="feed-top">
+  <section id="feed-screen" class="screen" hidden aria-labelledby="feed-h">
+    <h1 id="feed-h" class="visually-hidden">Session</h1>
+    <div class="feed-top" role="region" aria-label="Progression de la session">
       <button type="button" class="frise-back" data-frise-back>← Frise</button>
       <button id="close-feed" class="icon-btn" type="button" aria-label="Retour à l'accueil">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
@@ -92,11 +99,11 @@
   </section>
 
   <!-- Fin de session -->
-  <section id="end-screen" class="screen" hidden>
+  <section id="end-screen" class="screen" hidden aria-labelledby="end-h">
     <div class="end-wrap">
       <button type="button" class="frise-back" data-frise-back>← Frise</button>
       <div id="end-icon" class="end-icon"></div>
-      <h2 class="end-title">Session terminée</h2>
+      <h1 class="end-title" id="end-h">Session terminée</h1>
       <p id="end-chapter" class="end-chapter"></p>
       <div class="end-stats">
         <div class="stat">
@@ -124,12 +131,12 @@
   </section>
 
   <!-- Sources -->
-  <section id="sources-screen" class="screen" hidden>
+  <section id="sources-screen" class="screen" hidden aria-labelledby="sources-h">
     <div class="sources-top">
       <button id="close-sources" class="icon-btn" type="button" aria-label="Retour">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
-      <h2>Sources</h2>
+      <h1 id="sources-h">Sources</h1>
     </div>
     <p class="sources-intro">Chaque carte renvoie à une source consultable en ligne : articles de Wikipédia en français et textes officiels. Les liens s'ouvrent dans un nouvel onglet.</p>
     <div id="sources-list" class="sources-list"></div>
@@ -141,10 +148,10 @@
       <button id="close-settings" class="icon-btn" type="button" aria-label="Retour">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
-      <h2 id="settings-h">Paramètres</h2>
+      <h1 id="settings-h">Paramètres</h1>
     </div>
     <section class="set-group" aria-labelledby="set-theme-h">
-      <h3 id="set-theme-h">Thème</h3>
+      <h2 id="set-theme-h">Thème</h2>
       <div class="seg" id="theme-seg" role="group" aria-labelledby="set-theme-h">
         <button type="button" data-theme-set="light" aria-pressed="false">Clair</button>
         <button type="button" data-theme-set="dark" aria-pressed="false">Sombre</button>
@@ -153,7 +160,7 @@
       <p class="set-note" id="theme-note"></p>
     </section>
     <section class="set-group" aria-labelledby="set-audio-h">
-      <h3 id="set-audio-h">Audio</h3>
+      <h2 id="set-audio-h">Audio</h2>
       <label class="set-row">
         <span><b>Lecture automatique</b><small>Chaque carte est lue à voix haute dès qu'elle s'affiche.</small></span>
         <input type="checkbox" id="audio-autoplay" role="switch">
@@ -170,7 +177,7 @@
   <section id="map-screen" class="screen map-screen" hidden aria-labelledby="map-h">
     <header class="map-head">
       <button type="button" class="frise-back" data-frise-back>← Frise</button>
-      <h2 id="map-h" class="visually-hidden">Carte de France</h2>
+      <h1 id="map-h" class="visually-hidden">Carte de France</h1>
       <div class="ruler" aria-live="polite">
         <p class="ruler-k">Chef de l'État</p>
         <p class="ruler-name" id="ruler-name">…</p>
@@ -205,7 +212,7 @@
   <!-- Onglet Régions (étape 3) : liste des régions, puis départements -->
   <section id="regions-screen" class="screen regions-screen" hidden aria-labelledby="regions-h">
     <header class="reg-head">
-      <h2 id="regions-h">Histoire régionale</h2>
+      <h1 id="regions-h">Histoire régionale</h1>
       <p class="reg-intro">Choisissez une région, puis sa vue d'ensemble ou l'un de ses départements. XP et série sont communs à toute l'app.</p>
     </header>
     <p class="map-error" id="regions-error" hidden>Impossible de charger les régions. Lancez l'app via un serveur web (voir README).</p>
@@ -217,26 +224,26 @@
       <button id="close-region" class="icon-btn" type="button" aria-label="Retour aux régions">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
-      <h2 id="region-h"></h2>
+      <h1 id="region-h"></h1>
     </div>
     <p id="region-sub" class="reg-intro"></p>
     <button id="region-overview" class="btn-primary" type="button">Vue d'ensemble régionale</button>
     <p id="region-overview-hint" class="start-hint"></p>
     <div id="region-battles" class="reg-battles" hidden></div>
     <section class="reg-epoques" aria-labelledby="reg-epoques-h">
-      <h3 id="reg-epoques-h" class="reg-h3">Par époque</h3>
+      <h2 id="reg-epoques-h" class="reg-h3">Par époque</h2>
       <div class="chip-row" id="reg-epoques" role="group" aria-labelledby="reg-epoques-h"></div>
       <button id="reg-epoque-go" class="btn-secondary" type="button" hidden></button>
       <p id="reg-epoque-hint" class="start-hint"></p>
     </section>
-    <h3 id="dept-h3" class="reg-h3">Départements</h3>
+    <h2 id="dept-h3" class="reg-h3">Départements</h2>
     <ol id="dept-list" class="chapter-list"></ol>
   </section>
 
   <!-- Onglet Batailles : carte du monde ou liste, filtres -->
   <section id="battles-screen" class="screen bat-screen" hidden aria-labelledby="battles-h">
     <header class="reg-head">
-      <h2 id="battles-h">Grandes batailles</h2>
+      <h1 id="battles-h">Grandes batailles</h1>
       <p class="reg-intro">Touchez un marqueur pour ouvrir la bataille. XP et série sont communs à toute l'app.</p>
     </header>
     <p class="map-error" id="battles-error" hidden>Impossible de charger les batailles. Lancez l'app via un serveur web (voir README).</p>
@@ -250,7 +257,7 @@
       <button type="button" class="link-btn muted" id="bat-filter-reset">Effacer les filtres</button>
     </details>
     <div class="bat-mapwrap" id="bat-mapwrap">
-      <svg id="bat-map" role="img" aria-label="Carte du monde des batailles. Touchez un marqueur pour ouvrir la bataille. Glissez pour déplacer, pincez pour zoomer."></svg>
+      <svg id="bat-map" role="group" aria-label="Carte du monde des batailles. Touchez un marqueur pour ouvrir la bataille. Glissez pour déplacer, pincez pour zoomer."></svg>
       <div class="bat-zoom" role="group" aria-label="Cadrage de la carte">
         <button type="button" data-zoom="france">France</button>
         <button type="button" data-zoom="europe">Europe</button>
@@ -293,7 +300,7 @@
   <!-- Onglet Frise : ligne du temps de toute l'app (points de navigation vers les fiches) -->
   <section id="frise-screen" class="screen frise-screen" hidden aria-labelledby="frise-h">
     <header class="reg-head">
-      <h2 id="frise-h">Frise chronologique</h2>
+      <h1 id="frise-h">Frise chronologique</h1>
       <p class="reg-intro">Les grands repères de toute l'app, de la Préhistoire à nos jours. Touchez un événement pour ouvrir sa fiche.</p>
     </header>
     <p class="map-error" id="frise-error" hidden>Impossible de charger la frise. Lancez l'app via un serveur web (voir README).</p>
@@ -332,7 +339,7 @@
       <button id="close-personnages" class="icon-btn" type="button" aria-label="Retour à l'accueil">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
-      <h2 id="personnages-h">Personnages</h2>
+      <h1 id="personnages-h">Personnages</h1>
     </div>
     <p class="reg-intro">Trente figures de l'Histoire de France, chacune avec son récit sourcé. Touchez un portrait pour ouvrir la fiche.</p>
     <p class="map-error" id="personnages-error" hidden>Impossible de charger les personnages. Lancez l'app via un serveur web (voir README).</p>
@@ -367,7 +374,7 @@
       <button id="close-lieux" class="icon-btn" type="button" aria-label="Retour à l'accueil">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
-      <h2 id="lieux-h">Lieux de mémoire</h2>
+      <h1 id="lieux-h">Lieux de mémoire</h1>
     </div>
     <p class="reg-intro">Des grottes de la Préhistoire aux mémoriaux du XXe siècle, les lieux qui racontent l'Histoire de France. Touchez une photo pour ouvrir la fiche.</p>
     <p class="map-error" id="lieux-error" hidden>Impossible de charger les lieux. Lancez l'app via un serveur web (voir README).</p>
@@ -396,6 +403,8 @@
     <article class="pe-story" id="li-story" data-audio-scope aria-label="Récit"></article>
     <div id="li-details"></div>
   </section>
+
+  </main>
 
   <!-- Barre d'onglets -->
   <nav id="tabbar" class="tabbar" aria-label="Navigation principale" hidden>

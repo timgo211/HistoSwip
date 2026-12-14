@@ -74,8 +74,8 @@ window.HistoPersonnages = (() => {
       : `${list.length} résultat${list.length > 1 ? "s" : ""} sur ${DATA.personnages.length}`;
     $("#pe-empty").hidden = list.length > 0;
     $("#pe-grid").innerHTML = list.map((p) => `<li>
-      <button type="button" class="pe-card era-${p.epoque}" data-pe="${p.id}" aria-label="${esc(`Portrait de ${p.nom}, ${p.role}, ${p.dates}`)}">
-        <span class="pe-thumb">${portraitHtml(p)}</span>
+      <button type="button" class="pe-card era-${p.epoque}" data-pe="${p.id}" aria-label="${esc(`${p.nom}, ${p.dates}, ${E().label(p.epoque)}, ${p.role}`)}">
+        <span class="pe-thumb" aria-hidden="true">${portraitHtml(p)}</span>
         <span class="pe-name">${esc(p.nom)}</span>
         <span class="pe-dates">${esc(p.dates)}</span>
         <span class="pe-era">${esc(E().label(p.epoque))}</span>
@@ -106,7 +106,7 @@ window.HistoPersonnages = (() => {
   function srcRefs(p, keys) {
     return keys.map((k) => {
       const i = Object.keys(p.sources).indexOf(k) + 1;
-      return `<a href="#pe-src-${k}" class="pe-ref" aria-label="Source ${i} : ${esc(p.sources[k].label)}">[${i}]</a>`;
+      return `<a href="#pe-src-${k}" class="pe-ref" aria-label="[${i}] Source : ${esc(p.sources[k].label)}">[${i}]</a>`;
     }).join(" ");
   }
   function renderFiche(p) {
@@ -122,7 +122,7 @@ window.HistoPersonnages = (() => {
         <figcaption>${credit}${c.statut === "externe" ? ' <span class="pe-warn">⚠️ À VÉRIFIER : image servie depuis Wikimedia</span>' : ""}</figcaption>
       </figure>
       <div class="pe-id">
-        <h2 id="pe-name" tabindex="-1">${esc(p.nom)}</h2>
+        <h1 id="pe-name" tabindex="-1">${esc(p.nom)}</h1>
         ${p.nomComplet !== p.nom ? `<p class="pe-full">${esc(p.nomComplet)}</p>` : ""}
         <p class="pe-life">${esc(p.dates)}</p>
         <p class="pe-role">${esc(p.role)}</p>
@@ -135,7 +135,7 @@ window.HistoPersonnages = (() => {
         <div><h3 data-speak>${esc(s.titre)}</h3><p data-speak>${esc(s.texte)}</p>
         <p class="pe-srcline">Sources : ${srcRefs(p, s.sources)}</p></div></li>`).join("");
     $("#pe-story").innerHTML = `
-      <div class="pe-story-head"><h3 class="reg-h3">Récit</h3>${window.HistoAudio ? window.HistoAudio.button() : ""}</div>
+      <div class="pe-story-head"><h2 class="reg-h3">Récit</h2>${window.HistoAudio ? window.HistoAudio.button() : ""}</div>
       <span class="visually-hidden" data-speak>${esc(`${p.nom}. ${p.role}.`)}</span>
       <ol class="pe-steps">${steps}</ol>`;
     $("#pe-story").dataset.audioKey = "personnage:" + p.id;

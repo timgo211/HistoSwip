@@ -41,6 +41,29 @@ Suites de tests après V2.1 : les 7 suites existantes restent vertes (qa, batail
 > - **À 320 px de large**, le slogan passe sur 2 lignes avec la police de secours puis sur 1 ligne avec IBM Plex Sans : CLS 0,028 (sous le seuil de 0,1). Les autres largeurs mesurées sont à 0,001 ou moins.
 > - **Mesures en local**, sur `python3 -m http.server` sans compression : le site en ligne n'est pas joignable depuis l'environnement de test.
 
+### V2.2 — Accessibilité WCAG A (cache `histoswip-v22`)
+
+| Majeur | Statut | Correction | Vérification |
+|---|---|---|---|
+| n° 3 — Nom accessible ≠ texte visible (902 boutons) | ✅ **résolu** | Chaque `aria-label` reprend d'abord le texte visible, dans l'ordre affiché, puis ajoute ce que l'écran ne montre pas. Frise (liste) : « Bataille d'Austerlitz, 2 décembre 1805, victoire française. Révolution-Empire. Ouvrir dans Batailles. » ; le contexte et les étiquettes d'onglet sortent du bouton (sans changement visible : le bouton couvre toujours toute la carte). Frise (vue compacte, date affichée avant le titre) : « 2 décembre 1805, Bataille d'Austerlitz, victoire française. … » Personnages : « Napoléon Bonaparte, 1769 – 1821, Révolution-Empire, Premier consul (1799-1804), puis empereur des Français (1804-1814 et 1815) ». Lieux : « Château de Versailles, Versailles · Yvelines, Ancien Régime, Yvelines (78) ». Liens croisés des batailles, marqueurs de la carte et renvois de sources : même règle. Les vignettes (photo, portrait) sont `aria-hidden` dans les boutons : leur texte alternatif reste sur la fiche. | axe `label-content-name-mismatch` : 902 → **0**. `tests/a11y.js` : le nom accessible commence par le texte visible pour les boutons et liens des 35 écrans |
+| n° 4 — `main` et `h1` | ✅ **résolu** | Un seul `<main id="app-main">` contient les 15 écrans (l'Accueil devient une `section`). Chaque écran a un seul `h1` : titre visible, ou titre masqué visuellement pour la Carte et le flux (nom du chapitre). Les autres titres passent d'un niveau (h3 → h2, etc.) : aucune hiérarchie sautée | axe `landmark-one-main` et `page-has-heading-one` : 66 → **0** ; `heading-order` : 0. `tests/a11y.js` : 1 `main`, 1 `h1` en premier titre, aucun saut de niveau sur les 35 écrans |
+| n° 5 — Échap | ✅ **résolu** | Échap ferme, du plus intérieur au plus extérieur : l'infobulle de la Carte, les filtres des Batailles, le choix d'onglet d'un événement de la frise, puis les fiches Batailles, Personnages et Lieux (même effet que Retour). Rien d'ouvert : aucun effet. Le focus revient sur l'élément d'origine (vignette, ligne, marqueur, lien croisé). La fiche Bataille place maintenant le focus sur son titre à l'ouverture, comme les fiches Personnages et Lieux | `tests/a11y.js` : 25 vérifications (3 fiches au clavier, marqueur de la carte, Bataille → Personnage → Bataille → liste, filtres, infobulle, frise, Échap sans effet) |
+| n° 6 — Carte des batailles | ✅ **résolu** | `#bat-map` passe de `role="img"` à `role="group"` (non focalisable, le libellé est conservé). Les 20 marqueurs restent focalisables (`role="button"`, `tabindex="0"`) | axe `nested-interactive` : **0** |
+
+Mineurs traités dans ce lot : n° 2 (titres d'étape sous « Récit » : avec le passage à un `h1` par écran, la fiche devient h1 → h2 « Récit » → h3 étapes, soit le même écart d'un niveau que le h3 → h4 demandé), n° 3 (barre de progression et XP du flux dans un repère `region` « Progression de la session », et tout le contenu est désormais dans `main` : axe `region` 18 → 0), n° 4 (`width`/`height` sur les vignettes des fiches de bataille), n° 5 (`icon-maskable-512.png` en cache), n° 6 (`apple-mobile-web-app-capable`, `apple-mobile-web-app-status-bar-style`, `apple-mobile-web-app-title`, icône Apple 180 × 180 tirée de l'icône maskable, en cache).
+
+axe-core 4.11 après V2.2, 35 écrans × 2 thèmes (règle `label-content-name-mismatch` activée) : **0 violation**, toutes gravités confondues, hors contraste du logo « Swip » (exempté, mineur n° 1). Captures des 35 écrans comparées avant/après : aucune différence visible (les titres changent de niveau, pas d'apparence).
+
+Lighthouse 13 mobile après V2.2, 3 passages : Performance 99 / 99 / 99, Accessibilité 96 / 96 / 96 (seul point restant : le contraste du logo « Swip », exempté), Bonnes pratiques 100, SEO 100, CLS 0.
+
+Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnages (66), lieux (76), parcours (12), frise (86), perf (34) et la nouvelle `tests/a11y.js` (49 vérifications, dont axe-core sur 70 analyses), toutes vertes. Les tests Personnages et Lieux qui figeaient l'ancien format des `aria-label` (« Portrait de … ») ont été mis à jour au nouveau format.
+
+> ⚠️ À VÉRIFIER (V2.2)
+> - **Format des noms accessibles** : l'exemple « Napoléon Bonaparte, empereur des Français (1769-1821) » ne passe pas le critère 2.5.3, car le texte visible de la vignette est « Napoléon Bonaparte / 1769 – 1821 / Révolution-Empire » (nom, dates, époque) et doit apparaître en entier et dans cet ordre. Le rôle passe donc à la fin. La frise suit votre format en vue liste ; en vue compacte, la date est affichée avant le titre, donc le nom commence par la date.
+> - **Titres d'étape** : ils sont en `h3` sous le `h2` « Récit », et non en `h4` sous un `h3`. C'est la même hiérarchie, décalée d'un niveau par le nouveau `h1` de la fiche.
+> - **Lecteurs d'écran réels** (VoiceOver, TalkBack) et **Safari / Firefox** : non testés (aucun dans l'environnement). Échap et les titres ont été vérifiés dans Chromium, au clavier, avec Playwright.
+> - L'écran de démarrage iOS (`apple-touch-startup-image`) n'est pas ajouté : il faut une image par taille d'iPhone. À voir avec un test sur iPhone.
+
 ## Scores par section
 
 | Section | Score | Statut | Base de la note |
@@ -66,10 +89,10 @@ Le cache passe de `histoswip-v19` (PR #26) à `histoswip-v20` pour que les appar
 
 1. ✅ **Résolu en V2.1** (voir « Suivi V2 »). **CLS 0,52 sur l'Accueil** (2 mesures sur 3). La section « Progression par période » descend quand les données et les polices arrivent. Le score Performance tombe alors de 94 à 73. Piste : réserver la hauteur des blocs remplis par JavaScript, `font-display: optional` ou polices locales.
 2. ✅ **Résolu en V2.1** (voir « Suivi V2 »). **Polices Google bloquantes et externes**. La feuille `fonts.googleapis.com` bloque le premier affichage (environ 1,6 s d'économie estimée par Lighthouse, avec 11 scripts sans `defer` et 6 CSS). C'est aussi la seule ressource tierce : l'adresse IP de chaque visiteur part chez Google à la première visite (sujet RGPD connu en Europe). Piste : auto-héberger les 3 polices en WOFF2 et ajouter `defer` aux scripts.
-3. **Nom accessible différent du texte visible** (WCAG 2.5.3, niveau A). 902 boutons sur 10 écrans (événements de la frise, vignettes Personnages et Lieux) ont un `aria-label` qui ne contient pas le texte affiché. Gêne la commande vocale (« touche Napoléon »). Piste : faire commencer chaque `aria-label` par le texte visible.
-4. **Un seul `main` et un seul `h1`** pour toute l'app. Seul l'Accueil est un `main` avec un `h1`. Les 6 autres sections sont des `section` hors `main`, avec un `h2` comme titre principal (axe : `landmark-one-main` et `page-has-heading-one` sur 66 écrans sur 70). La navigation par repères des lecteurs d'écran ne trouve pas le contenu. Piste : un `main` unique qui contient tous les écrans, et un `h1` par écran.
-5. **Échap sans effet**. Aucun écran ne se ferme avec Échap (flux, fiches, infobulle de la Carte, filtres). Les boutons Retour marchent au clavier. Dans le flux, ↓ et ↑ (et Espace, Page suivante) passent d'une carte à l'autre ; ← et → ne font rien, ce qui est cohérent avec un flux vertical.
-6. **Carte des batailles : contrôles imbriqués** (axe `nested-interactive`, sérieux). Le SVG `#bat-map` est focalisable et contient les marqueurs focalisables. Les lecteurs d'écran peuvent annoncer les marqueurs de manière incohérente.
+3. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Nom accessible différent du texte visible** (WCAG 2.5.3, niveau A). 902 boutons sur 10 écrans (événements de la frise, vignettes Personnages et Lieux) ont un `aria-label` qui ne contient pas le texte affiché. Gêne la commande vocale (« touche Napoléon »). Piste : faire commencer chaque `aria-label` par le texte visible.
+4. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Un seul `main` et un seul `h1`** pour toute l'app. Seul l'Accueil est un `main` avec un `h1`. Les 6 autres sections sont des `section` hors `main`, avec un `h2` comme titre principal (axe : `landmark-one-main` et `page-has-heading-one` sur 66 écrans sur 70). La navigation par repères des lecteurs d'écran ne trouve pas le contenu. Piste : un `main` unique qui contient tous les écrans, et un `h1` par écran.
+5. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Échap sans effet**. Aucun écran ne se ferme avec Échap (flux, fiches, infobulle de la Carte, filtres). Les boutons Retour marchent au clavier. Dans le flux, ↓ et ↑ (et Espace, Page suivante) passent d'une carte à l'autre ; ← et → ne font rien, ce qui est cohérent avec un flux vertical.
+6. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Carte des batailles : contrôles imbriqués** (axe `nested-interactive`, sérieux). Le SVG `#bat-map` est focalisable et contient les marqueurs focalisables. Les lecteurs d'écran peuvent annoncer les marqueurs de manière incohérente.
 7. **iOS / Safari, Firefox et Safari desktop non testés**. Aucun navigateur WebKit ni Firefox n'est installé dans l'environnement d'audit, et BrowserStack n'est pas disponible. Points à vérifier en priorité sur iPhone : synthèse vocale (`speechSynthesis` sous iOS), `content-visibility` de la frise, installation « Sur l'écran d'accueil », mode hors ligne.
 8. **Android réel à reconfirmer après le lot 4** : non testé ici. À faire par Tim : installation, hors ligne, voix française, photos des Lieux.
 9. **Documentation incomplète** (voir I) : manquent l'ajout d'une carte Accueil/Régions pas à pas, l'ajout d'une bataille, l'ajout d'un onglet ou d'une section, et un CHANGELOG.
@@ -77,11 +100,11 @@ Le cache passe de `histoswip-v19` (PR #26) à `histoswip-v20` pour que les appar
 ## Problèmes mineurs (nice to have)
 
 1. Logo « Swip » ambre sur crème : contraste 1,83:1. C'est un logo, exempté par le WCAG (1.4.3). Signalé par axe et Lighthouse.
-2. Personnages et Lieux : les titres d'étape sont des `h3` sous le `h3` « Récit » (ils devraient être des `h4`).
-3. Flux : la barre de progression et le compteur d'XP sont hors de tout repère (axe `region`, 18 nœuds).
-4. Portraits des belligérants dans les fiches de bataille : images sans `width`/`height` (risque de petit décalage), déjà en `loading="lazy"`.
-5. `icons/icon-maskable-512.png` n'est pas mis en cache par le service worker (l'icône est déjà installée, impact nul hors ligne).
-6. iOS : ni `apple-mobile-web-app-capable`, ni `apple-mobile-web-app-status-bar-style`, ni écran de démarrage (`apple-touch-startup-image`). L'icône Apple est en 192 px (180 recommandé).
+2. ✅ *Traité en V2.2.* Personnages et Lieux : les titres d'étape sont des `h3` sous le `h3` « Récit » (ils devraient être des `h4`).
+3. ✅ *Traité en V2.2.* Flux : la barre de progression et le compteur d'XP sont hors de tout repère (axe `region`, 18 nœuds).
+4. ✅ *Traité en V2.2.* Portraits des belligérants dans les fiches de bataille : images sans `width`/`height` (risque de petit décalage), déjà en `loading="lazy"`.
+5. ✅ *Traité en V2.2.* `icons/icon-maskable-512.png` n'est pas mis en cache par le service worker (l'icône est déjà installée, impact nul hors ligne).
+6. ✅ *Traité en V2.2.* iOS : ni `apple-mobile-web-app-capable`, ni `apple-mobile-web-app-status-bar-style`, ni écran de démarrage (`apple-touch-startup-image`). L'icône Apple est en 192 px (180 recommandé).
 7. Pas de Content-Security-Policy (GitHub Pages ne permet pas d'en-têtes ; une balise `<meta http-equiv>` est possible).
 8. Frise en vue liste : 54 im/s en moyenne avec le CPU ×6, contre 59-60 ailleurs (2 images de plus de 50 ms en 3 s). Mesure sans interface, indicative.
 9. Napoléon III : « La France gagne Nice et la Savoie après la victoire de Solférino (1859) ». C'est exact, mais l'annexion date de 1860 (traité de Turin) : ajouter l'année éviterait une confusion.

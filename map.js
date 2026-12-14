@@ -275,7 +275,7 @@
       sub = z.depts.length > 1 ? "Département (tracé regroupant plusieurs départements actuels)" : "Département";
     } else if (snap.kind === "regions") sub = "Région";
     const st = effStatus(z, date);
-    let html = `<p class="tip-eyebrow">${esc(cur().big)} · ${esc(LEGEND[st] || "")}</p><h3 id="map-tip-title">${esc(name)}</h3>${sub ? `<p class="tip-sub">${esc(sub)}</p>` : ""}`;
+    let html = `<p class="tip-eyebrow">${esc(cur().big)} · ${esc(LEGEND[st] || "")}</p><h2 id="map-tip-title">${esc(name)}</h2>${sub ? `<p class="tip-sub">${esc(sub)}</p>` : ""}`;
     html += row("Souverain", sovereignText(z, date));
     const modern = snap.kind === "depts" || snap.kind === "regions";
     if (!modern && snap.kind === "provinces") {
