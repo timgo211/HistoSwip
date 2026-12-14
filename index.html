@@ -48,6 +48,7 @@
 
     <section class="periods" aria-labelledby="periods-title">
       <h2 id="periods-title">Progression par période</h2>
+      <div class="chip-row" id="home-epoques" role="group" aria-label="Filtrer les chapitres par époque"></div>
       <ol id="chapter-list" class="chapter-list"></ol>
     </section>
 
@@ -205,6 +206,12 @@
     <button id="region-overview" class="btn-primary" type="button">Vue d'ensemble régionale</button>
     <p id="region-overview-hint" class="start-hint"></p>
     <div id="region-battles" class="reg-battles" hidden></div>
+    <section class="reg-epoques" aria-labelledby="reg-epoques-h">
+      <h3 id="reg-epoques-h" class="reg-h3">Par époque</h3>
+      <div class="chip-row" id="reg-epoques" role="group" aria-labelledby="reg-epoques-h"></div>
+      <button id="reg-epoque-go" class="btn-secondary" type="button" hidden></button>
+      <p id="reg-epoque-hint" class="start-hint"></p>
+    </section>
     <h3 id="dept-h3" class="reg-h3">Départements</h3>
     <ol id="dept-list" class="chapter-list"></ol>
   </section>
@@ -328,6 +335,7 @@
 
   <script src="icons.js"></script>
   <script src="audio.js"></script>
+  <script src="epoques.js"></script>
   <script src="map.js"></script>
   <script src="regions.js"></script>
   <script src="batailles.js"></script>

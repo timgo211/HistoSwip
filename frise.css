@@ -1,12 +1,5 @@
 /* HistoSwip — onglet Frise. Couleurs : uniquement les variables de theme.css
    (--color-era-* pour les époques), donc clair et sombre sans autre réglage. */
-.era-prehistoire { --era: var(--color-era-prehistoire); }
-.era-antiquite { --era: var(--color-era-antiquite); }
-.era-moyen-age { --era: var(--color-era-moyen-age); }
-.era-ancien-regime { --era: var(--color-era-ancien-regime); }
-.era-revolution-empire { --era: var(--color-era-revolution-empire); }
-.era-xixe { --era: var(--color-era-xixe); }
-.era-xxe { --era: var(--color-era-xxe); }
 
 .frise-screen { padding: calc(28px + var(--safe-top)) 16px calc(96px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 12px; max-width: 640px; }
 .frise-screen .reg-head h2 { margin: 0; font: 700 30px/1.1 var(--font-title); letter-spacing: -0.02em; }

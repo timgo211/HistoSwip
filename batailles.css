@@ -2,12 +2,6 @@
    fond crème, encre, accent ambre. Couleurs ajoutées, toutes pastel ou sourdes :
    bleu / rouge pour les deux camps, une teinte douce par époque. */
 /* Couleurs des camps et des époques : voir theme.css (--color-camp-*, --color-era-*). */
-.era-antiquite { --era: var(--color-era-antiquite); }
-.era-moyen-age { --era: var(--color-era-moyen-age); }
-.era-ancien-regime { --era: var(--color-era-ancien-regime); }
-.era-revolution-empire { --era: var(--color-era-revolution-empire); }
-.era-xixe { --era: var(--color-era-xixe); }
-.era-xxe { --era: var(--color-era-xxe); }
 
 .bat-screen { padding: calc(28px + var(--safe-top)) 16px calc(96px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 12px; max-width: 640px; }
 #battles-screen .reg-head h2 { margin: 0; font: 700 30px/1.1 var(--font-title); letter-spacing: -0.02em; }
@@ -23,6 +17,7 @@
 .bat-fg { border: 0; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .bat-fg legend { font: 500 11px/1.3 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--color-text-3); padding: 0; margin-bottom: 6px; }
 .bat-chip { border: 1px solid var(--color-border); background: var(--era, var(--color-bg)); border-radius: 99px; padding: 6px 11px; font: 500 13px var(--font-body); color: var(--color-text); cursor: pointer; min-height: 34px; }
+.bat-chip:disabled { border-style: dashed; cursor: default; }
 .bat-chip small { font-family: var(--font-mono); color: var(--color-text); }
 .bat-chip[aria-pressed="true"] { background: var(--color-text); color: var(--color-surface); border-color: var(--color-text); }
 .bat-chip[aria-pressed="true"] small { color: var(--color-border); }

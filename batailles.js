@@ -293,7 +293,7 @@ window.HistoBatailles = (() => {
       ${DATA[g.list].map((x) => {
         const n = DATA.battles.filter((b) => (g.key === "epoque" ? b.epoque === x.id : g.key === "type" ? b.types.includes(x.id) : b.result === x.id)).length;
         const on = ui.f[g.key].includes(x.id);
-        return `<button type="button" class="bat-chip ${g.key === "epoque" ? "era-" + x.id : ""}" data-fkey="${g.key}" data-fval="${x.id}" aria-pressed="${on}">${esc(x.label)} <small>${n}</small></button>`;
+        return `<button type="button" class="bat-chip ${g.key === "epoque" ? "era-" + x.id : ""}" data-fkey="${g.key}" data-fval="${x.id}" aria-pressed="${on}"${n ? "" : " disabled"}>${esc(x.label)} <small>${n}</small></button>`;
       }).join("")}</fieldset>`).join("") + `<p class="tip-note">${esc(DATA.resultNote)}</p>`;
     const n = ui.f.epoque.length + ui.f.type.length + ui.f.result.length;
     $("#bat-filter-count").textContent = n ? `(${n} actif${n > 1 ? "s" : ""})` : "";

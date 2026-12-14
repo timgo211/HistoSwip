@@ -26,8 +26,8 @@ const EPOQUES = [
   { id: "moyen-age", label: "Moyen Âge", from: 476, to: 1491 },
   { id: "ancien-regime", label: "Ancien Régime", from: 1492, to: 1788 },
   { id: "revolution-empire", label: "Révolution-Empire", from: 1789, to: 1815 },
-  { id: "xixe", label: "XIXe siècle", from: 1816, to: 1913 },
-  { id: "xxe", label: "XXe-XXIe siècles", from: 1914, to: 2026 },
+  { id: "xixe", label: "XIXe", from: 1816, to: 1913 },
+  { id: "xxe", label: "XXe-XXIe", from: 1914, to: 2026 },
 ];
 const ONGLETS = [
   { id: "accueil", label: "Accueil" },

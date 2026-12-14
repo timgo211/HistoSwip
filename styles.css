@@ -402,3 +402,26 @@ button { font: inherit; color: inherit; }
 .audio-btn:disabled { cursor: default; opacity: .6; }
 .audio-msg { font-size: 12px; color: var(--color-text-2); }
 .audio-btn:focus-visible, .audio-stop:focus-visible, #theme-toggle:focus-visible, #open-settings:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
+
+/* Époques (communes à tous les onglets) : couleurs dans theme.css (--color-era-*). */
+.era-prehistoire { --era: var(--color-era-prehistoire); }
+.era-antiquite { --era: var(--color-era-antiquite); }
+.era-moyen-age { --era: var(--color-era-moyen-age); }
+.era-ancien-regime { --era: var(--color-era-ancien-regime); }
+.era-revolution-empire { --era: var(--color-era-revolution-empire); }
+.era-xixe { --era: var(--color-era-xixe); }
+.era-xxe { --era: var(--color-era-xxe); }
+
+/* Filtres par époque (Accueil, Régions, Personnages) : même pastille que la Frise. */
+.chip-row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; margin: -2px -2px 10px; }
+.chip-row::-webkit-scrollbar { display: none; }
+.chip { flex: none; border: 1px solid var(--color-border); background: var(--era, var(--color-surface)); border-radius: 99px; padding: 6px 11px; font: 500 13px var(--font-body); color: var(--color-text); cursor: pointer; min-height: 34px; white-space: nowrap; }
+.chip small { font-family: var(--font-mono); color: var(--color-text); }
+.chip[aria-pressed="true"] { background: var(--color-text); color: var(--color-surface); border-color: var(--color-text); }
+.chip[aria-pressed="true"] small { color: var(--color-surface); }
+.chip:disabled { border-style: dashed; cursor: default; }
+.chip:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
+.chip-empty { margin: 4px 0 0; color: var(--color-text-2); font-size: 14px; }
+.btn-secondary { display: block; width: 100%; min-height: 48px; border: 1px solid var(--color-text); border-radius: 14px; background: var(--color-surface); color: var(--color-text); font: 600 15px/1.2 var(--font-body); cursor: pointer; }
+.btn-secondary:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
+.reg-epoques .start-hint { margin: 6px 0 0; text-align: left; }

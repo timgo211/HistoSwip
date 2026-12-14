@@ -7,6 +7,7 @@ const ASSETS = [
   "theme.css",
   "styles.css",
   "audio.js",
+  "epoques.js",
   "app.js",
   "data/main.json",
   "data/map.json",

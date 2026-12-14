@@ -1502,8 +1502,8 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 | Moyen Âge (476 – 1491) | 28 |
 | Ancien Régime (1492 – 1788) | 27 |
 | Révolution-Empire (1789 – 1815) | 22 |
-| XIXe siècle (1816 – 1913) | 21 |
-| XXe-XXIe siècles (1914 – 2026) | 28 |
+| XIXe (1816 – 1913) | 21 |
+| XXe-XXIe (1914 – 2026) | 28 |
 | **Total** | **147** |
 
 | Onglet source | Événements qui y renvoient |
@@ -1630,7 +1630,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 18 juin 1815 : Bataille de Waterloo → Batailles › Bataille de Waterloo ; Accueil › emp-3
 - 1815 : La Savoie et Nice rendues → Carte › tracé de 1815
 
-**XIXe siècle**
+**XIXe**
 
 - 1827 : Le premier chemin de fer français → Régions › d42-11
 - Vers 1827 : Niépce invente la photographie → Régions › bfc-9
@@ -1654,7 +1654,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1907 : La révolte des vignerons → Régions › occ-9
 - 1908 : Wilbur Wright au Mans → Régions › d72-3
 
-**XXe-XXIe siècles**
+**XXe-XXIe**
 
 - 21 février – décembre 1916 : Bataille de Verdun → Batailles › Bataille de Verdun ; Accueil › gg-1 ; Régions › Meuse (55)
 - 1er juillet – novembre 1916 : Bataille de la Somme → Batailles › Bataille de la Somme ; Régions › Somme (80)

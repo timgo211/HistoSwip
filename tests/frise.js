@@ -103,7 +103,7 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     const ids = await p.$$eval('.fr-item', (l) => l.map((x) => x.id.slice(3)));
     ok(ids.length === EV.length && ids.join() === EV.map((e) => e.id).join(), `${ids.length} événements affichés, dans l'ordre chronologique`);
     const heads = await p.$$eval('.fr-era-h', (l) => l.map((x) => x.firstChild.textContent.trim()));
-    ok(heads.length === 7 && heads[0] === 'Préhistoire' && heads[6] === 'XXe-XXIe siècles', `regroupés par époque : ${heads.join(', ')}`);
+    ok(heads.length === 7 && heads[0] === 'Préhistoire' && heads[6] === 'XXe-XXIe', `regroupés par époque : ${heads.join(', ')}`);
     ok(await p.$eval('.fr-era-h', (h) => getComputedStyle(h).position) === 'sticky', 'en-têtes d\'époque collants');
     const aria = await p.getAttribute('[data-fr-open=austerlitz]', 'aria-label');
     ok(/^Bataille d'Austerlitz, 2 décembre 1805, victoire française\./.test(aria), `aria-label : « ${aria} »`);

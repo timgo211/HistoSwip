@@ -300,6 +300,7 @@
       "id": "prehistoire",
       "title": "Préhistoire",
       "period": "Jusqu'au IIIe millénaire av. J.-C.",
+      "epoque": "prehistoire",
       "icon": "biface",
       "cards": [
         {
@@ -395,6 +396,7 @@
       "id": "gaule",
       "title": "Gaule et Rome",
       "period": "Ier siècle av. J.-C. – Ve siècle",
+      "epoque": "antiquite",
       "icon": "shield",
       "cards": [
         {
@@ -505,6 +507,7 @@
       "id": "francs",
       "title": "Les rois francs",
       "period": "Ve – IXe siècle",
+      "epoque": "moyen-age",
       "icon": "crown",
       "cards": [
         {
@@ -645,6 +648,7 @@
       "id": "capetiens",
       "title": "Les premiers Capétiens",
       "period": "987 – 1328",
+      "epoque": "moyen-age",
       "icon": "tower",
       "cards": [
         {
@@ -785,6 +789,7 @@
       "id": "cent-ans",
       "title": "La guerre de Cent Ans",
       "period": "1337 – 1453",
+      "epoque": "moyen-age",
       "icon": "sword",
       "cards": [
         {
@@ -925,6 +930,7 @@
       "id": "renaissance",
       "title": "La Renaissance",
       "period": "1494 – 1559",
+      "epoque": "ancien-regime",
       "icon": "quill",
       "cards": [
         {
@@ -1065,6 +1071,7 @@
       "id": "religion",
       "title": "Les guerres de Religion",
       "period": "1562 – 1610",
+      "epoque": "ancien-regime",
       "icon": "scroll",
       "cards": [
         {
@@ -1205,6 +1212,7 @@
       "id": "louis-xiv",
       "title": "Le Grand Siècle",
       "period": "1643 – 1715",
+      "epoque": "ancien-regime",
       "icon": "sun",
       "cards": [
         {
@@ -1330,6 +1338,7 @@
       "id": "lumieres",
       "title": "Le siècle des Lumières",
       "period": "1715 – 1789",
+      "epoque": "ancien-regime",
       "icon": "book",
       "cards": [
         {
@@ -1440,6 +1449,7 @@
       "id": "revolution",
       "title": "La Révolution",
       "period": "1789 – 1799",
+      "epoque": "revolution-empire",
       "icon": "cockade",
       "cards": [
         {
@@ -1550,6 +1560,7 @@
       "id": "empire",
       "title": "Napoléon",
       "period": "1799 – 1815",
+      "epoque": "revolution-empire",
       "icon": "bicorne",
       "cards": [
         {
@@ -1660,6 +1671,7 @@
       "id": "xixe",
       "title": "Le XIXe siècle",
       "period": "1815 – 1914",
+      "epoque": "xixe",
       "icon": "school",
       "cards": [
         {
@@ -1770,6 +1782,7 @@
       "id": "grande-guerre",
       "title": "La Grande Guerre",
       "period": "1914 – 1918",
+      "epoque": "xxe",
       "icon": "helmet",
       "cards": [
         {
@@ -1871,6 +1884,7 @@
       "id": "seconde-guerre",
       "title": "La Seconde Guerre mondiale",
       "period": "1939 – 1945",
+      "epoque": "xxe",
       "icon": "radio",
       "cards": [
         {
@@ -1981,6 +1995,7 @@
       "id": "ve-republique",
       "title": "La Ve République",
       "period": "Depuis 1958",
+      "epoque": "xxe",
       "icon": "ballot",
       "cards": [
         {

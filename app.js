@@ -106,7 +106,14 @@
       $("#start-hint").textContent = `${started ? "Reprendre" : "Premier chapitre"} : ${next.title}`;
     }
 
-    $("#chapter-list").innerHTML = CHAPTERS.map((ch) => {
+    // Filtre par époque (les 7 époques communes, voir epoques.js) : gardé pendant la session.
+    const E = window.HistoEpoques;
+    const sel = homeEpoques();
+    $("#home-epoques").innerHTML = E.list().map((e) => {
+      const n = CHAPTERS.filter((c) => c.epoque === e.id).length;
+      return `<button type="button" class="chip era-${e.id}" data-home-epoque="${e.id}" aria-pressed="${sel.includes(e.id)}"${n ? "" : " disabled"}>${esc(e.label)} <small>${n}</small></button>`;
+    }).join("");
+    $("#chapter-list").innerHTML = CHAPTERS.filter((ch) => !sel.length || sel.includes(ch.epoque)).map((ch) => {
       const pct = chapterPct(ch);
       return `<li><button class="chapter ${pct === 100 ? "done" : ""}" type="button" data-chapter="${ch.id}">
         ${icon(ch.icon)}
@@ -394,6 +401,21 @@
     const next = nextChapter();
     if (next) startChapter(next);
     else startChapter(CHAPTERS[0], { restart: true });
+  });
+  const HOME_EPOQUES = "histoswip-home-epoques";
+  function homeEpoques() {
+    try { return JSON.parse(sessionStorage.getItem(HOME_EPOQUES)) || []; } catch (e) { return []; }
+  }
+  $("#home-epoques").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-home-epoque]");
+    if (!b) return;
+    const id = b.dataset.homeEpoque;
+    const sel = homeEpoques();
+    const next = sel.includes(id) ? sel.filter((x) => x !== id) : sel.concat(id);
+    try { sessionStorage.setItem(HOME_EPOQUES, JSON.stringify(next)); } catch (err) { /* navigation privée */ }
+    renderHome();
+    const again = document.querySelector(`[data-home-epoque="${id}"]`);
+    if (again) again.focus();
   });
   $("#chapter-list").addEventListener("click", (e) => {
     const b = e.target.closest("[data-chapter]");
