@@ -139,6 +139,106 @@
    "label": "« La victoire d'Austerlitz, 2 décembre 1805 » (dossier), Fondation Napoléon",
    "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-victoire-dausterlitz-2-decembre-1805/",
    "kind": "fondation de recherche"
+  },
+  "wp-azincourt": {
+   "label": "« Bataille d'Azincourt », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt",
+   "kind": "encyclopédie"
+  },
+  "larousse-azincourt": {
+   "label": "« Azincourt (bataille d') », Dictionnaire de l'Histoire de France, Larousse (archives)",
+   "url": "https://www.larousse.fr/archives/histoire_de_france/page/80",
+   "kind": "dictionnaire historique"
+  },
+  "wp-marignan": {
+   "label": "« Bataille de Marignan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marignan",
+   "kind": "encyclopédie"
+  },
+  "larousse-marignan": {
+   "label": "« Marignan », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/ville/Marignan/131893",
+   "kind": "encyclopédie"
+  },
+  "wp-rocroi": {
+   "label": "« Bataille de Rocroi », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Rocroi",
+   "kind": "encyclopédie"
+  },
+  "larousse-rocroi": {
+   "label": "« Rocroi », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/ville/Rocroi_08230/141264",
+   "kind": "encyclopédie"
+  },
+  "wp-fontenoy": {
+   "label": "« Bataille de Fontenoy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fontenoy",
+   "kind": "encyclopédie"
+  },
+  "univ-fontenoy": {
+   "label": "Pierre Gobert (général), « Bataille de Fontenoy », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-de-fontenoy/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "wp-valmy": {
+   "label": "« Bataille de Valmy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Valmy",
+   "kind": "encyclopédie"
+  },
+  "univj-valmy": {
+   "label": "« Valmy, bataille de », Encyclopædia Universalis Junior",
+   "url": "https://junior.universalis.fr/encyclopedie/valmy-bataille-de",
+   "kind": "encyclopédie"
+  },
+  "wp-trafalgar": {
+   "label": "« Bataille de Trafalgar », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar",
+   "kind": "encyclopédie"
+  },
+  "univ-trafalgar": {
+   "label": "« Bataille de Trafalgar », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-de-trafalgar/",
+   "kind": "encyclopédie"
+  },
+  "wp-waterloo": {
+   "label": "« Bataille de Waterloo », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo",
+   "kind": "encyclopédie"
+  },
+  "univ-waterloo": {
+   "label": "Pierre Gobert (général), « Bataille de Waterloo », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-de-waterloo/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "wp-verdun": {
+   "label": "« Bataille de Verdun », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun",
+   "kind": "encyclopédie"
+  },
+  "univ-verdun": {
+   "label": "Pierre Gobert (général), « Bataille de Verdun », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-de-verdun/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "wp-somme": {
+   "label": "« Bataille de la Somme », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme",
+   "kind": "encyclopédie"
+  },
+  "univ-somme": {
+   "label": "« Première bataille de la Somme (1er juill.-13 nov. 1916) », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/premiere-bataille-de-la-somme/",
+   "kind": "encyclopédie"
+  },
+  "wp-debarquement": {
+   "label": "« Débarquement de Normandie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie",
+   "kind": "encyclopédie"
+  },
+  "univ-normandie": {
+   "label": "Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/",
+   "kind": "encyclopédie, article d'universitaire"
   }
  },
  "battles": [
@@ -769,6 +869,7 @@
    "name": "Bataille de Bouvines",
    "short": "Bouvines",
    "year": 1214,
+   "month": 7,
    "date": "27 juillet 1214",
    "dateNote": "Un dimanche (Wikipédia, Universalis).",
    "epoque": "moyen-age",
@@ -1345,6 +1446,7 @@
    "name": "Bataille d'Austerlitz",
    "short": "Austerlitz",
    "year": 1805,
+   "month": 12,
    "date": "2 décembre 1805",
    "dateNote": "11 frimaire an XIV (Wikipédia).",
    "epoque": "revolution-empire",
@@ -2051,6 +2153,5675 @@
    "notConsulted": [
     "Jacques Garnier, Austerlitz, 2 décembre 1805, Fayard, 2005 (cité par Wikipédia)",
     "David G. Chandler, The Campaigns of Napoleon (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "azincourt",
+   "name": "Bataille d'Azincourt",
+   "short": "Azincourt",
+   "year": 1415,
+   "month": 10,
+   "date": "25 octobre 1415",
+   "dateNote": "Un vendredi, jour de la Saint-Crépin (Wikipédia).",
+   "epoque": "moyen-age",
+   "types": [
+    "france"
+   ],
+   "result": "defaite",
+   "resultLabel": "Victoire anglaise : défaite française",
+   "place": {
+    "label": "Azincourt, Pas-de-Calais",
+    "lat": 50.463,
+    "lon": 2.132,
+    "dept": "62",
+    "deptName": "Pas-de-Calais",
+    "region": "hdf",
+    "regionName": "Hauts-de-France"
+   },
+   "placeSources": [
+    "wp-azincourt"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "Charles d'Albret, connétable",
+      "le maréchal Boucicaut"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Royaume d'Angleterre",
+     "color": "red",
+     "leaders": [
+      "Henri V",
+      "le duc d'York",
+      "le sire de Camoys"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-azincourt",
+    "larousse-azincourt"
+   ],
+   "strength": "Très discutés. Côté français : 10 000 à 15 000 hommes selon Wikipédia (13 500 selon l'historienne Anne Curry), environ 20 000 selon le Larousse. Côté anglais : 6 000 à 9 000 selon Wikipédia, 12 000 selon le Larousse. Pertes françaises : 3 000 à 4 000 tués selon le Larousse, 6 000 selon Wikipédia.",
+   "strengthSources": [
+    "wp-azincourt",
+    "larousse-azincourt"
+   ],
+   "summary": "Le 25 octobre 1415, l'armée d'Henri V, roi d'Angleterre, écrase près d'Azincourt une armée française plus nombreuse mais mal commandée. Ses archers, en première ligne, brisent les charges françaises sur un terrain boueux ; la noblesse française est décimée.",
+   "summarySources": [
+    "larousse-azincourt",
+    "wp-azincourt"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "La marche vers Calais",
+     "text": "Pendant la guerre de Cent Ans, Henri V débarque près d'Harfleur et prend la ville après environ un mois de siège. Affaiblie par la dysenterie, son armée remonte vers Calais ; une armée française la rattrape près d'Azincourt.",
+     "sources": [
+      "wp-azincourt"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Un champ étroit et boueux",
+     "text": "Les Anglais tiennent la clairière étroite entre les bois d'Azincourt et de Tramecourt, leurs archers en première ligne, protégés par des pieux. Le sol est détrempé après une nuit de pluie. Côté français, les princes modifient le plan contre l'avis des officiers expérimentés.",
+     "sources": [
+      "wp-azincourt",
+      "larousse-azincourt"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "La charge brisée",
+     "text": "Après une première volée des archers, les chevaliers français chargent sur ce sol boueux. Chevaux et cavaliers sont abattus par les flèches ; les survivants s'empalent sur les pieux ou sont capturés.",
+     "sources": [
+      "wp-azincourt"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "L'avant-garde à pied taillée en pièces",
+     "text": "L'avant-garde française, démontée, avance à son tour, embourbée et serrée ; elle est taillée en pièces en une demi-heure environ. Craignant une attaque à revers, Henri V ordonne de tuer les prisonniers.",
+     "sources": [
+      "wp-azincourt",
+      "larousse-azincourt"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Un désastre pour la noblesse",
+     "text": "La dernière ligne française charge, se brise et s'enfuit ; la bataille se termine vers 17 heures. Charles d'Orléans est fait prisonnier, et la défaite affaiblit un royaume déjà déchiré par la guerre civile. Cinq ans plus tard, le traité de Troyes est signé.",
+     "sources": [
+      "wp-azincourt",
+      "larousse-azincourt"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (clairière entre les bois d'Azincourt et de Tramecourt, archers protégés par des pieux, charges successives) et la notice du Larousse (archers en première ligne). Orientation, distances et emplacements des unités : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-azincourt",
+     "larousse-azincourt"
+    ],
+    "terrain": [
+     {
+      "t": "wood",
+      "cx": 10,
+      "cy": 36,
+      "rx": 10,
+      "ry": 24,
+      "label": "bois d'Azincourt",
+      "lx": 11,
+      "ly": 66
+     },
+     {
+      "t": "wood",
+      "cx": 90,
+      "cy": 36,
+      "rx": 10,
+      "ry": 24,
+      "label": "bois de Tramecourt",
+      "lx": 88,
+      "ly": 66
+     },
+     {
+      "t": "plain",
+      "x": 50,
+      "y": 33,
+      "label": "terre détrempée"
+     },
+     {
+      "t": "town",
+      "x": 40,
+      "y": 3,
+      "label": "vers Calais (au nord)",
+      "lx": 37,
+      "ly": 4,
+      "anchor": "end"
+     }
+    ],
+    "units": [
+     {
+      "id": "cav1",
+      "side": "a",
+      "kind": "cav",
+      "label": "cavalerie",
+      "lp": "t"
+     },
+     {
+      "id": "cav2",
+      "side": "a",
+      "kind": "cav",
+      "label": "cavalerie",
+      "lp": "t"
+     },
+     {
+      "id": "av",
+      "side": "a",
+      "kind": "inf",
+      "label": "avant-garde à pied",
+      "lp": "t"
+     },
+     {
+      "id": "l2",
+      "side": "a",
+      "kind": "inf",
+      "label": "2e ligne",
+      "lp": "t"
+     },
+     {
+      "id": "l3",
+      "side": "a",
+      "kind": "inf",
+      "label": "dernière ligne",
+      "lp": "r"
+     },
+     {
+      "id": "ar1",
+      "side": "b",
+      "kind": "inf",
+      "label": "archers",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "ar2",
+      "side": "b",
+      "kind": "inf",
+      "label": "archers",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "hv",
+      "side": "b",
+      "kind": "inf",
+      "label": "Henri V",
+      "lp": "b"
+     },
+     {
+      "id": "yk",
+      "side": "b",
+      "kind": "inf",
+      "label": "York",
+      "lp": "b"
+     },
+     {
+      "id": "cm",
+      "side": "b",
+      "kind": "inf",
+      "label": "Camoys",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Les Français barrent la route",
+      "pos": {
+       "hv": [
+        38,
+        58
+       ],
+       "yk": [
+        28,
+        60
+       ],
+       "cm": [
+        48,
+        60
+       ],
+       "av": [
+        50,
+        14
+       ],
+       "cav1": [
+        34,
+        14
+       ],
+       "cav2": [
+        66,
+        14
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          12,
+          62
+         ],
+         [
+          24,
+          60
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          50,
+          4
+         ],
+         [
+          50,
+          10
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Face-à-face",
+      "pos": {
+       "hv": [
+        50,
+        58
+       ],
+       "yk": [
+        62,
+        58
+       ],
+       "cm": [
+        38,
+        58
+       ],
+       "ar1": [
+        33,
+        50
+       ],
+       "ar2": [
+        67,
+        50
+       ],
+       "av": [
+        50,
+        18
+       ],
+       "cav1": [
+        30,
+        18
+       ],
+       "cav2": [
+        70,
+        18
+       ],
+       "l2": [
+        50,
+        9
+       ],
+       "l3": [
+        72,
+        5
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Charge de cavalerie",
+      "pos": {
+       "hv": [
+        50,
+        58
+       ],
+       "yk": [
+        62,
+        58
+       ],
+       "cm": [
+        38,
+        58
+       ],
+       "ar1": [
+        33,
+        50
+       ],
+       "ar2": [
+        67,
+        50
+       ],
+       "av": [
+        50,
+        18
+       ],
+       "cav1": [
+        34,
+        42,
+        "out"
+       ],
+       "cav2": [
+        66,
+        42,
+        "out"
+       ],
+       "l2": [
+        50,
+        9
+       ],
+       "l3": [
+        72,
+        5
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          33,
+          47
+         ],
+         [
+          32,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          67,
+          47
+         ],
+         [
+          68,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          30,
+          21
+         ],
+         [
+          33,
+          38
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          70,
+          21
+         ],
+         [
+          67,
+          38
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'avant-garde embourbée",
+      "pos": {
+       "hv": [
+        50,
+        58
+       ],
+       "yk": [
+        62,
+        58
+       ],
+       "cm": [
+        38,
+        58
+       ],
+       "ar1": [
+        33,
+        50
+       ],
+       "ar2": [
+        67,
+        50
+       ],
+       "av": [
+        50,
+        46,
+        "out"
+       ],
+       "cav1": [
+        34,
+        42,
+        "out"
+       ],
+       "cav2": [
+        66,
+        42,
+        "out"
+       ],
+       "l2": [
+        50,
+        24
+       ],
+       "l3": [
+        72,
+        5
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          50,
+          21
+         ],
+         [
+          50,
+          42
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          50,
+          12
+         ],
+         [
+          50,
+          21
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Fin de la bataille",
+      "pos": {
+       "hv": [
+        50,
+        58
+       ],
+       "yk": [
+        62,
+        58
+       ],
+       "cm": [
+        38,
+        58
+       ],
+       "ar1": [
+        33,
+        50
+       ],
+       "ar2": [
+        67,
+        50
+       ],
+       "av": [
+        50,
+        46,
+        "out"
+       ],
+       "cav1": [
+        34,
+        42,
+        "out"
+       ],
+       "cav2": [
+        66,
+        42,
+        "out"
+       ],
+       "l2": [
+        50,
+        28,
+        "out"
+       ],
+       "l3": [
+        74,
+        6,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          70,
+          10
+         ],
+         [
+          78,
+          2
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs et pertes : très divergents selon les sources (voir ci-dessus) ; unités non représentées à l'échelle.",
+    "Orientation du champ de bataille : non donnée par les sources lues ; le schéma place les Anglais au sud et les Français au nord, de façon schématique.",
+    "Attaque des bagages anglais par Ysembart d'Azincourt et des paysans : emplacement inconnu, non cartographiée.",
+    "Rôle de l'absence de Jean sans Peur et lecture d'Azincourt comme « fin de la chevalerie » : débattus, non retenus."
+   ],
+   "sources": [
+    "wp-azincourt",
+    "larousse-azincourt"
+   ],
+   "notConsulted": [
+    "Anne Curry, travaux sur Azincourt (cités par Wikipédia)",
+    "Article « Bataille d'Azincourt » de l'Encyclopædia Universalis : refuse la lecture automatique (seule la date du titre a été vue)"
+   ]
+  },
+  {
+   "id": "marignan",
+   "name": "Bataille de Marignan",
+   "short": "Marignan",
+   "year": 1515,
+   "month": 9,
+   "date": "13 et 14 septembre 1515",
+   "dateNote": "Combat sur deux jours, interrompu par la nuit (Wikipédia).",
+   "epoque": "ancien-regime",
+   "types": [
+    "europe"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française (avec Venise)",
+   "place": {
+    "label": "Marignan (Melegnano), près de Milan, Lombardie, Italie",
+    "lat": 45.356,
+    "lon": 9.324,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "larousse-marignan",
+    "wp-marignan"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "France et Venise",
+     "color": "blue",
+     "leaders": [
+      "François Ier",
+      "le connétable de Bourbon",
+      "Bayard",
+      "Bartolomeo d'Alviano (Venise)"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Confédérés suisses (duché de Milan)",
+     "color": "red",
+     "leaders": [
+      "le cardinal Schiner",
+      "Johannes Puntener"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-marignan"
+   ],
+   "strength": "Environ 20 000 Suisses (jusqu'à 30 000 selon P. de Vallière) et plus de 30 000 Français, avec une forte artillerie, selon Wikipédia. Pertes : 9 000 à 10 000 Suisses tués, 5 000 à 8 000 morts franco-vénitiens ; d'autres chiffres circulent.",
+   "strengthSources": [
+    "wp-marignan"
+   ],
+   "summary": "Les 13 et 14 septembre 1515, près de Milan, François Ier et ses alliés vénitiens battent les mercenaires suisses qui défendent le duché. La victoire lui ouvre les portes de Milan.",
+   "summarySources": [
+    "larousse-marignan",
+    "wp-marignan"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "La reconquête du Milanais",
+     "text": "Depuis 1494, les rois de France mènent les guerres d'Italie. François Ier, roi en 1515, veut reprendre le Milanais, défendu par des mercenaires suisses. Son armée franchit les Alpes par le col de l'Argentière et contourne les Suisses postés à Suse.",
+     "sources": [
+      "wp-marignan"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Le 13 septembre",
+     "text": "Poussés par le cardinal Schiner, les Suisses sortent de Milan et attaquent. Leur premier choc enfonce la première ligne française, qui se reforme ; François Ier mène la cavalerie et les lansquenets. On se bat jusqu'à la nuit, vers 23 heures.",
+     "sources": [
+      "wp-marignan"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Le 14 au matin",
+     "text": "Les Suisses ont décidé de tenir leur position. L'artillerie française fait des ravages sans les arrêter, et l'aile gauche du duc d'Alençon fléchit.",
+     "sources": [
+      "wp-marignan"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "L'arrivée des Vénitiens",
+     "text": "Vers 8 heures, les Vénitiens de Bartolomeo d'Alviano, alliés du roi, arrivent avec 3 000 cavaliers et des fantassins et écrasent le gros des Suisses. Vers 11 heures, ceux-ci se replient sur Milan.",
+     "sources": [
+      "wp-marignan"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Milan et la paix avec les Suisses",
+     "text": "La victoire ouvre au roi les portes de Milan. La paix perpétuelle de Fribourg (1516) lie ensuite les Suisses à la France, et le concordat de Bologne régit les relations avec la papauté jusqu'à la Révolution. L'adoubement du roi par Bayard est rapporté par le Larousse, mais plusieurs auteurs y voient une légende.",
+     "sources": [
+      "larousse-marignan",
+      "wp-marignan"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (attaque suisse venue de Milan, première ligne enfoncée, artillerie, aile gauche d'Alençon, arrivée des Vénitiens sur l'aile). Emplacements, orientation et côté d'arrivée des Vénitiens : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-marignan"
+    ],
+    "terrain": [
+     {
+      "t": "town",
+      "x": 50,
+      "y": 3,
+      "label": "vers Milan",
+      "lx": 53,
+      "ly": 4,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 88,
+      "y": 64,
+      "label": "Marignan",
+      "lx": 86,
+      "ly": 66,
+      "anchor": "end"
+     },
+     {
+      "t": "plain",
+      "x": 84,
+      "y": 22,
+      "label": "plaine lombarde"
+     }
+    ],
+    "units": [
+     {
+      "id": "fr",
+      "side": "a",
+      "kind": "cav",
+      "label": "François Ier",
+      "lp": "b"
+     },
+     {
+      "id": "art",
+      "side": "a",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "lq",
+      "side": "a",
+      "kind": "inf",
+      "label": "lansquenets",
+      "lp": "b"
+     },
+     {
+      "id": "al",
+      "side": "a",
+      "kind": "inf",
+      "label": "Alençon",
+      "lp": "b"
+     },
+     {
+      "id": "ven",
+      "side": "a",
+      "kind": "cav",
+      "label": "Vénitiens (Alviano)",
+      "lp": "t"
+     },
+     {
+      "id": "s1",
+      "side": "b",
+      "kind": "inf",
+      "label": "Suisses",
+      "lp": "t"
+     },
+     {
+      "id": "s2",
+      "side": "b",
+      "kind": "inf",
+      "label": "Suisses",
+      "lp": "t"
+     },
+     {
+      "id": "s3",
+      "side": "b",
+      "kind": "inf",
+      "label": "Suisses",
+      "lp": "t"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Les Français devant Milan",
+      "pos": {
+       "fr": [
+        45,
+        56
+       ],
+       "lq": [
+        60,
+        56
+       ],
+       "al": [
+        30,
+        58
+       ],
+       "art": [
+        50,
+        46
+       ],
+       "s1": [
+        40,
+        14
+       ],
+       "s2": [
+        52,
+        13
+       ],
+       "s3": [
+        64,
+        14
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          2,
+          68
+         ],
+         [
+          22,
+          62
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le choc du 13 septembre",
+      "pos": {
+       "fr": [
+        52,
+        44
+       ],
+       "lq": [
+        64,
+        50
+       ],
+       "al": [
+        30,
+        52
+       ],
+       "art": [
+        48,
+        40
+       ],
+       "s1": [
+        38,
+        30
+       ],
+       "s2": [
+        50,
+        28
+       ],
+       "s3": [
+        64,
+        32
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          52,
+          17
+         ],
+         [
+          50,
+          24
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          18
+         ],
+         [
+          38,
+          26
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          54,
+          52
+         ],
+         [
+          52,
+          47
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'aile gauche fléchit",
+      "pos": {
+       "fr": [
+        52,
+        44
+       ],
+       "lq": [
+        64,
+        48
+       ],
+       "al": [
+        26,
+        56
+       ],
+       "art": [
+        48,
+        40
+       ],
+       "s1": [
+        34,
+        32
+       ],
+       "s2": [
+        50,
+        30
+       ],
+       "s3": [
+        64,
+        32
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          50,
+          38
+         ],
+         [
+          50,
+          33
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          34,
+          35
+         ],
+         [
+          28,
+          50
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Les Vénitiens arrivent",
+      "pos": {
+       "fr": [
+        52,
+        44
+       ],
+       "lq": [
+        64,
+        48
+       ],
+       "al": [
+        26,
+        56
+       ],
+       "art": [
+        48,
+        40
+       ],
+       "s1": [
+        34,
+        32,
+        "out"
+       ],
+       "s2": [
+        50,
+        30
+       ],
+       "s3": [
+        64,
+        32
+       ],
+       "ven": [
+        22,
+        40
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          2,
+          58
+         ],
+         [
+          12,
+          48
+         ],
+         [
+          20,
+          42
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          38
+         ],
+         [
+          31,
+          33
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Retraite des Suisses",
+      "pos": {
+       "fr": [
+        54,
+        46
+       ],
+       "lq": [
+        70,
+        46
+       ],
+       "al": [
+        28,
+        50
+       ],
+       "art": [
+        48,
+        40
+       ],
+       "s1": [
+        40,
+        14,
+        "out"
+       ],
+       "s2": [
+        52,
+        13,
+        "out"
+       ],
+       "s3": [
+        64,
+        14,
+        "out"
+       ],
+       "ven": [
+        30,
+        30
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          50,
+          26
+         ],
+         [
+          52,
+          17
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          64,
+          28
+         ],
+         [
+          64,
+          18
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs et pertes : chiffres divergents (voir ci-dessus).",
+    "Côté par lequel arrivent les Vénitiens : Wikipédia dit seulement « sur l'aile » ; le schéma les fait arriver sur l'aile gauche, celle qui fléchit, sans source plus précise.",
+    "Adoubement de François Ier par Bayard : rapporté par le Larousse, considéré comme une légende par plusieurs auteurs (Wikipédia).",
+    "Nuit passée par le roi près d'une pièce d'artillerie : récit non confirmé, non retenu.",
+    "Époque : la bataille est classée « Ancien Régime » (après 1492), selon le découpage de l'onglet Carte."
+   ],
+   "sources": [
+    "wp-marignan",
+    "larousse-marignan"
+   ],
+   "notConsulted": [
+    "P. de Vallière (cité par Wikipédia pour les effectifs suisses)",
+    "Aucun article universitaire en accès libre trouvé (pas de notice Universalis « Bataille de Marignan »)"
+   ]
+  },
+  {
+   "id": "rocroi",
+   "name": "Bataille de Rocroi",
+   "short": "Rocroi",
+   "year": 1643,
+   "month": 5,
+   "date": "19 mai 1643",
+   "dateNote": "La notice Larousse de la ville indique « du 10 au 19 mai 1643 » (siège compris).",
+   "epoque": "ancien-regime",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Rocroi, Ardennes",
+    "lat": 49.926,
+    "lon": 4.522,
+    "dept": "08",
+    "deptName": "Ardennes",
+    "region": "ges",
+    "regionName": "Grand Est"
+   },
+   "placeSources": [
+    "wp-rocroi",
+    "larousse-rocroi"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "le duc d'Enghien (futur Grand Condé)",
+      "Gassion",
+      "L'Hospital",
+      "La Ferté-Senneterre",
+      "Sirot"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Monarchie espagnole (armée des Flandres)",
+     "color": "red",
+     "leaders": [
+      "Francisco de Melo",
+      "le duc d'Albuquerque",
+      "Paul-Bernard de Fontaine"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-rocroi"
+   ],
+   "strength": "Côté espagnol, environ 17 000 à 18 000 fantassins et 6 000 à 9 000 cavaliers selon les passages de Wikipédia ; chiffres français plus incertains. Pertes espagnoles : au moins 6 000 morts et autant de prisonniers, ou 8 000 morts et blessés et 7 000 prisonniers selon l'encadré ; environ 4 000 morts ou blessés français.",
+   "strengthSources": [
+    "wp-rocroi"
+   ],
+   "summary": "Le 19 mai 1643, pendant la guerre de Trente Ans, le jeune duc d'Enghien bat l'armée espagnole des Flandres qui assiégeait Rocroi. L'infanterie espagnole y perd sa réputation d'invincibilité.",
+   "summarySources": [
+    "larousse-rocroi",
+    "wp-rocroi"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Rocroi assiégée",
+     "text": "Pendant la guerre de Trente Ans, l'armée espagnole des Flandres de Francisco de Melo assiège Rocroi, place forte peu défendue. Louis XIII meurt le 14 mai 1643 ; le duc d'Enghien, 21 ans, l'apprend le 17 mais ne le dit pas à son armée, qui marche au secours de la ville.",
+     "sources": [
+      "wp-rocroi"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Les deux armées face à face",
+     "text": "Enghien prend l'aile droite avec Gassion, L'Hospital l'aile gauche, Espenan le centre, Sirot la réserve. En face, Albuquerque commande l'aile gauche espagnole et Fontaine l'infanterie du centre.",
+     "sources": [
+      "wp-rocroi"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "L'aile gauche française enfoncée",
+     "text": "À gauche, la cavalerie de La Ferté-Senneterre charge au galop, se disloque et est mise en déroute ; La Ferté est pris. Melo enfonce l'aile gauche française et prend une partie des canons, avant d'être arrêté par la réserve de Sirot.",
+     "sources": [
+      "wp-rocroi"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La manœuvre d'Enghien",
+     "text": "À droite, Enghien bat Albuquerque, que Gassion prend de flanc. Il passe ensuite derrière le centre espagnol, une manœuvre qui décide du sort de la journée.",
+     "sources": [
+      "wp-rocroi"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La chute du tercio",
+     "text": "Les vétérans du tercio de Fontaine repoussent trois charges, puis Fontaine est tué et les Espagnols demandent quartier ; une grande partie de leur cavalerie s'échappe. Selon le Larousse, l'infanterie de Philippe IV y perd sa réputation d'invincibilité ; Enghien prend Thionville en août.",
+     "sources": [
+      "wp-rocroi",
+      "larousse-rocroi"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après la disposition décrite par l'article Wikipédia (ailes, centre, réserve de chaque armée ; manœuvre d'Enghien derrière le centre espagnol). Orientation et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-rocroi"
+    ],
+    "terrain": [
+     {
+      "t": "fort",
+      "x": 50,
+      "y": 5,
+      "label": "Rocroi",
+      "lx": 54,
+      "ly": 6,
+      "anchor": "start"
+     },
+     {
+      "t": "plain",
+      "x": 86,
+      "y": 66,
+      "label": "plateau"
+     }
+    ],
+    "units": [
+     {
+      "id": "eng",
+      "side": "a",
+      "kind": "cav",
+      "label": "Enghien, Gassion",
+      "lp": "b"
+     },
+     {
+      "id": "lh",
+      "side": "a",
+      "kind": "cav",
+      "label": "L'Hospital, La Ferté",
+      "lp": "b"
+     },
+     {
+      "id": "esp",
+      "side": "a",
+      "kind": "inf",
+      "label": "Espenan",
+      "lp": "b"
+     },
+     {
+      "id": "sir",
+      "side": "a",
+      "kind": "inf",
+      "label": "Sirot (réserve)",
+      "lp": "b"
+     },
+     {
+      "id": "alb",
+      "side": "b",
+      "kind": "cav",
+      "label": "Albuquerque",
+      "lp": "t"
+     },
+     {
+      "id": "mel",
+      "side": "b",
+      "kind": "cav",
+      "label": "Melo",
+      "lp": "t"
+     },
+     {
+      "id": "fon",
+      "side": "b",
+      "kind": "inf",
+      "label": "tercios (Fontaine)",
+      "lp": "t"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Le siège de Rocroi",
+      "pos": {
+       "mel": [
+        30,
+        14
+       ],
+       "fon": [
+        50,
+        14
+       ],
+       "alb": [
+        70,
+        14
+       ],
+       "eng": [
+        70,
+        60
+       ],
+       "lh": [
+        30,
+        60
+       ],
+       "esp": [
+        50,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          50,
+          18
+         ],
+         [
+          50,
+          9
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Déploiement",
+      "pos": {
+       "mel": [
+        24,
+        24
+       ],
+       "fon": [
+        50,
+        24
+       ],
+       "alb": [
+        76,
+        24
+       ],
+       "eng": [
+        76,
+        46
+       ],
+       "lh": [
+        24,
+        46
+       ],
+       "esp": [
+        50,
+        46
+       ],
+       "sir": [
+        50,
+        60
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "L'aile gauche française enfoncée",
+      "pos": {
+       "mel": [
+        26,
+        42
+       ],
+       "fon": [
+        50,
+        24
+       ],
+       "alb": [
+        76,
+        24
+       ],
+       "eng": [
+        76,
+        46
+       ],
+       "lh": [
+        18,
+        58,
+        "out"
+       ],
+       "esp": [
+        52,
+        48
+       ],
+       "sir": [
+        40,
+        54
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          43
+         ],
+         [
+          24,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          27
+         ],
+         [
+          26,
+          38
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          48,
+          59
+         ],
+         [
+          43,
+          56
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Enghien derrière le centre",
+      "pos": {
+       "mel": [
+        26,
+        42
+       ],
+       "fon": [
+        50,
+        24
+       ],
+       "alb": [
+        82,
+        14,
+        "out"
+       ],
+       "eng": [
+        36,
+        10
+       ],
+       "lh": [
+        18,
+        58,
+        "out"
+       ],
+       "esp": [
+        52,
+        48
+       ],
+       "sir": [
+        40,
+        54
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          76,
+          43
+         ],
+         [
+          78,
+          28
+         ],
+         [
+          72,
+          10
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          68,
+          8
+         ],
+         [
+          52,
+          4
+         ],
+         [
+          40,
+          8
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le tercio de Fontaine",
+      "pos": {
+       "mel": [
+        8,
+        8,
+        "out"
+       ],
+       "fon": [
+        50,
+        24,
+        "out"
+       ],
+       "alb": [
+        82,
+        14,
+        "out"
+       ],
+       "eng": [
+        34,
+        12
+       ],
+       "lh": [
+        18,
+        58,
+        "out"
+       ],
+       "esp": [
+        50,
+        40
+       ],
+       "sir": [
+        34,
+        30
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          38,
+          14
+         ],
+         [
+          45,
+          21
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          50,
+          37
+         ],
+         [
+          50,
+          29
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          36,
+          30
+         ],
+         [
+          44,
+          26
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          24,
+          38
+         ],
+         [
+          10,
+          12
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs et pertes : le texte et l'encadré de Wikipédia ne concordent pas.",
+    "Épisode du quartier refusé après la reddition (tirs, cris de trahison) : responsabilité confuse selon Wikipédia, non cartographié.",
+    "Orientation du champ de bataille : non donnée par les sources lues ; schéma libre (Rocroi au nord).",
+    "Date : 19 mai selon Wikipédia ; la notice Larousse de la ville indique « du 10 au 19 mai »."
+   ],
+   "sources": [
+    "wp-rocroi",
+    "larousse-rocroi"
+   ],
+   "notConsulted": [
+    "Article « Bataille de Rocroi » de l'Encyclopædia Universalis : refuse la lecture automatique"
+   ]
+  },
+  {
+   "id": "fontenoy",
+   "name": "Bataille de Fontenoy",
+   "short": "Fontenoy",
+   "year": 1745,
+   "month": 5,
+   "date": "11 mai 1745",
+   "epoque": "ancien-regime",
+   "types": [
+    "europe"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Fontenoy (Antoing), près de Tournai, Hainaut, Belgique",
+    "lat": 50.569,
+    "lon": 3.476,
+    "dept": null,
+    "region": null,
+    "note": "Alors aux Pays-Bas autrichiens, aujourd'hui en Belgique : pas de région associée."
+   },
+   "placeSources": [
+    "wp-fontenoy",
+    "univ-fontenoy"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "le maréchal de Saxe",
+      "Louis XV (présent)",
+      "Lowendal"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Coalition (Grande-Bretagne, Provinces-Unies, Hanovre, Autriche)",
+     "color": "red",
+     "leaders": [
+      "le duc de Cumberland",
+      "le prince de Waldeck",
+      "Königsegg"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-fontenoy",
+    "univ-fontenoy"
+   ],
+   "strength": "Côté français : environ 45 000 à 53 000 hommes selon Wikipédia, 75 000 selon Universalis. Coalisés : 55 000 à 60 000 hommes. Pertes : environ 7 500 coalisés et 7 300 Français selon l'historien Alain Tripnaux (Wikipédia), 15 000 et 7 000 selon Universalis.",
+   "strengthSources": [
+    "wp-fontenoy",
+    "univ-fontenoy"
+   ],
+   "summary": "Le 11 mai 1745, pendant la guerre de Succession d'Autriche, le maréchal de Saxe bat près de Tournai l'armée anglo-hollandaise du duc de Cumberland, en présence de Louis XV. Pour Universalis, c'est le feu, plus que le mouvement, qui décide du combat.",
+   "summarySources": [
+    "univ-fontenoy",
+    "wp-fontenoy"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Le siège de Tournai",
+     "text": "Pendant la guerre de Succession d'Autriche, les Français assiègent Tournai, tenue par une garnison hollandaise. Le maréchal de Saxe fortifie le village de Fontenoy et élève des redoutes entre le bois de Barry, Fontenoy et Antoing, face à l'armée coalisée qui vient dégager la ville.",
+     "sources": [
+      "wp-fontenoy",
+      "univ-fontenoy"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Les attaques hollandaises échouent",
+     "text": "Dès le matin, les Hollandais attaquent Fontenoy et Antoing et échouent sous le feu français. Près du bois de Barry, la brigade britannique d'Ingoldsby s'arrête, faute d'artillerie.",
+     "sources": [
+      "wp-fontenoy"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "La colonne anglo-hanovrienne",
+     "text": "Vers 10 h 30, 15 000 à 16 000 Anglais et Hanovriens attaquent au nord de Fontenoy. Ils percent une brèche dans les lignes françaises et forment un bloc compact ; les charges de cavalerie françaises échouent.",
+     "sources": [
+      "wp-fontenoy",
+      "univ-fontenoy"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Le feu de Saxe",
+     "text": "Saxe reprend la situation en main : des renforts menés par Lowendal arrivent vers 13 heures, l'artillerie avancée appuie les charges, et une attaque générale repousse la colonne. Le régiment irlandais de Bulkeley prend un drapeau des Gardes anglaises.",
+     "sources": [
+      "univ-fontenoy",
+      "wp-fontenoy"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Tournai et les Pays-Bas",
+     "text": "Vers 14 heures, les coalisés se replient vers Ath. Les Français prennent Tournai et conquièrent les Pays-Bas autrichiens en deux ans, mais le traité d'Aix-la-Chapelle (1748) rend ces conquêtes. Fontenoy reste la seule victoire des Temps modernes remportée « en personne » par un roi de France contre les Anglais.",
+     "sources": [
+      "wp-fontenoy",
+      "univ-fontenoy"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (villages de Fontenoy et d'Antoing, bois de Barry, redoutes, attaque de la colonne au nord de Fontenoy, retraite vers Vezon et Ath) et l'article de Pierre Gobert (Universalis). Distances et positions exactes : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-fontenoy",
+     "univ-fontenoy"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M93 0 C90 20 96 45 92 70",
+      "label": "l'Escaut",
+      "lx": 90,
+      "ly": 4,
+      "anchor": "end"
+     },
+     {
+      "t": "wood",
+      "cx": 20,
+      "cy": 30,
+      "rx": 10,
+      "ry": 7,
+      "label": "bois de Barry",
+      "lx": 20,
+      "ly": 21
+     },
+     {
+      "t": "town",
+      "x": 24,
+      "y": 4,
+      "label": "vers Tournai",
+      "lx": 27,
+      "ly": 5,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 4,
+      "y": 68,
+      "label": "vers Vezon et Ath",
+      "lx": 7,
+      "ly": 69,
+      "anchor": "start"
+     }
+    ],
+    "units": [
+     {
+      "id": "sx",
+      "side": "a",
+      "kind": "inf",
+      "label": "Saxe",
+      "lp": "t"
+     },
+     {
+      "id": "fb",
+      "side": "a",
+      "kind": "inf",
+      "label": "redoutes",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "ff",
+      "side": "a",
+      "kind": "inf",
+      "label": "Fontenoy",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "fa",
+      "side": "a",
+      "kind": "inf",
+      "label": "Antoing",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "lw",
+      "side": "a",
+      "kind": "inf",
+      "label": "Lowendal, Irlandais",
+      "lp": "t"
+     },
+     {
+      "id": "hol",
+      "side": "b",
+      "kind": "inf",
+      "label": "Hollandais (Waldeck)",
+      "lp": "b"
+     },
+     {
+      "id": "ing",
+      "side": "b",
+      "kind": "inf",
+      "label": "Ingoldsby",
+      "lp": "b"
+     },
+     {
+      "id": "col",
+      "side": "b",
+      "kind": "inf",
+      "label": "colonne (Cumberland)",
+      "lp": "t"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Saxe fortifie sa position",
+      "pos": {
+       "sx": [
+        44,
+        22
+       ],
+       "fb": [
+        30,
+        34
+       ],
+       "ff": [
+        58,
+        32
+       ],
+       "fa": [
+        80,
+        34
+       ],
+       "hol": [
+        70,
+        60
+       ],
+       "ing": [
+        22,
+        58
+       ],
+       "col": [
+        44,
+        58
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Les Hollandais repoussés",
+      "pos": {
+       "sx": [
+        44,
+        22
+       ],
+       "fb": [
+        30,
+        34
+       ],
+       "ff": [
+        58,
+        32
+       ],
+       "fa": [
+        80,
+        34
+       ],
+       "hol": [
+        72,
+        56
+       ],
+       "ing": [
+        22,
+        48
+       ],
+       "col": [
+        44,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          66,
+          53
+         ],
+         [
+          60,
+          41
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          76,
+          53
+         ],
+         [
+          82,
+          45
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          70,
+          50
+         ],
+         [
+          72,
+          58
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          56,
+          34
+         ],
+         [
+          60,
+          44
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La colonne perce",
+      "pos": {
+       "sx": [
+        44,
+        16
+       ],
+       "fb": [
+        30,
+        34
+       ],
+       "ff": [
+        58,
+        32
+       ],
+       "fa": [
+        80,
+        34
+       ],
+       "hol": [
+        72,
+        58
+       ],
+       "ing": [
+        22,
+        48
+       ],
+       "col": [
+        44,
+        28
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          55
+         ],
+         [
+          44,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          36,
+          20
+         ],
+         [
+          40,
+          26
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Contre-attaque française",
+      "pos": {
+       "sx": [
+        44,
+        16
+       ],
+       "fb": [
+        30,
+        34
+       ],
+       "ff": [
+        58,
+        32
+       ],
+       "fa": [
+        80,
+        34
+       ],
+       "hol": [
+        72,
+        58
+       ],
+       "ing": [
+        22,
+        48
+       ],
+       "col": [
+        44,
+        30
+       ],
+       "lw": [
+        34,
+        12
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          30,
+          6
+         ],
+         [
+          34,
+          9
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          36,
+          15
+         ],
+         [
+          41,
+          25
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          54,
+          28
+         ],
+         [
+          49,
+          29
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          32,
+          32
+         ],
+         [
+          39,
+          30
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Retraite coalisée",
+      "pos": {
+       "sx": [
+        44,
+        24
+       ],
+       "fb": [
+        30,
+        34
+       ],
+       "ff": [
+        58,
+        32
+       ],
+       "fa": [
+        80,
+        34
+       ],
+       "hol": [
+        72,
+        60,
+        "out"
+       ],
+       "ing": [
+        22,
+        58,
+        "out"
+       ],
+       "col": [
+        44,
+        58,
+        "out"
+       ],
+       "lw": [
+        46,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          44,
+          48
+         ],
+         [
+          45,
+          54
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "« Messieurs les Anglais, tirez les premiers ! » : formule tirée du récit de Voltaire, invérifiable (Wikipédia) ; Universalis y voit un échange de politesses réglementaire plutôt qu'une courtoisie. Non retenu dans le récit.",
+    "Effectifs et pertes : écarts importants entre Wikipédia et Universalis.",
+    "Orientation et distances : schématiques ; seule la position relative des villages et du bois suit Wikipédia."
+   ],
+   "sources": [
+    "univ-fontenoy",
+    "wp-fontenoy"
+   ],
+   "notConsulted": [
+    "Alain Tripnaux (cité par Wikipédia pour les pertes)"
+   ]
+  },
+  {
+   "id": "valmy",
+   "name": "Bataille de Valmy",
+   "short": "Valmy",
+   "year": 1792,
+   "month": 9,
+   "date": "20 septembre 1792",
+   "epoque": "revolution-empire",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Valmy, Marne",
+    "lat": 49.083,
+    "lon": 4.766,
+    "dept": "51",
+    "deptName": "Marne",
+    "region": "ges",
+    "regionName": "Grand Est"
+   },
+   "placeSources": [
+    "univj-valmy",
+    "wp-valmy"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Armée française",
+     "color": "blue",
+     "leaders": [
+      "Kellermann",
+      "Dumouriez"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Prusse (et Autriche)",
+     "color": "red",
+     "leaders": [
+      "le duc de Brunswick",
+      "Frédéric-Guillaume II"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-valmy",
+    "univj-valmy"
+   ],
+   "strength": "47 000 hommes engagés selon l'encadré de Wikipédia ; l'armée de Brunswick compte 80 000 hommes après Verdun. Pertes : 300 morts français et 184 prussiens selon le texte, chiffres incohérents avec l'encadré.",
+   "strengthSources": [
+    "wp-valmy"
+   ],
+   "summary": "Le 20 septembre 1792, à Valmy, les soldats français de Kellermann et Dumouriez, inexpérimentés mais motivés, arrêtent l'armée prussienne de Brunswick qui marchait sur Paris. Le lendemain, la royauté est abolie.",
+   "summarySources": [
+    "univj-valmy",
+    "wp-valmy"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "La route de Paris",
+     "text": "La France révolutionnaire est en guerre et subit des revers. Les armées du duc de Brunswick marchent sur Paris : Longwy se rend le 23 août 1792, Verdun capitule le 2 septembre. Dumouriez barre la route dans l'Argonne et Kellermann le rejoint près de Sainte-Menehould.",
+     "sources": [
+      "wp-valmy",
+      "univj-valmy"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Le matin du 20 septembre",
+     "text": "À l'aube, l'avant-garde prussienne accroche celle de Kellermann vers Hans. Un épais brouillard limite la vue jusque vers sept heures.",
+     "sources": [
+      "wp-valmy"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "La canonnade",
+     "text": "Les artilleries s'affrontent pendant des heures. Un caisson de munitions explose ; Kellermann tombe de cheval et remonte sur un autre.",
+     "sources": [
+      "wp-valmy"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "« Vive la nation ! »",
+     "text": "Vers onze heures, Brunswick lance trois colonnes d'attaque. Kellermann fait avancer ses troupes aux cris de « Vive la nation ! » et les colonnes prussiennes s'arrêtent ; une seconde attaque, vers seize heures, échoue aussi.",
+     "sources": [
+      "wp-valmy"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Naissance de la République",
+     "text": "Le 21 septembre, Kellermann occupe le terrain laissé par l'ennemi et la Convention abolit la royauté ; la République est proclamée le 22. Les coalisés évacuent le territoire français le 22 octobre.",
+     "sources": [
+      "wp-valmy"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (accrochage des avant-gardes vers Hans, canonnade, trois colonnes prussiennes vers 11 h, retraite) . Emplacements, orientation et position de Dumouriez : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-valmy"
+    ],
+    "terrain": [
+     {
+      "t": "hill",
+      "cx": 34,
+      "cy": 38,
+      "rx": 12,
+      "ry": 7,
+      "label": "",
+      "lx": 0,
+      "ly": 0
+     },
+     {
+      "t": "town",
+      "x": 30,
+      "y": 40,
+      "label": "Valmy",
+      "lx": 27,
+      "ly": 41,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 62,
+      "y": 10,
+      "label": "Hans",
+      "lx": 65,
+      "ly": 11,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 4,
+      "y": 64,
+      "label": "vers Sainte-Menehould",
+      "lx": 6,
+      "ly": 68,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 96,
+      "y": 40,
+      "label": "vers Verdun",
+      "lx": 98,
+      "ly": 45,
+      "anchor": "end"
+     },
+     {
+      "t": "plain",
+      "x": 60,
+      "y": 60,
+      "label": "brouillard au matin",
+      "to": 1
+     }
+    ],
+    "units": [
+     {
+      "id": "kel",
+      "side": "a",
+      "kind": "inf",
+      "label": "Kellermann",
+      "lp": "t"
+     },
+     {
+      "id": "kav",
+      "side": "a",
+      "kind": "inf",
+      "label": "avant-garde",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "kart",
+      "side": "a",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "dum",
+      "side": "a",
+      "kind": "inf",
+      "label": "Dumouriez",
+      "lp": "t"
+     },
+     {
+      "id": "bru",
+      "side": "b",
+      "kind": "inf",
+      "label": "Brunswick",
+      "lp": "t"
+     },
+     {
+      "id": "pav",
+      "side": "b",
+      "kind": "inf",
+      "label": "avant-garde",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "part",
+      "side": "b",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "c1",
+      "side": "b",
+      "kind": "inf",
+      "label": "colonne",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "c2",
+      "side": "b",
+      "kind": "inf",
+      "label": "colonne",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "c3",
+      "side": "b",
+      "kind": "inf",
+      "label": "colonne",
+      "lp": "b",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "Brunswick marche sur Paris",
+      "pos": {
+       "kel": [
+        22,
+        52
+       ],
+       "dum": [
+        12,
+        60
+       ],
+       "bru": [
+        88,
+        36
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          99,
+          40
+         ],
+         [
+          92,
+          38
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          6,
+          64
+         ],
+         [
+          17,
+          54
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Accrochage vers Hans",
+      "pos": {
+       "kel": [
+        34,
+        36
+       ],
+       "kav": [
+        48,
+        20
+       ],
+       "dum": [
+        12,
+        60
+       ],
+       "bru": [
+        80,
+        30
+       ],
+       "pav": [
+        62,
+        14
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          72,
+          22
+         ],
+         [
+          65,
+          16
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          38,
+          32
+         ],
+         [
+          46,
+          22
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La canonnade",
+      "pos": {
+       "kel": [
+        34,
+        36
+       ],
+       "kart": [
+        42,
+        40
+       ],
+       "dum": [
+        12,
+        60
+       ],
+       "bru": [
+        80,
+        30
+       ],
+       "part": [
+        70,
+        40
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          45,
+          40
+         ],
+         [
+          64,
+          40
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          67,
+          41
+         ],
+         [
+          48,
+          41
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Les colonnes s'arrêtent",
+      "pos": {
+       "kel": [
+        38,
+        36
+       ],
+       "kart": [
+        42,
+        40
+       ],
+       "dum": [
+        12,
+        60
+       ],
+       "bru": [
+        80,
+        30
+       ],
+       "part": [
+        70,
+        40
+       ],
+       "c1": [
+        58,
+        22
+       ],
+       "c2": [
+        58,
+        32
+       ],
+       "c3": [
+        58,
+        52
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          74,
+          22
+         ],
+         [
+          61,
+          22
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          74,
+          32
+         ],
+         [
+          61,
+          32
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          74,
+          52
+         ],
+         [
+          61,
+          52
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          36,
+          36
+         ],
+         [
+          44,
+          36
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Retraite prussienne",
+      "pos": {
+       "kel": [
+        50,
+        36
+       ],
+       "kart": [
+        42,
+        40
+       ],
+       "dum": [
+        12,
+        60
+       ],
+       "bru": [
+        90,
+        26,
+        "out"
+       ],
+       "c1": [
+        76,
+        16,
+        "out"
+       ],
+       "c2": [
+        80,
+        34,
+        "out"
+       ],
+       "c3": [
+        80,
+        52,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          62,
+          42
+         ],
+         [
+          74,
+          42
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          36
+         ],
+         [
+          48,
+          36
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Raisons de la retraite prussienne : Wikipédia évoque des hypothèses de négociation secrète, présentées comme des suppositions ; non retenues.",
+    "Pertes : chiffres incohérents entre le texte et l'encadré de Wikipédia.",
+    "Phrase de Goethe (« De ce jour et de ce lieu date une ère nouvelle… ») : peut-être apocryphe, non retenue.",
+    "Le moulin et la butte de Valmy, la position de Dumouriez et le contingent autrichien de Clairfayt : non situés par les sources lues, schématisés ou absents."
+   ],
+   "sources": [
+    "wp-valmy",
+    "univj-valmy"
+   ],
+   "notConsulted": [
+    "Article « Guerres de la Révolution française » de l'Encyclopædia Universalis (non lu)",
+    "Suite de la notice Universalis Junior réservée aux abonnés"
+   ]
+  },
+  {
+   "id": "trafalgar",
+   "name": "Bataille de Trafalgar",
+   "short": "Trafalgar",
+   "year": 1805,
+   "month": 10,
+   "date": "21 octobre 1805",
+   "dateNote": "29 vendémiaire an XIV (Wikipédia).",
+   "epoque": "revolution-empire",
+   "types": [
+    "europe",
+    "navale"
+   ],
+   "result": "defaite",
+   "resultLabel": "Victoire britannique : défaite franco-espagnole",
+   "place": {
+    "label": "Au large du cap de Trafalgar, Andalousie, Espagne",
+    "lat": 36.2,
+    "lon": -6.25,
+    "dept": null,
+    "region": null,
+    "note": "Bataille navale au large de l'Espagne : pas de région associée."
+   },
+   "placeSources": [
+    "wp-trafalgar",
+    "univ-trafalgar"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "France et Espagne",
+     "color": "blue",
+     "leaders": [
+      "Villeneuve",
+      "Gravina"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Royaume-Uni (Royal Navy)",
+     "color": "red",
+     "leaders": [
+      "Nelson",
+      "Collingwood"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-trafalgar",
+    "univ-trafalgar"
+   ],
+   "strength": "33 vaisseaux franco-espagnols, dont 15 espagnols, contre 27 britanniques selon Universalis ; Wikipédia ne donne pas de décompte clair. Pertes : 17 navires franco-espagnols capturés et 4 détruits ; environ 5 500 morts franco-espagnols contre 449 britanniques selon Universalis (chiffres variables selon les sources).",
+   "strengthSources": [
+    "univ-trafalgar",
+    "wp-trafalgar"
+   ],
+   "summary": "Le 21 octobre 1805, au large du cap de Trafalgar, la flotte britannique de Nelson détruit la flotte franco-espagnole de Villeneuve. Nelson est tué, mais la victoire assure au Royaume-Uni la maîtrise des mers.",
+   "summarySources": [
+    "univ-trafalgar",
+    "wp-trafalgar"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Le projet d'invasion",
+     "text": "Napoléon prépare une invasion de l'Angleterre depuis le camp de Boulogne. Bloquée à Cadix, la flotte franco-espagnole de Villeneuve reçoit l'ordre de sortir et quitte le port le 19 octobre 1805.",
+     "sources": [
+      "wp-trafalgar",
+      "univ-trafalgar"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Demi-tour vers Cadix",
+     "text": "Le 21 octobre, au large du cap de Trafalgar, Villeneuve fait virer sa flotte vers Cadix, de peur d'être coupé de sa base. Ses 33 vaisseaux forment une longue ligne ; Nelson en a 27.",
+     "sources": [
+      "wp-trafalgar",
+      "univ-trafalgar"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Deux colonnes contre une ligne",
+     "text": "Nelson, sur le Victory, et Collingwood, sur le Royal Sovereign, foncent vent arrière en deux colonnes perpendiculaires à la ligne ennemie. Le Victory la perce derrière le Bucentaure, le navire amiral français.",
+     "sources": [
+      "wp-trafalgar",
+      "univ-trafalgar"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La mort de Nelson",
+     "text": "Le Redoutable du capitaine Lucas riposte et réduit le Victory au silence, avant d'être submergé par le Temeraire. Nelson est mortellement blessé ; les navires franco-espagnols se rendent l'un après l'autre.",
+     "sources": [
+      "wp-trafalgar"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La maîtrise des mers",
+     "text": "Le Bucentaure amène son pavillon vers 15 h 30 et Villeneuve est pris ; une tempête éclate ensuite. Ne pouvant envahir l'Angleterre, Napoléon adopte le Blocus continental, et la suprématie navale britannique est assurée.",
+     "sources": [
+      "wp-trafalgar",
+      "univ-trafalgar"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia et l'article Universalis (ligne franco-espagnole virant vers Cadix, deux colonnes britanniques perpendiculaires, Nelson au nord, Collingwood au sud, percée derrière le Bucentaure). Nombre de navires réduit, distances et côte : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-trafalgar",
+     "univ-trafalgar"
+    ],
+    "terrain": [
+     {
+      "t": "sea"
+     },
+     {
+      "t": "land",
+      "d": "M100 0 L84 0 C86 14 82 30 88 44 C84 54 90 62 86 70 L100 70Z"
+     },
+     {
+      "t": "town",
+      "x": 90,
+      "y": 6,
+      "label": "vers Cadix",
+      "lx": 88,
+      "ly": 4,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 89,
+      "y": 56,
+      "label": "cap de Trafalgar",
+      "lx": 86,
+      "ly": 60,
+      "anchor": "end"
+     },
+     {
+      "t": "plain",
+      "x": 14,
+      "y": 66,
+      "label": "vent d'ouest"
+     }
+    ],
+    "units": [
+     {
+      "id": "van",
+      "side": "a",
+      "kind": "ship",
+      "label": "avant-garde (Dumanoir)",
+      "lp": "l"
+     },
+     {
+      "id": "buc",
+      "side": "a",
+      "kind": "ship",
+      "label": "Bucentaure (Villeneuve)",
+      "lp": "l"
+     },
+     {
+      "id": "red",
+      "side": "a",
+      "kind": "ship",
+      "label": "Redoutable",
+      "lp": "l",
+      "small": true
+     },
+     {
+      "id": "arr",
+      "side": "a",
+      "kind": "ship",
+      "label": "arrière-garde (Gravina)",
+      "lp": "l"
+     },
+     {
+      "id": "nel",
+      "side": "b",
+      "kind": "ship",
+      "label": "Nelson (Victory)",
+      "lp": "r"
+     },
+     {
+      "id": "col",
+      "side": "b",
+      "kind": "ship",
+      "label": "Collingwood",
+      "lp": "r"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Sortie de Cadix",
+      "pos": {
+       "van": [
+        72,
+        52
+       ],
+       "buc": [
+        72,
+        38
+       ],
+       "red": [
+        72,
+        32
+       ],
+       "arr": [
+        72,
+        18
+       ],
+       "nel": [
+        18,
+        24
+       ],
+       "col": [
+        18,
+        46
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          80,
+          6
+         ],
+         [
+          74,
+          14
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Virement vers Cadix",
+      "pos": {
+       "van": [
+        70,
+        10
+       ],
+       "buc": [
+        70,
+        24
+       ],
+       "red": [
+        70,
+        38
+       ],
+       "arr": [
+        70,
+        54
+       ],
+       "nel": [
+        20,
+        20
+       ],
+       "col": [
+        24,
+        46
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          77,
+          58
+         ],
+         [
+          77,
+          8
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          6,
+          20
+         ],
+         [
+          14,
+          20
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          10,
+          46
+         ],
+         [
+          18,
+          46
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La ligne est percée",
+      "pos": {
+       "van": [
+        70,
+        10
+       ],
+       "buc": [
+        70,
+        24
+       ],
+       "red": [
+        70,
+        38
+       ],
+       "arr": [
+        70,
+        54
+       ],
+       "nel": [
+        66,
+        31
+       ],
+       "col": [
+        66,
+        47
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          24
+         ],
+         [
+          52,
+          28
+         ],
+         [
+          62,
+          31
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          46
+         ],
+         [
+          62,
+          47
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Combat rapproché",
+      "pos": {
+       "van": [
+        70,
+        8
+       ],
+       "buc": [
+        70,
+        24
+       ],
+       "red": [
+        70,
+        38,
+        "out"
+       ],
+       "arr": [
+        70,
+        54,
+        "out"
+       ],
+       "nel": [
+        66,
+        31
+       ],
+       "col": [
+        66,
+        47
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          68,
+          36
+         ],
+         [
+          67,
+          33.5
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          64,
+          29
+         ],
+         [
+          68,
+          26
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Fin de la flotte",
+      "pos": {
+       "van": [
+        62,
+        3,
+        "out"
+       ],
+       "buc": [
+        70,
+        24,
+        "out"
+       ],
+       "red": [
+        70,
+        38,
+        "out"
+       ],
+       "arr": [
+        70,
+        54,
+        "out"
+       ],
+       "nel": [
+        66,
+        31
+       ],
+       "col": [
+        66,
+        47
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          70,
+          8
+         ],
+         [
+          63,
+          4
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Nombre de navires : 33 contre 27 selon Universalis ; Wikipédia ne donne pas de décompte clair. Le schéma ne montre que quelques navires représentatifs.",
+    "Pertes humaines : chiffres variables selon les sources.",
+    "Rôle de l'avant-garde de Dumanoir, qui ne participe pas au combat selon Universalis : son trajet exact n'est pas tracé.",
+    "Tempête après la bataille et naufrages (Bucentaure, Indomptable) : non cartographiés."
+   ],
+   "sources": [
+    "univ-trafalgar",
+    "wp-trafalgar"
+   ],
+   "notConsulted": []
+  },
+  {
+   "id": "waterloo",
+   "name": "Bataille de Waterloo",
+   "short": "Waterloo",
+   "year": 1815,
+   "month": 6,
+   "date": "18 juin 1815",
+   "dateNote": "Un dimanche (Universalis).",
+   "epoque": "revolution-empire",
+   "types": [
+    "europe"
+   ],
+   "result": "defaite",
+   "resultLabel": "Victoire alliée : défaite française",
+   "place": {
+    "label": "Au sud de Waterloo (Lasne, Braine-l'Alleud, Genappe), Brabant wallon, Belgique",
+    "lat": 50.68,
+    "lon": 4.41,
+    "dept": null,
+    "region": null,
+    "note": "En Belgique : pas de région associée. Les combats ont lieu sur les communes de Lasne, Braine-l'Alleud et Genappe ; Wellington data sa dépêche de Waterloo."
+   },
+   "placeSources": [
+    "wp-waterloo"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Empire français (armée du Nord)",
+     "color": "blue",
+     "leaders": [
+      "Napoléon Ier",
+      "Ney",
+      "d'Erlon",
+      "Jérôme"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Alliés (Wellington) et Prusse",
+     "color": "red",
+     "leaders": [
+      "Wellington",
+      "Blücher"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-waterloo",
+    "univ-waterloo"
+   ],
+   "strength": "Environ 71 600 Français et 68 000 hommes pour Wellington selon Wikipédia ; Universalis donne des chiffres bien plus élevés (120 000 Français, 100 000 Anglo-Hollandais, 115 000 Prussiens). Pertes : environ 9 500 morts et plus de 30 000 blessés selon Jacques Logie, chiffres français difficiles à établir.",
+   "strengthSources": [
+    "wp-waterloo",
+    "univ-waterloo"
+   ],
+   "summary": "Le 18 juin 1815, au sud de Waterloo, Napoléon attaque l'armée de Wellington sans parvenir à la rompre ; l'arrivée des Prussiens de Blücher sur son flanc provoque la déroute de l'armée française. Napoléon abdique quatre jours plus tard.",
+   "summarySources": [
+    "univ-waterloo",
+    "wp-waterloo"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Les Cent-Jours",
+     "text": "Revenu au pouvoir, Napoléon attaque avant que les Alliés se rejoignent. Il bat les Prussiens à Ligny le 16 juin et charge Grouchy de les poursuivre avec environ 33 000 hommes. Wellington se replie sur Mont-Saint-Jean, où Blücher a promis de le rejoindre. Il a plu toute la nuit.",
+     "sources": [
+      "wp-waterloo",
+      "univ-waterloo"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Hougoumont et l'attaque de d'Erlon",
+     "text": "Vers 11 h 30, une attaque de diversion du prince Jérôme contre la ferme d'Hougoumont échoue. Vers 13 h 30, l'infanterie de d'Erlon monte vers le plateau ; fusillée à bout portant, elle est repoussée par la cavalerie lourde britannique.",
+     "sources": [
+      "wp-waterloo"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Les charges de Ney",
+     "text": "Vers 15 heures, Ney, croyant à un repli général, lance la cavalerie française contre les carrés alliés, sans soutien d'infanterie. Elle charge plus de dix fois sans rompre l'infanterie de Wellington.",
+     "sources": [
+      "wp-waterloo",
+      "univ-waterloo"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 3,
+     "title": "Les Prussiens arrivent",
+     "text": "Vers 16 h 30, les Prussiens attaquent Plancenoit et menacent le flanc droit français. Vers 18 h 30, la ferme de la Haye-Sainte tombe enfin aux mains des Français.",
+     "sources": [
+      "wp-waterloo"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 4,
+     "title": "La Garde recule",
+     "text": "Vers 19 h 30, la Garde impériale attaque et est repoussée ; l'armée française se débande, prise à revers par Blücher, et Wellington lance une contre-attaque générale. Napoléon abdique le 22 juin et est exilé à Sainte-Hélène.",
+     "sources": [
+      "wp-waterloo",
+      "univ-waterloo"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après la chronologie de l'article Wikipédia (Hougoumont, plateau de Mont-Saint-Jean, Haye-Sainte, Plancenoit, heures des attaques) et l'article de Pierre Gobert (Universalis). Positions relatives et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-waterloo",
+     "univ-waterloo"
+    ],
+    "terrain": [
+     {
+      "t": "hill",
+      "cx": 46,
+      "cy": 20,
+      "rx": 30,
+      "ry": 6,
+      "label": "plateau de Mont-Saint-Jean",
+      "lx": 46,
+      "ly": 11
+     },
+     {
+      "t": "town",
+      "x": 24,
+      "y": 32,
+      "label": "Hougoumont",
+      "lx": 21,
+      "ly": 31,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 50,
+      "y": 31,
+      "label": "Haye-Sainte",
+      "lx": 53,
+      "ly": 31,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 84,
+      "y": 58,
+      "label": "Plancenoit",
+      "lx": 87,
+      "ly": 63,
+      "anchor": "middle"
+     },
+     {
+      "t": "town",
+      "x": 46,
+      "y": 2,
+      "label": "vers Bruxelles",
+      "lx": 49,
+      "ly": 3.5,
+      "anchor": "start"
+     }
+    ],
+    "units": [
+     {
+      "id": "wel",
+      "side": "b",
+      "kind": "inf",
+      "label": "Wellington",
+      "lp": "t"
+     },
+     {
+      "id": "wl",
+      "side": "b",
+      "kind": "inf",
+      "label": "alliés",
+      "lp": "t"
+     },
+     {
+      "id": "hg",
+      "side": "b",
+      "kind": "inf",
+      "label": "garnison",
+      "lp": "l",
+      "small": true
+     },
+     {
+      "id": "hs",
+      "side": "b",
+      "kind": "inf",
+      "label": "garnison",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "pru",
+      "side": "b",
+      "kind": "inf",
+      "label": "Prussiens (Blücher)",
+      "lp": "t"
+     },
+     {
+      "id": "jer",
+      "side": "a",
+      "kind": "inf",
+      "label": "Jérôme",
+      "lp": "b"
+     },
+     {
+      "id": "der",
+      "side": "a",
+      "kind": "inf",
+      "label": "d'Erlon",
+      "lp": "b"
+     },
+     {
+      "id": "ney",
+      "side": "a",
+      "kind": "cav",
+      "label": "cavalerie (Ney)",
+      "lp": "b"
+     },
+     {
+      "id": "gar",
+      "side": "a",
+      "kind": "inf",
+      "label": "Garde",
+      "lp": "b"
+     },
+     {
+      "id": "nap",
+      "side": "a",
+      "kind": "inf",
+      "label": "Napoléon",
+      "lp": "b",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "Face-à-face au matin",
+      "pos": {
+       "wel": [
+        52,
+        18
+       ],
+       "wl": [
+        30,
+        18
+       ],
+       "hg": [
+        24,
+        36
+       ],
+       "hs": [
+        50,
+        35
+       ],
+       "jer": [
+        22,
+        54
+       ],
+       "der": [
+        56,
+        52
+       ],
+       "ney": [
+        36,
+        58
+       ],
+       "gar": [
+        52,
+        64
+       ],
+       "nap": [
+        62,
+        62
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Hougoumont, d'Erlon",
+      "pos": {
+       "wel": [
+        52,
+        18
+       ],
+       "wl": [
+        30,
+        18
+       ],
+       "hg": [
+        24,
+        36
+       ],
+       "hs": [
+        50,
+        35
+       ],
+       "jer": [
+        26,
+        48
+       ],
+       "der": [
+        58,
+        41
+       ],
+       "ney": [
+        36,
+        58
+       ],
+       "gar": [
+        52,
+        64
+       ],
+       "nap": [
+        62,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          26,
+          45
+         ],
+         [
+          25,
+          39
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          58,
+          50
+         ],
+         [
+          58,
+          44
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          61,
+          21
+         ],
+         [
+          60,
+          36
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Charges de cavalerie",
+      "pos": {
+       "wel": [
+        52,
+        18
+       ],
+       "wl": [
+        30,
+        18
+       ],
+       "hg": [
+        24,
+        36
+       ],
+       "hs": [
+        50,
+        35
+       ],
+       "jer": [
+        26,
+        48
+       ],
+       "der": [
+        58,
+        44
+       ],
+       "ney": [
+        40,
+        26
+       ],
+       "gar": [
+        52,
+        64
+       ],
+       "nap": [
+        62,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          37,
+          52
+         ],
+         [
+          40,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          34,
+          20
+         ],
+         [
+          38,
+          24
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Plancenoit, Haye-Sainte",
+      "pos": {
+       "wel": [
+        52,
+        18
+       ],
+       "wl": [
+        30,
+        18
+       ],
+       "hg": [
+        24,
+        36
+       ],
+       "hs": [
+        50,
+        35,
+        "out"
+       ],
+       "jer": [
+        26,
+        48
+       ],
+       "der": [
+        56,
+        42
+       ],
+       "ney": [
+        40,
+        44
+       ],
+       "gar": [
+        52,
+        64
+       ],
+       "nap": [
+        62,
+        62
+       ],
+       "pru": [
+        82,
+        48
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          98,
+          28
+         ],
+         [
+          88,
+          38
+         ],
+         [
+          83,
+          45
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          56,
+          40
+         ],
+         [
+          52,
+          37
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La Garde repoussée, déroute",
+      "pos": {
+       "wel": [
+        50,
+        26
+       ],
+       "wl": [
+        32,
+        24
+       ],
+       "hg": [
+        24,
+        36
+       ],
+       "hs": [
+        50,
+        35,
+        "out"
+       ],
+       "jer": [
+        26,
+        56,
+        "out"
+       ],
+       "der": [
+        54,
+        52,
+        "out"
+       ],
+       "ney": [
+        40,
+        56,
+        "out"
+       ],
+       "gar": [
+        44,
+        40,
+        "out"
+       ],
+       "nap": [
+        66,
+        60
+       ],
+       "pru": [
+        76,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          48,
+          58
+         ],
+         [
+          45,
+          44
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          48,
+          46
+         ],
+         [
+          50,
+          66
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          50,
+          22
+         ],
+         [
+          50,
+          30
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Grouchy : sa marche et les ordres reçus restent débattus (Wikipédia) ; il n'est pas représenté.",
+    "Effectifs : écart très important entre Wikipédia et Universalis.",
+    "Réplique de Cambronne (« La Garde meurt mais ne se rend pas ! ») : jugée apocryphe, non retenue. Hypothèse du laudanum : non confirmée, non retenue.",
+    "Positions et distances : schématiques."
+   ],
+   "sources": [
+    "univ-waterloo",
+    "wp-waterloo"
+   ],
+   "notConsulted": [
+    "Jacques Logie (cité par Wikipédia pour les pertes)"
+   ]
+  },
+  {
+   "id": "verdun",
+   "name": "Bataille de Verdun",
+   "short": "Verdun",
+   "year": 1916,
+   "month": 2,
+   "date": "21 février – décembre 1916",
+   "dateNote": "Le début, le 21 février, est daté par toutes les sources ; Wikipédia parle de « dix mois » de combats et Universalis place la reprise des forts en décembre, sans jour de fin précis dans les passages lus.",
+   "epoque": "xxe",
+   "types": [
+    "france"
+   ],
+   "result": "indecise",
+   "resultLabel": "Issue indécise (victoire défensive française)",
+   "place": {
+    "label": "Verdun et ses environs, Meuse",
+    "lat": 49.16,
+    "lon": 5.38,
+    "dept": "55",
+    "deptName": "Meuse",
+    "region": "ges",
+    "regionName": "Grand Est"
+   },
+   "placeSources": [
+    "wp-verdun"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "France",
+     "color": "blue",
+     "leaders": [
+      "Joffre",
+      "Pétain",
+      "Nivelle",
+      "Mangin"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Empire allemand",
+     "color": "red",
+     "leaders": [
+      "Falkenhayn",
+      "le Kronprinz (Ve armée)"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-verdun",
+    "univ-verdun"
+   ],
+   "strength": "Près de 700 000 tués, disparus et blessés français et allemands (Universalis). Wikipédia donne plus de 700 000 pertes au total, dont 362 000 Français et 337 000 Allemands, avec d'autres estimations ; les chiffres d'époque étaient surévalués.",
+   "strengthSources": [
+    "univ-verdun",
+    "wp-verdun"
+   ],
+   "summary": "De février à décembre 1916, Français et Allemands s'affrontent autour de Verdun. Après dix mois de combats et près de 700 000 victimes, le front revient à peu près à sa position de février : Verdun n'est pas pris, mais la bataille n'est pas décisive.",
+   "summarySources": [
+    "wp-verdun",
+    "univ-verdun"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "L'offensive du 21 février",
+     "text": "Le 21 février 1916, après un bombardement massif, la Ve armée allemande du Kronprinz attaque au nord de Verdun. Au bois des Caures, le lieutenant-colonel Driant est tué. Falkenhayn aurait voulu « saigner à blanc » l'armée française, une version contestée par l'historien Holger Afflerbach.",
+     "sources": [
+      "wp-verdun",
+      "univ-verdun"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Douaumont tombe, Pétain arrive",
+     "text": "Le fort de Douaumont tombe. Pétain prend le commandement : il fait tourner les divisions et organise une route de ravitaillement, la « Voie sacrée ».",
+     "sources": [
+      "wp-verdun"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Rive gauche et fort de Vaux",
+     "text": "Les combats s'étendent à la rive gauche de la Meuse, au Mort-Homme et à la cote 304. Sur la rive droite, le fort de Vaux, défendu par le commandant Raynal, capitule le 6 juin, faute d'eau.",
+     "sources": [
+      "wp-verdun",
+      "univ-verdun"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Fleury et Souville",
+     "text": "Les Allemands attaquent Fleury, pris et repris seize fois, puis le fort de Souville, où leur assaut du 23 juin est repoussé. L'offensive alliée de la Somme, en juillet, les oblige à relâcher la pression.",
+     "sources": [
+      "wp-verdun",
+      "univ-verdun"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La reprise des forts",
+     "text": "À l'automne, les contre-offensives françaises de Nivelle et Mangin reprennent Douaumont le 24 octobre, puis Vaux. Le front revient presque à celui de février : un « résultat militaire nul », mais Verdun, devenu lieu de mémoire puis symbole de paix, n'est pas pris.",
+     "sources": [
+      "wp-verdun",
+      "univ-verdun"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (rives droite et gauche de la Meuse, bois des Caures, Douaumont, Vaux, Fleury, Souville, Mort-Homme, cote 304, Voie sacrée) et l'article de Pierre Gobert (Universalis). Tracé des lignes de front successives et emplacements : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-verdun",
+     "univ-verdun"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M44 0 C40 20 48 40 42 70",
+      "label": "la Meuse",
+      "lx": 41,
+      "ly": 4,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 46,
+      "y": 60,
+      "label": "Verdun",
+      "lx": 49,
+      "ly": 61,
+      "anchor": "start"
+     },
+     {
+      "t": "wood",
+      "cx": 64,
+      "cy": 12,
+      "rx": 7,
+      "ry": 4,
+      "label": "bois des Caures",
+      "lx": 56,
+      "ly": 12,
+      "anchor": "end"
+     },
+     {
+      "t": "fort",
+      "x": 62,
+      "y": 30,
+      "label": "Douaumont",
+      "lx": 58,
+      "ly": 30,
+      "anchor": "end"
+     },
+     {
+      "t": "fort",
+      "x": 78,
+      "y": 36,
+      "label": "Vaux",
+      "lx": 78,
+      "ly": 41,
+      "anchor": "middle"
+     },
+     {
+      "t": "town",
+      "x": 58,
+      "y": 38,
+      "label": "Fleury",
+      "lx": 56,
+      "ly": 41,
+      "anchor": "end"
+     },
+     {
+      "t": "fort",
+      "x": 64,
+      "y": 46,
+      "label": "Souville",
+      "lx": 61,
+      "ly": 47,
+      "anchor": "end"
+     },
+     {
+      "t": "hill",
+      "cx": 24,
+      "cy": 26,
+      "rx": 6,
+      "ry": 3,
+      "label": "Mort-Homme",
+      "lx": 24,
+      "ly": 21.5,
+      "anchor": "middle"
+     },
+     {
+      "t": "hill",
+      "cx": 12,
+      "cy": 36,
+      "rx": 5,
+      "ry": 3,
+      "label": "cote 304",
+      "lx": 12,
+      "ly": 42.5
+     },
+     {
+      "t": "road",
+      "d": "M2 70 C14 66 30 64 44 61",
+      "label": "Voie sacrée",
+      "lx": 14,
+      "ly": 63,
+      "from": 1
+     },
+     {
+      "t": "front",
+      "d": "M0 16 C20 14 40 18 60 18 C76 18 88 24 100 24",
+      "to": 0
+     },
+     {
+      "t": "front",
+      "d": "M0 18 C20 16 40 24 56 33 C66 36 82 30 100 30",
+      "from": 1,
+      "to": 1
+     },
+     {
+      "t": "front",
+      "d": "M0 30 C14 34 30 32 44 36 C52 40 66 42 80 41 C88 40 94 38 100 38",
+      "from": 2,
+      "to": 2
+     },
+     {
+      "t": "front",
+      "d": "M0 30 C14 34 30 32 44 38 C52 44 60 44 70 44 C84 42 94 40 100 40",
+      "from": 3,
+      "to": 3
+     },
+     {
+      "t": "front",
+      "d": "M0 22 C20 20 40 22 56 24 C70 26 86 26 100 26",
+      "from": 4
+     }
+    ],
+    "units": [
+     {
+      "id": "k5",
+      "side": "b",
+      "kind": "inf",
+      "label": "Ve armée (Kronprinz)",
+      "lp": "t"
+     },
+     {
+      "id": "ag",
+      "side": "b",
+      "kind": "inf",
+      "label": "Allemands, rive gauche",
+      "lp": "t"
+     },
+     {
+      "id": "frd",
+      "side": "a",
+      "kind": "inf",
+      "label": "Français, rive droite",
+      "lp": "r"
+     },
+     {
+      "id": "frg",
+      "side": "a",
+      "kind": "inf",
+      "label": "Français, rive gauche",
+      "lp": "b"
+     },
+     {
+      "id": "pet",
+      "side": "a",
+      "kind": "inf",
+      "label": "renforts (Pétain)",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "man",
+      "side": "a",
+      "kind": "inf",
+      "label": "Nivelle, Mangin",
+      "lp": "r"
+     }
+    ],
+    "phases": [
+     {
+      "label": "21 février",
+      "pos": {
+       "k5": [
+        64,
+        7
+       ],
+       "frd": [
+        66,
+        20
+       ],
+       "frg": [
+        22,
+        32
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          60,
+          9
+         ],
+         [
+          64,
+          17
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          69,
+          9
+         ],
+         [
+          70,
+          16
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Douaumont, Voie sacrée",
+      "pos": {
+       "k5": [
+        64,
+        25
+       ],
+       "frd": [
+        70,
+        46
+       ],
+       "frg": [
+        22,
+        32
+       ],
+       "pet": [
+        30,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          63,
+          12
+         ],
+         [
+          62,
+          23
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          8,
+          68
+         ],
+         [
+          38,
+          61
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Mort-Homme, fort de Vaux",
+      "pos": {
+       "k5": [
+        72,
+        30
+       ],
+       "ag": [
+        14,
+        14
+       ],
+       "frd": [
+        66,
+        50
+       ],
+       "frg": [
+        22,
+        44
+       ],
+       "pet": [
+        30,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          15,
+          17
+         ],
+         [
+          20,
+          25
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          74,
+          32
+         ],
+         [
+          77,
+          34
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Fleury, Souville",
+      "pos": {
+       "k5": [
+        64,
+        40
+       ],
+       "ag": [
+        16,
+        34
+       ],
+       "frd": [
+        66,
+        50
+       ],
+       "frg": [
+        22,
+        44
+       ],
+       "pet": [
+        30,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          62,
+          32
+         ],
+         [
+          63,
+          37
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          64,
+          48
+         ],
+         [
+          63,
+          43
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Reprise des forts",
+      "pos": {
+       "k5": [
+        70,
+        14
+       ],
+       "ag": [
+        18,
+        12
+       ],
+       "frd": [
+        66,
+        50
+       ],
+       "frg": [
+        22,
+        32
+       ],
+       "man": [
+        68,
+        33
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          64,
+          42
+         ],
+         [
+          62,
+          33
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          71,
+          40
+         ],
+         [
+          77,
+          37.5
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          68,
+          28
+         ],
+         [
+          70,
+          18
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Date de fin : non précisée au jour près dans les passages lus (voir « Date et lieu »).",
+    "Intention de Falkenhayn (« saigner à blanc ») : contestée par Holger Afflerbach (Wikipédia).",
+    "Lignes de front : tracés approximatifs, aucune carte de référence consultée.",
+    "Pertes : plusieurs estimations, chiffres d'époque surévalués."
+   ],
+   "sources": [
+    "univ-verdun",
+    "wp-verdun"
+   ],
+   "notConsulted": [
+    "Holger Afflerbach (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "somme",
+   "name": "Bataille de la Somme",
+   "short": "La Somme",
+   "year": 1916,
+   "month": 7,
+   "date": "1er juillet – novembre 1916",
+   "dateNote": "Du 1er juillet au 13 novembre selon Universalis ; Wikipédia parle de 141 jours, soit jusque vers le 18 novembre.",
+   "epoque": "xxe",
+   "types": [
+    "france"
+   ],
+   "result": "indecise",
+   "resultLabel": "Issue indécise",
+   "place": {
+    "label": "Entre Albert, Bapaume et Péronne, Somme",
+    "lat": 49.99,
+    "lon": 2.8,
+    "dept": "80",
+    "deptName": "Somme",
+    "region": "hdf",
+    "regionName": "Hauts-de-France"
+   },
+   "placeSources": [
+    "wp-somme"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Alliés (France, Royaume-Uni)",
+     "color": "blue",
+     "leaders": [
+      "Joffre",
+      "Foch",
+      "Fayolle",
+      "Haig",
+      "Rawlinson"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Empire allemand",
+     "color": "red",
+     "leaders": [
+      "Fritz von Below",
+      "Max von Gallwitz"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-somme"
+   ],
+   "strength": "Pertes, selon Wikipédia : 420 000 Britanniques, 203 000 Français, au moins 437 000 Allemands ; Universalis donne 420 000 Britanniques, 195 000 Français et 650 000 Allemands. Les chiffres varient selon les sources. Le 1er juillet, les Britanniques perdent à eux seuls environ 58 000 hommes, dont 19 240 morts.",
+   "strengthSources": [
+    "wp-somme",
+    "univ-somme"
+   ],
+   "summary": "Du 1er juillet à novembre 1916, Britanniques et Français attaquent les lignes allemandes au nord et au sud de la Somme. Après une guerre d'usure de cinq mois, les Alliés n'ont avancé que d'une dizaine de kilomètres : la bataille, très meurtrière, est sans vainqueur.",
+   "summarySources": [
+    "wp-somme",
+    "univ-somme"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Une offensive réduite par Verdun",
+     "text": "Joffre prévoyait une grande offensive pour 1916. L'attaque allemande sur Verdun réduit la part française : les Britanniques deviennent l'élément principal et il ne s'agit plus de percer mais d'« user l'ennemi ». Une semaine de bombardement précède l'assaut.",
+     "sources": [
+      "wp-somme",
+      "univ-somme"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Le 1er juillet",
+     "text": "Pour les Britanniques, au nord du fleuve, c'est une catastrophe : environ 58 000 hommes hors de combat, dont 19 240 morts. Au sud, les Français atteignent leurs objectifs.",
+     "sources": [
+      "wp-somme",
+      "univ-somme"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "L'été de l'usure",
+     "text": "Les Britanniques prennent La Boisselle, Mametz et Pozières ; la 6e armée française de Fayolle progresse de dix kilomètres par endroits et fait 12 000 prisonniers. Les combats tournent à la guerre d'usure.",
+     "sources": [
+      "wp-somme",
+      "univ-somme"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 3,
+     "title": "Les premiers chars",
+     "text": "En septembre, les Britanniques engagent pour la première fois des chars d'assaut, les Mark I, avec un succès limité. Fin septembre, une offensive commune prend Combles et Thiepval.",
+     "sources": [
+      "wp-somme",
+      "univ-somme"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 4,
+     "title": "L'arrêt dans la boue",
+     "text": "En novembre, les Britanniques prennent Beaumont-Hamel, puis la pluie et la boue arrêtent les offensives. Les Alliés ont avancé d'environ 12 km au nord du fleuve et 8 km au sud ; Bapaume et Péronne ne sont pas atteintes. La bataille a toutefois soulagé Verdun.",
+     "sources": [
+      "wp-somme",
+      "univ-somme"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (front nord-sud proche de la Somme, Britanniques au nord du fleuve, Français de part et d'autre, objectifs Bapaume et Péronne, avance de 12 km au nord et 8 km au sud) et la notice Universalis. Tracé des lignes de front successives : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-somme",
+     "univ-somme"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M0 52 C24 50 46 54 66 50 C80 48 90 54 100 52",
+      "label": "la Somme",
+      "lx": 74,
+      "ly": 47,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 12,
+      "y": 26,
+      "label": "Albert",
+      "lx": 12,
+      "ly": 22
+     },
+     {
+      "t": "town",
+      "x": 88,
+      "y": 14,
+      "label": "Bapaume",
+      "lx": 88,
+      "ly": 10
+     },
+     {
+      "t": "town",
+      "x": 88,
+      "y": 56,
+      "label": "Péronne",
+      "lx": 88,
+      "ly": 62
+     },
+     {
+      "t": "front",
+      "d": "M34 0 C32 14 36 30 32 42 C30 52 34 60 32 70",
+      "to": 0
+     },
+     {
+      "t": "front",
+      "d": "M34 0 C32 14 36 30 34 42 C40 52 44 60 42 70",
+      "from": 1,
+      "to": 1
+     },
+     {
+      "t": "front",
+      "d": "M40 0 C40 14 46 30 46 42 C52 50 54 60 52 70",
+      "from": 2,
+      "to": 2
+     },
+     {
+      "t": "front",
+      "d": "M46 0 C48 14 52 30 52 42 C56 50 58 60 56 70",
+      "from": 3
+     }
+    ],
+    "units": [
+     {
+      "id": "gb",
+      "side": "a",
+      "kind": "inf",
+      "label": "Britanniques",
+      "lp": "t"
+     },
+     {
+      "id": "fr",
+      "side": "a",
+      "kind": "inf",
+      "label": "Français",
+      "lp": "b"
+     },
+     {
+      "id": "tk",
+      "side": "a",
+      "kind": "cav",
+      "label": "chars Mark I",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "art",
+      "side": "a",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "de1",
+      "side": "b",
+      "kind": "inf",
+      "label": "IIe armée allemande",
+      "lp": "t"
+     },
+     {
+      "id": "de2",
+      "side": "b",
+      "kind": "inf",
+      "label": "Allemands",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Une semaine de bombardement",
+      "pos": {
+       "gb": [
+        22,
+        30
+       ],
+       "fr": [
+        22,
+        58
+       ],
+       "art": [
+        14,
+        42
+       ],
+       "de1": [
+        46,
+        22
+       ],
+       "de2": [
+        44,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          18,
+          40
+         ],
+         [
+          40,
+          28
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          18,
+          44
+         ],
+         [
+          40,
+          56
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le 1er juillet",
+      "pos": {
+       "gb": [
+        26,
+        28
+       ],
+       "fr": [
+        36,
+        60
+       ],
+       "de1": [
+        46,
+        22
+       ],
+       "de2": [
+        52,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          26
+         ],
+         [
+          31,
+          22
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          58
+         ],
+         [
+          38,
+          60
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Juillet-septembre",
+      "pos": {
+       "gb": [
+        34,
+        26
+       ],
+       "fr": [
+        44,
+        58
+       ],
+       "de1": [
+        54,
+        22
+       ],
+       "de2": [
+        62,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          28
+         ],
+         [
+          38,
+          24
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          38,
+          60
+         ],
+         [
+          48,
+          58
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Les premiers chars",
+      "pos": {
+       "gb": [
+        40,
+        24
+       ],
+       "tk": [
+        44,
+        34
+       ],
+       "fr": [
+        48,
+        56
+       ],
+       "de1": [
+        60,
+        22
+       ],
+       "de2": [
+        66,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          42,
+          36
+         ],
+         [
+          50,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          58
+         ],
+         [
+          52,
+          54
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'arrêt en novembre",
+      "pos": {
+       "gb": [
+        40,
+        18
+       ],
+       "fr": [
+        48,
+        56
+       ],
+       "de1": [
+        62,
+        18
+       ],
+       "de2": [
+        68,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          38,
+          12
+         ],
+         [
+          44,
+          8
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Dates : 13 novembre (Universalis) ou vers le 18 novembre (Wikipédia, 141 jours).",
+    "Lignes de front : tracés approximatifs, aucune carte de référence consultée ; l'avance (12 km au nord, 8 km au sud selon Wikipédia, environ 8 km selon Universalis) n'est pas à l'échelle.",
+    "Date exacte du premier engagement des chars : absente des passages lus (« septembre » selon Universalis).",
+    "Pertes : les chiffres varient selon les sources."
+   ],
+   "sources": [
+    "wp-somme",
+    "univ-somme"
+   ],
+   "notConsulted": []
+  },
+  {
+   "id": "normandie",
+   "name": "Débarquement de Normandie",
+   "short": "Débarquement",
+   "year": 1944,
+   "month": 6,
+   "date": "6 juin 1944",
+   "dateNote": "Parachutages dans la nuit du 5 au 6 juin, débarquements le matin du 6 (Wikipédia, Universalis).",
+   "epoque": "xxe",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire alliée",
+   "place": {
+    "label": "Côtes du Calvados et de la Manche (Cotentin), Normandie",
+    "lat": 49.34,
+    "lon": -0.62,
+    "dept": "14",
+    "deptName": "Calvados",
+    "region": "nor",
+    "regionName": "Normandie",
+    "note": "La plage d'Utah et Sainte-Mère-Église sont dans la Manche (50), les autres plages dans le Calvados (14)."
+   },
+   "placeSources": [
+    "wp-debarquement",
+    "univ-normandie"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Alliés (dont Français libres)",
+     "color": "blue",
+     "leaders": [
+      "Eisenhower",
+      "Montgomery",
+      "Philippe Kieffer (commando français)"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Allemagne nazie",
+     "color": "red",
+     "leaders": [
+      "Rommel",
+      "von Rundstedt"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-debarquement",
+    "univ-normandie"
+   ],
+   "strength": "Environ 156 000 soldats alliés débarqués ou parachutés le 6 juin. Pertes alliées : environ 12 000 tués, blessés et disparus (Universalis), dont au moins 4 400 tués selon Wikipédia ; environ 2 200 civils tués, surtout par les bombardements alliés.",
+   "strengthSources": [
+    "univ-normandie",
+    "wp-debarquement"
+   ],
+   "summary": "Le 6 juin 1944, environ 156 000 soldats alliés débarquent ou sont parachutés en Normandie, sur cinq plages entre le Cotentin et l'Orne. Le soir, les Alliés tiennent une tête de pont : c'est le début de la bataille de Normandie et de la libération de la France.",
+   "summarySources": [
+    "univ-normandie",
+    "wp-debarquement"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Overlord",
+     "text": "L'opération Neptune est la phase d'assaut d'Overlord, commandée par Eisenhower. L'opération Fortitude fait croire aux Allemands à un débarquement dans le Pas-de-Calais. Côté allemand, Rommel et von Rundstedt ne s'accordent pas sur la stratégie, et le mur de l'Atlantique a d'innombrables lacunes.",
+     "sources": [
+      "wp-debarquement"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "La nuit des parachutistes",
+     "text": "Dans la nuit du 5 au 6 juin, trois divisions aéroportées protègent les flancs : les Américains derrière Utah et vers Sainte-Mère-Église, les Britanniques sur les ponts de l'Orne et à la batterie de Merville. Dispersés à l'atterrissage, ils atteignent leurs principaux objectifs.",
+     "sources": [
+      "univ-normandie",
+      "wp-debarquement"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "6 h 30 : Utah et Omaha",
+     "text": "Les Américains touchent terre à Utah, où les défenses sont vite submergées, et à Omaha. Là, les bombardements ont été inefficaces et la plupart des chars amphibies ont coulé : les premières vagues sont décimées. Les rangers escaladent la pointe du Hoc.",
+     "sources": [
+      "univ-normandie"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 3,
+     "title": "7 h 25 : Gold, Juno, Sword",
+     "text": "Les Britanniques débarquent à Gold et à Sword, où les commandos français de Kieffer sont engagés, et les Canadiens à Juno. Aidés de blindés spéciaux, les Britanniques progressent assez vite ; à Juno, les récifs et les défenses des villages compliquent l'avance.",
+     "sources": [
+      "univ-normandie",
+      "wp-debarquement"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 4,
+     "title": "La tête de pont",
+     "text": "Le soir, les Alliés ont pris pied en Normandie, pour environ 12 000 tués, blessés et disparus, la moitié de ce qui était prévu. Bayeux est libérée le lendemain, mais Caen ne l'est qu'à partir du 9 juillet : la bataille de Normandie commence.",
+     "sources": [
+      "univ-normandie",
+      "wp-debarquement"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article de Jean-Luc Leleu (Universalis) et l'article Wikipédia (ordre des plages d'ouest en est, heures des débarquements, zones de parachutage). Trait de côte, distances et progression à l'intérieur des terres : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "univ-normandie",
+     "wp-debarquement"
+    ],
+    "terrain": [
+     {
+      "t": "sea",
+      "d": "M0 0H100V30 C90 31 80 30 70 31 C60 32 50 31 40 32 C30 33 24 32 20 34 C18 26 18 14 16 0Z"
+     },
+     {
+      "t": "sea",
+      "d": "M0 0H12 C12 20 10 40 0 46Z"
+     },
+     {
+      "t": "plain",
+      "x": 40,
+      "y": 4,
+      "label": "Manche (mer)"
+     },
+     {
+      "t": "plain",
+      "x": 19,
+      "y": 38,
+      "label": "Utah"
+     },
+     {
+      "t": "plain",
+      "x": 32,
+      "y": 38.5,
+      "label": "Omaha"
+     },
+     {
+      "t": "plain",
+      "x": 48,
+      "y": 38,
+      "label": "Gold"
+     },
+     {
+      "t": "plain",
+      "x": 62,
+      "y": 38,
+      "label": "Juno"
+     },
+     {
+      "t": "plain",
+      "x": 81,
+      "y": 37.5,
+      "label": "Sword"
+     },
+     {
+      "t": "town",
+      "x": 26,
+      "y": 33,
+      "label": "pointe du Hoc",
+      "lx": 26,
+      "ly": 30,
+      "to": 1
+     },
+     {
+      "t": "town",
+      "x": 8,
+      "y": 59,
+      "label": "Sainte-Mère-Église",
+      "lx": 3,
+      "ly": 64,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 46,
+      "y": 48,
+      "label": "Bayeux",
+      "lx": 46,
+      "ly": 53
+     },
+     {
+      "t": "town",
+      "x": 76,
+      "y": 60,
+      "label": "Caen",
+      "lx": 73,
+      "ly": 61,
+      "anchor": "end"
+     },
+     {
+      "t": "river",
+      "d": "M84 31 C82 42 86 54 82 70",
+      "label": "l'Orne",
+      "lx": 87,
+      "ly": 66,
+      "anchor": "start"
+     }
+    ],
+    "units": [
+     {
+      "id": "pus",
+      "side": "a",
+      "kind": "cav",
+      "label": "paras américains",
+      "lp": "b"
+     },
+     {
+      "id": "pgb",
+      "side": "a",
+      "kind": "cav",
+      "label": "paras britanniques",
+      "lp": "b"
+     },
+     {
+      "id": "utah",
+      "side": "a",
+      "kind": "ship",
+      "label": "Américains",
+      "lp": "t"
+     },
+     {
+      "id": "omaha",
+      "side": "a",
+      "kind": "ship",
+      "label": "Américains",
+      "lp": "t"
+     },
+     {
+      "id": "gold",
+      "side": "a",
+      "kind": "ship",
+      "label": "Britanniques",
+      "lp": "t"
+     },
+     {
+      "id": "juno",
+      "side": "a",
+      "kind": "ship",
+      "label": "Canadiens",
+      "lp": "t"
+     },
+     {
+      "id": "sword",
+      "side": "a",
+      "kind": "ship",
+      "label": "Britanniques, Kieffer",
+      "lp": "t"
+     },
+     {
+      "id": "d1",
+      "side": "b",
+      "kind": "inf",
+      "label": "défenses",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "d2",
+      "side": "b",
+      "kind": "inf",
+      "label": "défenses",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "d3",
+      "side": "b",
+      "kind": "inf",
+      "label": "défenses",
+      "lp": "b",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "La flotte en route",
+      "pos": {
+       "utah": [
+        26,
+        12
+       ],
+       "omaha": [
+        38,
+        20
+       ],
+       "gold": [
+        52,
+        12
+       ],
+       "juno": [
+        64,
+        20
+       ],
+       "sword": [
+        80,
+        12
+       ],
+       "d1": [
+        20,
+        41
+       ],
+       "d2": [
+        36,
+        43
+       ],
+       "d3": [
+        66,
+        43
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Parachutages de nuit",
+      "pos": {
+       "utah": [
+        26,
+        12
+       ],
+       "omaha": [
+        38,
+        20
+       ],
+       "gold": [
+        52,
+        12
+       ],
+       "juno": [
+        64,
+        20
+       ],
+       "sword": [
+        80,
+        12
+       ],
+       "d1": [
+        20,
+        41
+       ],
+       "d2": [
+        36,
+        43
+       ],
+       "d3": [
+        66,
+        43
+       ],
+       "pus": [
+        10,
+        49
+       ],
+       "pgb": [
+        86,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          4,
+          20
+         ],
+         [
+          11,
+          42
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          92,
+          20
+         ],
+         [
+          87,
+          40
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Utah et Omaha",
+      "pos": {
+       "utah": [
+        22,
+        28
+       ],
+       "omaha": [
+        36,
+        30
+       ],
+       "gold": [
+        52,
+        12
+       ],
+       "juno": [
+        64,
+        20
+       ],
+       "sword": [
+        80,
+        12
+       ],
+       "d1": [
+        20,
+        41,
+        "out"
+       ],
+       "d2": [
+        36,
+        43
+       ],
+       "d3": [
+        66,
+        43
+       ],
+       "pus": [
+        10,
+        49
+       ],
+       "pgb": [
+        86,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          26,
+          16
+         ],
+         [
+          22,
+          24
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          38,
+          23
+         ],
+         [
+          36,
+          27
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Gold, Juno, Sword",
+      "pos": {
+       "utah": [
+        20,
+        30
+       ],
+       "omaha": [
+        33,
+        32
+       ],
+       "gold": [
+        48,
+        31
+       ],
+       "juno": [
+        62,
+        31
+       ],
+       "sword": [
+        81,
+        31
+       ],
+       "d1": [
+        20,
+        41,
+        "out"
+       ],
+       "d2": [
+        36,
+        43
+       ],
+       "d3": [
+        66,
+        43
+       ],
+       "pus": [
+        10,
+        49
+       ],
+       "pgb": [
+        86,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          52,
+          16
+         ],
+         [
+          50,
+          27
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          64,
+          23
+         ],
+         [
+          63,
+          27
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          80,
+          16
+         ],
+         [
+          80,
+          27
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Têtes de pont le soir",
+      "pos": {
+       "utah": [
+        20,
+        30
+       ],
+       "omaha": [
+        33,
+        32
+       ],
+       "gold": [
+        48,
+        31
+       ],
+       "juno": [
+        62,
+        31
+       ],
+       "sword": [
+        81,
+        31
+       ],
+       "d1": [
+        20,
+        41,
+        "out"
+       ],
+       "d2": [
+        34,
+        48,
+        "out"
+       ],
+       "d3": [
+        66,
+        50,
+        "out"
+       ],
+       "pus": [
+        10,
+        49
+       ],
+       "pgb": [
+        86,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          48,
+          38
+         ],
+         [
+          46,
+          45
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Profondeur des têtes de pont le soir du 6 juin : non décrite dans les passages lus ; le schéma n'est pas à l'échelle.",
+    "Position et réaction des divisions blindées allemandes : non décrites dans les sources lues, non cartographiées.",
+    "Pertes : l'estimation initiale (10 000 pertes, 2 500 tués) a été revue à la hausse (Wikipédia)."
+   ],
+   "sources": [
+    "univ-normandie",
+    "wp-debarquement"
+   ],
+   "notConsulted": [
+    "Histoire officielle britannique (citée par Wikipédia pour les effectifs)"
    ]
   }
  ]

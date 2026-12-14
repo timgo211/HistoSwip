@@ -101,6 +101,13 @@
 .tac-water { fill: #D5E2E5; stroke: #9DB4BE; stroke-width: .4; }
 .tac-hill { fill: url(#tac-hatch); stroke: #CDBF9F; stroke-width: .5; }
 .tac-town { fill: var(--ink-2); }
+.tac-fort { fill: var(--surface); stroke: var(--ink); stroke-width: .5; }
+.tac-wood { fill: #DDE3C8; stroke: #B9C29C; stroke-width: .5; stroke-dasharray: 1 .7; }
+.tac-sea { fill: #DCE7EA; }
+.tac-landp { fill: #F7F1E4; stroke: #B8C9CE; stroke-width: .5; }
+.tac-road { fill: none; stroke: #C9B99A; stroke-width: .9; stroke-dasharray: 1.6 .9; }
+.tac-front { fill: none; stroke: var(--ink); stroke-width: .7; stroke-dasharray: 1.2 .6 .3 .6; opacity: .75; }
+.tac-t { transition: opacity .6s; }
 .tac-bridge { stroke: var(--ink); stroke-width: .9; fill: none; }
 .tac-line { fill: none; stroke: var(--camp-red); stroke-width: .7; stroke-dasharray: .012 .008; opacity: .7; transition: opacity .6s; }
 .tac-line.outer { stroke-dasharray: .006 .006; }
@@ -120,11 +127,13 @@
   animation: tac-head .3s ease-out both; animation-delay: calc(1.05s + var(--i) * .18s); }
 .tac-arrow.retreat .tac-arrow-line { stroke-dasharray: .03 .025; animation-name: tac-fade; stroke-width: .9; }
 .tac-arrow.retreat { opacity: .85; }
+.tac-arrow.fire .tac-arrow-line { stroke-dasharray: .015 .03; stroke-width: .6; animation-name: tac-fade; }
+.tac-arrow.fire .tac-arrow-head { stroke-width: .6; }
 @keyframes tac-draw { from { stroke-dashoffset: 1; } }
 @keyframes tac-fade { from { opacity: 0; } }
 @keyframes tac-head { from { opacity: 0; } }
 /* Sans animation (étape ouverte directement, ou prefers-reduced-motion) : état final immédiat */
-#bat-tac.no-anim .tac-u, #bat-tac.no-anim .tac-line, #bat-tac.no-anim .tac-label { transition: none; }
+#bat-tac.no-anim .tac-u, #bat-tac.no-anim .tac-t, #bat-tac.no-anim .tac-line, #bat-tac.no-anim .tac-label { transition: none; }
 #bat-tac.no-anim .tac-arrow-line, #bat-tac.no-anim .tac-arrow-head { animation: none; }
 .bat-thumb .tac-unit, .bat-thumb rect.side-blue, .bat-thumb rect.side-red { fill: var(--c); stroke: none; }
 .bat-thumb rect.is-out { opacity: .4; }

@@ -7,7 +7,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
 - **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 10 cartes chacun) et 5 territoires d'outre-mer, soit 775 cartes, dont 398 quiz.
-- **Batailles** (lot 1) : carte du monde des grandes batailles, avec 3 batailles pilotes (Alésia, Bouvines, Austerlitz) racontées en 5 étapes et animées sur un schéma tactique.
+- **Batailles** (lots 1 et 2) : carte du monde des grandes batailles, avec 13 batailles, d'Alésia au Débarquement, racontées en 5 étapes et animées sur un schéma tactique.
 - Au total, 903 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
@@ -81,16 +81,16 @@ XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une
 - Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`.
 - Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les territoires d'outre-mer ont en plus `code` et `status`, et pas de départements. Les cartes ont le même format que `data/main.json`.
 
-## Onglet Batailles (lot 1)
+## Onglet Batailles (lots 1 et 2)
 
-Les grandes batailles de l'histoire de France, sur une carte du monde. Lot 1 : 3 batailles pilotes, une par époque (Alésia, Bouvines, Austerlitz). Les lots 2 et 3 porteront le total à une vingtaine.
+Les grandes batailles de l'histoire de France, sur une carte du monde. Lot 1 : 3 batailles pilotes (Alésia, Bouvines, Austerlitz). Lot 2 : Azincourt, Marignan, Rocroi, Fontenoy, Valmy, Trafalgar, Waterloo, Verdun, la Somme, le Débarquement de Normandie. Le lot 3 portera le total à une vingtaine.
 
 ### Naviguer dans l'onglet Batailles
 
 1. Touchez **Batailles** dans la barre du bas. La carte s'ouvre sur l'Europe ; les boutons **France / Europe / Monde** recadrent la carte. Glissez pour la déplacer, pincez (ou molette) pour zoomer.
 2. **Filtres** : époque, type, résultat. Les choix d'un même groupe s'additionnent (Antiquité *ou* Moyen Âge), les groupes se combinent (Antiquité *et* Défaite). Le nombre de batailles concernées est affiché sur chaque filtre.
 3. **Carte / Liste** : la liste donne les batailles dans l'ordre chronologique, avec une vignette du schéma final et le pourcentage d'étapes lues.
-4. Touchez un marqueur : la carte zoome sur le lieu, puis la fiche s'ouvre.
+4. Touchez un marqueur : la carte zoome sur le lieu, puis la fiche s'ouvre. Si plusieurs marqueurs se touchent (nord de la France en vue Europe ou Monde), le premier toucher zoome sur le groupe ; touchez ensuite le marqueur voulu. Les noms qui se chevaucheraient sont masqués et réapparaissent en zoomant.
 5. **Fiche** : nom, date, lieu, camps (bleu pour le camp qui incarnera la France, gaulois puis français selon les époques, rouge pour l'adversaire), résultat (du point de vue de ce même camp), puis le schéma tactique et le récit. **‹ ›**, les points ou un glissement horizontal sur le schéma ou le texte font passer d'une étape à l'autre. **▶ Lecture automatique** enchaîne les étapes toutes les 8 secondes et s'arrête au premier geste. Sous le récit : tracé et sources du schéma, résumé, date et lieu, camps, effectifs, points incertains non cartographiés, sources.
 6. **Lien croisé** : sur la fiche, le bouton 📍 ouvre la région et le département concernés dans l'onglet Régions. Dans l'onglet Régions, une région qui contient une bataille affiche « ⚔️ Bataille associée : … », qui ouvre la fiche ; la flèche retour ramène à la région.
 
@@ -102,7 +102,7 @@ UX choisie pour le récit : au clic, parce que chaque étape demande de lire 2-3
 
 - **A, ambiance** : marqueurs qui pulsent, apparition en fondu du nom, de la date et des camps, teinte d'époque (vignette, en-tête, filtres).
 - **B, récit** : 5 étapes (contexte, déroulement, issue, conséquences), 2-3 phrases et une source chacune.
-- **C, tactique** : carte locale schématique (rivières, collines, villages, lignes) ; à chaque étape, les troupes glissent vers leur nouvelle position et les flèches de mouvement se dessinent. Les unités vaincues, prises ou en fuite passent en pointillés. La mention « Reconstitution schématique à but pédagogique — les tracés ne sont pas à l'échelle et peuvent varier selon les sources. » est affichée sous chaque schéma.
+- **C, tactique** : carte locale schématique (rivières, collines, bois, villages, forts, routes, mer et côtes, lignes de front) ; à chaque étape, les troupes glissent vers leur nouvelle position et les flèches de mouvement se dessinent. Les unités vaincues, prises ou en fuite passent en pointillés. La mention « Reconstitution schématique à but pédagogique — les tracés ne sont pas à l'échelle et peuvent varier selon les sources. » est affichée sous chaque schéma.
 
 Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucune bibliothèque ni CDN. Avec **prefers-reduced-motion**, les marqueurs ne pulsent plus et chaque étape s'affiche directement dans son état final.
 
@@ -111,8 +111,9 @@ Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucun
 - `batailles-geo.json` : fond de carte du monde (Natural Earth 1:50m, domaine public), projection de Miller, simplifié (96 Ko). Régénération : `tools/build-batailles-geo.mjs` (voir l'en-tête du script).
 - `batailles.json` s'édite directement :
   - `epoques`, `types`, `results` : valeurs des filtres ; `sources` : toutes les références (`label`, `url`, `kind`) ;
-  - `battles[]` : `id`, `name`, `short`, `year`, `date`, `epoque`, `types[]`, `result`, `place` (`lat`, `lon`, `dept`, `region` pour le lien croisé), `sides[]` (`color` : `blue` ou `red`), `summary`, `strength`, `steps[]` (`kind`, `title`, `text`, `sources[]`, `phase`), `tactical`, `uncertain[]`, `sources[]`, `notConsulted[]` ;
-  - `tactical` : `basis` (d'où vient le tracé), `terrain[]` (`river`, `hill`, `water`, `line`, `town`, `bridge`, `plain`), `units[]` (`inf`, `cav`, `camp`), `phases[]` avec `pos` (`id: [x, y]` ou `[x, y, "out"]`, dans une boîte de 100 × 70) et `arrows[]` (`side`, `pts`, `kind` : `move` ou `retreat`).
+  - `battles[]` : `id`, `name`, `short`, `year`, `month` (départage deux batailles de la même année dans la liste), `date`, `epoque`, `types[]`, `result`, `place` (`lat`, `lon`, `dept`, `region` pour le lien croisé), `sides[]` (`color` : `blue` ou `red`), `summary`, `strength`, `steps[]` (`kind`, `title`, `text`, `sources[]`, `phase`), `tactical`, `uncertain[]`, `sources[]`, `notConsulted[]` ;
+  - `tactical` : `basis` (d'où vient le tracé), `terrain[]` (`river`, `hill`, `wood`, `water`, `sea`, `land`, `road`, `front`, `line`, `town`, `fort`, `bridge`, `plain` ; `from` / `to` limitent un élément à certaines phases, par exemple les lignes de front successives), `units[]` (`inf`, `cav`, `art` pour l'artillerie, `ship` pour un navire ou une flotte, `camp`), `phases[]` avec `pos` (`id: [x, y]` ou `[x, y, "out"]`, dans une boîte de 100 × 70) et `arrows[]` (`side`, `pts`, `kind` : `move`, `retreat` ou `fire` pour un tir).
+- `SOURCES.md` (section Batailles et ligne du tableau) se régénère avec `node tools/build-batailles-sources.mjs`.
 - Une unité absente d'une phase est masquée. Les identifiants d'étape (`bat:<id>:<n>`) servent à la progression : ne pas les renommer.
 
 ## Installer en local
