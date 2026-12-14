@@ -10,11 +10,11 @@ Environnement de l'audit : Chromium 1243 sans interface (Playwright), Pixel 7 é
 
 ## Résumé exécutif
 
-- **Score global : 3,9/5.** Application saine : 0 faille XSS, 0 erreur JavaScript, 0 fuite mémoire, 60 images/s sur 8 écrans sur 9 avec le CPU bridé ×6, 6 suites de tests vertes + 1 nouvelle.
+- **Score global : 3,9/5.** Application saine : 0 faille XSS, 0 erreur JavaScript, 0 fuite mémoire, 60 images/s sur 8 écrans sur 9 avec le CPU bridé ×6, 7 suites de tests vertes, dont 1 nouvelle.
 - **2 problèmes critiques, corrigés dans cette PR** : le focus clavier se perdait à l'ouverture d'une fiche Personnage ; une date fausse dans la Carte (Lille « conquise en 1668 » au lieu de 1667).
 - **9 problèmes majeurs** (V2) : décalage de mise en page au chargement (CLS 0,52), polices Google bloquantes, nom accessible différent du texte visible (902 boutons), un seul `main` et un seul `h1` pour toute l'app, Échap sans effet, carte des batailles à contrôles imbriqués, iOS, Safari et Firefox non testés, appareil Android à reconfirmer, documentation à compléter.
-- **13 problèmes mineurs.**
-- **Liens** : voir section D (Wikimedia ralentit fortement l'IP partagée, une partie des domaines est bloquée par le réseau de l'audit).
+- **14 problèmes mineurs.**
+- **Liens** : 0 lien mort ; 532 liens testables sur 532 fonctionnent (100 %), et 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être testés depuis le réseau de l'audit.
 - **Priorités V2** : réserver la place des blocs de l'Accueil (CLS), auto-héberger les polices, aligner les `aria-label` sur le texte visible, ajouter Échap, tester sur iPhone et sous Firefox.
 
 ## Scores par section
@@ -24,8 +24,8 @@ Environnement de l'audit : Chromium 1243 sans interface (Playwright), Pixel 7 é
 | A. Accessibilité | 4/5 | ⚠️ | axe-core : 0 violation critique, 2 règles « sérieuses » (hors logo) ; focus visible 100 % ; Lighthouse 96 |
 | B. Performance | 3,5/5 | ⚠️ | Lighthouse Perf 94 / 73 / 73 (CLS), FCP 2,4-2,5 s ; 54-60 im/s à CPU ×6 ; 3,8 Mo de tas stable |
 | C. Compatibilité | 3/5 | ⚠️ | Chromium : 6 largeurs OK, barre à 5 onglets OK à 320 px ; iOS, Safari, Firefox et Android réel non testés |
-| D. Liens et sources | voir D | | |
-| E. Tests | 4,5/5 | ✅ | 6 suites vertes (575 vérifications) + `tests/parcours.js` (12) ; 5 parcours manuels OK |
+| D. Liens et sources | 4/5 | ✅ | 532 liens testables sur 532 fonctionnent ; 84 (14 %) non testables, bloqués par le réseau de l'audit |
+| E. Tests | 4,5/5 | ✅ | 6 suites vertes (577 vérifications) + `tests/parcours.js` (12) ; 5 parcours manuels OK |
 | F. Sécurité | 4,5/5 | ✅ | 0 exécution sur 79 727 textes piégés ; aucun secret ; une seule dépendance externe (Google Fonts) |
 | G. PWA | 4/5 | ✅ | Manifest complet, 0 erreur d'installabilité, mise à jour du cache vérifiée ; iOS non testé |
 | H. Relecture humaine | 4,5/5 | ✅ | 28 contenus relus, 1 erreur factuelle (corrigée), 0 faute de frappe |
@@ -65,6 +65,7 @@ Le cache passe de `histoswip-v19` (PR #26) à `histoswip-v20` pour que les appar
 11. README, section Tester : il parle encore du hors ligne « des trois onglets ».
 12. Le compteur « 30 figures de l'Histoire de France » de la tuile Personnages exclut Cro-Magnon (31 fiches) : cohérent avec le choix du lot 3, mais peut surprendre.
 13. Rangées de filtres (frise, Personnages, Lieux) : elles défilent horizontalement par conception, sans indice visuel de débordement à 320-414 px.
+14. 42 liens Wikipédia passent par une redirection (pages renommées) : à remplacer par l'adresse finale.
 
 ## Points forts
 
@@ -259,13 +260,33 @@ Seules les rangées de filtres débordent, à toutes les largeurs : elles défil
 
 ## D. Liens et sources
 
-<!-- liens:start -->
-(résultats en cours de collecte)
-<!-- liens:end -->
+Méthode : 616 URL uniques, extraites de `SOURCES.md` et de tous les `data/*.json`. Elles couvrent toutes les sources affichées sur les cartes et les fiches. Les pages Wikipédia et Commons sont vérifiées par l'API MediaWiki (existence de la page, redirection), par lots de 50, en respectant les pauses imposées par Wikimedia. Les autres sites sont interrogés directement.
+
+**Résultat : 532 liens testables sur 532 fonctionnent (100 %). 84 liens (14 %) n'ont pas pu être testés**, car le réseau de l'environnement d'audit bloque ces domaines. Ils ne sont ni morts ni vérifiés.
+
+| Domaine | Liens | Fonctionnels | Non testables (réseau de l'audit) |
+|---|---|---|---|
+| fr.wikipedia.org | 470 | 470 (dont 42 redirections) | 0 |
+| commons.wikimedia.org (pages des photos et portraits) | 62 | 62 | 0 |
+| www.universalis.fr, junior.universalis.fr | 17 | – | 17 |
+| www.legifrance.gouv.fr | 14 | – | 14 |
+| www.larousse.fr | 12 | – | 12 |
+| creativecommons.org (licences) | 8 | – | 8 |
+| memoire-esclavage.org | 5 | – | 5 |
+| www.insee.fr | 5 | – | 5 |
+| www.napoleon.org | 3 | – | 3 |
+| en.wikipedia.org | 3 | – | 3 |
+| 14 autres domaines (outre-mer.gouv.fr, herodote.net, prefectures-regions.gouv.fr, fr.wikisource.org, elysee.fr, conseil-constitutionnel.fr, retronews.fr…) | 17 | – | 17 |
+
+- **Liens morts : 0** parmi les liens testés. **Sites disparus : aucun détecté** (les 84 liens non testés restent à vérifier depuis un autre réseau).
+- **Images Wikimedia** : les 62 pages Commons existent toujours. Les 62 images de l'app sont des copies locales en WEBP : aucune ne dépend de Wikimedia à l'affichage.
+- **Redirections** : 42 liens Wikipédia passent par une redirection (page renommée, ex. « Carolingien » → « Carolingiens »). Ils fonctionnent ; les mettre à jour est un mineur (n° 14).
+- **Liens internes** : les 187 liens de la frise sont ouverts un par un par `tests/frise.js`. Les liens croisés Personnages ↔ Lieux ↔ Batailles ↔ Régions sont testés par `tests/personnages.js` et `tests/lieux.js`. Tous fonctionnent.
+- Au premier passage, 66 URL contenant des parenthèses avaient été coupées par l'outil d'extraction et apparaissaient « manquantes ». Elles ont été réextraites depuis le JSON et revérifiées : toutes fonctionnent.
 
 ## E. Tests
 
-### Suites existantes (toutes vertes le 14/12/2026)
+### Suites existantes (toutes vertes le 14/12/2026, relancées après la fusion de la PR #26)
 
 | Suite | Vérifications | Ce qu'elle couvre |
 |---|---|---|
@@ -274,7 +295,7 @@ Seules les rangées de filtres débordent, à toutes les largeurs : elles défil
 | `tests/theme-audio.js` | 137 | clair/sombre/auto, contrastes AA de tous les écrans, audio (synthèse simulée) |
 | `tests/frise.js` | 86 | données, ouverture des 187 liens, filtres, vue compacte, retour « ← Frise », 320 px, CPU ×6 |
 | `tests/personnages.js` | 66 | données, portraits, grille, filtres, fiche, liens croisés, 7 époques, hors ligne |
-| `tests/lieux.js` | 74 | données, crédits, photos, grille, filtres, fiche, liens croisés, frise inchangée, hors ligne |
+| `tests/lieux.js` | 76 | données, crédits, photos, grille, filtres, fiche, liens croisés, frise inchangée, hors ligne |
 | **`tests/parcours.js` (nouveau)** | 12 | voir ci-dessous |
 
 ### Parcours non couverts jusqu'ici, et tests ajoutés (`tests/parcours.js`)
@@ -353,7 +374,7 @@ Chaque contenu a été comparé à sa source. Les points douteux ont été véri
 | Lieux | Panthéon, 1758-1790, Mirabeau, Voltaire, Rousseau | ✅ |
 | Lieux | Château des ducs de Bretagne | ✅ |
 
-Bilan : 1 erreur factuelle sur 28 (corrigée), 2 imprécisions mineures, 0 faute de frappe. Les sources des 28 contenus pointent vers des pages existantes.
+Bilan : 1 erreur factuelle sur 28 (corrigée), 2 imprécisions mineures, 0 faute de frappe. Les sources Wikipédia des 28 contenus existent toutes ; leurs sources Larousse et Universalis n'ont pas pu être testées (section D).
 
 ## I. Documentation
 
