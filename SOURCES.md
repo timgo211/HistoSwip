@@ -7,12 +7,12 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Onglet | Cartes | dont quiz | Sources distinctes |
 |---|---:|---:|---:|
 | Accueil (15 périodes) | 128 | 84 | 73 |
-| Carte (infobulles, pas de cartes de quiz) | — | — | 75 |
+| Carte (infobulles, pas de cartes de quiz) | — | — | 90 |
 | Régions : vues d'ensemble des 13 régions | 130 | — | — |
-| Régions : 96 départements sur 96 | 597 | — | — |
+| Régions : 96 départements sur 96 | 601 | — | — |
 | Régions : outre-mer (5 territoires) | 40 | — | — |
-| **Régions, total** | **767** | **395** | **292** |
-| **Total des cartes** | **895** | **479** | |
+| **Régions, total** | **771** | **397** | **296** |
+| **Total des cartes** | **899** | **481** | |
 
 ### Accueil, par période
 
@@ -49,7 +49,7 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 | Hauts-de-France | 10 | 5 | 34 | 24 |
 | Île-de-France | 10 | 8 | 50 | 31 |
 | Normandie | 10 | 5 | 34 | 24 |
-| Nouvelle-Aquitaine | 10 | 12 | 73 | 42 |
+| Nouvelle-Aquitaine | 10 | 12 | 77 | 44 |
 | Occitanie | 10 | 13 | 78 | 44 |
 | Pays de la Loire | 10 | 5 | 30 | 20 |
 | Provence-Alpes-Côte d'Azur | 10 | 6 | 39 | 26 |
@@ -64,21 +64,21 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 Aucune de ces cases n'a été comblée par approximation. Elles restent vides dans l'app.
 
 - **Onglet Régions** : les 96 départements ont des cartes. Les Deux-Sèvres et les Bouches-du-Rhône ont été ajoutés le 14/12/2026.
-  - Deux-Sèvres : pas de carte sur Louis Tardy, car aucune source lue ne le rattache au département. Pas de carte non plus sur les comtes de Poitou, les guerres de Religion ou l'insurrection vendéenne, car les pages des Archives départementales citées n'ont pas pu être lues (JavaScript obligatoire).
+  - Deux-Sèvres, complété le 14/12/2026 : Louis Tardy (Wikipédia), comtes de Poitiers (Encyclopædia Universalis, notice « Poitou »), Niort ville protestante (Universalis Junior, « Niort »), « Vendée militaire » (Wikipédia, « Guerre de Vendée »). Le livre de Jean-Clément Martin, *La Vendée et la France*, n'a pas pu être consulté. La notice Universalis « Guerres de religion » ne cite pas le Poitou dans sa partie lisible.
 - **Outre-mer** :
   - chefs-lieux affichés d'après le Code officiel géographique de l'Insee : [Basse-Terre](https://www.insee.fr/fr/metadonnees/geographie/departement/971-guadeloupe), [Fort-de-France](https://www.insee.fr/fr/metadonnees/geographie/departement/972-martinique), [Cayenne](https://www.insee.fr/fr/metadonnees/geographie/departement/973-guyane), [Saint-Denis](https://www.insee.fr/fr/metadonnees/geographie/departement/974-la-reunion), [Mamoudzou](https://www.insee.fr/fr/metadonnees/geographie/departement/976-mayotte) ;
   - plus aucune case vide parmi celles signalées à l'étape 3.
 - **Onglet Carte, premiers préfets de 1800** :
-  - vides : Rhône, Nord ;
-  - partiels (nom connu, date exacte non confirmée) : Côte-d'Or, Ille-et-Vilaine, Liamone, Loire-Inférieure, Seine-Inférieure (Beugnot).
+  - vide : Nord. Charles Cochon de Lapparent n'est confirmé par aucune source comme préfet du Nord. Christophe Dieudonné n'est nommé que le 3 pluviôse an IX (1801), et son prédécesseur n'a pas été identifié ;
+  - Rhône : Raymond de Verninac Saint-Maur, nommé le 11 ventôse an VIII (Académie de Lyon). Champagny n'est pas le premier préfet du Rhône ;
+  - Seine-Inférieure : Beugnot, nommé le 11 ventôse an VIII, désormais confirmé ;
+  - partiels (nom connu, date exacte non confirmée) : Côte-d'Or (Guiraudet), Ille-et-Vilaine (Borie), Liamone (Galeazzini), Loire-Inférieure (Étienne-François Letourneur). napoleon.org ne cite pas ces départements.
   - Le jeu de données des Archives nationales sur data.gouv.fr n'a pas pu être téléchargé : l'hôte est bloqué par le réseau de travail.
 - **Onglet Carte, premiers préfets de région** :
   - vides : Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Corse, Grand Est, Normandie, Occitanie, Pays de la Loire ;
   - déduits d'une liste : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
   - partiel : Île-de-France.
-- **Onglet Carte, préfets de région en poste** :
-  - renseignés : Île-de-France (Georges-François Leclerc, depuis le 15 juin 2026) et Provence-Alpes-Côte d'Azur (Jacques Witkowski, depuis le 1er décembre 2025), d'après les sites des préfectures de région ;
-  - vides pour les 11 autres régions, dont les pages n'ont pas pu être lues (erreurs du site prefectures-regions.gouv.fr).
+- **Onglet Carte, préfets de région en poste** : les 13 sont renseignés. Pour l'Île-de-France et PACA, la source est le site de la préfecture de région. Pour les 11 autres, c'est le décret de nomination publié sur Légifrance (titre officiel), recoupé avec la liste de regions-et-departements.fr (mise à jour le 11/12/2026). Deux décrets sont postérieurs à la synchronisation de cette liste et l'emportent sur elle : Bretagne (Emmanuelle Dubée, 24 juin 2026) et Centre-Val de Loire (Pierre Ory, 25 novembre 2026, confirmé par Sud Radio). data.gouv.fr n'a pas été consulté, car l'hôte est bloqué.
 - **Faits écartés pour discordance entre sources** : Labienus (53 av. J.-C.), Empire allemand (« 18 juin 1871 »), chiffre de la traite à Nantes (1 427 ou 1 744), explosion d'Amiens (1944), saint Martin (346), bilan de la Bête du Gévaudan (« 88 à 124 » ou « un peu plus de 80 » : seul le second est retenu), réunion de l'Armagnac à la couronne (1481 ou 1589).
 - **Tranchés par Tim le 14/12/2026** : Clairvaux (1115), traité de Francfort (signé le 10 mai 1871, ratifié le 18 mai), Vienne (juin 1940 ; créée le 4 mars 1790 à partir du Poitou, de la Touraine et du Berry), Var (Toulon puis Draguignan ; insurrection de 1851 vaincue à Aups).
 
@@ -325,6 +325,21 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [Jacques-Olivier Boudon, « La création du corps préfectoral en l'an VIII », Revue du Souvenir napoléonien n° 428 (napoleon.org)](https://www.napoleon.org/histoire-des-2-empires/articles/la-creation-du-corps-prefectoral-en-lan-viii/)
 - [« Le préfet de la région d'Île-de-France, préfet de Paris en fonction », préfecture de région](https://www.prefectures-regions.gouv.fr/ile-de-france/Region-et-institutions/La-prefecture-de-Paris-et-d-Ile-de-France/Le-role-du-prefet/Le-prefet-de-la-region-d-Ile-de-France-prefet-de-Paris-en-fonction)
 - [« Le préfet et ses missions », préfecture de la région Provence-Alpes-Côte d'Azur](https://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/Region-et-institutions/Organisation-administrative-de-la-region/Le-prefet-et-ses-missions)
+- [Décret du 22 avril 2026 portant nomination du préfet de la région Auvergne-Rhône-Alpes – Étienne Guyot, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053930596)
+- [Décret du 8 avril 2026 portant nomination de la préfète de la région Bourgogne-Franche-Comté – Violaine Demaret, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053777748)
+- [Décret du 24 juin 2026 portant nomination de la préfète de la région Bretagne – Emmanuelle Dubée, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054306137)
+- [Décret du 25 novembre 2026 portant nomination du préfet de la région Centre-Val de Loire – Pierre Ory, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055144793)
+- [Décret du 23 juillet 2025 portant nomination du préfet de la région Corse – Éric Jalon, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051949832)
+- [Décret du 19 novembre 2025 portant nomination du préfet de la région Grand Est – Amaury de Saint-Quentin, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052611455)
+- [Décret du 17 janvier 2024 portant nomination du préfet de la région Hauts-de-France – Bertrand Gaume, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048969624)
+- [Décret du 11 janvier 2023 portant nomination du préfet de la région Normandie – Jean-Benoît Albertini, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046972350)
+- [Décret du 22 avril 2026 portant nomination de la préfète de la région Nouvelle-Aquitaine – Sophie Brocas, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053930603)
+- [Décret du 27 mai 2026 portant nomination du préfet de la région Occitanie – Fabrice Rigoulet-Roze, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054144542)
+- [Décret du 24 juin 2026 portant nomination du préfet de la région Pays de la Loire – Laurent Hottiaux, Légifrance](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054306149)
+- [« Préfets des régions françaises 2026 », regions-et-departements.fr (recoupement)](https://www.regions-et-departements.fr/prefets-regions)
+- [« Verninac Saint-Maur (Raymond de) », Dictionnaire historique des académiciens de Lyon](https://academie-sbla-lyon.fr/Dictionnaire/entree/598/pdf)
+- [« Jacques-Claude Beugnot », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques-Claude_Beugnot)
+- [« Étienne-François Letourneur », Wikipédia (en)](https://en.wikipedia.org/wiki/%C3%89tienne-Fran%C3%A7ois_Letourneur)
 
 <!-- regions:start -->
 ## Onglet Régions
@@ -750,7 +765,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
 - [« Raid de Dieppe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Raid_de_Dieppe) — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? · L'opération Jubilee
 
-### Nouvelle-Aquitaine — 83 cartes
+### Nouvelle-Aquitaine — 87 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -801,11 +816,15 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire des Pyrénées-Atlantiques », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques) — Le Béarn rattaché · Quiz : Qui Wellington bat-il à la bataille d'Orthez, en 1814 ? · Quiz : Quel couple impérial découvre Biarritz et les Eaux-Bonnes entre 1854 et 1870 ? · Le premier golf du continent · Quiz : Quel était le nom du département avant 1969 ? · Les FFI des Basses-Pyrénées
 
-**Deux-Sèvres (79)** (6 cartes)
+**Deux-Sèvres (79)** (10 cartes)
 
 - [Deux-Sèvres (English Wikipedia)](https://en.wikipedia.org/wiki/Deux-S%C3%A8vres) — Naissance des Deux-Sèvres · Quiz : De quelle ancienne province le territoire des Deux-Sèvres faisait-il partie ?
 - [« Mauzé-sur-le-Mignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mauz%C3%A9-sur-le-Mignon) — René Caillié · Quiz : Pour quel exploit René Caillié, né à Mauzé-sur-le-Mignon, est-il connu ?
 - [« Deux-Sèvres », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Deux-S%C3%A8vres) — Quiz : Que décident en 1973 les habitants du Puy-Saint-Bonnet ? · Saint-Pierre-des-Échaubrognes
+- [« Louis Tardy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Tardy) — Louis Tardy et le Crédit agricole
+- [Gabriel Llobet, « Poitou », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/poitou/) — Les comtes de Poitiers
+- [« Niort », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/niort) — Quiz : Pendant les guerres de Religion, Niort est une ville…
+- [« Guerre de Vendée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e) — Quiz : Quelle partie des Deux-Sèvres appartient à la « Vendée militaire » insurgée (1793-1796) ?
 
 **Vienne (86)** (7 cartes)
 

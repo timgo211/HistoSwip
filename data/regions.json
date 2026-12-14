@@ -448,6 +448,10 @@
    "label": "« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895"
   },
+  "guerreVendee": {
+   "label": "« Guerre de Vendée », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e"
+  },
   "guise1588": {
    "label": "« Assassinat d'Henri de Guise », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Assassinat_d%27Henri_de_Guise"
@@ -1100,6 +1104,10 @@
    "label": "« Camp de concentration de Natzweiler-Struthof », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof"
   },
+  "tardy": {
+   "label": "« Louis Tardy », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Louis_Tardy"
+  },
   "tautavel": {
    "label": "« Homme de Tautavel », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Homme_de_Tautavel"
@@ -1131,6 +1139,14 @@
   "univCorse": {
    "label": "« Université de Corse-Pascal-Paoli », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Corse-Pascal-Paoli"
+  },
+  "univNiort": {
+   "label": "« Niort », Encyclopædia Universalis Junior",
+   "url": "https://junior.universalis.fr/encyclopedie/niort"
+  },
+  "univPoitou": {
+   "label": "Gabriel Llobet, « Poitou », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/poitou/"
   },
   "uxellodunum": {
    "label": "« Siège d'Uxellodunum », Wikipédia (fr)",
@@ -8196,6 +8212,54 @@
        "title": "Saint-Pierre-des-Échaubrognes",
        "text": "Saint-Pierre-des-Échaubrognes, aujourd'hui dans les Deux-Sèvres, était une commune de Maine-et-Loire jusqu'en 1823.",
        "source": "d79"
+      },
+      {
+       "type": "recit",
+       "id": "d79-7",
+       "icon": "coin",
+       "date": "1926",
+       "title": "Louis Tardy et le Crédit agricole",
+       "text": "Né à Coulon (Deux-Sèvres), Louis Tardy dirige l'Office national du Crédit agricole, qui devient en 1926 la Caisse nationale de Crédit agricole.",
+       "source": "tardy"
+      },
+      {
+       "type": "recit",
+       "id": "d79-8",
+       "icon": "crown",
+       "date": "839-1137",
+       "title": "Les comtes de Poitiers",
+       "text": "Les Guilhem, comtes de Poitiers dont l'origine remonte à 839, sont aussi ducs d'Aquitaine à partir de 928, pendant deux siècles. En 1137, la dynastie tombe en quenouille : l'héritage passe à Aliénor.",
+       "source": "univPoitou"
+      },
+      {
+       "type": "quiz",
+       "id": "d79-9",
+       "icon": "shield",
+       "question": "Pendant les guerres de Religion, Niort est une ville…",
+       "choices": [
+        "protestante",
+        "catholique ligueuse",
+        "restée neutre",
+        "occupée par l'Espagne"
+       ],
+       "answer": 0,
+       "explanation": "Durant les guerres de Religion, Niort, ville protestante, est durement éprouvée.",
+       "source": "univNiort"
+      },
+      {
+       "type": "quiz",
+       "id": "d79-10",
+       "icon": "sword",
+       "question": "Quelle partie des Deux-Sèvres appartient à la « Vendée militaire » insurgée (1793-1796) ?",
+       "choices": [
+        "Le nord-ouest",
+        "Le sud-est",
+        "Le pays niortais",
+        "Aucune"
+       ],
+       "answer": 0,
+       "explanation": "La « Vendée militaire » comprend le nord-ouest des Deux-Sèvres ; la guerre de Vendée dure de 1793 à 1796.",
+       "source": "guerreVendee"
       }
      ]
     },
