@@ -1,0 +1,152 @@
+/* HistoSwip — thèmes clair et sombre.
+   Toutes les couleurs de l'app sont ici, et seulement ici : les composants
+   (styles.css, batailles.css, futurs frise.css, personnages.css, lieux.css…)
+   n'utilisent que ces variables. Le thème clair est défini sur :root ; le thème
+   sombre surcharge les mêmes noms sur [data-theme="dark"]. theme.js pose
+   data-theme sur <html> avant le premier rendu (pas de flash).
+   Liste et rôle de chaque variable : README, section « Thèmes clair et sombre ». */
+
+:root {
+  color-scheme: light;
+
+  /* Fonds et texte */
+  --color-bg: #F6F1E7;            /* fond de page (crème) */
+  --color-surface: #FFFDF8;       /* cartes, encarts, barre d'onglets */
+  --color-border: #E6DFD1;        /* bordures, pistes des barres de progression */
+  --color-text: #1C1F28;          /* texte principal, icônes */
+  --color-text-2: #5d5f66;        /* texte secondaire */
+  --color-text-3: #6f6b62;        /* texte discret (légendes, dates) : 4,7:1 sur le fond */
+
+  /* Accent (ambre Panier Perdu) */
+  --color-accent: #E8A93B;
+  --color-accent-hover: #f0b850;
+  --color-accent-soft: #FBEBCB;   /* fond teinté d'ambre (badges, bonne réponse) */
+  --color-accent-shadow: #c98d24; /* ombre portée du bouton principal */
+  --color-on-accent: #1C1F28;     /* texte posé sur l'ambre ou sur --color-error */
+
+  --color-error: #e08080;
+  --color-error-soft: #F8E1DC;
+
+  --shadow-card: 0 1px 2px rgba(28, 31, 40, .05), 0 6px 18px rgba(28, 31, 40, .06);
+
+  /* Carte de France (onglet Carte) : une seule teinte, l'ambre, en dégradé */
+  --color-map-strong: #E8A93B;    /* domaine royal, Empire romain… */
+  --color-map-mid: #F2CB86;
+  --color-map-light: #F7DEAE;
+  --color-map-soft: #FBEBCB;      /* grands fiefs, départements */
+  --color-map-region: #F5D79F;
+  --color-map-region-2: #EDBD66;
+  --color-map-neutral: #E6DFD1;   /* hors du royaume */
+  --color-map-annexe: #8a877e;
+  --color-map-hatch: rgba(28, 31, 40, .55);   /* hachures « occupé », « anglais » */
+  --color-map-hatch-edge: #c9c2b4;
+  --color-map-line: rgba(28, 31, 40, .38);    /* frontières fines */
+
+  /* Carte du monde (onglet Batailles) */
+  --color-sea: #E9EFEF;
+  --color-land: #F3ECDD;
+  --color-land-edge: #CFC4AE;
+  --color-land-border: #D9CFBC;
+
+  /* Camps (bleu = France, rouge = adversaire) */
+  --color-camp-blue: #3F5F8F;
+  --color-camp-blue-soft: #DCE4F0;
+  --color-camp-red: #B04A3E;
+  --color-camp-red-soft: #F3DCD6;
+
+  /* Époques (fonds de pastilles, de filtres, d'en-têtes de fiche) */
+  --color-era-antiquite: #E9D2AC;
+  --color-era-moyen-age: #D5DDBF;
+  --color-era-ancien-regime: #EBCFC6;
+  --color-era-revolution-empire: #CCD7E6;
+  --color-era-xixe: #DDD1E6;
+  --color-era-xxe: #D3D8CF;
+
+  /* Schémas tactiques des batailles */
+  --color-tac-bg: #F7F1E4;        /* fond, et halo autour des étiquettes */
+  --color-tac-river: #9DB4BE;
+  --color-tac-water: #D5E2E5;
+  --color-tac-sea: #DCE7EA;
+  --color-tac-coast: #B8C9CE;
+  --color-tac-hill: #EFE6D3;
+  --color-tac-hill-line: #D8CBB0;
+  --color-tac-hill-edge: #CDBF9F;
+  --color-tac-wood: #DDE3C8;
+  --color-tac-wood-edge: #B9C29C;
+  --color-tac-road: #C9B99A;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Brun très foncé : garde la chaleur du crème. Contrastes (WCAG) :
+     texte 13,5:1, secondaire 7,4:1, discret 5,3:1 sur les cartes. */
+  --color-bg: #1a1815;
+  --color-surface: #24211c;
+  --color-border: #3a352d;
+  --color-text: #f0ebe2;
+  --color-text-2: #b8b0a0;
+  --color-text-3: #9c9382;
+
+  --color-accent: #E8A93B;        /* inchangé : 7,8:1 sur les cartes */
+  --color-accent-hover: #f0b850;
+  --color-accent-soft: #3d3220;
+  --color-accent-shadow: #9a6b1c;
+  --color-on-accent: #1C1F28;
+
+  --color-error: #e08080;
+  --color-error-soft: #3f2623;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .3);
+
+  /* Carte de France : l'ambre vif reste pour le domaine royal, les teintes
+     douces deviennent des bruns ambrés (plus proches du fond = plus discrets). */
+  --color-map-strong: #E8A93B;
+  --color-map-mid: #a77a2e;
+  --color-map-light: #7a5c2a;
+  --color-map-soft: #4a3c25;
+  --color-map-region: #6e5426;
+  --color-map-region-2: #a4782c;
+  --color-map-neutral: #3a352d;
+  --color-map-annexe: #6e675b;
+  --color-map-hatch: rgba(240, 235, 226, .45);
+  --color-map-hatch-edge: #5a5245;
+  --color-map-line: rgba(240, 235, 226, .3);
+
+  --color-sea: #172024;
+  --color-land: #2c2822;
+  --color-land-edge: #4d4539;
+  --color-land-border: #403a30;
+
+  /* Camps éclaircis pour ressortir sur le fond sombre (≥ 5:1) */
+  --color-camp-blue: #7FA6E0;
+  --color-camp-blue-soft: #263650;
+  --color-camp-red: #E8806F;
+  --color-camp-red-soft: #4a2723;
+
+  --color-era-antiquite: #4a3d27;
+  --color-era-moyen-age: #39402c;
+  --color-era-ancien-regime: #4a332d;
+  --color-era-revolution-empire: #2e3a4c;
+  --color-era-xixe: #3e3349;
+  --color-era-xxe: #353b33;
+
+  --color-tac-bg: #211e19;
+  --color-tac-river: #6d95a4;
+  --color-tac-water: #1f3238;
+  --color-tac-sea: #1b2c31;
+  --color-tac-coast: #4f666d;
+  --color-tac-hill: #2e2920;
+  --color-tac-hill-line: #4d4434;
+  --color-tac-hill-edge: #5e5341;
+  --color-tac-wood: #283020;
+  --color-tac-wood-edge: #56623f;
+  --color-tac-road: #74664d;
+}
+
+/* Fondu de 0,3 s lors d'un changement de thème. theme.js ajoute la classe
+   .theme-fade le temps du fondu, et jamais avec prefers-reduced-motion. */
+.theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after {
+  transition: background-color .3s ease, color .3s ease, border-color .3s ease,
+    fill .3s ease, stroke .3s ease, box-shadow .3s ease !important;
+}

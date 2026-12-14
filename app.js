@@ -66,10 +66,12 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
-  const TAB_OF = { home: "home", "sources-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles" };
+  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles" };
   function show(id) {
+    // Changer d'écran arrête la lecture audio en cours.
+    if (window.HistoAudio) window.HistoAudio.stop();
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
     const tab = TAB_OF[id] || null;
     $("#tabbar").hidden = !tab;
@@ -177,24 +179,27 @@
 
   function renderCard(card, index) {
     const first = index === session.start;
+    // Audio : la carte est une « portée » (data-audio-scope) ; seuls les éléments
+    // data-speak sont lus (titre et texte, ou question et choix), jamais la source.
+    const audio = window.HistoAudio ? window.HistoAudio.button() : "";
     if (card.type === "recit") {
-      return `<article class="card recit" data-index="${index}" data-id="${card.id}">
-        <span class="card-kind">Récit</span>
+      return `<article class="card recit" data-index="${index}" data-id="${card.id}" data-audio-scope data-audio-key="${esc(card.id)}">
+        <div class="card-head"><span class="card-kind">Récit</span>${audio}</div>
         <div class="card-illu">${icon(card.icon)}</div>
         <p class="card-date">${esc(card.date)}</p>
-        <h3 class="card-title">${esc(card.title)}</h3>
-        <p class="card-text">${esc(card.text)}</p>
+        <h3 class="card-title" data-speak>${esc(card.title)}</h3>
+        <p class="card-text" data-speak>${esc(card.text)}</p>
         ${sourceHtml(card.source)}
         ${first ? `<div class="swipe-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14 L12 8 L18 14"/></svg>Glissez vers le haut</div>` : ""}
       </article>`;
     }
     const letters = ["A", "B", "C", "D"];
-    return `<article class="card quiz" data-index="${index}" data-id="${card.id}">
-      <span class="card-kind quiz">Quiz</span>
+    return `<article class="card quiz" data-index="${index}" data-id="${card.id}" data-audio-scope data-audio-key="${esc(card.id)}">
+      <div class="card-head"><span class="card-kind quiz">Quiz</span>${audio}</div>
       <div class="card-illu quiz-illu">${icon(card.icon)}</div>
-      <h3 class="quiz-q">${esc(card.question)}</h3>
+      <h3 class="quiz-q" data-speak>${esc(card.question)}</h3>
       <div class="choices" role="group" aria-label="Réponses">
-        ${card.choices.map((c, i) => `<button class="choice" type="button" data-choice="${i}"><span class="letter">${letters[i]}</span><span>${esc(c)}</span></button>`).join("")}
+        ${card.choices.map((c, i) => `<button class="choice" type="button" data-choice="${i}"><span class="letter">${letters[i]}</span><span data-speak data-speak-prefix="Réponse ${letters[i]}.">${esc(c)}</span></button>`).join("")}
       </div>
       <div class="feedback-slot"></div>
     </article>`;
@@ -217,6 +222,7 @@
     const card = session.ch.cards[index];
     const chosen = Number(btn.dataset.choice);
     const ok = chosen === card.answer;
+    if (window.HistoAudio) window.HistoAudio.stop();
 
     article.querySelectorAll(".choice").forEach((b) => {
       const i = Number(b.dataset.choice);
@@ -259,8 +265,11 @@
       entries.forEach((entry) => {
         if (!entry.isIntersecting || entry.intersectionRatio < 0.6) return;
         const card = entry.target.firstElementChild;
-        if (card.classList.contains("finish")) { updateSessionBar(session.ch.cards.length); return; }
+        if (card.classList.contains("finish")) { updateSessionBar(session.ch.cards.length); session.shown = -1; if (window.HistoAudio) window.HistoAudio.stop(); return; }
         const index = Number(card.dataset.index);
+        // Nouvelle carte affichée : la lecture de la précédente s'arrête ;
+        // lecture automatique de celle-ci si l'option est activée.
+        if (session.shown !== index) { session.shown = index; if (window.HistoAudio) window.HistoAudio.arrive(card); }
         if (!isRegional(session.ch)) state.current = { chapter: session.ch.id, index };
         updateSessionBar(index);
         // Un récit est terminé dès qu'il est vu ; ceux déjà dépassés aussi.
@@ -450,6 +459,57 @@
     window.HistoMap.open(state.lastByTab.map, (v) => { state.lastByTab.map = v; save(); });
   }
   document.querySelectorAll("[data-action=go-home]").forEach((b) => b.addEventListener("click", goHome));
+
+  /* ---------- Thème (logique dans theme.js) ---------- */
+  const THEME_LABEL = { light: "clair", dark: "sombre", auto: "auto" };
+  const THEME_NEXT = { light: "dark", dark: "auto", auto: "light" };
+  const THEME_ICON = {
+    light: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5 V5 M12 19 V21.5 M2.5 12 H5 M19 12 H21.5 M5.3 5.3 L7 7 M17 17 L18.7 18.7 M18.7 5.3 L17 7 M7 17 L5.3 18.7"/></svg>',
+    dark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5 A8.5 8.5 0 1 1 9.5 4 A6.8 6.8 0 0 0 20 14.5Z"/></svg>',
+    auto: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="fill" d="M12 3.5 A8.5 8.5 0 0 1 12 20.5Z"/></svg>',
+  };
+  function renderTheme(pref, theme) {
+    const t = $("#theme-toggle");
+    t.innerHTML = THEME_ICON[pref];
+    t.dataset.pref = pref;
+    t.setAttribute("aria-label", `Thème : ${THEME_LABEL[pref]}${pref === "auto" ? ` (${THEME_LABEL[theme]})` : ""}. Passer au thème ${THEME_LABEL[THEME_NEXT[pref]]}`);
+    t.title = `Thème : ${THEME_LABEL[pref]}`;
+    document.querySelectorAll("#theme-seg [data-theme-set]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeSet === pref)));
+    $("#theme-note").textContent = pref === "auto"
+      ? `Auto suit le réglage de votre téléphone (actuellement : ${THEME_LABEL[theme]}).`
+      : "Votre choix est enregistré sur cet appareil.";
+  }
+  window.HistoTheme.onChange(renderTheme);
+  renderTheme(window.HistoTheme.get(), window.HistoTheme.resolved());
+  $("#theme-toggle").addEventListener("click", () => window.HistoTheme.cycle());
+  $("#theme-seg").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-theme-set]");
+    if (b) window.HistoTheme.set(b.dataset.themeSet);
+  });
+
+  /* ---------- Paramètres audio (logique dans audio.js) ---------- */
+  const AUDIO_STATUS = {
+    loading: "Recherche des voix françaises…",
+    ready: "La lecture utilise la synthèse vocale de votre appareil, même hors ligne si la voix y est installée.",
+    novoice: "Aucune voix française n'est installée sur cet appareil : les boutons « Écouter » sont désactivés. Sur Android : Paramètres › Accessibilité › Synthèse vocale, puis installez la voix française.",
+    unsupported: "Ce navigateur ne propose pas la synthèse vocale : les boutons « Écouter » sont désactivés.",
+  };
+  function renderAudioSettings() {
+    const A = window.HistoAudio;
+    const st = A.status();
+    $("#audio-autoplay").checked = !!A.settings().autoplay;
+    $("#audio-autoplay").disabled = st === "novoice" || st === "unsupported";
+    const voices = A.voices();
+    $("#voice-row").hidden = voices.length < 2;
+    $("#audio-voice").innerHTML = voices.map((v) => `<option value="${esc(v.uri)}">${esc(v.name)} (${esc(v.lang)}${v.local ? "" : ", en ligne"})</option>`).join("");
+    if (voices.length) $("#audio-voice").value = A.currentVoice();
+    $("#audio-status").textContent = AUDIO_STATUS[st];
+  }
+  window.HistoAudio.onStatus(() => { if (!$("#settings-screen").hidden) renderAudioSettings(); });
+  $("#audio-autoplay").addEventListener("change", (e) => window.HistoAudio.set({ autoplay: e.target.checked }));
+  $("#audio-voice").addEventListener("change", (e) => window.HistoAudio.set({ voice: e.target.value }));
+  $("#open-settings").addEventListener("click", () => { renderAudioSettings(); show("settings-screen"); });
+  $("#close-settings").addEventListener("click", goHome);
 
   /* ---------- Démarrage ---------- */
   fetch("data/main.json")

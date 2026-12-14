@@ -7,6 +7,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
 - **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 16 cartes chacun) et 5 territoires d'outre-mer, soit 865 cartes, dont 447 quiz.
+- **Mode sombre** (clair, sombre ou auto) et **mode audio** (lecture à voix haute de chaque carte) : voir plus bas.
 - **Batailles** (lots 1 à 3) : carte du monde des grandes batailles, avec 20 batailles, de Gergovie à Diên Biên Phu, racontées en 5 étapes et animées sur un schéma tactique.
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
@@ -116,6 +117,75 @@ Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucun
 - `SOURCES.md` (section Batailles et ligne du tableau) se régénère avec `node tools/build-batailles-sources.mjs`.
 - Une unité absente d'une phase est masquée. Les identifiants d'étape (`bat:<id>:<n>`) servent à la progression : ne pas les renommer.
 
+## Thèmes clair et sombre
+
+- **Bouton** : l'icône en haut à droite de l'accueil passe de **clair** (soleil) à **sombre** (lune) puis **auto** (demi-cercle), et ainsi de suite. L'écran **Paramètres** (roue dentée) propose les trois choix côte à côte.
+- **Premier lancement** : thème **auto**, qui suit le réglage du téléphone (`prefers-color-scheme`), y compris quand celui-ci change pendant l'utilisation.
+- **Sauvegarde** : `localStorage["theme"]` vaut `"light"`, `"dark"` ou `"auto"` (absent = auto).
+- **Transition** : fondu de 0,3 s, supprimé avec `prefers-reduced-motion`.
+- **Pas de flash** : `theme.js` est chargé de façon synchrone dans `<head>`, avant les styles. Il pose `data-theme="light|dark"` (thème appliqué) et `data-theme-pref` (choix) sur `<html>`. Il met aussi à jour la couleur de la barre d'état Android (`meta theme-color`).
+- API : `HistoTheme.get()`, `.resolved()`, `.set("light"|"dark"|"auto")`, `.cycle()`, `.onChange((pref, theme) => …)`.
+
+### Variables CSS (`theme.css`)
+
+Toutes les couleurs de l'app sont dans `theme.css` : le thème clair sur `:root`, le thème sombre sur `[data-theme="dark"]`, avec les mêmes noms. Les composants (`styles.css`, `batailles.css`, `map.js`, `batailles.js`) n'utilisent que ces variables, et `tests/theme-audio.js` refuse toute couleur codée en dur ailleurs. Un nouveau composant (frise, personnages, lieux…) n'a donc rien à faire pour le mode sombre s'il s'en tient à ces variables. S'il lui faut une couleur nouvelle, on l'ajoute dans les **deux** blocs de `theme.css` ; le test vérifie que chaque variable claire a sa valeur sombre.
+
+| Variable | Rôle | Clair | Sombre |
+|---|---|---|---|
+| `--color-bg` | fond de page | `#F6F1E7` | `#1a1815` |
+| `--color-surface` | cartes, encarts, barre d'onglets | `#FFFDF8` | `#24211c` |
+| `--color-border` | bordures, pistes de progression | `#E6DFD1` | `#3a352d` |
+| `--color-text` | texte principal, icônes | `#1C1F28` | `#f0ebe2` |
+| `--color-text-2` | texte secondaire | `#5d5f66` | `#b8b0a0` |
+| `--color-text-3` | texte discret (dates, légendes) | `#6f6b62` | `#9c9382` |
+| `--color-accent` (`-hover`) | ambre Panier Perdu | `#E8A93B` | `#E8A93B` |
+| `--color-accent-soft` | fond teinté d'ambre (badges, bonne réponse) | `#FBEBCB` | `#3d3220` |
+| `--color-accent-shadow` | ombre du bouton principal | `#c98d24` | `#9a6b1c` |
+| `--color-on-accent` | texte posé sur l'ambre ou sur l'erreur | `#1C1F28` | `#1C1F28` |
+| `--color-error` (`-soft`) | mauvaise réponse | `#e08080` | `#e08080` |
+| `--shadow-card` | ombre des cartes (pas une couleur seule) | | |
+| `--color-map-*` | carte de France : `strong`, `mid`, `light`, `soft`, `region`, `region-2`, `neutral`, `annexe`, `hatch`, `hatch-edge`, `line` | dégradés d'ambre | bruns ambrés |
+| `--color-sea`, `--color-land`, `--color-land-edge`, `--color-land-border` | carte du monde (Batailles) | | |
+| `--color-camp-blue` / `-red` (`-soft`) | camps : France / adversaire | `#3F5F8F` / `#B04A3E` | `#7FA6E0` / `#E8806F` |
+| `--color-era-*` | teintes d'époque (6) | pastels | tons sombres |
+| `--color-tac-*` | schémas tactiques : `bg`, `river`, `water`, `sea`, `coast`, `hill`, `hill-line`, `hill-edge`, `wood`, `wood-edge`, `road` | | |
+
+Contrastes (WCAG AA) : `tests/theme-audio.js` mesure le contraste de **tout le texte visible** de chaque écran (accueil, flux récit et quiz, paramètres, sources, carte et infobulle, régions, batailles, fiche), en clair et en sombre. Il exige 4,5:1, ou 3:1 pour le grand texte, et 3:1 pour les camps, l'ambre et les rivières sur le fond des schémas. En sombre : texte 13,5:1, secondaire 7,4:1, discret 5,3:1, ambre 7,8:1 sur les cartes ; camps bleu 6,7:1 et rouge 5,6:1 sur le fond des schémas. Pour passer AA, le gris discret du thème clair a été foncé (`#8a877e` → `#6f6b62`). Seul le logo « HistoSwip » est exempté (logotype).
+
+## Mode audio
+
+Chaque carte peut être lue à voix haute par la synthèse vocale du navigateur (Web Speech API, `SpeechSynthesisUtterance`). Il n'y a ni librairie ni fichier audio. La voix utilisée est celle du téléphone : sur Android, elle est **locale** et marche en mode avion si la voix française est installée (Paramètres Android › Accessibilité › Synthèse vocale). L'app choisit d'abord une voix fr-FR locale.
+
+- **Bouton « 🔊 Écouter »** sur les cartes Récit et Quiz (accueil et onglet Régions) et sur l'étape courante d'une bataille. Il porte l'`aria-label` « Écouter cette carte ».
+- **Pendant la lecture**, le bouton devient **⏸** et un bouton **■** permet d'arrêter. Après une pause, **▶ Reprendre** repart au mot où la lecture s'était arrêtée (ou au début de la phrase si le moteur ne signale pas les mots). À la fin, tout revient à l'état initial.
+- **Une seule lecture à la fois** : passer à une autre carte, changer d'étape, d'écran ou d'onglet, répondre au quiz ou lancer une autre carte arrête la lecture en cours.
+- **Contenu lu** : récit = titre puis texte ; quiz = question puis « Réponse A. … » à « Réponse D. … », jamais la bonne réponse ni l'explication ; bataille = titre et texte de l'étape courante, puis arrêt (pas d'enchaînement sur l'étape suivante). Sources et identifiants ne sont jamais lus.
+- **Débit** : 0,95.
+- **Paramètres** : **Lecture automatique** (désactivée par défaut) lit chaque carte dès qu'elle s'affiche. **Voix** n'apparaît que si plusieurs voix françaises sont installées ; sinon, l'app prend la première voix fr-FR. Ces réglages sont dans `localStorage["histoswip:audio"]`.
+- **Sans voix française** (ou sans Web Speech API) : les boutons sont désactivés, avec la mention discrète « Voix française indisponible » ; les Paramètres expliquent comment installer une voix. Rien ne plante.
+- `prefers-reduced-motion` n'a aucun effet sur l'audio.
+
+### Ajouter un bouton audio à un nouveau composant
+
+Pour la frise, les personnages, les lieux…, il suffit de quatre marques dans le HTML et d'un appel :
+
+```js
+// 1. le conteneur de la carte : data-audio-scope + une clé unique et stable
+// 2. les éléments à lire : data-speak (lus dans l'ordre du document), préfixe facultatif
+// 3. le bouton : HistoAudio.button()
+el.innerHTML = `
+  <article class="card" data-audio-scope data-audio-key="frise:${item.id}">
+    <div class="card-head"><span class="card-kind">Frise</span>${HistoAudio.button()}</div>
+    <h3 data-speak>${esc(item.title)}</h3>
+    <p data-speak data-speak-prefix="En ${item.year}.">${esc(item.text)}</p>
+    <p class="card-source">Source : …</p>   <!-- pas de data-speak : jamais lu -->
+  </article>`;
+// 4. quand cette carte devient la carte affichée (défilement, étape suivante…) :
+HistoAudio.arrive(el.querySelector("[data-audio-scope]"));
+```
+
+`arrive()` arrête la lecture d'une autre carte et lit celle-ci si la lecture automatique est activée. Les clics sur les boutons sont gérés par `audio.js`, et changer d'écran avec `show()` arrête la lecture. Autres fonctions : `HistoAudio.stop()`, `.play(scope)`, `.pause()`, `.resume()`, `.status()` (`loading`, `ready`, `novoice`, `unsupported`), `.state()`, `.voices()`, `.settings()`, `.set({ autoplay, voice })`.
+
 ## Installer en local
 
 Prérequis : Python 3, ou tout autre serveur de fichiers statiques. Node.js n'est utile que pour régénérer les données.
@@ -149,7 +219,7 @@ Aucune étape de compilation n'est nécessaire : le dépôt est servi tel quel.
 1. Sur le téléphone, ouvrez https://timgo211.github.io/HistoSwip/ dans **Chrome**.
 2. Touchez **Installer l'application** dans la bannière, ou le menu **⋮** puis **Installer l'application** (ou **Ajouter à l'écran d'accueil**).
 3. L'icône HistoSwip apparaît sur l'écran d'accueil. L'app s'ouvre en plein écran, sans barre d'adresse.
-4. Après la première ouverture en ligne, les trois onglets fonctionnent hors ligne : contenu, carte, régions et sources sont mis en cache par le service worker.
+4. Après la première ouverture en ligne, les quatre onglets fonctionnent hors ligne : contenu, carte, régions, batailles et sources sont mis en cache par le service worker. Le mode sombre aussi, et le mode audio si la voix française est installée sur le téléphone.
 
 La progression (XP, série, cartes terminées, dernière région ouverte) est stockée sur l'appareil, dans `localStorage`. Désinstaller l'app ou effacer les données du site la remet à zéro.
 
@@ -168,13 +238,19 @@ Le serveur local doit tourner (voir plus haut). Ensuite :
 npm install playwright   # une fois
 node tests/qa.js         # ou HISTOSWIP_URL=http://localhost:8765/ node tests/qa.js
 node tests/batailles.js  # onglet Batailles : données, carte, fiche, animations, filtres, lien Régions, hors ligne, mouvement réduit
+node tests/theme-audio.js  # thème clair/sombre/auto, contrastes AA de tous les écrans, mode audio (synthèse vocale simulée)
 ```
+
+`tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
 
 ## Structure
 
 ```
-index.html            écrans : accueil, flux, fin de session, sources, onglets
-styles.css            styles (palette crème, accent ambre)
+index.html            écrans : accueil, flux, fin de session, sources, paramètres, onglets
+theme.css             toutes les couleurs : thème clair (:root) et sombre ([data-theme="dark"])
+theme.js              thème clair / sombre / auto (chargé avant les styles)
+audio.js              mode audio : synthèse vocale, bouton « Écouter », lecture automatique
+styles.css            styles (palette crème, accent ambre), sans couleur en dur
 app.js                logique : chargement, flux, XP, série, progression, sauvegarde
 map.js                onglet Carte : curseur, tracés, infobulles
 regions.js            onglet Régions : liste, région, départements
@@ -189,6 +265,7 @@ data/batailles-geo.json  fond de carte du monde (Natural Earth, simplifié)
 tools/                générateurs : contours, regions.json (+ lots dans tools/regions/)
 tests/qa.js           test de bout en bout (Playwright)
 tests/batailles.js    tests de l'onglet Batailles (Playwright)
+tests/theme-audio.js  tests du mode sombre et du mode audio (Playwright)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA

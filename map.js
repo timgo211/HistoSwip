@@ -55,8 +55,8 @@
     const svg = $("#map-svg");
     svg.setAttribute("viewBox", GEO.viewBox.join(" "));
     svg.innerHTML = `<defs>
-      <pattern id="hatch-ink" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#E6DFD1"/><line x1="0" y1="0" x2="0" y2="10" stroke="#1C1F28" stroke-width="3" stroke-opacity=".55"/></pattern>
-      <pattern id="hatch-accent" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FBEBCB"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E8A93B" stroke-width="4"/></pattern>
+      <pattern id="hatch-ink" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="hatch-ink-bg" width="10" height="10"/><line class="hatch-ink-line" x1="0" y1="0" x2="0" y2="10" stroke-width="3"/></pattern>
+      <pattern id="hatch-accent" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="hatch-accent-bg" width="10" height="10"/><line class="hatch-accent-line" x1="0" y1="0" x2="0" y2="10" stroke-width="4"/></pattern>
     </defs><g id="map-depts"></g><path id="map-thin" class="map-line thin"/><path id="map-thick" class="map-line thick"/><path id="map-coast" class="map-line coast"/><path id="map-sel" class="map-line sel"/>`;
     const g = $("#map-depts");
     for (const [code, d] of Object.entries(deptPath)) {
