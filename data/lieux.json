@@ -59,16 +59,16 @@
    "photo": {
     "src": "assets/images/lieux/lieu-lascaux.webp",
     "largeur": 400,
-    "hauteur": 262,
+    "hauteur": 266,
     "statut": "local",
-    "fichier": "Lascaux painting.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
-    "auteur": "EU",
-    "licence": "Public domain",
-    "licenceUrl": null,
-    "date": "February 2006",
-    "alt": "Paroi de la grotte de Lascaux : un grand aurochs noir, des chevaux et des cerfs peints en ocre et en noir.",
-    "legende": "Aurochs, chevaux et cerfs peints, EU, February 2006 (Public domain)"
+    "fichier": "Lascaux II, Salle des taureaux-4970.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lascaux_II,_Salle_des_taureaux-4970.jpg",
+    "auteur": "Elke Wetzig (Elya)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2023-06-13",
+    "alt": "Fac-similé de la salle des Taureaux de Lascaux : grands aurochs noirs, chevaux et cerfs peints sur une paroi calcaire claire.",
+    "legende": "La salle des Taureaux, fac-similé de Lascaux II, Elke Wetzig (Elya), 2023 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -166,7 +166,7 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "date": "2006-07-22",
     "alt": "Rangées de menhirs de l'alignement de Kermario, à Carnac, dans une lande herbeuse.",
-    "legende": "L'alignement de Kermario, Pinpin, 2006-07-22 (CC BY-SA 3.0)"
+    "legende": "L'alignement de Kermario, Pinpin, 2006 (CC BY-SA 3.0)"
    },
    "etapes": [
     {
@@ -253,12 +253,12 @@
     "statut": "local",
     "fichier": "Pont du Gard BLS.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
-    "auteur": "Benh LIEU SONG ( Flickr )",
+    "auteur": "Benh Lieu Song",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "date": "2014-06-11 20:05:40",
     "alt": "Le pont du Gard, pont-aqueduc romain à trois rangs d'arches, au-dessus de la rivière et de la végétation.",
-    "legende": "Le pont du Gard sur le Gardon, Benh LIEU SONG ( Flickr ), 2014 (CC BY-SA 3.0)"
+    "legende": "Le pont du Gard sur le Gardon, Benh Lieu Song, 2014 (CC BY-SA 3.0)"
    },
    "etapes": [
     {
@@ -346,12 +346,12 @@
     "statut": "local",
     "fichier": "Arenes de Nimes panorama.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Arenes_de_Nimes_panorama.jpg",
-    "auteur": "Wolfgang Staudt from Saarbruecken, Germany",
+    "auteur": "Wolfgang Staudt",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "date": "2008-03-18 18:22",
     "alt": "Façade elliptique des arènes de Nîmes, deux étages d'arcades en pierre blonde, au coucher du soleil.",
-    "legende": "L'amphithéâtre de Nîmes, Wolfgang Staudt from Saarbruecken, Germany, 2008 (CC BY 2.0)"
+    "legende": "L'amphithéâtre de Nîmes, Wolfgang Staudt, 2008 (CC BY 2.0)"
    },
    "etapes": [
     {
@@ -535,7 +535,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "2014-04-22",
     "alt": "Statue monumentale de Vercingétorix sur un haut socle de pierre, au sommet du mont Auxois, à Alise-Sainte-Reine.",
-    "legende": "Statue de Vercingétorix par Aimé Millet (1865), Myrabella, 2014-04-22 (CC BY-SA 4.0)"
+    "legende": "Statue de Vercingétorix par Aimé Millet (1865), Myrabella, 2014 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -651,7 +651,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "2025-08-14",
     "alt": "Façade de la basilique de Vézelay, avec son grand pignon sculpté et sa tour, en pierre claire.",
-    "legende": "Façade occidentale de la basilique, Benjamin Smith, 2025-08-14 (CC BY-SA 4.0)"
+    "legende": "Façade occidentale de la basilique, Benjamin Smith, 2025 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -759,7 +759,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "2025-08-04",
     "alt": "Bâtiments de l'abbaye de Cluny, longue façade classique devant laquelle s'élèvent les clochers de l'ancienne église.",
-    "legende": "Bâtiments abbatiaux et clocher de l'Eau-bénite, Benjamin Smith, 2025-08-04 (CC BY-SA 4.0)"
+    "legende": "Bâtiments abbatiaux et clocher de l'Eau-bénite, Benjamin Smith, 2025 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -1148,7 +1148,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "Taken on 5 August 2017",
     "alt": "Basilique Saint-Sernin de Toulouse en brique rose, avec son clocher octogonal à plusieurs étages.",
-    "legende": "La basilique et son clocher, Didier Descouens, Taken on 5 August 2017 (CC BY-SA 4.0)"
+    "legende": "La basilique et son clocher, Didier Descouens, 2017 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -1240,7 +1240,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "date": "2008-06-11",
     "alt": "Vue aérienne du château des ducs de Bretagne à Nantes : remparts, tours et logis blancs autour d'une cour.",
-    "legende": "Le château vu du ciel, Jibi44, 2008-06-11 (CC BY-SA 3.0)"
+    "legende": "Le château vu du ciel, Jibi44, 2008 (CC BY-SA 3.0)"
    },
    "etapes": [
     {
@@ -1436,12 +1436,12 @@
     "statut": "local",
     "fichier": "Chambord Castle Northwest facade.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg",
-    "auteur": "Benh LIEU SONG",
+    "auteur": "Benh Lieu Song",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "date": "2012-05-10 16:37:24",
     "alt": "Façade du château de Chambord avec ses tours rondes et ses nombreuses cheminées, reflétée dans le Cosson.",
-    "legende": "Façade nord-ouest, Benh LIEU SONG, 2012 (CC BY-SA 3.0)"
+    "legende": "Façade nord-ouest, Benh Lieu Song, 2012 (CC BY-SA 3.0)"
    },
    "etapes": [
     {
@@ -1551,12 +1551,12 @@
     "statut": "local",
     "fichier": "Chenonceau-20050320.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Chenonceau-20050320.jpg",
-    "auteur": "Auteur inconnu",
+    "auteur": "Raph",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "date": null,
+    "date": "2005",
     "alt": "Le château de Chenonceau, tour ronde et logis Renaissance, vu depuis les jardins.",
-    "legende": "Le château de Chenonceau, Auteur inconnu (CC BY-SA 3.0)"
+    "legende": "Le château de Chenonceau, Raph, 2005 (CC BY-SA 3.0)"
    },
    "etapes": [
     {
@@ -1654,12 +1654,12 @@
     "statut": "local",
     "fichier": "Château de Fontainebleau (Fontainebleau) edited (2).jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Fontainebleau_(Fontainebleau)_edited_(2).jpg",
-    "auteur": "Gzen92 Edited by User:Radomianin",
+    "auteur": "Gzen92, retouche Radomianin",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "2024-08-10 21:12:20",
     "alt": "Façade du château de Fontainebleau, longue aile aux toits d'ardoise, au fond d'une vaste cour pavée.",
-    "legende": "Le palais de Fontainebleau, Gzen92 Edited by User:Radomianin, 2024 (CC BY-SA 4.0)"
+    "legende": "Le palais de Fontainebleau, Gzen92, retouche Radomianin, 2024 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -2198,12 +2198,12 @@
     "statut": "local",
     "fichier": "Tour Eiffel Wikimedia Commons.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
-    "auteur": "Benh LIEU SONG",
+    "auteur": "Benh Lieu Song",
     "licence": "Public domain",
     "licenceUrl": null,
     "date": "2009-06-01",
     "alt": "La tour Eiffel, tour de fer brun, vue d'en bas depuis le Champ-de-Mars.",
-    "legende": "La tour vue du Champ-de-Mars, Benh LIEU SONG, 2009-06-01 (Public domain)"
+    "legende": "La tour vue du Champ-de-Mars, Benh Lieu Song, 2009 (Public domain)"
    },
    "etapes": [
     {
@@ -2469,12 +2469,12 @@
     "statut": "local",
     "fichier": "Pavillon central intérieur du Familistère de Guise.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Pavillon_central_int%C3%A9rieur_du_Familist%C3%A8re_de_Guise.jpg",
-    "auteur": "Own work",
+    "auteur": "JackyM59",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "2015-09-28 11:26:01",
     "alt": "Cour intérieure du Familistère de Guise : trois étages de coursives autour d'une cour sous verrière.",
-    "legende": "Cour couverte du pavillon central, Own work, 2015 (CC BY-SA 4.0)"
+    "legende": "Cour couverte du pavillon central, JackyM59, 2015 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -2870,7 +2870,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "date": "2016-05-15",
     "alt": "Vue de Paris depuis la tour Montparnasse : au milieu des toits, le Centre Pompidou et ses tuyaux colorés.",
-    "legende": "Le Centre Pompidou dans Paris, JMARIEG67, 2016-05-15 (CC BY-SA 4.0)"
+    "legende": "Le Centre Pompidou dans Paris, JMARIEG67, 2016 (CC BY-SA 4.0)"
    },
    "etapes": [
     {
@@ -2952,12 +2952,12 @@
     "statut": "local",
     "fichier": "Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_des_Civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e_-_MuCEM_(Marseille)_(14178627994).jpg",
-    "auteur": "Jean-Pierre Dalbéra from Paris, France",
+    "auteur": "Jean-Pierre Dalbéra",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "date": "2014-05-09 10:12",
     "alt": "Le fort Saint-Jean à l'entrée du Vieux-Port de Marseille, avec sa haute tour carrée, relié au MuCEM.",
-    "legende": "Le fort Saint-Jean et la tour du roi René, Jean-Pierre Dalbéra from Paris, France, 2014 (CC BY 2.0)"
+    "legende": "Le fort Saint-Jean et la tour du roi René, Jean-Pierre Dalbéra, 2014 (CC BY 2.0)"
    },
    "etapes": [
     {

@@ -158,7 +158,7 @@ out.forEach((l) => {
   const c = l.photo;
   if (c.statut === "svg") c.legende = `${c.titre} : schéma, aucune photo sous licence libre retenue`;
   else {
-    const d = c.date && !/QS:|\d\d:\d\d/.test(c.date) ? c.date : (c.date && /^\d{4}/.test(c.date) ? c.date.slice(0, 4) : null);
+    const d = c.date && (String(c.date).match(/\b(1\d{3}|20\d\d)\b/) || [])[0]; // année seule dans la légende
     c.legende = [c.titre, c.auteur, d].filter(Boolean).join(", ") + ` (${c.licence})`;
   }
   if (!c.alt) errors.push(`${l.id} : texte alternatif de la photo manquant (tools/lieux/legendes.mjs)`);

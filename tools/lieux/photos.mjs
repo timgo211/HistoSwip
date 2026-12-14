@@ -1,9 +1,12 @@
 // Photos des lieux : article de Wikipédia (fr) dont on reprend l'image principale, sauf si
-// « fichier » désigne un autre fichier de Wikimedia Commons (meilleure image).
+// « fichier » désigne un autre fichier de Wikimedia Commons : image absente ou logo dans
+// l'article (Alésia, Mémorial de la Shoah, Centre Pompidou, MuCEM), photo d'archive alors qu'une
+// photo actuelle existe (plages du Débarquement), ou auteur et licence ambigus (Lascaux : on
+// montre le fac-similé Lascaux II, la grotte étant fermée au public).
 // Lu par tools/fetch-portraits.mjs --lieux, qui télécharge, compresse en WEBP (400 px, 40 Ko)
 // et note les crédits dans tools/lieux/credits.json. Voir README, section Lieux de mémoire.
 export default [
-  { id: "lascaux", wiki: "Grotte de Lascaux" },
+  { id: "lascaux", wiki: "Grotte de Lascaux", fichier: "Lascaux II, Salle des taureaux-4970.jpg" },
   { id: "carnac", wiki: "Alignements de Carnac" },
   { id: "pont-du-gard", wiki: "Pont du Gard" },
   { id: "arenes-nimes", wiki: "Arènes de Nîmes" },
