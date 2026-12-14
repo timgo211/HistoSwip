@@ -64,6 +64,7 @@ window.HistoRegions = (() => {
     ov.textContent = r.group === "drom" ? (started ? "Reprendre" : "Commencer") : started ? "Reprendre la vue d'ensemble" : "Vue d'ensemble régionale";
     ov.onclick = () => startDeck(overviewDeck(r));
     $("#region-overview-hint").textContent = r.cards.length ? `${countLabel(r.cards.length)} · ${pctOf(r.cards)} %` : "À venir";
+    renderBattles(r);
     $("#dept-h3").hidden = $("#dept-list").hidden = r.depts.length === 0;
     $("#dept-list").innerHTML = r.depts.map((d) => {
       const empty = d.cards.length === 0;
@@ -76,6 +77,23 @@ window.HistoRegions = (() => {
       </button></li>`;
     }).join("");
     api.show("region-screen");
+  }
+
+  // Lien croisé avec l'onglet Batailles : batailles situées dans un département de la région.
+  function renderBattles(r) {
+    const box = $("#region-battles");
+    box.hidden = true;
+    box.innerHTML = "";
+    if (!window.HistoBatailles || !r.depts.length) return;
+    const codes = r.depts.map((d) => d.code);
+    window.HistoBatailles.forDepts(codes).then((list) => {
+      if (!list.length || $("#region-h").textContent !== r.name) return;
+      box.innerHTML = list.map((b) => {
+        const d = r.depts.find((x) => x.code === b.place.dept);
+        return `<button type="button" class="reg-battle" data-battle-open="${b.id}">⚔️ Bataille associée : <b>${esc(b.short)}</b> <small>${esc(b.date)}${d ? ` · ${esc(d.name)} (${esc(d.code)})` : ""}</small></button>`;
+      }).join("");
+      box.hidden = false;
+    }).catch(() => {});
   }
 
   /* ---------- Écran 3 : flux (décks transmis à app.js) ---------- */
@@ -111,12 +129,13 @@ window.HistoRegions = (() => {
   }
 
   /* ---------- Entrée ---------- */
-  function open(appApi) {
+  function open(appApi, opts = {}) {
     api = appApi;
     load().then(() => {
       $("#regions-error").hidden = true;
       const last = api.state().lastByTab.regions;
-      if (last && last.region && regionById(last.region)) renderRegion(last.region);
+      if (opts.region && regionById(opts.region)) renderRegion(opts.region);
+      else if (last && last.region && regionById(last.region)) renderRegion(last.region);
       else renderList();
     }).catch(() => {
       loading = null;
@@ -126,6 +145,12 @@ window.HistoRegions = (() => {
   }
 
   document.addEventListener("click", (e) => {
+    const bat = e.target.closest("[data-battle-open]");
+    if (bat) {
+      const id = api.state().lastByTab.regions && api.state().lastByTab.regions.region;
+      api.openBattle(bat.dataset.battleOpen, () => renderRegion(id));
+      return;
+    }
     const b = e.target.closest("[data-region]");
     if (b && !b.disabled) { renderRegion(b.dataset.region); return; }
     const d = e.target.closest("[data-dept]");

@@ -66,9 +66,9 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "map-screen", "regions-screen", "region-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
-  const TAB_OF = { home: "home", "sources-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions" };
+  const TAB_OF = { home: "home", "sources-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles" };
   function show(id) {
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
     const tab = TAB_OF[id] || null;
@@ -408,19 +408,41 @@
     const tab = b.dataset.tab;
     if (tab === "home") goHome();
     else if (tab === "map") openMap();
+    else if (tab === "batailles") window.HistoBatailles.open();
     else openRegions();
   }));
 
   /* ---------- Onglet Régions (logique dans regions.js) ---------- */
-  function openRegions() {
+  function openRegions(opts) {
     window.HistoRegions.open({
       state: () => state,
       save,
       show,
-      startDeck: (deck, opts) => startChapter(deck, opts),
+      startDeck: (deck, o) => startChapter(deck, o),
       addSources: (src) => Object.assign(SOURCES, src),
-    });
+      // Lien croisé : « ⚔️ Bataille associée » ouvre la fiche, le retour ramène à la région.
+      openBattle: (id, back) => window.HistoBatailles.openBattle(id, { from: "regions", back }),
+    }, opts);
   }
+
+  // Crédite l'XP d'un élément hors flux (étape d'une bataille) : une seule fois par id.
+  function award(id, xp) {
+    if (state.done[id]) return false;
+    state.done[id] = true;
+    state.xp += xp;
+    touchStreak();
+    save();
+    return true;
+  }
+
+  /* ---------- Onglet Batailles (logique dans batailles.js) ---------- */
+  window.HistoBatailles.init({
+    state: () => state,
+    save,
+    show,
+    award,
+    openRegion: (id) => openRegions({ region: id }),
+  });
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */
   function openMap() {

@@ -7,7 +7,8 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
 - **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 10 cartes chacun) et 5 territoires d'outre-mer, soit 775 cartes, dont 398 quiz.
-- Au total, 903 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Batailles** (lot 1) : carte du monde des grandes batailles, avec 3 batailles pilotes (Alésia, Bouvines, Austerlitz) racontées en 5 étapes et animées sur un schéma tactique.
+- Au total, 903 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
 ### Format des données (`data/main.json`)
@@ -29,7 +30,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 ## Fonctionnement
 
-- **Navigation** : barre d'onglets en bas (Accueil, Carte, Régions). Les trois onglets partagent le même XP et la même série.
+- **Navigation** : barre d'onglets en bas (Accueil, Carte, Régions, Batailles). Les quatre onglets partagent le même XP et la même série.
 - **Flux** : défilement vertical carte par carte. Un quiz doit être répondu avant de voir la suite.
 - **XP** : +5 par carte terminée (récit lu ou quiz répondu), +10 de bonus par bonne réponse. Chaque carte ne rapporte qu'une fois.
 - **Série** : jours consécutifs avec au moins une carte terminée.
@@ -80,6 +81,40 @@ XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une
 - Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`.
 - Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les territoires d'outre-mer ont en plus `code` et `status`, et pas de départements. Les cartes ont le même format que `data/main.json`.
 
+## Onglet Batailles (lot 1)
+
+Les grandes batailles de l'histoire de France, sur une carte du monde. Lot 1 : 3 batailles pilotes, une par époque (Alésia, Bouvines, Austerlitz). Les lots 2 et 3 porteront le total à une vingtaine.
+
+### Naviguer dans l'onglet Batailles
+
+1. Touchez **Batailles** dans la barre du bas. La carte s'ouvre sur l'Europe ; les boutons **France / Europe / Monde** recadrent la carte. Glissez pour la déplacer, pincez (ou molette) pour zoomer.
+2. **Filtres** : époque, type, résultat. Les choix d'un même groupe s'additionnent (Antiquité *ou* Moyen Âge), les groupes se combinent (Antiquité *et* Défaite). Le nombre de batailles concernées est affiché sur chaque filtre.
+3. **Carte / Liste** : la liste donne les batailles dans l'ordre chronologique, avec une vignette du schéma final et le pourcentage d'étapes lues.
+4. Touchez un marqueur : la carte zoome sur le lieu, puis la fiche s'ouvre.
+5. **Fiche** : nom, date, lieu, camps (bleu pour le camp français, rouge pour l'adversaire), résultat, puis le schéma tactique et le récit. **‹ ›**, les points ou un glissement horizontal sur le schéma ou le texte font passer d'une étape à l'autre. **▶ Lecture automatique** enchaîne les étapes toutes les 8 secondes et s'arrête au premier geste. Sous le récit : tracé et sources du schéma, résumé, date et lieu, camps, effectifs, points incertains non cartographiés, sources.
+6. **Lien croisé** : sur la fiche, le bouton 📍 ouvre la région et le département concernés dans l'onglet Régions. Dans l'onglet Régions, une région qui contient une bataille affiche « ⚔️ Bataille associée : … », qui ouvre la fiche ; la flèche retour ramène à la région.
+
+XP : +5 par étape lue, une seule fois par étape (25 XP par bataille), sur le même compteur que le reste de l'app. La série compte aussi.
+
+UX choisie pour le récit : au clic, parce que chaque étape demande de lire 2-3 phrases et de regarder le schéma ; la lecture automatique reste disponible en option.
+
+### Les trois niveaux d'animation
+
+- **A, ambiance** : marqueurs qui pulsent, apparition en fondu du nom, de la date et des camps, teinte d'époque (vignette, en-tête, filtres).
+- **B, récit** : 5 étapes (contexte, déroulement, issue, conséquences), 2-3 phrases et une source chacune.
+- **C, tactique** : carte locale schématique (rivières, collines, villages, lignes) ; à chaque étape, les troupes glissent vers leur nouvelle position et les flèches de mouvement se dessinent. Les unités vaincues, prises ou en fuite passent en pointillés. La mention « Reconstitution schématique à but pédagogique — les tracés ne sont pas à l'échelle et peuvent varier selon les sources. » est affichée sous chaque schéma.
+
+Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucune bibliothèque ni CDN. Avec **prefers-reduced-motion**, les marqueurs ne pulsent plus et chaque étape s'affiche directement dans son état final.
+
+### Données (`data/batailles.json`, `data/batailles-geo.json`)
+
+- `batailles-geo.json` : fond de carte du monde (Natural Earth 1:50m, domaine public), projection de Miller, simplifié (96 Ko). Régénération : `tools/build-batailles-geo.mjs` (voir l'en-tête du script).
+- `batailles.json` s'édite directement :
+  - `epoques`, `types`, `results` : valeurs des filtres ; `sources` : toutes les références (`label`, `url`, `kind`) ;
+  - `battles[]` : `id`, `name`, `short`, `year`, `date`, `epoque`, `types[]`, `result`, `place` (`lat`, `lon`, `dept`, `region` pour le lien croisé), `sides[]` (`color` : `blue` ou `red`), `summary`, `strength`, `steps[]` (`kind`, `title`, `text`, `sources[]`, `phase`), `tactical`, `uncertain[]`, `sources[]`, `notConsulted[]` ;
+  - `tactical` : `basis` (d'où vient le tracé), `terrain[]` (`river`, `hill`, `water`, `line`, `town`, `bridge`, `plain`), `units[]` (`inf`, `cav`, `camp`), `phases[]` avec `pos` (`id: [x, y]` ou `[x, y, "out"]`, dans une boîte de 100 × 70) et `arrows[]` (`side`, `pts`, `kind` : `move` ou `retreat`).
+- Une unité absente d'une phase est masquée. Les identifiants d'étape (`bat:<id>:<n>`) servent à la progression : ne pas les renommer.
+
 ## Installer en local
 
 Prérequis : Python 3, ou tout autre serveur de fichiers statiques. Node.js n'est utile que pour régénérer les données.
@@ -120,7 +155,7 @@ La progression (XP, série, cartes terminées, dernière région ouverte) est st
 ## Tester
 
 Les tests de bout en bout utilisent Playwright, avec un Pixel 7 émulé. Ils vérifient :
-- les trois onglets ;
+- les quatre onglets ;
 - un compteur d'XP et une série uniques ;
 - la progression conservée après fermeture et réouverture ;
 - le fonctionnement hors ligne des trois onglets ;
@@ -131,6 +166,7 @@ Le serveur local doit tourner (voir plus haut). Ensuite :
 ```sh
 npm install playwright   # une fois
 node tests/qa.js         # ou HISTOSWIP_URL=http://localhost:8765/ node tests/qa.js
+node tests/batailles.js  # onglet Batailles : données, carte, fiche, animations, filtres, lien Régions, hors ligne, mouvement réduit
 ```
 
 ## Structure
@@ -141,12 +177,17 @@ styles.css            styles (palette crème, accent ambre)
 app.js                logique : chargement, flux, XP, série, progression, sauvegarde
 map.js                onglet Carte : curseur, tracés, infobulles
 regions.js            onglet Régions : liste, région, départements
+batailles.js          onglet Batailles : carte du monde, filtres, liste, fiche, animations
+batailles.css         styles de l'onglet Batailles
 data/main.json        contenu historique et sources
 data/map.json         carte : tracés clés, chefs d'État, fiefs, préfets, sources
 data/map-geo.json     contours des départements (topologie simplifiée)
 data/regions.json     onglet Régions : régions, départements, cartes, sources
+data/batailles.json   onglet Batailles : batailles, récits, schémas tactiques, sources
+data/batailles-geo.json  fond de carte du monde (Natural Earth, simplifié)
 tools/                générateurs : contours, regions.json (+ lots dans tools/regions/)
 tests/qa.js           test de bout en bout (Playwright)
+tests/batailles.js    tests de l'onglet Batailles (Playwright)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA

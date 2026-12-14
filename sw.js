@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v9";
+const CACHE = "histoswip-v10";
 const ASSETS = [
   "./",
   "index.html",
@@ -9,6 +9,10 @@ const ASSETS = [
   "data/map.json",
   "data/map-geo.json",
   "data/regions.json",
+  "data/batailles.json",
+  "data/batailles-geo.json",
+  "batailles.js",
+  "batailles.css",
   "regions.js",
   "map.js",
   "icons.js",
