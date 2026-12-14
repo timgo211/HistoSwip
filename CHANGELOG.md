@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.1 — Sources académiques (14/12/2026, cache v24)
+
+- Accueil : 59 cartes sur 128 passent de Wikipédia à une source académique ou institutionnelle (Larousse 50, dont 1 entrée du Dictionnaire de l'Histoire de France, Assemblée nationale 4, Fondation Charles de Gaulle 2, Conseil constitutionnel 1, Unesco 1, Wikisource 1). Une carte ne change de source que si la nouvelle page contient tous ses faits ; aucun texte n'a changé.
+- 68 cartes de l'Accueil et 30 étapes de bataille restent sur Wikipédia, avec la raison pour chacune dans SOURCES.md.
+- Frise : 17 événements suivent automatiquement la nouvelle source de leur carte.
+- Nouveau générateur `tools/build-sources-accueil.mjs` (sources de `data/main.json` et section Accueil de SOURCES.md).
+- AUDIT.md, section D : nouveau décompte des liens et liste des sources inaccessibles.
+
 ## V2.3 — Mineurs de l'audit et documentation (14/12/2026, cache v23)
 
 - Contenu : Napoléon III, l'annexion de Nice et de la Savoie est datée (1860, traité de Turin). Haute-Vienne : la carte sur la porcelaine de Limoges est réécrite avec une source précise (kaolin découvert en 1767, première manufacture en 1771).

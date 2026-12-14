@@ -15,6 +15,7 @@ Environnement de l'audit : Chromium 1243 sans interface (Playwright), Pixel 7 é
 - **9 problèmes majeurs** (V2) : décalage de mise en page au chargement (CLS 0,52), polices Google bloquantes, nom accessible différent du texte visible (902 boutons), un seul `main` et un seul `h1` pour toute l'app, Échap sans effet, carte des batailles à contrôles imbriqués, iOS, Safari et Firefox non testés, appareil Android à reconfirmer, documentation à compléter.
 - **14 problèmes mineurs.**
 - **Liens** : 0 lien mort ; 532 liens testables sur 532 fonctionnent (100 %), et 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être testés depuis le réseau de l'audit.
+- **V3.1 (sources académiques)** : 59 cartes de l'Accueil sur 128 citent désormais une source académique ou institutionnelle (Larousse, Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle, Wikisource) ; Wikipédia reste la source de 68 cartes de l'Accueil et de 30 étapes de bataille, faute de source accessible qui les couvre en entier (section D).
 - **Priorités V2** : réserver la place des blocs de l'Accueil (CLS), auto-héberger les polices, aligner les `aria-label` sur le texte visible, ajouter Échap, tester sur iPhone et sous Firefox.
 
 ## Suivi V2
@@ -83,6 +84,27 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **Tuile Personnages** : libellé choisi « 31 fiches, de Cro-Magnon à Simone Veil ».
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
+
+### V3.1 — Sources académiques (cache `histoswip-v24`)
+
+| Onglet | Analysés | Source remplacée | Restés sur Wikipédia |
+|---|---:|---:|---:|
+| Accueil (cartes) | 127 (+1 déjà au Conseil constitutionnel) | 59 | 68 |
+| Batailles (étapes sur Wikipédia seule) | 30 | 0 | 30 |
+| Frise (événements issus de l'Accueil) | 35 | 17 (automatique) | 18 |
+| Personnages, Lieux, Régions | reportés en V3.1b | — | — |
+
+Règle appliquée : une carte ne change de source que si la nouvelle page contient tous ses faits. Aucun texte de carte n'a été modifié. Détail et raisons carte par carte : `SOURCES.md`, section « Bilan du lot V3.1 ».
+
+> ⚠️ À VÉRIFIER (V3.1)
+> - **Encyclopédie (lum-q2)** : Larousse écrit que l'Encyclopédie « a été dirigée par Diderot » et que d'Alembert n'a rédigé que le Discours préliminaire. La carte dit « Diderot et d'Alembert dirigent ». Carte laissée sur Wikipédia, texte inchangé : à trancher.
+> - **Schœlcher (xix-q1)** : Larousse dit « sous-secrétaire d'État à la Marine », le Sénat « aux colonies, dans le ministère de la Marine ». La carte dit « à la Marine et aux Colonies ». Carte laissée sur Wikipédia.
+> - **Verdun (gg-q1)** : la notice Larousse est titrée « février-décembre 1916 » mais sa chronologie dit « 21 février-1er août ». Carte laissée sur Wikipédia.
+> - **Voie sacrée (étape Verdun 2)** : Chemins de mémoire attribue l'organisation de la route au service automobile (capitaine Doumenc), alors que l'étape dit que Pétain « organise » la Voie sacrée. Texte inchangé.
+> - **Louis XIV (lxiv-1)** : Larousse dit « roi à cinq ans » ; la carte dit 4 ans, ce qui correspond à sa date de naissance (5 septembre 1638, roi le 14 mai 1643). Carte inchangée.
+> - **Lascaux** : Universalis Junior situe la fermeture « 43 ans » après la découverte, soit 1983, contre 1963 partout ailleurs (Larousse, site de Lascaux IV). Carte inchangée, Universalis Junior non retenue.
+> - **Remplacements à la limite** : rel-3 (le 14 mai est daté par le contexte : visite à Sully ce jour-là, puis l'attentat), rel-q2 (assassinat d'Henri III par Jacques Clément donné par la chronologie de la page), fra-q2 (« petits-fils de Charlemagne » : la page les présente comme fils de Louis le Pieux, fils de Charlemagne), emp-q1 (Pie VII « sacre » Napoléon à Notre-Dame, la carte dit qu'il « se déplace à Paris »).
+> - **Langue** : la décision de l'Unesco (pre-q1) est citée dans sa version anglaise, la seule lue ; le libellé le précise.
 
 ## Scores par section
 
@@ -326,6 +348,45 @@ Pas de fuite : le tas et le DOM se stabilisent après le premier tour.
 Seules les rangées de filtres débordent, à toutes les largeurs : elles défilent horizontalement par conception (mineur n° 13).
 
 ## D. Liens et sources
+
+### Mise à jour V3.1 (14/12/2026, cache `histoswip-v24`) : sources académiques
+
+Décompte refait sur `SOURCES.md` et tous les `data/*.json` (même méthode : URL extraites en parcourant le JSON). **635 URL uniques** (618 avant V3.1) :
+
+| Domaine | Avant V3.1 | Après V3.1 | Testables depuis l'environnement |
+|---|---:|---:|---|
+| fr.wikipedia.org | 463 | 447 | oui (API MediaWiki) |
+| commons.wikimedia.org | 70 | 70 | oui |
+| www.larousse.fr | 12 | 38 | non (bloqué par le proxy) |
+| www.universalis.fr, junior.universalis.fr | 17 | 17 | non |
+| www.legifrance.gouv.fr | 14 | 14 | non |
+| Assemblée nationale (www, www2) | 0 | 3 | non |
+| www.conseil-constitutionnel.fr | 1 | 2 | non |
+| whc.unesco.org | 0 | 1 | non |
+| fr.wikisource.org | 1 | 2 | non |
+| www.charles-de-gaulle.org (Fondation Charles de Gaulle) | 0 | 1 | non |
+| autres domaines (inchangés) | 40 | 40 | non |
+
+- **Part de Wikipédia** : 447 liens sur 635 (70 %), contre 463 sur 618 (75 %) avant V3.1. Sur les **cartes de l'Accueil**, Wikipédia passe de 127 cartes sur 128 à **68 sur 128** : 59 cartes citent désormais Larousse (49), l'Assemblée nationale (4), la Fondation Charles de Gaulle (2), le Conseil constitutionnel (1), l'Unesco (1), Wikisource (1) ou le Dictionnaire de l'Histoire de France (1). 16 articles Wikipédia ne sont plus cités nulle part.
+- **Les 33 nouveaux liens** ont tous été ouverts et lus le 14/12/2026 avec l'outil de lecture web (le passage qui couvre chaque carte est noté dans `tools/sources/accueil-v31.mjs`). Ils restent « non testables » par requête directe, car le proxy de l'environnement bloque ces domaines.
+- **Batailles** : 30 étapes sur 100 restent sourcées par Wikipédia seule. Les sources académiques déjà citées par ces batailles ont été relues : aucune ne couvre ces étapes en entier (détail dans `SOURCES.md`, bilan V3.1).
+- **Frise** : 35 événements reprennent la source d'une carte de l'Accueil ; 17 suivent désormais une source académique.
+- **Personnages, Lieux, Régions** : non traités dans ce lot (V3.1b).
+
+**Sources inaccessibles depuis l'environnement** (constat du 14/12/2026) :
+
+| Source | Problème |
+|---|---|
+| Persée, Cairn, OpenEdition | refusent la lecture automatique (constaté aux lots Batailles) |
+| Universalis, articles complets | paywall : seule l'introduction est lisible ; certaines notices (Azincourt, Rocroi) refusent la lecture |
+| Universalis Junior | paywall après le premier paragraphe (ex. Valmy) |
+| Chemins de mémoire (cheminsdememoire.gouv.fr) | robots.txt injoignable pour Diên Biên Phu et Bir Hakeim ; la page « Verdun 1916 » est un quiz sans réponses |
+| defense.gouv.fr (Chemins de mémoire, nouvelle adresse), archeologie.culture.gouv.fr | page vide sans JavaScript (« This website requires JS enabled ») |
+| economie.gouv.fr (dates clés de l'euro) | erreur du site à la lecture |
+| Légifrance, Larousse, Universalis, Assemblée nationale, Sénat, Insee | bloqués par le proxy pour les requêtes directes : lisibles par l'outil de lecture web, mais pas testables par script |
+
+### État au lot 5 (audit initial)
+
 
 Méthode : 616 URL uniques, extraites de `SOURCES.md` et de tous les `data/*.json`. Elles couvrent toutes les sources affichées sur les cartes et les fiches. Les pages Wikipédia et Commons sont vérifiées par l'API MediaWiki (existence de la page, redirection), par lots de 50, en respectant les pauses imposées par Wikimedia. Les autres sites sont interrogés directement.
 

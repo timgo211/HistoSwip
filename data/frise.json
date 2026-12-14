@@ -613,9 +613,9 @@
    "contexte": "En 43 av. J.-C., le Romain Lucius Munatius Plancus fonde la colonie de Lugdunum, l'actuelle Lyon.",
    "source": {
     "fiche": "accueil:gau-2",
-    "cle": "lyonAntique",
-    "label": "« Lyon pendant l'Antiquité », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9"
+    "cle": "larousse-lyon",
+    "label": "« Lyon », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/wd/130800"
    },
    "icone": "column"
   },
@@ -1007,9 +1007,9 @@
    "contexte": "Le 25 décembre 800, à Rome, le pape Léon III couronne Charlemagne empereur. Pour la première fois depuis 476, l'Occident a de nouveau un empereur.",
    "source": {
     "fiche": "accueil:fra-3",
-    "cle": "charlemagne",
-    "label": "« Charlemagne », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Charlemagne"
+    "cle": "larousse-charlemagne",
+    "label": "« Charlemagne », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805"
    },
    "icone": "crown"
   },
@@ -1407,9 +1407,9 @@
    "contexte": "Louis IX meurt en 1270 devant Tunis, pendant la huitième croisade. Réputé pour sa piété et sa justice, il est canonisé en 1297.",
    "source": {
     "fiche": "accueil:cap-3",
-    "cle": "louisIX",
-    "label": "« Louis IX », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Louis_IX"
+    "cle": "larousse-louis-ix",
+    "label": "« Louis IX ou Saint Louis », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Louis_IX/130421"
    },
    "icone": "tower"
   },
@@ -1433,9 +1433,9 @@
    "contexte": "La guerre de Cent Ans oppose les rois de France et d'Angleterre de 1337 à 1453, soit 116 ans. Ce n'est pas un combat continu, mais une suite de conflits entrecoupés de trêves.",
    "source": {
     "fiche": "accueil:cen-1",
-    "cle": "centAns",
-    "label": "« Guerre de Cent Ans », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans"
+    "cle": "larousse-cent-ans",
+    "label": "« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327"
    },
    "icone": "sword"
   },
@@ -1544,9 +1544,9 @@
    "contexte": "Le 8 mai 1429, les Anglais lèvent le siège d'Orléans après l'arrivée de Jeanne d'Arc. Le 17 juillet suivant, Charles VII est sacré à Reims.",
    "source": {
     "fiche": "accueil:cen-3",
-    "cle": "orleans",
-    "label": "« Siège d'Orléans (1428-1429) », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)"
+    "cle": "larousse-jeanne",
+    "label": "« sainte Jeanne d'Arc », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788"
    },
    "icone": "banner"
   },
@@ -1769,9 +1769,9 @@
    "contexte": "Invité par François Ier, Léonard de Vinci s'installe au Clos Lucé, près du château d'Amboise. Il y meurt le 2 mai 1519.",
    "source": {
     "fiche": "accueil:ren-2",
-    "cle": "leonard",
-    "label": "« Léonard de Vinci », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+    "cle": "larousse-leonard",
+    "label": "« Léonard de Vinci », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493"
    },
    "icone": "quill"
   },
@@ -1882,9 +1882,9 @@
    "contexte": "Le 24 août 1572, quelques jours après le mariage du protestant Henri de Navarre et de Marguerite de Valois, des milliers de protestants sont massacrés à Paris. Les tueries s'étendent ensuite à d'autres villes.",
    "source": {
     "fiche": "accueil:rel-1",
-    "cle": "stBarth",
-    "label": "« Massacre de la Saint-Barthélemy », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
+    "cle": "larousse-stbarth",
+    "label": "« la Saint-Barthélemy », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107"
    },
    "icone": "bell"
   },
@@ -1938,9 +1938,9 @@
    "contexte": "En avril 1598, Henri IV signe l'édit de Nantes. Il accorde aux protestants la liberté de conscience et des droits de culte encadrés, et met fin aux guerres de Religion.",
    "source": {
     "fiche": "accueil:rel-2",
-    "cle": "nantes",
-    "label": "« Édit de Nantes », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
+    "cle": "larousse-edit-nantes",
+    "label": "« édit de Nantes », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720"
    },
    "icone": "scroll"
   },
@@ -1990,9 +1990,9 @@
    "contexte": "Le 14 mai 1610, rue de la Ferronnerie à Paris, Henri IV est poignardé dans son carrosse par François Ravaillac. Son fils Louis XIII n'a que huit ans.",
    "source": {
     "fiche": "accueil:rel-3",
-    "cle": "henriIV",
-    "label": "« Assassinat d'Henri IV », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Henri_IV"
+    "cle": "larousse-henri-iv",
+    "label": "« Henri IV », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595"
    },
    "icone": "dagger"
   },
@@ -2369,9 +2369,9 @@
    "contexte": "En octobre 1685, par l'édit de Fontainebleau, Louis XIV révoque l'édit de Nantes. Le protestantisme est interdit et de nombreux protestants fuient à l'étranger.",
    "source": {
     "fiche": "accueil:lxiv-3",
-    "cle": "revocation",
-    "label": "« Révocation de l'édit de Nantes », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l'%C3%A9dit_de_Nantes"
+    "cle": "larousse-revocation",
+    "label": "« révocation de l'édit de Nantes », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/r%C3%A9vocation_de_l%C3%A9dit_de_Nantes/186072"
    },
    "icone": "scroll"
   },
@@ -2453,9 +2453,9 @@
    "contexte": "À la mort de Louis XIV, son arrière-petit-fils Louis XV devient roi à l'âge de cinq ans. Le duc Philippe d'Orléans exerce la régence.",
    "source": {
     "fiche": "accueil:lum-1",
-    "cle": "louisXV",
-    "label": "« Louis XV », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Louis_XV"
+    "cle": "larousse-louis-xv",
+    "label": "« Louis XV », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430"
    },
    "icone": "crown"
   },
@@ -2672,9 +2672,9 @@
    "contexte": "Face à la crise financière, Louis XVI convoque les États généraux. Il les ouvre le 5 mai 1789 à Versailles, où les députés ne s'étaient plus réunis en États généraux depuis 1614.",
    "source": {
     "fiche": "accueil:lum-3",
-    "cle": "revolution",
-    "label": "« Révolution française », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise"
+    "cle": "larousse-revolution",
+    "label": "« Révolution française, 1789-1799 », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733"
    },
    "icone": "scroll"
   },
@@ -2952,9 +2952,9 @@
    "contexte": "Jugé par la Convention, Louis XVI est guillotiné le 21 janvier 1793, place de la Révolution, l'actuelle place de la Concorde.",
    "source": {
     "fiche": "accueil:rev-3",
-    "cle": "procesLouisXVI",
-    "label": "« Procès de Louis XVI », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Louis_XVI"
+    "cle": "larousse-louis-xvi",
+    "label": "« Louis XVI », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Louis_XVI/130432"
    },
    "icone": "crown"
   },
@@ -3476,9 +3476,9 @@
    "contexte": "Les 27, 28 et 29 juillet 1830, Paris se soulève contre Charles X. Le roi abdique ; Louis-Philippe devient « roi des Français ».",
    "source": {
     "fiche": "accueil:xix-1",
-    "cle": "troisGlorieuses",
-    "label": "« Trois Glorieuses », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Trois_Glorieuses"
+    "cle": "larousse-trois-glorieuses",
+    "label": "« journées de juillet 1830 ou les Trois Glorieuses », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/journ%C3%A9es_de_juillet_1830/126253"
    },
    "icone": "banner"
   },
@@ -4360,9 +4360,9 @@
    "contexte": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle à la BBC à poursuivre le combat. Ce discours est considéré comme l'acte fondateur de la France libre.",
    "source": {
     "fiche": "accueil:sgm-1",
-    "cle": "appel",
-    "label": "« Appel du 18 Juin », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+    "cle": "fcdg-appel",
+    "label": "« L'appel du 18 juin du général de Gaulle », Fondation Charles de Gaulle",
+    "url": "https://www.charles-de-gaulle.org/dossiers-thematiques/refus-de-larmistice-lappel-18-juin/"
    },
    "icone": "radio"
   },
@@ -4524,9 +4524,9 @@
    "contexte": "L'ordonnance du 21 avril 1944 accorde aux Françaises le droit de vote et d'éligibilité. Elles votent pour la première fois aux élections municipales du 29 avril 1945.",
    "source": {
     "fiche": "accueil:sgm-3",
-    "cle": "ordonnance1944",
-    "label": "« Ordonnance portant organisation des pouvoirs publics en France après la Libération », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Ordonnance_portant_organisation_des_pouvoirs_publics_en_France_apr%C3%A8s_la_Lib%C3%A9ration"
+    "cle": "an-vote-femmes",
+    "label": "« Chronologie du droit de vote et d'éligibilité des femmes », Assemblée nationale",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-conquete-de-la-citoyennete-politique-des-femmes/chronologie-du-droit-de-vote-et-d-eligibilite-des-femmes"
    },
    "icone": "ballot"
   },
@@ -4884,9 +4884,9 @@
    "contexte": "Défendue par le garde des Sceaux Robert Badinter, la loi du 9 octobre 1981 abolit la peine de mort en France. L'interdiction est inscrite dans la Constitution en 2007.",
    "source": {
     "fiche": "accueil:ve-2",
-    "cle": "abolitionPeine",
-    "label": "« Abolition de la peine de mort en France », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
+    "cle": "cc-peine-de-mort",
+    "label": "« L'interdiction de la peine de mort », Conseil constitutionnel",
+    "url": "https://www.conseil-constitutionnel.fr/la-constitution/l-interdiction-de-la-peine-de-mort"
    },
    "icone": "scale"
   },

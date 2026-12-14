@@ -12,7 +12,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
 - **Lieux de mémoire** : 31 lieux, de Lascaux au MuCEM, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
-- Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
+- Chaque carte cite sa source, avec un lien : encyclopédie Larousse, sites institutionnels (Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle), textes antiques (Wikisource) et articles de Wikipédia en français. Depuis la V3.1, 59 des 128 cartes de l'Accueil citent une source académique ou institutionnelle ; les autres restent sur Wikipédia, faute de source accessible qui couvre toute la carte. La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période, avec le bilan carte par carte.
 
 ### Format des données (`data/main.json`)
 
@@ -371,9 +371,9 @@ Règle commune : chaque information a une source vérifiable. Sans source fiable
 L'époque n'est pas portée par la carte : elle vient du chapitre (`epoque` du chapitre dans `main.json`) ou de la région. Les 7 époques sont listées dans `epoques.js`.
 
 **Pas à pas (Accueil).**
-1. Ajoutez la source dans `sources` si elle n'existe pas : `"cle": { "label": "« Titre exact de l'article », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }`. Utilisez l'adresse finale de l'article, pas une redirection.
+1. Ajoutez la source dans `sources` si elle n'existe pas. Préférez une source académique ou institutionnelle (Larousse, Universalis, site d'une institution) qui contient **tous** les faits de la carte : déclarez-la dans `sources` de `tools/sources/accueil-v31.mjs` et la carte dans `remplacements`, avec le passage qui la couvre. À défaut, Wikipédia : `"cle": { "label": "« Titre exact de l'article », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }` (adresse finale de l'article, pas une redirection), et une ligne dans `conservees` qui dit ce qui manque dans la meilleure source académique lue.
 2. Ajoutez la carte dans `cards` du chapitre, à sa place chronologique.
-3. Mettez à jour le tableau de l'Accueil dans `SOURCES.md` (nombre de cartes et de quiz) et la source dans la section de la période.
+3. `node tools/build-sources-accueil.mjs` : le script refuse une carte Wikipédia sans décision, applique les remplacements à `data/main.json` et régénère la section Accueil de `SOURCES.md` (sources par période et bilan). Mettez à jour à la main le tableau de l'Accueil (nombre de cartes et de quiz), puis `node tools/build-frise.mjs` si la carte est dans la frise.
 
 **Pas à pas (Régions).**
 1. Si la source est nouvelle, ajoutez-la à `tools/regions/urls.txt` (`clé|Titre de l'article|Slug_Wikipédia`) ou au tableau `extraUrls` du lot.
