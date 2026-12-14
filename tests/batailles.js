@@ -160,7 +160,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await count()) === 1, 'Coloniale : 1 (Diên Biên Phu)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=epoque][data-fval=xixe]'); await p.waitForTimeout(200);
-  ok((await count()) === 1, 'XIXe siècle : 1 (Solférino)');
+  ok((await count()) === 1, 'XIXe : 1 (Solférino)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=result][data-fval=defaite]'); await p.waitForTimeout(200);
   ok((await count()) === 5, 'Défaite : 5 (Alésia, Azincourt, Trafalgar, Waterloo, Diên Biên Phu)');
@@ -172,7 +172,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await count()) === 2, 'Indécise : 2 (Verdun, Somme)');
   await p.click('#bat-filter-reset');
   await p.click('[data-fkey=epoque][data-fval=xxe]'); await p.waitForTimeout(200);
-  ok((await count()) === 5, 'XXe siècle : 5 (Verdun, Somme, Bir Hakeim, Normandie, Diên Biên Phu)');
+  ok((await count()) === 5, 'XXe-XXIe : 5 (Verdun, Somme, Bir Hakeim, Normandie, Diên Biên Phu)');
   await p.click('#bat-filter-reset');
   await p.click('#bat-views [data-view=liste]'); await p.waitForTimeout(300);
   const names = await p.$$eval('#bat-list .chapter-name', (x) => x.map((n) => n.textContent));

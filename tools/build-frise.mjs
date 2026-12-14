@@ -7,7 +7,9 @@
 // fiche ; la sélection ne fournit que la date de tri, la date affichée (celle de la fiche)
 // et, si besoin, un titre court. Le script refuse : un identifiant en double, une fiche
 // introuvable, un titre de plus de 60 caractères, un contexte vide, une source absente,
-// plus de 150 événements ou moins de 100.
+// plus de 200 événements ou moins de 100.
+// Personnages (lot 3) : chaque fiche de data/personnages.json ajoute un événement « pe-<id> »
+// à la date choisie dans la fiche (champ frise) ; titre = nom et dates, contexte = résumé.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,6 +21,7 @@ const main = read("data/main.json");
 const regions = read("data/regions.json");
 const bat = read("data/batailles.json");
 const map = read("data/map.json");
+const pers = read("data/personnages.json");
 
 const EPOQUES = [
   { id: "prehistoire", label: "Préhistoire", from: -50000, to: -801 },
@@ -26,14 +29,15 @@ const EPOQUES = [
   { id: "moyen-age", label: "Moyen Âge", from: 476, to: 1491 },
   { id: "ancien-regime", label: "Ancien Régime", from: 1492, to: 1788 },
   { id: "revolution-empire", label: "Révolution-Empire", from: 1789, to: 1815 },
-  { id: "xixe", label: "XIXe siècle", from: 1816, to: 1913 },
-  { id: "xxe", label: "XXe-XXIe siècles", from: 1914, to: 2026 },
+  { id: "xixe", label: "XIXe", from: 1816, to: 1913 },
+  { id: "xxe", label: "XXe-XXIe", from: 1914, to: 2026 },
 ];
 const ONGLETS = [
   { id: "accueil", label: "Accueil" },
   { id: "carte", label: "Carte" },
   { id: "regions", label: "Régions" },
   { id: "batailles", label: "Batailles" },
+  { id: "personnages", label: "Personnages" },
 ];
 const RESULTAT = { victoire: "victoire", defaite: "défaite", indecise: "issue indécise" };
 
@@ -89,6 +93,23 @@ function resolve(id, ref) {
       region: b.place.region || null, resultat: RESULTAT[b.result], camp: b.epoque === "antiquite" ? "gaulois" : "français",
     };
   }
+  if (tab === "personnages") {
+    const p = pers.personnages.find((x) => x.id === key);
+    if (!p) return fail(id, `personnage introuvable ${ref}`);
+    if (!p.sources.wp) return fail(id, `source absente pour ${ref}`);
+    // Région : celle de la première fiche Régions liée (lieu de naissance ou lieu marquant).
+    let region = null;
+    for (const { lien } of p.liens) {
+      const k = lien.slice(lien.indexOf("-") + 1);
+      if (lien.startsWith("regions-dept-")) { const e = deptRegion.get(k.slice(5)); if (e) { region = e.r.id; break; } }
+      else if (lien.startsWith("regions-")) { const e = cards.get(k); if (e && e.region) { region = e.region.id; break; } }
+      else if (lien.startsWith("region-")) { region = k; break; }
+    }
+    return {
+      tab, lien: `personnage-${key}`, titre: `${p.nom} (${p.dates})`, contexte: p.resume,
+      source: { fiche: ref, cle: "wp", label: p.sources.wp.label, url: p.sources.wp.url }, icone: "person", region,
+    };
+  }
   if (tab === "carte") {
     const snap = map.snapshots.find((s) => String(s.from) === key);
     if (!snap) return fail(id, `tracé introuvable ${ref}`);
@@ -116,9 +137,11 @@ function parseDate(id, s) {
   return { date, sort };
 }
 
+// Les personnages s'ajoutent à la sélection éditoriale.
+const allSel = selection.concat(pers.personnages.map((p) => [`pe-${p.id}`, p.frise.date, p.frise.affichage, [`personnages:${p.id}`]]));
 const seen = new Set();
 const events = [];
-selection.forEach(([id, when, affichage, refs, titreCourt], order) => {
+allSel.forEach(([id, when, affichage, refs, titreCourt], order) => {
   if (seen.has(id)) fail(id, "identifiant en double");
   if (!/^[a-z][a-z0-9-]*$/.test(id)) fail(id, "identifiant : minuscules, chiffres et tirets, commençant par une lettre");
   seen.add(id);
@@ -165,7 +188,7 @@ ecartes.forEach(([, list]) => list.forEach(([ref]) => {
 
 events.sort((a, b) => a.sort - b.sort || a.order - b.order);
 const out = events.map((e) => e.ev);
-if (out.length < 100 || out.length > 150) errors.push(`volume hors cible : ${out.length} événements (100 à 150)`);
+if (out.length < 100 || out.length > 200) errors.push(`volume hors cible : ${out.length} événements (100 à 200)`);
 
 if (errors.length) {
   console.error("Erreurs :\n - " + errors.join("\n - "));
@@ -194,6 +217,7 @@ const fiche = (l) => {
   if (l.startsWith("bataille-")) return `Batailles › ${bat.battles.find((b) => b.id === k).name}`;
   if (l.startsWith("carte-")) return `Carte › tracé de ${Number(k) < 0 ? -k + " av. J.-C." : k}`;
   if (l.startsWith("regions-dept-")) return `Régions › ${deptRegion.get(k.slice(5)).d.name} (${k.slice(5)})`;
+  if (l.startsWith("personnage-")) return `Personnages › ${pers.personnages.find((p) => p.id === k).nom}`;
   return `${l.startsWith("accueil-") ? "Accueil" : "Régions"} › ${k}`;
 };
 const md = ["<!-- frise:start -->", "## Onglet Frise", "",
@@ -203,7 +227,8 @@ const md = ["<!-- frise:start -->", "## Onglet Frise", "",
   "2. **Critère** : un événement est retenu s'il structure l'histoire de France à l'échelle nationale (changement de régime ou de souverain, traité ou rattachement qui modifie le territoire, bataille majeure, révolution, réforme fondatrice, invention ou fondation marquante), ou s'il est le repère principal d'une région ou d'un territoire d'outre-mer, pour que chaque région ait au moins un point sur la frise.",
   "3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.",
   "4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.",
-  `5. **Plafond** : 150 au plus, 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.`, "",
+  `5. **Plafond** : 200 au plus (relevé de 150 à 200 au lot 3 pour les personnages), 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.`,
+  "6. **Personnages** (lot 3) : chacune des 31 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche.", "",
   "### Volume", "",
   "| Époque | Événements |", "|---|---:|",
   ...EPOQUES.map((e) => `| ${e.label} (${e.from < 0 ? -e.from + " av. J.-C." : e.from} – ${e.to < 0 ? -e.to + " av. J.-C." : e.to}) | ${nEp[e.id] || 0} |`),

@@ -4,6 +4,10 @@
  "disclaimer": "Reconstitution schématique à but pédagogique — les tracés ne sont pas à l'échelle et peuvent varier selon les sources.",
  "epoques": [
   {
+   "id": "prehistoire",
+   "label": "Préhistoire"
+  },
+  {
    "id": "antiquite",
    "label": "Antiquité"
   },
@@ -21,11 +25,11 @@
   },
   {
    "id": "xixe",
-   "label": "XIXe siècle"
+   "label": "XIXe"
   },
   {
    "id": "xxe",
-   "label": "XXe siècle"
+   "label": "XXe-XXIe"
   }
  ],
  "types": [

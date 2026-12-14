@@ -65,6 +65,7 @@ window.HistoRegions = (() => {
     ov.onclick = () => startDeck(overviewDeck(r));
     $("#region-overview-hint").textContent = r.cards.length ? `${countLabel(r.cards.length)} · ${pctOf(r.cards)} %` : "À venir";
     renderBattles(r);
+    renderEpoques(r);
     $("#dept-h3").hidden = $("#dept-list").hidden = r.depts.length === 0;
     $("#dept-list").innerHTML = r.depts.map((d) => {
       const empty = d.cards.length === 0;
@@ -95,6 +96,46 @@ window.HistoRegions = (() => {
       box.hidden = false;
     }).catch(() => {});
   }
+
+  // Filtre par époque : cartes datées de la région et de ses départements (les quiz, sans
+  // date, n'y entrent pas). L'époque se lit dans le champ date (voir epoques.js).
+  let regEpoques = [];
+  let regEpoquesFor = null;
+  function datedCards(r) {
+    const E = window.HistoEpoques;
+    return allCards(r).map((c) => ({ c, e: c.date ? E.ofDate(c.date) : null, y: c.date ? E.yearOf(c.date) : null })).filter((x) => x.e);
+  }
+  function renderEpoques(r) {
+    if (regEpoquesFor !== r.id) { regEpoques = []; regEpoquesFor = r.id; }
+    const E = window.HistoEpoques;
+    const dated = datedCards(r);
+    $("#reg-epoques").innerHTML = E.list().map((e) => {
+      const n = dated.filter((x) => x.e === e.id).length;
+      return `<button type="button" class="chip era-${e.id}" data-reg-epoque="${e.id}" aria-pressed="${regEpoques.includes(e.id)}"${n ? "" : " disabled"}>${esc(e.label)} <small>${n}</small></button>`;
+    }).join("");
+    const sel = dated.filter((x) => regEpoques.includes(x.e));
+    const go = $("#reg-epoque-go");
+    go.hidden = !sel.length;
+    go.textContent = `Lancer ${countLabel(sel.length)} · ${regEpoques.map(E.label).join(", ")}`;
+    $("#reg-epoque-hint").textContent = regEpoques.length ? "" : `Choisissez une ou plusieurs époques. ${countLabel(dated.length)} datée${dated.length > 1 ? "s" : ""} sur ${allCards(r).length} (les quiz ne sont pas datés).`;
+    go.onclick = () => {
+      const cards = sel.slice().sort((a, b) => (a.y ?? 0) - (b.y ?? 0)).map((x) => x.c);
+      startDeck(Object.assign(baseDeck(r), {
+        id: "epo:" + r.id + ":" + regEpoques.join("+"), title: `${r.name} · ${regEpoques.map(E.label).join(", ")}`,
+        period: "Cartes datées, dans l'ordre chronologique", icon: r.icon, cards, next: () => null,
+      }));
+    };
+  }
+  $("#reg-epoques").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-reg-epoque]");
+    if (!b) return;
+    const id = b.dataset.regEpoque;
+    regEpoques = regEpoques.includes(id) ? regEpoques.filter((x) => x !== id) : regEpoques.concat(id);
+    const r = regionById(regEpoquesFor);
+    if (r) renderEpoques(r);
+    const again = document.querySelector(`[data-reg-epoque="${id}"]`);
+    if (again) again.focus();
+  });
 
   /* ---------- Écran 3 : flux (décks transmis à app.js) ---------- */
   function baseDeck(r) {

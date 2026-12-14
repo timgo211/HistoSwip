@@ -293,7 +293,7 @@ window.HistoBatailles = (() => {
       ${DATA[g.list].map((x) => {
         const n = DATA.battles.filter((b) => (g.key === "epoque" ? b.epoque === x.id : g.key === "type" ? b.types.includes(x.id) : b.result === x.id)).length;
         const on = ui.f[g.key].includes(x.id);
-        return `<button type="button" class="bat-chip ${g.key === "epoque" ? "era-" + x.id : ""}" data-fkey="${g.key}" data-fval="${x.id}" aria-pressed="${on}">${esc(x.label)} <small>${n}</small></button>`;
+        return `<button type="button" class="bat-chip ${g.key === "epoque" ? "era-" + x.id : ""}" data-fkey="${g.key}" data-fval="${x.id}" aria-pressed="${on}"${n ? "" : " disabled"}>${esc(x.label)} <small>${n}</small></button>`;
       }).join("")}</fieldset>`).join("") + `<p class="tip-note">${esc(DATA.resultNote)}</p>`;
     const n = ui.f.epoque.length + ui.f.type.length + ui.f.result.length;
     $("#bat-filter-count").textContent = n ? `(${n} actif${n > 1 ? "s" : ""})` : "";
@@ -376,7 +376,24 @@ window.HistoBatailles = (() => {
         <span class="bat-side side-${s.color}"><i aria-hidden="true"></i><b>${esc(s.name)}</b><small>${esc(s.leaders.join(", "))}</small></span>`).join("")}</div>
       <p class="bat-result bat-in res-${b.result}" style="--d:4">${esc(b.resultLabel)}</p>
       ${b.resultComment ? `<p class="bat-result-note bat-in" style="--d:4">${esc(b.resultComment)}</p>` : ""}
-      <p class="tip-note bat-in" style="--d:4">${esc(DATA.resultNote)}</p>`;
+      <p class="tip-note bat-in" style="--d:4">${esc(DATA.resultNote)}</p>
+      <div class="bat-people bat-in" id="bat-people" style="--d:4" hidden></div>`;
+    renderPeople(b);
+  }
+  // Lien croisé avec les Personnages : ceux qui ont pris part à la bataille ou l'ont marquée.
+  function renderPeople(b) {
+    if (!window.HistoPersonnages) return;
+    window.HistoPersonnages.forBattle(b.id).then((list) => {
+      const box = $("#bat-people");
+      if (!box || !list.length || !cur || cur.b.id !== b.id) return;
+      box.innerHTML = list.map((p) => {
+        const c = p.portrait;
+        const img = c.src && c.statut !== "svg" ? `<img src="${esc(c.src)}" alt="" loading="lazy" decoding="async">` : "";
+        const role = p.batailles.find((x) => x.id === b.id).role;
+        return `<button type="button" class="bat-person" data-person="${p.id}" aria-label="${esc(`Personnage : ${p.nom}, ${role}`)}">${img || "👤"} ${esc(p.nom)}</button>`;
+      }).join("");
+      box.hidden = false;
+    }).catch(() => {});
   }
 
   /* ---------- Niveau C : schéma tactique ---------- */
@@ -615,6 +632,8 @@ window.HistoBatailles = (() => {
     }
     const d = e.target.closest("#bat-dots [data-step]");
     if (d) { stopAuto(); goStep(Number(d.dataset.step)); return; }
+    const pe = e.target.closest("[data-person]");
+    if (pe) { stopAuto(); const id = cur.b.id, back = cur.back, from = cur.from; api.openPersonnage(pe.dataset.person, () => openBattle(id, { from, back })); return; }
     const r = e.target.closest("[data-goregion]");
     if (r) { stopAuto(); api.openRegion(r.dataset.goregion); }
   });

@@ -195,8 +195,24 @@ window.HistoFrise = (() => {
     api = appApi;
     return load().then(() => {
       $("#frise-error").hidden = true;
-      if (!opts.restore || !$("#fr-list").innerHTML && !$("#fr-track").innerHTML) render();
+      // Depuis une fiche Personnage : vue Liste, filtres levés si l'événement est masqué.
+      const focus = opts.focus && evById(opts.focus);
+      if (focus) {
+        if (!filtered().includes(focus)) { ui.epoques = []; ui.onglets = []; ui.region = ""; saveUi(); }
+        ui.view = "liste";
+      }
+      if (focus || !opts.restore || !$("#fr-list").innerHTML && !$("#fr-track").innerHTML) render();
       api.show("frise-screen");
+      if (focus) {
+        const li = $("#fr-" + focus.id);
+        if (li) {
+          document.querySelectorAll(".fr-focus").forEach((x) => x.classList.remove("fr-focus"));
+          li.classList.add("fr-focus");
+          li.scrollIntoView({ block: "center" });
+          const btn = li.querySelector(".fr-open");
+          if (btn) btn.focus({ preventScroll: true });
+        }
+      }
       if (opts.restore && returnTo) {
         const r = returnTo;
         window.scrollTo(0, r.y);

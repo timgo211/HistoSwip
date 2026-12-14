@@ -120,7 +120,7 @@ Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucun
 
 ## Onglet Frise
 
-La ligne du temps de toute l'app : 147 événements, de la grotte Chauvet (il y a environ 36 000 ans) aux feux de 2022. La frise ne contient **aucun contenu historique propre** : chaque événement est un point de navigation vers une fiche existante (carte de l'accueil, carte ou département de l'onglet Régions, bataille, tracé de l'onglet Carte), dont il reprend le titre, une à deux phrases et la source.
+La ligne du temps de toute l'app : 178 événements (147 au lot 2, plus les 31 fiches Personnages du lot 3), de la grotte Chauvet (il y a environ 36 000 ans) aux feux de 2022. La frise ne contient **aucun contenu historique propre** : chaque événement est un point de navigation vers une fiche existante (carte de l'accueil, carte ou département de l'onglet Régions, bataille, tracé de l'onglet Carte), dont il reprend le titre, une à deux phrases et la source. Les personnages y figurent à la date de leur fait marquant : titre « Nom (dates) », contexte = résumé de la fiche.
 
 ### Naviguer dans la frise
 
@@ -133,7 +133,7 @@ La ligne du temps de toute l'app : 147 événements, de la grotte Chauvet (il y 
 ### Filtres
 
 En haut de la frise, trois rangées compactes, combinables :
-- **Époque** (7 boutons) et **Onglet source** (Accueil, Carte, Régions, Batailles) : les choix d'un même groupe s'additionnent (XIXe *ou* XXe), les groupes se combinent (XXe *et* Batailles) ;
+- **Époque** (7 boutons) et **Onglet source** (Accueil, Carte, Régions, Batailles, Personnages) : les choix d'un même groupe s'additionnent (XIXe *ou* XXe), les groupes se combinent (XXe *et* Batailles) ;
 - **Région** (menu, métropole puis outre-mer) : seuls les événements liés à cette région restent ;
 - **Réinitialiser** (avec le nombre de filtres actifs) remet tout.
 
@@ -144,15 +144,15 @@ Les filtres et la vue choisie sont gardés **pendant la session** (`sessionStora
 - Clavier : Tab parcourt filtres puis événements, Entrée ouvre la fiche (ou le sélecteur). Chaque événement a un `aria-label` du type « Bataille d'Austerlitz, 2 décembre 1805, victoire française. Révolution-Empire. Ouvrir dans Batailles. » ; listes ordonnées par époque, groupes et statut ARIA (nombre d'événements affichés).
 - `prefers-reduced-motion` : aucune animation ni transition, défilement instantané.
 - Mode sombre : uniquement les variables de `theme.css` ; une 7e teinte d'époque (`--color-era-prehistoire`) a été ajoutée dans les deux thèmes. Les contrastes de la frise sont audités par `tests/theme-audio.js`.
-- 150 événements au plus, en HTML et CSS simples (SVG pour l'axe de la vue compacte), sans bibliothèque. Les cartes hors écran ne sont pas rendues (`content-visibility: auto`), ce qui tient lieu de virtualisation sans fausser le défilement ni la recherche dans la page.
+- 200 événements au plus (plafond relevé de 150 à 200 au lot 3), en HTML et CSS simples (SVG pour l'axe de la vue compacte), sans bibliothèque. Les cartes hors écran ne sont pas rendues (`content-visibility: auto`), ce qui tient lieu de virtualisation sans fausser le défilement ni la recherche dans la page.
 
 ### Barre à 5 onglets
 
-Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fait 64 px, au-dessus du minimum tactile de 44 px, et tous les libellés restent entiers. Sous 380 px, icônes et libellés sont légèrement réduits (`frise.css`). Aucun menu supplémentaire n'est nécessaire ; si un 6e onglet arrive, il faudra passer les onglets secondaires dans un menu « Plus ».
+Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fait 64 px, au-dessus du minimum tactile de 44 px, et tous les libellés restent entiers. Sous 380 px, icônes et libellés sont légèrement réduits (`frise.css`). La barre est plafonnée à 5 onglets (décision du lot 3) : les nouvelles sections (Personnages, puis Lieux de mémoire) s'ouvrent depuis les tuiles **Explorer** de l'Accueil (voir « Personnages »).
 
 ### Données (`data/frise.json`)
 
-- Généré par `node tools/build-frise.mjs` à partir de `tools/frise/selection.mjs` (une ligne par événement : identifiant, date de tri, date affichée, fiches liées, titre court facultatif ; puis la liste des événements écartés et leur raison). Le script lit titre, contexte, source et icône dans les fiches, refuse une fiche introuvable, un titre de plus de 60 caractères, un identifiant en double ou un total hors de 100-150, et régénère la section « Onglet Frise » de `SOURCES.md`. Ne modifiez pas `frise.json` à la main.
+- Généré par `node tools/build-frise.mjs` à partir de `tools/frise/selection.mjs` (une ligne par événement : identifiant, date de tri, date affichée, fiches liées, titre court facultatif ; puis la liste des événements écartés et leur raison). Le script lit titre, contexte, source et icône dans les fiches, refuse une fiche introuvable, un titre de plus de 60 caractères, un identifiant en double ou un total hors de 100-200, et régénère la section « Onglet Frise » de `SOURCES.md`. Ne modifiez pas `frise.json` à la main.
 - Structure : `epoques[]` (`id`, `label`, `from`, `to`), `onglets[]`, `regions[]` (celles qui ont au moins un événement), `evenements[]` :
 
 ```jsonc
@@ -172,8 +172,65 @@ Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fai
 }
 ```
 
-- Formes de `lien_fiche` : `accueil-<id de carte>`, `regions-<id de carte>`, `regions-dept-<code>` (série du département, à son début), `bataille-<id>`, `carte-<année du tracé>` (Carte de France à cette année, en mode Règne, ou Période avant Clovis).
+- Formes de `lien_fiche` : `accueil-<id de carte>`, `regions-<id de carte>`, `regions-dept-<code>` (série du département, à son début), `bataille-<id>`, `carte-<année du tracé>` (Carte de France à cette année, en mode Règne, ou Période avant Clovis), `personnage-<id>` (fiche Personnage). Les événements `pe-<id>` sont ajoutés automatiquement depuis `data/personnages.json` : lancez `tools/build-personnages.mjs` avant `tools/build-frise.mjs`.
 - Quand la fiche ne donne qu'une période (« Néolithique »), `date.annee` sert seulement au tri (`precision: "periode"`) et n'est jamais affiché.
+
+## Les 7 époques (communes à toute l'app)
+
+`epoques.js` définit une seule liste, utilisée par tous les onglets : **Préhistoire, Antiquité, Moyen Âge, Ancien Régime, Révolution-Empire, XIXe, XXe-XXIe** (bornes : jusqu'à -801, -800 à 475, 476 à 1491, 1492 à 1788, 1789 à 1815, 1816 à 1913, depuis 1914). Ne changez un libellé qu'à cet endroit et dans les générateurs (`tools/build-frise.mjs`, `tools/build-personnages.mjs`), puis régénérez les données.
+
+- **Accueil** : filtre par époque au-dessus de « Progression par période » (champ `epoque` de chaque chapitre de `main.json`).
+- **Carte** : le mode **Période** du curseur parcourt les 7 époques (`map.json`, `periods`).
+- **Régions** : sur la fiche d'une région, « Par époque » lance les cartes datées de la région et de ses départements pour les époques choisies, dans l'ordre chronologique. L'époque est lue dans le champ `date` de la carte (`HistoEpoques.ofDate`) ; les quiz, sans date, n'y figurent pas.
+- **Batailles**, **Frise**, **Personnages** : filtre Époque à 7 boutons. Une époque sans élément (Préhistoire dans Batailles) reste affichée, en pointillé et inactive.
+
+## Personnages
+
+30 personnages de l'Histoire de France, plus une figure de la Préhistoire (l'homme de Cro-Magnon, présenté comme un squelette réel et non comme un individu nommé). Chaque fiche a un portrait, un récit en 4 à 6 étapes sourcées, les points incertains ou débattus, un bouton 🔊 Écouter et des liens vers les autres onglets.
+
+### Naviguer
+
+1. **Accès** : sur l'Accueil, section **Explorer**, tuile **Personnages** (1 tap depuis l'Accueil, 2 depuis n'importe quel onglet). La barre du bas reste à 5 onglets ; l'onglet Accueil reste allumé dans la section. La tuile **Lieux de mémoire** est réservée au prochain lot.
+2. **Grille** : vignettes (portrait, nom, dates, époque), 2 colonnes sur téléphone, 3 au-delà de 520 px. Filtres **Époque** (7) et **Type** (roi ou empereur, reine ou impératrice, militaire, politique, scientifique, artiste ou écrivain, résistant, explorateur), combinables ; **recherche** par nom, sans tenir compte des accents. Filtres et recherche sont gardés pendant la session.
+3. **Fiche** : portrait avec légende et crédit, nom complet, dates, rôle, types ; récit numéroté (chaque étape renvoie à ses sources [1], [2]) ; 🔊 Écouter lit le nom, le rôle puis toutes les étapes (jamais les sources) ; liens **Batailles**, **Régions et Accueil**, **Frise** ; points débattus ; sources.
+4. **Liens croisés** : depuis une fiche, une bataille, une carte ou un département s'ouvre, et le bouton retour ramène à la fiche. La fiche d'une bataille affiche en retour ses personnages (Austerlitz → Napoléon). « Voir dans la frise » ouvre la frise sur l'événement du personnage (filtres levés s'il était masqué).
+
+### Données (`data/personnages.json`)
+
+Généré par `node tools/build-personnages.mjs` à partir de :
+- `tools/personnages/fiches-1.mjs` à `fiches-3.mjs` : le contenu (un objet par personnage) ;
+- `tools/personnages/portraits.mjs` : l'article de Wikipédia (fr) de chaque personnage, et éventuellement un fichier Commons choisi à la place de l'image principale ;
+- `tools/personnages/wiki.json` et `credits.json` : URL des articles et crédits des portraits, écrits par `tools/fetch-portraits.mjs`.
+
+Le script refuse un identifiant en double, une époque ou un type inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une bataille ou une fiche liée introuvable. Il régénère aussi la section « Personnages » de `SOURCES.md` (crédits photographiques et sources) et la liste des portraits dans `sw.js`. Ne modifiez pas `personnages.json` à la main.
+
+```jsonc
+{
+  "id": "napoleon",
+  "nom": "Napoléon Bonaparte", "nomComplet": "…", "dates": "1769 – 1821",
+  "role": "Premier consul (1799-1804), puis empereur des Français (1804-1814 et 1815)",
+  "epoque": "revolution-empire", "types": ["roi", "militaire", "politique"],
+  "resume": "…",                                    // 260 caractères au plus, repris par la frise
+  "frise": { "date": "1799-11-09", "affichage": "18 brumaire an VIII (9 novembre 1799)" },
+  "portrait": { "src": "assets/images/personnages/personnage-napoleon.webp", "statut": "local",  // local, externe (URL Wikimedia) ou svg
+                "fichier": "…", "page": "https://commons.wikimedia.org/wiki/File:…", "auteur": "…", "licence": "Public domain", "alt": "…", "legende": "…" },
+  "etapes": [{ "titre": "Ajaccio et Brienne", "texte": "…", "sources": ["wp", "ref1"] }],
+  "incertitudes": ["…"],
+  "sources": { "wp": { "label": "« Napoléon Ier », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }, "ref1": { "label": "Jean Tulard, …" } },
+  "batailles": [{ "id": "austerlitz", "nom": "…", "date": "…", "role": "Empereur, commandant en chef, vainqueur" }],
+  "liens": [{ "lien": "regions-d2A-1", "label": "La maison natale de Napoléon (Ajaccio, Corse)" }]   // accueil-, regions-, regions-dept-, region-
+}
+```
+
+### Ajouter un personnage
+
+1. Ajoutez sa fiche dans `tools/personnages/fiches-*.mjs` (copiez une fiche existante) : 4 à 6 étapes, chacune avec ses clés de sources (`wp` = son article de Wikipédia, `ref1`… = les ouvrages de `refs`), ses points débattus, ses batailles (`id` de `batailles.json`) et ses fiches liées.
+2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/personnages/portraits.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image).
+3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --wiki` et `node tools/fetch-portraits.mjs <id>` (télécharge l'image, la réduit à 300 px de large et 30 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
+4. `node tools/build-personnages.mjs`, puis `node tools/build-frise.mjs` (la frise reprend le personnage), et augmentez `CACHE` dans `sw.js`.
+5. `node tests/personnages.js`.
+
+Choix des images : photo ou portrait réel d'abord (après 1820 environ) ; sinon portrait d'époque, enluminure, sceau ou portrait posthume du domaine public ; à défaut, médaillon SVG aux initiales. Jamais d'image générée par IA. Les portraits ne sont jamais filtrés en mode sombre : seuls fonds et textes changent.
 
 ## Thèmes clair et sombre
 
@@ -298,6 +355,7 @@ node tests/qa.js         # ou HISTOSWIP_URL=http://localhost:8765/ node tests/qa
 node tests/batailles.js  # onglet Batailles : données, carte, fiche, animations, filtres, lien Régions, hors ligne, mouvement réduit
 node tests/theme-audio.js  # thème clair/sombre/auto, contrastes AA de tous les écrans, mode audio (synthèse vocale simulée)
 node tests/frise.js        # frise : données, ouverture de chaque fiche, filtres, vue compacte, audio, sombre, 320 px, hors ligne, défilement CPU ×6
+node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
@@ -317,8 +375,13 @@ batailles.js          onglet Batailles : carte du monde, filtres, liste, fiche, 
 batailles.css         styles de l'onglet Batailles
 frise.js              onglet Frise : liste verticale, vue compacte, filtres, ouverture des fiches
 frise.css             styles de l'onglet Frise et du bouton « ← Frise »
+epoques.js            les 7 époques communes à tous les onglets
+personnages.js        section Personnages : grille, filtres, recherche, fiche, liens croisés
+personnages.css       styles des Personnages et des tuiles « Explorer » de l'Accueil
+assets/images/personnages/  portraits WEBP (Wikimedia Commons, crédits dans SOURCES.md)
 data/main.json        contenu historique et sources
 data/frise.json       frise : points de navigation vers les fiches (généré par tools/build-frise.mjs)
+data/personnages.json personnages : fiches, portraits, sources (généré par tools/build-personnages.mjs)
 data/map.json         carte : tracés clés, chefs d'État, fiefs, préfets, sources
 data/map-geo.json     contours des départements (topologie simplifiée)
 data/regions.json     onglet Régions : régions, départements, cartes, sources
@@ -329,6 +392,7 @@ tests/qa.js           test de bout en bout (Playwright)
 tests/batailles.js    tests de l'onglet Batailles (Playwright)
 tests/theme-audio.js  tests du mode sombre et du mode audio (Playwright)
 tests/frise.js        tests de l'onglet Frise (Playwright)
+tests/personnages.js  tests des Personnages et des 7 époques (Playwright)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA

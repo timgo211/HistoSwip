@@ -66,11 +66,11 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
-  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise" };
+  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise", "personnages-screen": "home", "personnage-screen": "home" };
   // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
-  const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen"];
+  const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen", "personnage-screen"];
   let fromFrise = false;
   function show(id) {
     // Changer d'écran arrête la lecture audio en cours.
@@ -106,7 +106,14 @@
       $("#start-hint").textContent = `${started ? "Reprendre" : "Premier chapitre"} : ${next.title}`;
     }
 
-    $("#chapter-list").innerHTML = CHAPTERS.map((ch) => {
+    // Filtre par époque (les 7 époques communes, voir epoques.js) : gardé pendant la session.
+    const E = window.HistoEpoques;
+    const sel = homeEpoques();
+    $("#home-epoques").innerHTML = E.list().map((e) => {
+      const n = CHAPTERS.filter((c) => c.epoque === e.id).length;
+      return `<button type="button" class="chip era-${e.id}" data-home-epoque="${e.id}" aria-pressed="${sel.includes(e.id)}"${n ? "" : " disabled"}>${esc(e.label)} <small>${n}</small></button>`;
+    }).join("");
+    $("#chapter-list").innerHTML = CHAPTERS.filter((ch) => !sel.length || sel.includes(ch.epoque)).map((ch) => {
       const pct = chapterPct(ch);
       return `<li><button class="chapter ${pct === 100 ? "done" : ""}" type="button" data-chapter="${ch.id}">
         ${icon(ch.icon)}
@@ -395,6 +402,21 @@
     if (next) startChapter(next);
     else startChapter(CHAPTERS[0], { restart: true });
   });
+  const HOME_EPOQUES = "histoswip-home-epoques";
+  function homeEpoques() {
+    try { return JSON.parse(sessionStorage.getItem(HOME_EPOQUES)) || []; } catch (e) { return []; }
+  }
+  $("#home-epoques").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-home-epoque]");
+    if (!b) return;
+    const id = b.dataset.homeEpoque;
+    const sel = homeEpoques();
+    const next = sel.includes(id) ? sel.filter((x) => x !== id) : sel.concat(id);
+    try { sessionStorage.setItem(HOME_EPOQUES, JSON.stringify(next)); } catch (err) { /* navigation privée */ }
+    renderHome();
+    const again = document.querySelector(`[data-home-epoque="${id}"]`);
+    if (again) again.focus();
+  });
   $("#chapter-list").addEventListener("click", (e) => {
     const b = e.target.closest("[data-chapter]");
     if (!b) return;
@@ -463,6 +485,7 @@
     show,
     award,
     openRegion: (id) => openRegions({ region: id }),
+    openPersonnage: (id, back) => window.HistoPersonnages.openFiche(id, { back }),
   });
 
   /* ---------- Onglet Frise (logique dans frise.js) ---------- */
@@ -472,16 +495,26 @@
   // Ouvre la fiche source d'un événement de la frise. lien : « accueil-<carte> »,
   // « regions-<carte> », « regions-dept-<code> », « bataille-<id> » ou « carte-<année> ».
   function openFiche(lien, back) {
-    const kind = lien.slice(0, lien.indexOf("-")), key = lien.slice(lien.indexOf("-") + 1);
     friseBack = back;
-    fromFrise = true;
-    if (kind === "accueil") {
+    openLien(lien, back, true);
+  }
+  // Ouvre une fiche d'un autre onglet. back : retour (bouton × ou ‹ de la fiche ouverte).
+  // viaFrise : affiche « ← Frise » sur la fiche. Liens : voir openFiche, plus
+  // « personnage-<id> » et « region-<id> » (écran d'une région, pour l'outre-mer).
+  function openLien(lien, back, viaFrise = false) {
+    const kind = lien.slice(0, lien.indexOf("-")), key = lien.slice(lien.indexOf("-") + 1);
+    fromFrise = viaFrise;
+    if (kind === "personnage") {
+      window.HistoPersonnages.openFiche(key, { back });
+    } else if (kind === "region") {
+      openRegions({ region: key });
+    } else if (kind === "accueil") {
       const ch = CHAPTERS.find((c) => c.cards.some((x) => x.id === key));
       if (ch) startChapter(ch, { at: ch.cards.findIndex((x) => x.id === key), back });
     } else if (kind === "regions") {
       window.HistoRegions.openCard(regionsApi(), key, back);
     } else if (kind === "bataille") {
-      window.HistoBatailles.openBattle(key, { from: "frise", back });
+      window.HistoBatailles.openBattle(key, { from: viaFrise ? "frise" : "personnages", back });
     } else if (kind === "carte") {
       show("map-screen");
       window.HistoMap.openAt(Number(key), (v) => { state.lastByTab.map = v; save(); });
@@ -490,6 +523,16 @@
   document.querySelectorAll("[data-frise-back]").forEach((b) => b.addEventListener("click", () => {
     if (friseBack) friseBack(); else openFrise();
   }));
+
+  /* ---------- Personnages (logique dans personnages.js), depuis la tuile de l'Accueil ---------- */
+  window.HistoPersonnages.init({
+    show,
+    goHome,
+    openBattle: (id, back) => window.HistoBatailles.openBattle(id, { from: "personnages", back }),
+    openLien: (lien, back) => openLien(lien, back),
+    openFrise: (id) => window.HistoFrise.open(friseApi, { focus: id }),
+  });
+  $("#open-personnages").addEventListener("click", () => window.HistoPersonnages.open());
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */
   function openMap() {

@@ -1,6 +1,6 @@
 // Tests de l'onglet Frise (lot 2). Usage : python3 -m http.server 8000, puis node tests/frise.js
 // Vérifie :
-//  - données : 100 à 150 événements, de -50 000 à 2026, triés ; champs obligatoires ; titre ≤ 60 ;
+//  - données : 100 à 200 événements (personnages compris), de -50 000 à 2026, triés ; champs obligatoires ; titre ≤ 60 ;
 //    chaque lien_fiche pointe vers une fiche existante (carte de l'accueil, carte ou département
 //    des Régions, bataille, tracé de la Carte) ; titre, contexte et source repris de la fiche ;
 //    data/frise.json à jour avec tools/build-frise.mjs ;
@@ -24,9 +24,9 @@ const root = path.join(__dirname, '..');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
 
 /* ===== 1. Données ===== */
-const F = read('data/frise.json'), M = read('data/main.json'), R = read('data/regions.json'), B = read('data/batailles.json'), C = read('data/map.json');
+const F = read('data/frise.json'), M = read('data/main.json'), R = read('data/regions.json'), B = read('data/batailles.json'), C = read('data/map.json'), PE = read('data/personnages.json');
 const EV = F.evenements;
-ok(EV.length >= 100 && EV.length <= 150, `${EV.length} événements (100 à 150)`);
+ok(EV.length >= 100 && EV.length <= 200, `${EV.length} événements (100 à 200)`);
 ok(EV.every((e) => e.date.annee >= -50000 && e.date.annee <= 2026), 'toutes les dates entre -50 000 et 2026');
 const key = (e) => e.date.annee * 10000 + (e.date.mois || 0) * 100 + (e.date.jour || 0);
 ok(EV.every((e, i) => i === 0 || e.date.annee >= EV[i - 1].date.annee), 'événements triés du plus ancien au plus récent');
@@ -48,6 +48,7 @@ EV.forEach((e) => e.lien_fiche.forEach((l, i) => {
   else if (kind === 'regions') found = tab === 'regions' && R.regions.some((r) => r.depts.some((d) => d.code === k.slice(5) && d.cards.length));
   else if (kind === 'bataille') found = tab === 'batailles' && B.battles.some((b) => b.id === k);
   else if (kind === 'carte') found = tab === 'carte' && C.snapshots.some((s) => String(s.from) === k);
+  else if (kind === 'personnage') found = tab === 'personnages' && PE.personnages.some((x) => x.id === k);
   if (!found) bad.push(`${e.id} → ${l}`);
 }));
 ok(bad.length === 0, `chaque lien_fiche pointe vers une fiche existante${bad.length ? ' : ' + bad.join(', ') : ''}`);
@@ -56,6 +57,7 @@ const ctxBad = EV.filter((e) => {
   const l = e.lien_fiche[0], kind = l.slice(0, l.indexOf('-')), k = l.slice(l.indexOf('-') + 1);
   if (kind === 'accueil' || kind === 'regions') { const x = cards.get(k); return !x.c.text.replace(/\s+/g, ' ').startsWith(e.contexte.split(' ').slice(0, 6).join(' ')) || x.src.url !== e.source.url; }
   if (kind === 'bataille') { const b = B.battles.find((y) => y.id === k); return !b.summary.startsWith(e.contexte.split(' ').slice(0, 6).join(' ')); }
+  if (kind === 'personnage') { const x = PE.personnages.find((y) => y.id === k); return x.resume !== e.contexte || x.sources.wp.url !== e.source.url; }
   const s = C.snapshots.find((y) => String(y.from) === k); return !e.contexte.includes(s.label) || C.sources[s.src].url !== e.source.url;
 }).map((e) => e.id);
 ok(ctxBad.length === 0, `contexte et source repris de la fiche liée${ctxBad.length ? ' : ' + ctxBad.join(', ') : ''}`);
@@ -103,7 +105,7 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     const ids = await p.$$eval('.fr-item', (l) => l.map((x) => x.id.slice(3)));
     ok(ids.length === EV.length && ids.join() === EV.map((e) => e.id).join(), `${ids.length} événements affichés, dans l'ordre chronologique`);
     const heads = await p.$$eval('.fr-era-h', (l) => l.map((x) => x.firstChild.textContent.trim()));
-    ok(heads.length === 7 && heads[0] === 'Préhistoire' && heads[6] === 'XXe-XXIe siècles', `regroupés par époque : ${heads.join(', ')}`);
+    ok(heads.length === 7 && heads[0] === 'Préhistoire' && heads[6] === 'XXe-XXIe', `regroupés par époque : ${heads.join(', ')}`);
     ok(await p.$eval('.fr-era-h', (h) => getComputedStyle(h).position) === 'sticky', 'en-têtes d\'époque collants');
     const aria = await p.getAttribute('[data-fr-open=austerlitz]', 'aria-label');
     ok(/^Bataille d'Austerlitz, 2 décembre 1805, victoire française\./.test(aria), `aria-label : « ${aria} »`);
@@ -163,7 +165,7 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
           if (btn) btn.click(); else { if (document.getElementById(`fr-ch-${id}`).hidden) document.querySelector(`[data-fr-open="${id}"]`).click(); document.querySelector(`#fr-ch-${id} [data-i="${i}"]`).click(); }
           setTimeout(() => res([...document.querySelectorAll('.screen')].find((s) => !s.hidden).id), 450);
         }), [e.id, i]);
-        const want = { accueil: 'feed-screen', regions: 'feed-screen', batailles: 'battle-screen', carte: 'map-screen' }[e.onglet_source[i]];
+        const want = { accueil: 'feed-screen', regions: 'feed-screen', batailles: 'battle-screen', carte: 'map-screen', personnages: 'personnage-screen' }[e.onglet_source[i]];
         if (r !== want) misses.push(`${e.id}[${i}] → ${r}`);
         await p.evaluate(() => { const v = [...document.querySelectorAll('.screen')].find((s) => !s.hidden); v.querySelector('[data-frise-back]').click(); });
         await p.waitForTimeout(150);
