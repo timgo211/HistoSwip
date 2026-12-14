@@ -146,6 +146,7 @@ window.HistoPersonnages = (() => {
       `<button type="button" class="pe-link" data-pe-battle="${b.id}"><b>${esc(b.nom)}</b><small>${esc(b.date)} · ${esc(b.role)}</small></button>`).join("")}</div>`));
     if (p.liens.length) links.push(block("📍 Régions et Accueil", `<div class="pe-links">${p.liens.map((l) =>
       `<button type="button" class="pe-link" data-pe-lien="${l.lien}"><b>${esc(l.label)}</b><small>${l.lien.startsWith("accueil-") ? "Onglet Accueil" : "Onglet Régions"}</small></button>`).join("")}</div>`));
+    links.push(`<div class="tip-block" id="pe-lieux" hidden></div>`);
     links.push(block("🕰️ Frise", `<div class="pe-links"><button type="button" class="pe-link" data-pe-frise="${p.id}"><b>Voir dans la frise</b><small>${esc(p.frise.affichage)}</small></button></div>`));
 
     $("#pe-details").innerHTML = `<section class="map-tip pe-block" aria-label="Liens et sources">
@@ -155,6 +156,18 @@ window.HistoPersonnages = (() => {
         `<li id="pe-src-${k}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join("")}</ol>
         <p class="tip-note">Portrait : ${c.statut === "svg" ? "médaillon dessiné pour l'app." : `${esc(c.fichier)}, ${esc(c.auteur)}, ${esc(c.licence)}.`}</p>`)}
     </section>`;
+    renderLieux(p);
+  }
+  // Lien croisé avec les Lieux de mémoire (Versailles → Louis XIV, Panthéon → Victor Hugo…).
+  function renderLieux(p) {
+    if (!window.HistoLieux) return;
+    window.HistoLieux.forPersonnage(p.id).then((list) => {
+      const box = $("#pe-lieux");
+      if (!box || !list.length || !cur || cur.p.id !== p.id) return;
+      box.innerHTML = `<p class="tip-k">🏛️ Lieux de mémoire</p><div class="pe-links">${list.map((l) =>
+        `<button type="button" class="pe-link" data-pe-lieu="${l.id}"><b>${esc(l.nom)}</b><small>${esc(l.personnages.find((x) => x.id === p.id).role)}</small></button>`).join("")}</div>`;
+      box.hidden = false;
+    }).catch(() => {});
   }
 
   function openFiche(id, opts = {}) {
@@ -198,6 +211,8 @@ window.HistoPersonnages = (() => {
       if (b) { api.openBattle(b.dataset.peBattle, reopen()); return; }
       const l = e.target.closest("[data-pe-lien]");
       if (l) { api.openLien(l.dataset.peLien, reopen()); return; }
+      const li = e.target.closest("[data-pe-lieu]");
+      if (li) { api.openLieu(li.dataset.peLieu, reopen()); return; }
       const fr = e.target.closest("[data-pe-frise]");
       if (fr) { api.openFrise("pe-" + fr.dataset.peFrise); return; }
       const r = e.target.closest(".pe-ref");

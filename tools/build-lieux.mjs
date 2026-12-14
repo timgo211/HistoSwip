@@ -1,0 +1,220 @@
+// Génère data/lieux.json, la section Lieux de SOURCES.md et la liste des photos de sw.js.
+// Usage : node tools/build-lieux.mjs
+//
+// Entrées :
+//  - tools/lieux/fiches-1.mjs, fiches-2.mjs : le contenu des fiches ;
+//  - tools/lieux/photos.mjs : l'article Wikipédia de chaque lieu (et l'image Commons choisie) ;
+//  - tools/lieux/wiki.json : URL canonique des articles (node tools/fetch-portraits.mjs --lieux --wiki) ;
+//  - tools/lieux/credits.json : crédits des photos (node tools/fetch-portraits.mjs --lieux) ;
+//  - tools/lieux/legendes.mjs : titre court et texte alternatif de chaque photo.
+//
+// Le script refuse : un identifiant en double, une époque, un type, un département ou une
+// région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une clé de source
+// inconnue, une bataille, un personnage ou une fiche liée introuvables, une photo sans texte
+// alternatif. Les lieux n'entrent pas dans la frise (décision du lot 4, option a).
+// Photo : fichier local s'il existe (assets/images/lieux/lieu-<id>.webp), sinon l'URL
+// Wikimedia (signalée « à vérifier »), sinon un schéma SVG.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import f1 from "./lieux/fiches-1.mjs";
+import f2 from "./lieux/fiches-2.mjs";
+import photos from "./lieux/photos.mjs";
+import legendes from "./lieux/legendes.mjs";
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
+const main = read("data/main.json");
+const regions = read("data/regions.json");
+const bat = read("data/batailles.json");
+const pers = read("data/personnages.json");
+const wiki = read("tools/lieux/wiki.json", {});
+const credits = read("tools/lieux/credits.json", {});
+
+const EPOQUES = ["prehistoire", "antiquite", "moyen-age", "ancien-regime", "revolution-empire", "xixe", "xxe"];
+const TYPES = [
+  { id: "prehistorique", label: "Site préhistorique" },
+  { id: "antique", label: "Monument antique" },
+  { id: "medieval", label: "Édifice médiéval" },
+  { id: "chateau", label: "Château" },
+  { id: "royal", label: "Monument royal" },
+  { id: "revolutionnaire", label: "Édifice révolutionnaire ou impérial" },
+  { id: "xixe", label: "Monument du XIXe siècle" },
+  { id: "memoire", label: "Lieu de mémoire" },
+  { id: "moderne", label: "Musée ou monument moderne" },
+];
+const VOLUME = 31; // 30 lieux demandés + la citadelle de Bonifacio (décision de Tim, lot 4)
+
+const fiches = [...f1, ...f2];
+const errors = [];
+const fail = (id, msg) => errors.push(`${id} : ${msg}`);
+
+// Index des fiches existantes (liens croisés)
+const accueil = new Set(main.chapters.flatMap((c) => c.cards.map((x) => x.id)));
+const regCards = new Set();
+const depts = new Map();     // code → { code, nom, region }
+const regionById = new Map();
+regions.regions.forEach((r) => {
+  regionById.set(r.id, r);
+  r.cards.forEach((c) => regCards.add(c.id));
+  r.depts.forEach((d) => { depts.set(d.code, { ...d, region: r }); d.cards.forEach((c) => regCards.add(c.id)); });
+});
+function checkLien(lien) {
+  const k = lien.slice(lien.indexOf("-") + 1);
+  if (lien.startsWith("accueil-")) return accueil.has(k);
+  if (lien.startsWith("regions-dept-")) return depts.has(k.slice(5)) && depts.get(k.slice(5)).cards.length > 0;
+  if (lien.startsWith("regions-")) return regCards.has(k);
+  if (lien.startsWith("region-")) return regionById.has(k) && regionById.get(k).cards.length > 0;
+  return false;
+}
+
+const ids = new Set();
+const out = fiches.map((l, order) => {
+  if (ids.has(l.id)) fail(l.id, "identifiant en double");
+  ids.add(l.id);
+  if (!/^[a-z][a-z0-9-]*$/.test(l.id)) fail(l.id, "identifiant invalide");
+  if (!EPOQUES.includes(l.epoque)) fail(l.id, `époque inconnue ${l.epoque}`);
+  if (!TYPES.some((t) => t.id === l.type)) fail(l.id, `type inconnu ${l.type}`);
+  if (l.etapes.length < 4 || l.etapes.length > 6) fail(l.id, `${l.etapes.length} étapes (4 à 6)`);
+  if (!l.resume || l.resume.length > 260) fail(l.id, "résumé absent ou trop long (260 caractères au plus)");
+
+  // Localisation : département (métropole) ou région (outre-mer, sans département dans regions.json)
+  let dept = null, region;
+  if (l.dept) {
+    const d = depts.get(l.dept);
+    if (!d) { fail(l.id, `département inconnu ${l.dept}`); return null; }
+    dept = { code: d.code, nom: d.name };
+    region = d.region;
+  } else {
+    region = regionById.get(l.region);
+    if (!region) { fail(l.id, `région inconnue ${l.region}`); return null; }
+  }
+  // « Voir dans Régions » : la série du département, ou l'écran de la région d'outre-mer.
+  const regionsLien = dept ? `regions-dept-${dept.code}` : `region-${region.id}`;
+  if (!checkLien(regionsLien)) fail(l.id, `lien Régions introuvable ${regionsLien}`);
+  const deptsLies = (l.deptsLies || []).map((c) => {
+    const d = depts.get(c);
+    if (!d) { fail(l.id, `département lié inconnu ${c}`); return null; }
+    return { code: c, nom: d.name, lien: `regions-dept-${c}` };
+  }).filter(Boolean);
+
+  // Sources : l'article Wikipédia + les références
+  const ph = photos.find((x) => x.id === l.id);
+  if (!ph) fail(l.id, "absent de tools/lieux/photos.mjs");
+  const w = wiki[l.id] && wiki[l.id].url ? wiki[l.id] : credits[l.id] && credits[l.id].wiki;
+  const sources = {};
+  if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
+  else fail(l.id, "URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --lieux --wiki)");
+  l.refs.forEach((label, i) => { sources[`ref${i + 1}`] = { label }; });
+  const etapes = l.etapes.map(([titre, texte, src], i) => {
+    if (!titre || !texte) fail(l.id, `étape ${i + 1} incomplète`);
+    if (!src || !src.length) fail(l.id, `étape ${i + 1} sans source`);
+    (src || []).forEach((k) => { if (!sources[k]) fail(l.id, `étape ${i + 1} : source inconnue ${k}`); });
+    return { titre, texte, sources: src };
+  });
+
+  const batailles = l.batailles.map(([id, role]) => {
+    const b = bat.battles.find((x) => x.id === id);
+    if (!b) { fail(l.id, `bataille introuvable ${id}`); return null; }
+    return { id, nom: b.name, date: b.date, role };
+  }).filter(Boolean);
+  const personnages = l.personnages.map(([id, role]) => {
+    const p = pers.personnages.find((x) => x.id === id);
+    if (!p) { fail(l.id, `personnage introuvable ${id}`); return null; }
+    return { id, nom: p.nom, role };
+  }).filter(Boolean);
+  const liens = l.fiches.map(([lien, label]) => {
+    if (!checkLien(lien)) fail(l.id, `fiche liée introuvable ${lien}`);
+    return { lien, label };
+  });
+
+  // Photo
+  const c = credits[l.id];
+  const local = `assets/images/lieux/lieu-${l.id}.webp`;
+  let photo;
+  if (c && fs.existsSync(path.join(root, local))) photo = { src: local, largeur: c.width, hauteur: c.height, statut: "local" };
+  else if (c && c.thumb) photo = { src: c.thumb, statut: "externe" };
+  else photo = { src: null, statut: "svg" };
+  const lg = legendes[l.id] || {};
+  if (c) Object.assign(photo, {
+    fichier: c.file, page: c.page,
+    auteur: lg.auteur || (c.author && !/^https?:|provided to Wikimedia|Unknown author/i.test(c.author) ? c.author : "Auteur inconnu"),
+    licence: c.license, licenceUrl: c.licenseUrl || null, date: lg.date || c.date || null,
+  });
+  photo.alt = lg.alt || null;
+  photo.titre = lg.titre || l.nom;
+
+  return {
+    id: l.id, nom: l.nom, commune: l.commune, dept, region: { id: region.id, nom: region.name },
+    ...(deptsLies.length ? { deptsLies } : {}),
+    epoque: l.epoque, type: l.type, dates: l.dates, resume: l.resume,
+    photo, etapes, incertitudes: l.incertitudes, sources,
+    regionsLien, batailles, personnages, liens, ordre: order,
+  };
+}).filter(Boolean);
+
+// Légende sous la photo : titre court, auteur, date, licence.
+out.forEach((l) => {
+  const c = l.photo;
+  if (c.statut === "svg") c.legende = `${c.titre} : schéma, aucune photo sous licence libre retenue`;
+  else {
+    const d = c.date && !/QS:|\d\d:\d\d/.test(c.date) ? c.date : (c.date && /^\d{4}/.test(c.date) ? c.date.slice(0, 4) : null);
+    c.legende = [c.titre, c.auteur, d].filter(Boolean).join(", ") + ` (${c.licence})`;
+  }
+  if (!c.alt) errors.push(`${l.id} : texte alternatif de la photo manquant (tools/lieux/legendes.mjs)`);
+  delete c.titre;
+});
+
+if (out.length !== VOLUME) errors.push(`volume : ${out.length} fiches (${VOLUME} attendues)`);
+const regionsCouvertes = new Set(out.map((l) => l.region.id));
+const metro = regions.regions.filter((r) => r.depts.length).map((r) => r.id);
+const vides = metro.filter((r) => !regionsCouvertes.has(r));
+if (vides.length) errors.push(`régions métropolitaines sans lieu : ${vides.join(", ")}`);
+if (errors.length) {
+  console.error("Erreurs :\n - " + errors.join("\n - "));
+  process.exit(1);
+}
+
+const data = {
+  _comment: "Généré par tools/build-lieux.mjs depuis tools/lieux/. Ne pas éditer à la main. Voir README, section Lieux de mémoire.",
+  version: 1,
+  types: TYPES,
+  lieux: out,
+};
+fs.writeFileSync(path.join(root, "data/lieux.json"), JSON.stringify(data, null, 1) + "\n");
+
+// Section Lieux de SOURCES.md
+const st = out.reduce((m, l) => { m[l.photo.statut] = (m[l.photo.statut] || 0) + 1; return m; }, {});
+const esc = (s) => String(s || "").replace(/\|/g, "\\|");
+const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
+  "Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu et une référence (ouvrage, inscription UNESCO, texte officiel). Les points incertains ou débattus sont signalés sur la fiche.", "",
+  "**Frise** : les lieux n'entrent pas dans la frise (décision du lot 4, option a) ; elle reste à ses événements datés.", "",
+  `**Photos** : ${st.local || 0} téléchargées (WEBP dans \`assets/images/lieux/\`), ${st.externe || 0} servies depuis Wikimedia Commons (⚠️ à vérifier), ${st.svg || 0} schémas SVG. Aucune image générée par IA.`, "",
+  "### Crédits photographiques / Lieux", "",
+  "| Lieu | Photo (fichier Commons) | Auteur | Date | Licence | Fichier |",
+  "|---|---|---|---|---|---|",
+  ...out.map((l) => {
+    const c = l.photo;
+    if (c.statut === "svg") return `| ${esc(l.nom)} | Schéma SVG, aucune photo libre retenue | — | — | — | — |`;
+    return `| ${esc(l.nom)} | [${esc(c.fichier)}](${c.page}) | ${esc(c.auteur)} | ${esc(c.date || "—")} | ${c.licenceUrl ? `[${esc(c.licence)}](${c.licenceUrl})` : esc(c.licence)} | ${c.statut === "local" ? "`" + c.src + "`" : "⚠️ À VÉRIFIER : URL externe"} |`;
+  }),
+  "", "### Sources des fiches", "",
+  ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}`),
+  "<!-- lieux:end -->"];
+const sp = path.join(root, "SOURCES.md");
+let src = fs.readFileSync(sp, "utf8");
+const block = md.join("\n");
+if (src.includes("<!-- lieux:start -->")) src = src.replace(/<!-- lieux:start -->[\s\S]*<!-- lieux:end -->/, block);
+else src = src.replace(/\s*$/, "\n\n" + block + "\n");
+fs.writeFileSync(sp, src);
+
+// Service worker : photos locales dans ASSETS, photos externes dans EXTERNAL.
+const swp = path.join(root, "sw.js");
+let sw = fs.readFileSync(swp, "utf8");
+const list = (s, ind) => out.filter((l) => l.photo.statut === s).map((l) => `${ind}"${l.photo.src}",`).join("\n");
+sw = sw.replace(/( *)\/\/ lieux:start[^\n]*\n[\s\S]*?( *)\/\/ lieux:end/, (m, a, b2) => `${a}// lieux:start (généré par tools/build-lieux.mjs)\n${list("local", a)}${list("local", a) ? "\n" : ""}${b2}// lieux:end`);
+sw = sw.replace(/( *)\/\/ externes-lieux:start\n[\s\S]*?( *)\/\/ externes-lieux:end/, (m, a, b2) => `${a}// externes-lieux:start\n${list("externe", a)}${list("externe", a) ? "\n" : ""}${b2}// externes-lieux:end`);
+fs.writeFileSync(swp, sw);
+
+const nEp = out.reduce((m, l) => { m[l.epoque] = (m[l.epoque] || 0) + 1; return m; }, {});
+console.log(`${out.length} lieux · photos ${JSON.stringify(st)} · époques ${JSON.stringify(nEp)} · ${regionsCouvertes.size} régions`);

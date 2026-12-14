@@ -66,9 +66,9 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen", "lieux-screen", "lieu-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
-  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise", "personnages-screen": "home", "personnage-screen": "home" };
+  const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise", "personnages-screen": "home", "personnage-screen": "home", "lieux-screen": "home", "lieu-screen": "home" };
   // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
   const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen", "personnage-screen"];
   let fromFrise = false;
@@ -486,6 +486,7 @@
     award,
     openRegion: (id) => openRegions({ region: id }),
     openPersonnage: (id, back) => window.HistoPersonnages.openFiche(id, { back }),
+    openLieu: (id, back) => window.HistoLieux.openFiche(id, { back }),
   });
 
   /* ---------- Onglet Frise (logique dans frise.js) ---------- */
@@ -500,12 +501,14 @@
   }
   // Ouvre une fiche d'un autre onglet. back : retour (bouton × ou ‹ de la fiche ouverte).
   // viaFrise : affiche « ← Frise » sur la fiche. Liens : voir openFiche, plus
-  // « personnage-<id> » et « region-<id> » (écran d'une région, pour l'outre-mer).
+  // « personnage-<id> », « lieu-<id> » et « region-<id> » (écran d'une région, pour l'outre-mer).
   function openLien(lien, back, viaFrise = false) {
     const kind = lien.slice(0, lien.indexOf("-")), key = lien.slice(lien.indexOf("-") + 1);
     fromFrise = viaFrise;
     if (kind === "personnage") {
       window.HistoPersonnages.openFiche(key, { back });
+    } else if (kind === "lieu") {
+      window.HistoLieux.openFiche(key, { back });
     } else if (kind === "region") {
       openRegions({ region: key });
     } else if (kind === "accueil") {
@@ -531,8 +534,18 @@
     openBattle: (id, back) => window.HistoBatailles.openBattle(id, { from: "personnages", back }),
     openLien: (lien, back) => openLien(lien, back),
     openFrise: (id) => window.HistoFrise.open(friseApi, { focus: id }),
+    openLieu: (id, back) => window.HistoLieux.openFiche(id, { back }),
   });
   $("#open-personnages").addEventListener("click", () => window.HistoPersonnages.open());
+
+  /* ---------- Lieux de mémoire (logique dans lieux.js), depuis la tuile de l'Accueil ---------- */
+  window.HistoLieux.init({
+    show,
+    goHome,
+    openBattle: (id, back) => window.HistoBatailles.openBattle(id, { from: "personnages", back }),
+    openLien: (lien, back) => openLien(lien, back),
+  });
+  $("#open-lieux").addEventListener("click", () => window.HistoLieux.open());
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */
   function openMap() {

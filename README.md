@@ -10,6 +10,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Mode sombre** (clair, sombre ou auto) et **mode audio** (lecture à voix haute de chaque carte) : voir plus bas.
 - **Batailles** (lots 1 à 3) : carte du monde des grandes batailles, avec 20 batailles, de Gergovie à Diên Biên Phu, racontées en 5 étapes et animées sur un schéma tactique.
 - **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
+- **Lieux de mémoire** : 31 lieux, de Lascaux au MuCEM, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
@@ -190,7 +191,7 @@ Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fai
 
 ### Naviguer
 
-1. **Accès** : sur l'Accueil, section **Explorer**, tuile **Personnages** (1 tap depuis l'Accueil, 2 depuis n'importe quel onglet). La barre du bas reste à 5 onglets ; l'onglet Accueil reste allumé dans la section. La tuile **Lieux de mémoire** est réservée au prochain lot.
+1. **Accès** : sur l'Accueil, section **Explorer**, tuile **Personnages** (1 tap depuis l'Accueil, 2 depuis n'importe quel onglet). La barre du bas reste à 5 onglets ; l'onglet Accueil reste allumé dans la section. La tuile voisine ouvre les **Lieux de mémoire**.
 2. **Grille** : vignettes (portrait, nom, dates, époque), 2 colonnes sur téléphone, 3 au-delà de 520 px. Filtres **Époque** (7) et **Type** (roi ou empereur, reine ou impératrice, militaire, politique, scientifique, artiste ou écrivain, résistant, explorateur), combinables ; **recherche** par nom, sans tenir compte des accents. Filtres et recherche sont gardés pendant la session.
 3. **Fiche** : portrait avec légende et crédit, nom complet, dates, rôle, types ; récit numéroté (chaque étape renvoie à ses sources [1], [2]) ; 🔊 Écouter lit le nom, le rôle puis toutes les étapes (jamais les sources) ; liens **Batailles**, **Régions et Accueil**, **Frise** ; points débattus ; sources.
 4. **Liens croisés** : depuis une fiche, une bataille, une carte ou un département s'ouvre, et le bouton retour ramène à la fiche. La fiche d'une bataille affiche en retour ses personnages (Austerlitz → Napoléon). « Voir dans la frise » ouvre la frise sur l'événement du personnage (filtres levés s'il était masqué).
@@ -231,6 +232,54 @@ Le script refuse un identifiant en double, une époque ou un type inconnus, moin
 5. `node tests/personnages.js`.
 
 Choix des images : photo ou portrait réel d'abord (après 1820 environ) ; sinon portrait d'époque, enluminure, sceau ou portrait posthume du domaine public ; à défaut, médaillon SVG aux initiales. Jamais d'image générée par IA. Les portraits ne sont jamais filtrés en mode sombre : seuls fonds et textes changent.
+
+## Lieux de mémoire
+
+31 lieux emblématiques de l'Histoire de France, sur les 7 époques, dans les 13 régions de métropole et en Guadeloupe (Mémorial ACTe). Chaque fiche a une photo, un récit en 4 à 6 étapes sourcées (construction, histoire, rôle historique, état actuel, protection), les points incertains ou débattus, un bouton 🔊 Écouter et des liens croisés. Les lieux n'entrent pas dans la frise (décision du lot 4, option a) : leurs dates sont des fourchettes de chantier, pas des événements.
+
+### Naviguer
+
+1. **Accès** : sur l'Accueil, section **Explorer**, tuile **Lieux de mémoire** (2 taps depuis n'importe quel onglet ; un 3e ouvre la fiche). La barre du bas reste à 5 onglets.
+2. **Grille** : vignettes en paysage (photo, nom, commune et département, époque), 2 colonnes sur téléphone, 3 au-delà de 520 px, photos en chargement différé. Filtres **Époque** (7), **Type** (site préhistorique, monument antique, édifice médiéval, château, monument royal, édifice révolutionnaire ou impérial, monument du XIXe siècle, lieu de mémoire, musée ou monument moderne) et **Région** (menu déroulant), combinables ; **recherche** par nom ou commune, sans tenir compte des accents. Gardés pendant la session.
+3. **Fiche** : photo avec légende et crédit, commune, département et région, dates, type ; récit numéroté (chaque étape renvoie à ses sources) ; 🔊 Écouter lit le nom puis toutes les étapes (jamais les sources) ; liens **Régions** (« Voir dans Régions » ouvre la série du département, ou l'écran de la région pour l'outre-mer), **Batailles**, **Personnages** ; points débattus ; sources.
+4. **Liens retour** : la fiche d'une bataille affiche ses lieux (Alésia, Verdun, Normandie), la fiche d'un personnage aussi (Louis XIV → Versailles, Vaux-le-Vicomte, Fontainebleau, Chambord). Le bouton retour ramène toujours à la fiche de départ.
+
+### Données (`data/lieux.json`)
+
+Généré par `node tools/build-lieux.mjs` à partir de :
+- `tools/lieux/fiches-1.mjs` et `fiches-2.mjs` : le contenu (un objet par lieu) ;
+- `tools/lieux/photos.mjs` : l'article de Wikipédia (fr) de chaque lieu et, si besoin, le fichier Commons choisi à la place de l'image principale ;
+- `tools/lieux/wiki.json`, `commons.json`, `credits.json` : URL des articles, métadonnées et crédits des photos, écrits par `tools/fetch-portraits.mjs --lieux` ;
+- `tools/lieux/legendes.mjs` : titre court et texte alternatif de chaque photo (et l'auteur quand Commons ne le donne pas proprement).
+
+Le script refuse un identifiant en double, une époque, un type, un département ou une région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une bataille, un personnage ou une fiche liée introuvables, une photo sans texte alternatif, et une région de métropole sans lieu. Il régénère la section « Lieux de mémoire » de `SOURCES.md` (crédits photographiques et sources) et la liste des photos dans `sw.js`. Ne modifiez pas `lieux.json` à la main.
+
+```jsonc
+{
+  "id": "alesia", "nom": "Site d'Alésia", "commune": "Alise-Sainte-Reine",
+  "dept": { "code": "21", "nom": "Côte-d'Or" }, "region": { "id": "bfc", "nom": "Bourgogne-Franche-Comté" },
+  "epoque": "antiquite", "type": "antique", "dates": "Siège de 52 av. J.-C.", "resume": "…",
+  "photo": { "src": "assets/images/lieux/lieu-alesia.webp", "statut": "local",   // local, externe (URL Wikimedia) ou svg (schéma)
+             "fichier": "…", "page": "https://commons.wikimedia.org/wiki/File:…", "auteur": "Myrabella", "licence": "CC BY-SA 4.0", "alt": "…", "legende": "…" },
+  "etapes": [{ "titre": "Un oppidum gaulois", "texte": "…", "sources": ["wp", "ref1"] }],
+  "incertitudes": ["…"],
+  "sources": { "wp": { "label": "« Alésia », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/Al%C3%A9sia" }, "ref1": { "label": "Michel Reddé, …" } },
+  "regionsLien": "regions-dept-21",                      // « Voir dans Régions » (ou region-gp pour l'outre-mer)
+  "batailles": [{ "id": "alesia", "nom": "…", "date": "…", "role": "…" }],
+  "personnages": [{ "id": "vercingetorix", "nom": "Vercingétorix", "role": "…" }],
+  "liens": [{ "lien": "regions-bfc-1", "label": "…" }]   // accueil-, regions-, regions-dept-, region-
+}
+```
+
+### Ajouter un lieu
+
+1. Ajoutez sa fiche dans `tools/lieux/fiches-*.mjs` (copiez une fiche existante) : `dept` (code de `regions.json`) ou `region` (outre-mer), `epoque`, `type`, 4 à 6 étapes avec leurs clés de sources (`wp` = son article de Wikipédia, `ref1`… = les références de `refs`), points débattus, batailles, personnages et fiches liées.
+2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/lieux/photos.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image), et son titre court et texte alternatif dans `tools/lieux/legendes.mjs`.
+3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --lieux --wiki` et `node tools/fetch-portraits.mjs --lieux <id>` (télécharge l'image, la réduit à 400 px de large et 40 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
+4. `node tools/build-lieux.mjs` (augmentez `VOLUME` dans le script), puis augmentez `CACHE` dans `sw.js`.
+5. `node tests/lieux.js`.
+
+Choix des images : photo actuelle du lieu d'abord ; sinon photo d'archive ou gravure du domaine public ; à défaut, schéma SVG. Jamais d'image générée par IA. Les photos ne sont jamais filtrées en mode sombre.
 
 ## Thèmes clair et sombre
 
@@ -356,6 +405,7 @@ node tests/batailles.js  # onglet Batailles : données, carte, fiche, animations
 node tests/theme-audio.js  # thème clair/sombre/auto, contrastes AA de tous les écrans, mode audio (synthèse vocale simulée)
 node tests/frise.js        # frise : données, ouverture de chaque fiche, filtres, vue compacte, audio, sombre, 320 px, hors ligne, défilement CPU ×6
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
+node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
@@ -379,6 +429,10 @@ epoques.js            les 7 époques communes à tous les onglets
 personnages.js        section Personnages : grille, filtres, recherche, fiche, liens croisés
 personnages.css       styles des Personnages et des tuiles « Explorer » de l'Accueil
 assets/images/personnages/  portraits WEBP (Wikimedia Commons, crédits dans SOURCES.md)
+lieux.js              section Lieux de mémoire : grille, filtres, recherche, fiche, liens croisés
+lieux.css             styles des Lieux de mémoire
+assets/images/lieux/  photos WEBP des lieux (Wikimedia Commons, crédits dans SOURCES.md)
+data/lieux.json       lieux : fiches, photos, sources (généré par tools/build-lieux.mjs)
 data/main.json        contenu historique et sources
 data/frise.json       frise : points de navigation vers les fiches (généré par tools/build-frise.mjs)
 data/personnages.json personnages : fiches, portraits, sources (généré par tools/build-personnages.mjs)
@@ -393,6 +447,7 @@ tests/batailles.js    tests de l'onglet Batailles (Playwright)
 tests/theme-audio.js  tests du mode sombre et du mode audio (Playwright)
 tests/frise.js        tests de l'onglet Frise (Playwright)
 tests/personnages.js  tests des Personnages et des 7 époques (Playwright)
+tests/lieux.js        tests des Lieux de mémoire (Playwright)
 SOURCES.md            récapitulatif des sources par période, carte et région
 icons.js              pictogrammes vectoriels
 manifest.webmanifest  manifeste PWA

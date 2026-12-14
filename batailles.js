@@ -377,8 +377,24 @@ window.HistoBatailles = (() => {
       <p class="bat-result bat-in res-${b.result}" style="--d:4">${esc(b.resultLabel)}</p>
       ${b.resultComment ? `<p class="bat-result-note bat-in" style="--d:4">${esc(b.resultComment)}</p>` : ""}
       <p class="tip-note bat-in" style="--d:4">${esc(DATA.resultNote)}</p>
-      <div class="bat-people bat-in" id="bat-people" style="--d:4" hidden></div>`;
+      <div class="bat-people bat-in" id="bat-people" style="--d:4" hidden></div>
+      <div class="bat-people bat-in" id="bat-lieux" style="--d:4" hidden></div>`;
     renderPeople(b);
+    renderLieux(b);
+  }
+  // Lien croisé avec les Lieux de mémoire (Alésia, Verdun, plages du Débarquement…).
+  function renderLieux(b) {
+    if (!window.HistoLieux) return;
+    window.HistoLieux.forBattle(b.id).then((list) => {
+      const box = $("#bat-lieux");
+      if (!box || !list.length || !cur || cur.b.id !== b.id) return;
+      box.innerHTML = list.map((l) => {
+        const c = l.photo;
+        const img = c.src && c.statut !== "svg" ? `<img src="${esc(c.src)}" alt="" loading="lazy" decoding="async">` : "";
+        return `<button type="button" class="bat-person" data-lieu="${l.id}" aria-label="${esc(`Lieu de mémoire : ${l.nom}`)}">${img || "🏛️"} ${esc(l.nom)}</button>`;
+      }).join("");
+      box.hidden = false;
+    }).catch(() => {});
   }
   // Lien croisé avec les Personnages : ceux qui ont pris part à la bataille ou l'ont marquée.
   function renderPeople(b) {
@@ -634,6 +650,8 @@ window.HistoBatailles = (() => {
     if (d) { stopAuto(); goStep(Number(d.dataset.step)); return; }
     const pe = e.target.closest("[data-person]");
     if (pe) { stopAuto(); const id = cur.b.id, back = cur.back, from = cur.from; api.openPersonnage(pe.dataset.person, () => openBattle(id, { from, back })); return; }
+    const li = e.target.closest("[data-lieu]");
+    if (li) { stopAuto(); const id = cur.b.id, back = cur.back, from = cur.from; api.openLieu(li.dataset.lieu, () => openBattle(id, { from, back })); return; }
     const r = e.target.closest("[data-goregion]");
     if (r) { stopAuto(); api.openRegion(r.dataset.goregion); }
   });

@@ -4,6 +4,8 @@
 //
 // Usage (machine qui accède à wikipedia.org et wikimedia.org) :
 //   npm install --no-save sharp && node tools/fetch-portraits.mjs [id…]
+//   node tools/fetch-portraits.mjs --lieux [id…]  : photos des lieux de mémoire (tools/lieux/photos.mjs,
+//   400 px, 40 Ko, assets/images/lieux/lieu-<id>.webp, crédits dans tools/lieux/credits.json).
 // Sans argument : les personnages sans portrait. Avec des id : ceux-là, même déjà faits.
 // Option --wiki : seulement les URL et résumés des articles (tools/personnages/wiki.json).
 // Option --verify : vérifie aussi les URL de tools/personnages/urls.txt (statut HTTP, titre
@@ -14,17 +16,23 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import portraits from "./personnages/portraits.mjs";
+import portraitsPersonnages from "./personnages/portraits.mjs";
+import photosLieux from "./lieux/photos.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const OUT = path.join(root, "assets/images/personnages");
-const CREDITS = path.join(root, "tools/personnages/credits.json");
+const args = process.argv.slice(2);
+// --lieux : photos des lieux de mémoire (400 px de large, 40 Ko au plus) au lieu des portraits.
+const LIEUX = args.includes("--lieux");
+const portraits = LIEUX ? photosLieux : portraitsPersonnages;
+const DIR = LIEUX ? "lieux" : "personnages";          // dossier de tools/ et de assets/images/
+const PREFIX = LIEUX ? "lieu" : "personnage";         // nom des fichiers WEBP
+const OUT = path.join(root, "assets/images", DIR);
+const CREDITS = path.join(root, "tools", DIR, "credits.json");
 // En-tête User-Agent : celui de Node par défaut (Wikimedia limite davantage certains libellés génériques).
 const UA = {};
-const MAX_W = 300, MAX_H = 400, MAX_BYTES = 30 * 1024;
+const [MAX_W, MAX_H, MAX_BYTES] = LIEUX ? [400, 400, 40 * 1024] : [300, 400, 30 * 1024];
 const FREE = /^(public domain|pd|cc0|cc[ -]by(-sa)?[ -]?\d|cc[ -]by(-sa)?$)/i;
 
-const args = process.argv.slice(2);
 const verify = args.includes("--verify");
 const wikiOnly = args.includes("--wiki");
 const only = args.filter((a) => !a.startsWith("--"));
@@ -118,7 +126,7 @@ async function compress(buf, dest) {
 async function wikiAll() {
   const w = await wikiBatch(portraits.map((p) => p.wiki));
   const out = Object.fromEntries(portraits.map((p) => [p.id, w[p.wiki]]));
-  fs.writeFileSync(path.join(root, "tools/personnages/wiki.json"), JSON.stringify(out, null, 1) + "\n");
+  fs.writeFileSync(path.join(root, "tools", DIR, "wiki.json"), JSON.stringify(out, null, 1) + "\n");
   console.log(Object.entries(out).map(([k, v]) => `${k} : ${v.error || v.url} · image ${v.image}`).join("\n"));
 }
 
@@ -127,16 +135,16 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const credits = fs.existsSync(CREDITS) ? JSON.parse(fs.readFileSync(CREDITS, "utf8")) : {};
   const report = [];
-  const todo = portraits.filter((p) => (only.length ? only.includes(p.id) : !(credits[p.id] && fs.existsSync(path.join(OUT, `personnage-${p.id}.webp`)))));
+  const todo = portraits.filter((p) => (only.length ? only.includes(p.id) : !(credits[p.id] && fs.existsSync(path.join(OUT, `${PREFIX}-${p.id}.webp`)))));
   // Articles : wiki.json s'il existe (évite de redemander à Wikipédia), sinon une requête groupée.
-  const wjPath = path.join(root, "tools/personnages/wiki.json");
+  const wjPath = path.join(root, "tools", DIR, "wiki.json");
   const wj = fs.existsSync(wjPath) ? JSON.parse(fs.readFileSync(wjPath, "utf8")) : {};
   const missing = todo.filter((p) => !(wj[p.id] && wj[p.id].url));
   const fetched = missing.length ? await wikiBatch(missing.map((p) => p.wiki)) : {};
   const wiki = Object.fromEntries(todo.map((p) => [p.wiki, wj[p.id] && wj[p.id].url ? wj[p.id] : fetched[p.wiki]]));
   const fileOf = (p) => p.fichier || (wiki[p.wiki] && wiki[p.wiki].image);
   // Métadonnées Commons gardées dans commons.json (une seule requête groupée par fichier).
-  const cjPath = path.join(root, "tools/personnages/commons.json");
+  const cjPath = path.join(root, "tools", DIR, "commons.json");
   const cj = fs.existsSync(cjPath) ? JSON.parse(fs.readFileSync(cjPath, "utf8")) : {};
   const need = [...new Set(todo.map(fileOf).filter((f) => f && !(cj[f] && !cj[f].error)))];
   if (need.length) { Object.assign(cj, await commonsBatch(need)); fs.writeFileSync(cjPath, JSON.stringify(cj, null, 1) + "\n"); }
@@ -151,8 +159,8 @@ async function main() {
       if (c.error) throw new Error(c.error);
       if (!FREE.test(c.license || "")) throw new Error(`licence non retenue : « ${c.license} » (${c.page})`);
       const img = await get(c.thumb);
-      const meta = await compress(Buffer.from(await img.arrayBuffer()), path.join(OUT, `personnage-${p.id}.webp`));
-      credits[p.id] = { ...c, wiki: { title: w.title, url: w.url }, webp: `assets/images/personnages/personnage-${p.id}.webp`, ...meta };
+      const meta = await compress(Buffer.from(await img.arrayBuffer()), path.join(OUT, `${PREFIX}-${p.id}.webp`));
+      credits[p.id] = { ...c, wiki: { title: w.title, url: w.url }, webp: `assets/images/${DIR}/${PREFIX}-${p.id}.webp`, ...meta };
       fs.writeFileSync(CREDITS, JSON.stringify(credits, null, 1) + "\n");
       report.push(`OK ${p.id} : ${c.file} · ${c.license} · ${meta.bytes} o`);
       console.log(report[report.length - 1]);
