@@ -163,6 +163,7 @@ window.HistoLieux = (() => {
       ${block("Sources", `<ol class="tip-list pe-sources">${Object.entries(l.sources).map(([k, s]) =>
         `<li id="li-src-${k}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join("")}</ol>
         <p class="tip-note">Photo : ${c.statut === "svg" ? "schéma dessiné pour l'app." : `${esc(c.fichier)}, ${esc(c.auteur)}, ${esc(c.licence)}.`}</p>`)}
+      ${l.bibliographie && l.bibliographie.length ? block("Pour aller plus loin (bibliographie indicative, non consultée)", `<ul class="tip-list pe-biblio">${l.bibliographie.map((b) => `<li>${esc(b)}</li>`).join("")}</ul><p class="tip-note">Ouvrages proposés au lecteur : ils n'ont pas été consultés pour rédiger la fiche et ne sont pas des sources.</p>`) : ""}
     </section>`;
   }
 

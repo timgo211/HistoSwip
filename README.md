@@ -193,7 +193,7 @@ Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fai
 
 1. **Accès** : sur l'Accueil, section **Explorer**, tuile **Personnages** (1 tap depuis l'Accueil, 2 depuis n'importe quel onglet). La barre du bas reste à 5 onglets ; l'onglet Accueil reste allumé dans la section. La tuile voisine ouvre les **Lieux de mémoire**.
 2. **Grille** : vignettes (portrait, nom, dates, époque), 2 colonnes sur téléphone, 3 au-delà de 520 px. Filtres **Époque** (7) et **Type** (roi ou empereur, reine ou impératrice, militaire, politique, scientifique, artiste ou écrivain, résistant, explorateur), combinables ; **recherche** par nom, sans tenir compte des accents. Filtres et recherche sont gardés pendant la session.
-3. **Fiche** : portrait avec légende et crédit, nom complet, dates, rôle, types ; récit numéroté (chaque étape renvoie à ses sources [1], [2]) ; 🔊 Écouter lit le nom, le rôle puis toutes les étapes (jamais les sources) ; liens **Batailles**, **Régions et Accueil**, **Frise** ; points débattus ; sources.
+3. **Fiche** : portrait avec légende et crédit, nom complet, dates, rôle, types ; récit numéroté (chaque étape renvoie à ses sources [1], [2]) ; 🔊 Écouter lit le nom, le rôle puis toutes les étapes (jamais les sources) ; liens **Batailles**, **Régions et Accueil**, **Frise** ; points débattus ; sources ; « Pour aller plus loin » (bibliographie indicative, non consultée).
 4. **Liens croisés** : depuis une fiche, une bataille, une carte ou un département s'ouvre, et le bouton retour ramène à la fiche. La fiche d'une bataille affiche en retour ses personnages (Austerlitz → Napoléon). « Voir dans la frise » ouvre la frise sur l'événement du personnage (filtres levés s'il était masqué).
 
 ### Données (`data/personnages.json`)
@@ -205,6 +205,8 @@ Généré par `node tools/build-personnages.mjs` à partir de :
 
 Le script refuse un identifiant en double, une époque ou un type inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une bataille ou une fiche liée introuvable. Il régénère aussi la section « Personnages » de `SOURCES.md` (crédits photographiques et sources) et la liste des portraits dans `sw.js`. Ne modifiez pas `personnages.json` à la main.
 
+**Sources et « Pour aller plus loin »** (Personnages et Lieux, décision du lot V3.1b-suite) : la section **Sources** d'une fiche ne liste que ce qui a été consulté et couvre ses faits (article de Wikipédia, ou source académique ou institutionnelle quand elle couvre toute la fiche) ; chaque étape y renvoie par [1], [2]. La section **Pour aller plus loin (bibliographie indicative, non consultée)** propose au lecteur des ouvrages (et des mentions sans lien, comme les inscriptions UNESCO) qui n'ont pas été lus pour rédiger la fiche : aucune étape n'y renvoie, et ils ne sont jamais présentés comme source d'un fait.
+
 ```jsonc
 {
   "id": "napoleon",
@@ -215,9 +217,10 @@ Le script refuse un identifiant en double, une époque ou un type inconnus, moin
   "frise": { "date": "1799-11-09", "affichage": "18 brumaire an VIII (9 novembre 1799)" },
   "portrait": { "src": "assets/images/personnages/personnage-napoleon.webp", "statut": "local",  // local, externe (URL Wikimedia) ou svg
                 "fichier": "…", "page": "https://commons.wikimedia.org/wiki/File:…", "auteur": "…", "licence": "Public domain", "alt": "…", "legende": "…" },
-  "etapes": [{ "titre": "Ajaccio et Brienne", "texte": "…", "sources": ["wp", "ref1"] }],
+  "etapes": [{ "titre": "Ajaccio et Brienne", "texte": "…", "sources": ["wp"] }],
   "incertitudes": ["…"],
-  "sources": { "wp": { "label": "« Napoléon Ier », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }, "ref1": { "label": "Jean Tulard, …" } },
+  "sources": { "wp": { "label": "« Napoléon Ier », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" } },
+  "bibliographie": ["Jean Tulard, …"],                   // « Pour aller plus loin » : non consulté, pas une source
   "batailles": [{ "id": "austerlitz", "nom": "…", "date": "…", "role": "Empereur, commandant en chef, vainqueur" }],
   "liens": [{ "lien": "regions-d2A-1", "label": "La maison natale de Napoléon (Ajaccio, Corse)" }]   // accueil-, regions-, regions-dept-, region-
 }
@@ -225,7 +228,7 @@ Le script refuse un identifiant en double, une époque ou un type inconnus, moin
 
 ### Ajouter un personnage
 
-1. Ajoutez sa fiche dans `tools/personnages/fiches-*.mjs` (copiez une fiche existante) : 4 à 6 étapes, chacune avec ses clés de sources (`wp` = son article de Wikipédia, `ref1`… = les ouvrages de `refs`), ses points débattus, ses batailles (`id` de `batailles.json`) et ses fiches liées.
+1. Ajoutez sa fiche dans `tools/personnages/fiches-*.mjs` (copiez une fiche existante) : 4 à 6 étapes, chacune avec ses clés de sources (`wp` = son article de Wikipédia ; `ref1`… = les ouvrages de `refs`, acceptés dans le fichier mais retirés des sources à la génération : ils vont dans « Pour aller plus loin »), ses points débattus, ses batailles (`id` de `batailles.json`) et ses fiches liées.
 2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/personnages/portraits.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image).
 3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --wiki` et `node tools/fetch-portraits.mjs <id>` (télécharge l'image, la réduit à 300 px de large et 30 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
 4. Ajoutez sa décision de source dans `tools/sources/personnages-lieux-v31b.mjs` : dans `conservees` (raison du maintien de Wikipédia), ou dans `remplacees` si une source académique couvre tout le résumé et chaque étape (clé de la source et passage cité par étape). Le script refuse une fiche sans décision.
@@ -253,7 +256,7 @@ Généré par `node tools/build-lieux.mjs` à partir de :
 - `tools/lieux/wiki.json`, `commons.json`, `credits.json` : URL des articles, métadonnées et crédits des photos, écrits par `tools/fetch-portraits.mjs --lieux` ;
 - `tools/lieux/legendes.mjs` : titre court et texte alternatif de chaque photo (et l'auteur quand Commons ne le donne pas proprement).
 
-Le script refuse un identifiant en double, une époque, un type, un département ou une région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une bataille, un personnage ou une fiche liée introuvables, une photo sans texte alternatif, et une région de métropole sans lieu. Il régénère la section « Lieux de mémoire » de `SOURCES.md` (crédits photographiques et sources) et la liste des photos dans `sw.js`. Ne modifiez pas `lieux.json` à la main.
+Le script refuse un identifiant en double, une époque, un type, un département ou une région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une bataille, un personnage ou une fiche liée introuvables, une photo sans texte alternatif, et une région de métropole sans lieu. Il régénère la section « Lieux de mémoire » de `SOURCES.md` (crédits photographiques et sources) et la liste des photos dans `sw.js`. Ne modifiez pas `lieux.json` à la main. Comme pour les Personnages, les références de `refs` sont affichées sous « Pour aller plus loin (bibliographie indicative, non consultée) », séparées des sources.
 
 ```jsonc
 {
@@ -262,9 +265,10 @@ Le script refuse un identifiant en double, une époque, un type, un département
   "epoque": "antiquite", "type": "antique", "dates": "Siège de 52 av. J.-C.", "resume": "…",
   "photo": { "src": "assets/images/lieux/lieu-alesia.webp", "statut": "local",   // local, externe (URL Wikimedia) ou svg (schéma)
              "fichier": "…", "page": "https://commons.wikimedia.org/wiki/File:…", "auteur": "Myrabella", "licence": "CC BY-SA 4.0", "alt": "…", "legende": "…" },
-  "etapes": [{ "titre": "Un oppidum gaulois", "texte": "…", "sources": ["wp", "ref1"] }],
+  "etapes": [{ "titre": "Un oppidum gaulois", "texte": "…", "sources": ["wp"] }],
   "incertitudes": ["…"],
-  "sources": { "wp": { "label": "« Alésia », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/Al%C3%A9sia" }, "ref1": { "label": "Michel Reddé, …" } },
+  "sources": { "wp": { "label": "« Alésia », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/Al%C3%A9sia" } },
+  "bibliographie": ["Michel Reddé, …"],                  // « Pour aller plus loin » : non consulté, pas une source
   "regionsLien": "regions-dept-21",                      // « Voir dans Régions » (ou region-gp pour l'outre-mer)
   "batailles": [{ "id": "alesia", "nom": "…", "date": "…", "role": "…" }],
   "personnages": [{ "id": "vercingetorix", "nom": "Vercingétorix", "role": "…" }],
@@ -274,7 +278,7 @@ Le script refuse un identifiant en double, une époque, un type, un département
 
 ### Ajouter un lieu
 
-1. Ajoutez sa fiche dans `tools/lieux/fiches-*.mjs` (copiez une fiche existante) : `dept` (code de `regions.json`) ou `region` (outre-mer), `epoque`, `type`, 4 à 6 étapes avec leurs clés de sources (`wp` = son article de Wikipédia, `ref1`… = les références de `refs`), points débattus, batailles, personnages et fiches liées.
+1. Ajoutez sa fiche dans `tools/lieux/fiches-*.mjs` (copiez une fiche existante) : `dept` (code de `regions.json`) ou `region` (outre-mer), `epoque`, `type`, 4 à 6 étapes avec leurs clés de sources (`wp` = son article de Wikipédia ; `ref1`… = les références de `refs`, retirées des sources à la génération : elles vont dans « Pour aller plus loin »), points débattus, batailles, personnages et fiches liées.
 2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/lieux/photos.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image), et son titre court et texte alternatif dans `tools/lieux/legendes.mjs`.
 3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --lieux --wiki` et `node tools/fetch-portraits.mjs --lieux <id>` (télécharge l'image, la réduit à 400 px de large et 40 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
 4. `node tools/build-lieux.mjs` (augmentez `VOLUME` dans le script), puis augmentez `CACHE` dans `sw.js`.

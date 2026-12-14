@@ -113,6 +113,12 @@ const out = fiches.map((p, order) => {
     (src || []).forEach((k) => { if (!sources[k]) fail(p.id, `étape ${i + 1} : source inconnue ${k}`); });
     return { titre, texte, sources: src };
   });
+  // Décision de Tim (V3.1b-suite) : les ouvrages de `refs` n'ont pas été consultés ; ils ne
+  // sont plus des sources d'étape mais une bibliographie indicative, affichée à part
+  // (« Pour aller plus loin »).
+  const bibliographie = p.refs.slice();
+  Object.keys(sources).filter((k) => /^ref\d+$/.test(k)).forEach((k) => delete sources[k]);
+  etapes.forEach((e) => { e.sources = e.sources.filter((k) => !/^ref\d+$/.test(k)); if (!e.sources.length) fail(p.id, "étape sans source consultée"); });
 
   const batailles = p.batailles.map(([id, role]) => {
     const b = bat.battles.find((x) => x.id === id);
@@ -148,7 +154,7 @@ const out = fiches.map((p, order) => {
     ...(p.representant ? { representant: p.representant } : {}),
     epoque: p.epoque, types: p.types, resume: p.resume,
     frise: { date: p.frise[0], affichage: p.frise[1] },
-    portrait, etapes, incertitudes: p.incertitudes, sources, principale, batailles, liens, ordre: order,
+    portrait, etapes, incertitudes: p.incertitudes, sources, bibliographie, principale, batailles, liens, ordre: order,
   };
 });
 
@@ -180,7 +186,7 @@ const tally = (k) => out.reduce((m, p) => { m[p.portrait.statut] = (m[p.portrait
 const st = tally();
 const esc = (s) => String(s || "").replace(/\|/g, "\\|");
 const md = ["<!-- personnages:start -->", "## Personnages", "",
-  "Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.", "",
+  "Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, Les ouvrages cités en fin de fiche sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.", "",
   `**Portraits** : ${st.local || 0} téléchargés (WEBP dans \`assets/images/personnages/\`), ${st.externe || 0} servis depuis Wikimedia Commons (⚠️ à vérifier), ${st.svg || 0} médaillons SVG. Aucune image générée par IA.`, "",
   "### Crédits photographiques / Personnages", "",
   "| Personnage | Œuvre (fichier Commons) | Auteur | Date | Licence | Fichier |",
@@ -191,7 +197,7 @@ const md = ["<!-- personnages:start -->", "## Personnages", "",
     return `| ${esc(p.nom)} | [${esc(c.fichier)}](${c.page}) | ${esc(c.auteur)} | ${esc(c.date || "—")} | ${c.licenceUrl ? `[${esc(c.licence)}](${c.licenceUrl})` : esc(c.licence)} | ${c.statut === "local" ? "`" + c.src + "`" : "⚠️ À VÉRIFIER : URL externe"} |`;
   }),
   "", "### Sources des fiches", "",
-  ...out.map((p) => `- **${p.nom}** : ${Object.values(p.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${p.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}`),
+  ...out.map((p) => `- **${p.nom}** : ${Object.values(p.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${p.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${p.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${p.bibliographie.join(" ; ")}` : ""}`),
   ...bilanV31b(),
   "<!-- personnages:end -->"];
 function bilanV31b() {

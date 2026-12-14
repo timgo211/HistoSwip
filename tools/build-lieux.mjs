@@ -113,6 +113,12 @@ const out = fiches.map((l, order) => {
     (src || []).forEach((k) => { if (!sources[k]) fail(l.id, `étape ${i + 1} : source inconnue ${k}`); });
     return { titre, texte, sources: src };
   });
+  // Décision de Tim (V3.1b-suite) : les ouvrages de `refs` n'ont pas été consultés ; ils ne
+  // sont plus des sources d'étape mais une bibliographie indicative, affichée à part
+  // (« Pour aller plus loin »).
+  const bibliographie = l.refs.slice();
+  Object.keys(sources).filter((k) => /^ref\d+$/.test(k)).forEach((k) => delete sources[k]);
+  etapes.forEach((e) => { e.sources = e.sources.filter((k) => !/^ref\d+$/.test(k)); if (!e.sources.length) fail(l.id, "étape sans source consultée"); });
 
   const batailles = l.batailles.map(([id, role]) => {
     const b = bat.battles.find((x) => x.id === id);
@@ -149,7 +155,7 @@ const out = fiches.map((l, order) => {
     id: l.id, nom: l.nom, commune: l.commune, dept, region: { id: region.id, nom: region.name },
     ...(deptsLies.length ? { deptsLies } : {}),
     epoque: l.epoque, type: l.type, dates: l.dates, resume: l.resume,
-    photo, etapes, incertitudes: l.incertitudes, sources,
+    photo, etapes, incertitudes: l.incertitudes, sources, bibliographie,
     regionsLien, batailles, personnages, liens, ordre: order,
   };
 }).filter(Boolean);
@@ -188,7 +194,7 @@ fs.writeFileSync(path.join(root, "data/lieux.json"), JSON.stringify(data, null, 
 const st = out.reduce((m, l) => { m[l.photo.statut] = (m[l.photo.statut] || 0) + 1; return m; }, {});
 const esc = (s) => String(s || "").replace(/\|/g, "\\|");
 const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
-  "Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu et une référence (ouvrage, inscription UNESCO, texte officiel). Les points incertains ou débattus sont signalés sur la fiche.", "",
+  "Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu, ou depuis le lot V3.1b-suite la source institutionnelle qui couvre toute la fiche. Les références de fin de fiche (ouvrages, mentions UNESCO sans lien) sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.", "",
   "**Frise** : les lieux n'entrent pas dans la frise (décision du lot 4, option a) ; elle reste à ses événements datés.", "",
   `**Photos** : ${st.local || 0} téléchargées (WEBP dans \`assets/images/lieux/\`), ${st.externe || 0} servies depuis Wikimedia Commons (⚠️ à vérifier), ${st.svg || 0} schémas SVG. Aucune image générée par IA.`, "",
   "### Crédits photographiques / Lieux", "",
@@ -202,7 +208,7 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   "", "#### Photos alternatives (autre image que celle de l'article Wikipédia)", "",
   ...photos.filter((x) => x.raison).map((x) => `- **${out.find((l) => l.id === x.id).nom}** : ${x.raison}`),
   "", "### Sources des fiches", "",
-  ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}`),
+  ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${l.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${l.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${l.bibliographie.join(" ; ")}` : ""}`),
   "<!-- lieux:end -->"];
 const sp = path.join(root, "SOURCES.md");
 let src = fs.readFileSync(sp, "utf8");
