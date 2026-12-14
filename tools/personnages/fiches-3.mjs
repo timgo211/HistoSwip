@@ -38,7 +38,7 @@ export default [
       ["Le neveu de l'empereur", "Charles-Louis-Napoléon Bonaparte naît le 20 avril 1808 à Paris, fils de Louis Bonaparte, roi de Hollande, et d'Hortense de Beauharnais. Après 1815, il grandit en exil.", ["wp", "ref1"]],
       ["Le conspirateur", "Il tente deux coups de force, à Strasbourg en 1836 et à Boulogne en 1840. Condamné, il est enfermé au fort de Ham, d'où il s'évade en 1846.", ["wp", "ref1"]],
       ["Premier président élu", "Le 10 décembre 1848, il est élu président de la République au suffrage universel masculin, avec environ trois quarts des voix. Le 2 décembre 1851, il fait un coup d'État, puis rétablit l'Empire le 2 décembre 1852.", ["wp", "ref1"]],
-      ["Moderniser la France", "Sous son règne, les chemins de fer s'étendent, le préfet Haussmann transforme Paris et un traité de libre-échange est signé avec l'Angleterre (1860). La France gagne Nice et la Savoie après la victoire de Solférino (1859).", ["wp", "ref1"]],
+      ["Moderniser la France", "Sous son règne, les chemins de fer s'étendent, le préfet Haussmann transforme Paris et un traité de libre-échange est signé avec l'Angleterre (1860). La France gagne Nice et la Savoie après la victoire de Solférino (1859) ; l'annexion est effective en 1860 (traité de Turin).", ["wp", "ref1"]],
       ["Sedan et l'exil", "La guerre contre la Prusse tourne au désastre : il capitule à Sedan le 2 septembre 1870, et la République est proclamée le 4 septembre. Il meurt en exil en Angleterre le 9 janvier 1873.", ["wp", "ref1"]],
     ],
     incertitudes: [

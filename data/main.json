@@ -40,7 +40,7 @@
     },
     "charlemagne": {
       "label": "« Charlemagne », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Charles_Ier_(roi_de_France)"
+      "url": "https://fr.wikipedia.org/wiki/Charlemagne"
     },
     "verdun843": {
       "label": "« Traité de Verdun », Wikipédia (fr)",
@@ -52,7 +52,7 @@
     },
     "capetiens": {
       "label": "« Capétiens », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Cap%C3%A9tien"
+      "url": "https://fr.wikipedia.org/wiki/Cap%C3%A9tiens"
     },
     "bouvines": {
       "label": "« Bataille de Bouvines », Wikipédia (fr)",
@@ -60,7 +60,7 @@
     },
     "louisIX": {
       "label": "« Louis IX », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Louis_IX_(Saint_Louis)"
+      "url": "https://fr.wikipedia.org/wiki/Louis_IX"
     },
     "centAns": {
       "label": "« Guerre de Cent Ans », Wikipédia (fr)",
@@ -104,7 +104,7 @@
     },
     "louisXIV": {
       "label": "« Louis XIV », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Roi-Soleil"
+      "url": "https://fr.wikipedia.org/wiki/Louis_XIV"
     },
     "regnes": {
       "label": "« Liste des règnes français par durée », Wikipédia (fr)",
@@ -160,7 +160,7 @@
     },
     "ferry": {
       "label": "« Lois Jules Ferry », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Loi_Jules_Ferry_(obligatoire_et_la%C3%AFque)"
+      "url": "https://fr.wikipedia.org/wiki/Lois_Jules_Ferry"
     },
     "loi1905": {
       "label": "« Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État », Wikipédia (fr)",
@@ -196,7 +196,7 @@
     },
     "constitution1958": {
       "label": "« Constitution française du 4 octobre 1958 », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Constitution_du_4_octobre_1958"
+      "url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise"
     },
     "abolitionPeine": {
       "label": "« Abolition de la peine de mort en France », Wikipédia (fr)",
@@ -212,11 +212,11 @@
     },
     "clovisRoi": {
       "label": "« Clovis Ier », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Clovis_1er"
+      "url": "https://fr.wikipedia.org/wiki/Clovis_Ier"
     },
     "carolingiens": {
       "label": "« Carolingiens », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Carolingien"
+      "url": "https://fr.wikipedia.org/wiki/Carolingiens"
     },
     "rouen1204": {
       "label": "« Siège de Rouen (1204) », Wikipédia (fr)",
@@ -232,7 +232,7 @@
     },
     "chambord": {
       "label": "« Château de Chambord », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Chateau_de_Chambord"
+      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
     },
     "francoisIer": {
       "label": "« François Ier (roi de France) », Wikipédia (fr)",
@@ -252,7 +252,7 @@
     },
     "louisXV": {
       "label": "« Louis XV », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Louis_XV_de_France"
+      "url": "https://fr.wikipedia.org/wiki/Louis_XV"
     },
     "encyclopedie": {
       "label": "« Encyclopédie », Wikipédia (fr)",
@@ -263,8 +263,8 @@
       "url": "https://fr.wikipedia.org/wiki/Guerre_de_Sept_Ans"
     },
     "formationTerritoriale": {
-      "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+      "label": "« Formation territoriale de la France », Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
     },
     "revolution": {
       "label": "« Révolution française », Wikipédia (fr)",
@@ -276,7 +276,7 @@
     },
     "commune": {
       "label": "« Commune de Paris », Wikipédia (fr)",
-      "url": "https://fr.wikipedia.org/wiki/Commune_de_Paris_(1871)"
+      "url": "https://fr.wikipedia.org/wiki/Commune_de_Paris"
     },
     "pgm": {
       "label": "« Première Guerre mondiale », Wikipédia (fr)",

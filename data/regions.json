@@ -38,7 +38,7 @@
   },
   "amoco": {
    "label": "« Amoco Cadiz », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Naufrage_de_l'Amoco_Cadiz"
+   "url": "https://fr.wikipedia.org/wiki/Amoco_Cadiz"
   },
   "anglocorse": {
    "label": "« Royaume de Corse (1794-1796) », Wikipédia (fr)",
@@ -82,7 +82,7 @@
   },
   "bagneBrest": {
    "label": "« Bagne de Brest », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Bagne_de_brest"
+   "url": "https://fr.wikipedia.org/wiki/Bagne_de_Brest"
   },
   "bastille": {
    "label": "« Prise de la Bastille », Wikipédia (fr)",
@@ -138,11 +138,11 @@
   },
   "calvi1794": {
    "label": "« Siège de Calvi (1794) », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi"
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi_(1794)"
   },
   "canalMidi": {
    "label": "« Canal du Midi », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Canal_du_Languedoc"
+   "url": "https://fr.wikipedia.org/wiki/Canal_du_Midi"
   },
   "cannes1946": {
    "label": "« Festival de Cannes 1946 », Wikipédia (fr)",
@@ -154,7 +154,7 @@
   },
   "carcassonne": {
    "label": "« Cité de Carcassonne », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Carcassonne"
+   "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
   },
   "carnac": {
    "label": "« Alignements de Carnac », Wikipédia (fr)",
@@ -186,7 +186,7 @@
   },
   "chambord": {
    "label": "« Château de Chambord », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Chateau_de_Chambord"
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
   },
   "chariot": {
    "label": "« Opération Chariot », Wikipédia (fr)",
@@ -198,7 +198,7 @@
   },
   "chateauDucs": {
    "label": "« Château des ducs de Bretagne », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Chateau_des_ducs_de_Bretagne"
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_ducs_de_Bretagne"
   },
   "chauvet": {
    "label": "« Grotte Chauvet », Wikipédia (fr)",
@@ -210,7 +210,7 @@
   },
   "chenonceau": {
    "label": "« Château de Chenonceau », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Palais_de_Chenonceau"
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau"
   },
   "chronoBretagne": {
    "label": "« Chronologie de la Bretagne », Wikipédia (fr)",
@@ -238,7 +238,7 @@
   },
   "closLuce": {
    "label": "« Château du Clos-Lucé », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos_Luc%C3%A9"
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos-Luc%C3%A9"
   },
   "clovis": {
    "label": "« Baptême de Clovis », Wikipédia (fr)",
@@ -294,7 +294,7 @@
   },
   "d29": {
    "label": "« Finistère », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Finistere"
+   "url": "https://fr.wikipedia.org/wiki/Finist%C3%A8re"
   },
   "d32": {
    "label": "« Gers (département) », Wikipédia (fr)",
@@ -330,7 +330,7 @@
   },
   "d76": {
    "label": "« Seine-Maritime », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure"
+   "url": "https://fr.wikipedia.org/wiki/Seine-Maritime"
   },
   "d79": {
    "label": "« Deux-Sèvres », Wikipédia (fr)",
@@ -422,7 +422,7 @@
   },
   "gachet": {
    "label": "« Maison du docteur Gachet », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Maison_du_Docteur_Gachet"
+   "url": "https://fr.wikipedia.org/wiki/Maison_du_docteur_Gachet"
   },
   "georgeSand": {
    "label": "« Domaine de George Sand », Wikipédia (fr)",
@@ -430,7 +430,7 @@
   },
   "gerbert": {
    "label": "« Sylvestre II », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Gerbert_d%27Aurillac"
+   "url": "https://fr.wikipedia.org/wiki/Sylvestre_II"
   },
   "gergovie": {
    "label": "« Siège de Gergovie », Wikipédia (fr)",
@@ -685,16 +685,16 @@
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Tarn"
   },
   "h82": {
-   "label": "« Histoire du Tarn-et-Garonne », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Tarn-et-Garonne"
+   "label": "« Histoire de Tarn-et-Garonne », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Tarn-et-Garonne"
   },
   "h83": {
    "label": "« Histoire du Var », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Var"
   },
   "h84": {
-   "label": "« Histoire du Vaucluse », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse"
+   "label": "« Histoire du département de Vaucluse », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_de_Vaucluse"
   },
   "h85": {
    "label": "« Histoire de la Vendée », Wikipédia (fr)",
@@ -781,8 +781,8 @@
    "url": "https://fr.wikipedia.org/wiki/Hunaudi%C3%A8res"
   },
   "impression": {
-   "label": "« Impression, soleil levant », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Impression,_soleil_levant"
+   "label": "« Impression, Soleil levant », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Impression,_Soleil_levant"
   },
   "incendieRennes": {
    "label": "« Incendie du palais du Parlement de Bretagne », Wikipédia (fr)",
@@ -798,7 +798,7 @@
   },
   "jacquesCoeur": {
    "label": "« Jacques Cœur », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Jacques_Coeur"
+   "url": "https://fr.wikipedia.org/wiki/Jacques_C%C5%93ur"
   },
   "janv1871": {
    "label": "« Janvier 1871 », Wikipédia (fr)",
@@ -806,7 +806,7 @@
   },
   "jeanChouan": {
    "label": "« Jean Chouan », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Jean_Cottereau"
+   "url": "https://fr.wikipedia.org/wiki/Jean_Chouan"
   },
   "jeanne": {
    "label": "« Jeanne d'Arc », Wikipédia (fr)",
@@ -878,7 +878,7 @@
   },
   "marseillaise": {
    "label": "« La Marseillaise », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Hymne_national_de_la_France"
+   "url": "https://fr.wikipedia.org/wiki/La_Marseillaise"
   },
   "marseilleAntique": {
    "label": "« Marseille antique », Wikipédia (fr)",
@@ -1028,6 +1028,10 @@
    "label": "« Apparition mariale de Pontmain », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Apparition_mariale_de_Pontmain"
   },
+  "porcelaine-limoges": {
+   "label": "« Porcelaine de Limoges », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Porcelaine_de_Limoges"
+  },
   "pragmatique": {
    "label": "« Pragmatique Sanction de Bourges », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Pragmatique_Sanction_de_Bourges"
@@ -1094,7 +1098,7 @@
   },
   "stBrieuc": {
    "label": "« Saint-Brieuc », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/St-Brieuc"
+   "url": "https://fr.wikipedia.org/wiki/Saint-Brieuc"
   },
   "stClair": {
    "label": "« Traité de Saint-Clair-sur-Epte », Wikipédia (fr)",
@@ -1150,7 +1154,7 @@
   },
   "unionBretagne": {
    "label": "« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Union_de_la_Bretagne_%C3%A0_la_France"
+   "url": "https://fr.wikipedia.org/wiki/Union_du_duch%C3%A9_de_Bretagne_%C3%A0_la_couronne_de_France"
   },
   "univCorse": {
    "label": "« Université de Corse-Pascal-Paoli », Wikipédia (fr)",
@@ -1170,7 +1174,7 @@
   },
   "valencay": {
    "label": "« Château de Valençay », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Chateau_de_Valencay"
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Valen%C3%A7ay"
   },
   "valmy": {
    "label": "« Bataille de Valmy », Wikipédia (fr)",
@@ -1206,7 +1210,7 @@
   },
   "villersCotterets": {
    "label": "« Villers-Cotterêts », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Villers_Cotterets"
+   "url": "https://fr.wikipedia.org/wiki/Villers-Cotter%C3%AAts"
   },
   "vincennes": {
    "label": "« Donjon de Vincennes », Wikipédia (fr)",
@@ -1217,8 +1221,8 @@
    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Maur"
   },
   "xArtagnan": {
-   "label": "« Charles de Batz de Castelmore d'Artagnan », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Charles_de_Batz_de_Castelmore_d%27Artagnan"
+   "label": "« D'Artagnan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/D%27Artagnan"
   },
   "xAuch": {
    "label": "« Auch », Wikipédia (fr)",
@@ -1266,7 +1270,7 @@
   },
   "xPalaisDucs": {
    "label": "« Palais des ducs et des États de Bourgogne », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Palais_des_ducs_de_Bourgogne"
+   "url": "https://fr.wikipedia.org/wiki/Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne"
   },
   "xPalaisPapes": {
    "label": "« Palais des papes d'Avignon », Wikipédia (fr)",
@@ -9102,10 +9106,10 @@
        "type": "recit",
        "id": "d87-4",
        "icon": "coin",
-       "date": "1765",
+       "date": "1771",
        "title": "La porcelaine de Limoges",
-       "text": "Turgot soutient la naissance de l'industrie porcelainière limousine en 1765.",
-       "source": "h87"
+       "text": "Le kaolin de Saint-Yrieix-la-Perche, découvert en 1767, permet la naissance de la porcelaine de Limoges : la première manufacture y ouvre en 1771.",
+       "source": "porcelaine-limoges"
       },
       {
        "type": "quiz",

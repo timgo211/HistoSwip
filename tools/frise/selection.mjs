@@ -207,7 +207,7 @@ export const ecartes = [
     ["regions:d63-4", "Blaise Pascal, 1623"],
     ["regions:d59-1", "Louis XIV prend Lille, 1667"],
     ["regions:cor-3", "Pascal Paoli et la Corse indépendante, 1755"],
-    ["regions:d87-4", "La porcelaine de Limoges, 1765"],
+    ["regions:d87-4", "La porcelaine de Limoges, 1771"],
     ["regions:d56-5", "L'expédition de Quiberon, 1795"],
     ["regions:d30-6", "Le phylloxéra, 1863"],
     ["regions:ara-7", "Michelin à Clermont-Ferrand, 1889"],

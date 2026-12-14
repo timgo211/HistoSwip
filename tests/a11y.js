@@ -85,7 +85,9 @@ const VISIBLE_TEXT = () => {
   const b = await chromium.launch();
   const errs = [];
   const newPage = async (theme) => {
-    const ctx = await b.newContext({ ...devices['Pixel 7'], deviceScaleFactor: 1 });
+    const ctx = await b.newContext({ ...devices['Pixel 7'], deviceScaleFactor: 1,
+      // La CSP de l'app (V2.3) bloque l'injection d'axe-core en script inline : on la contourne pour l'audit seulement.
+      bypassCSP: true });
     await ctx.addInitScript((t) => { try { localStorage.setItem('theme', t); } catch {} }, theme);
     await ctx.addInitScript(VISIBLE_TEXT);
     const p = await ctx.newPage(); p.setDefaultTimeout(5000);

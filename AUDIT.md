@@ -64,6 +64,26 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **Lecteurs d'écran réels** (VoiceOver, TalkBack) et **Safari / Firefox** : non testés (aucun dans l'environnement). Échap et les titres ont été vérifiés dans Chromium, au clavier, avec Playwright.
 > - L'écran de démarrage iOS (`apple-touch-startup-image`) n'est pas ajouté : il faut une image par taille d'iPhone. À voir avec un test sur iPhone.
 
+### V2.3 — Mineurs et documentation (cache `histoswip-v23`)
+
+| Point | Correction |
+|---|---|
+| Mineur 9, Napoléon III | « La France gagne Nice et la Savoie après la victoire de Solférino (1859) ; l'annexion est effective en 1860 (traité de Turin). » |
+| Mineur 10, Haute-Vienne | Carte réécrite d'après l'article « Porcelaine de Limoges » : « Le kaolin de Saint-Yrieix-la-Perche, découvert en 1767, permet la naissance de la porcelaine de Limoges : la première manufacture y ouvre en 1771. » |
+| Mineur 11, README | « cinq onglets et deux sections de l'Accueil (Personnages, Lieux) ». |
+| Mineur 12, compteur | La tuile affiche « 31 fiches, de Cro-Magnon à Simone Veil », sur le modèle de « 31 lieux, de Lascaux au MuCEM ». |
+| Mineur 13, filtres | Fondu discret (36 px) au bord droit des rangées de filtres tant qu'il reste du contenu ; il disparaît en fin de défilement. Masque CSS, aucune nouvelle couleur. |
+| Mineur 14, redirections | Les 42 liens pointent vers l'adresse finale (sources des générateurs, JSON régénérés, SOURCES.md). Nouveau contrôle : 0 redirection. Les libellés de source suivent le nouveau titre ; le texte des cartes est inchangé. |
+| Mineur 7, CSP | `<meta http-equiv="Content-Security-Policy">` : tout en `'self'`, `object-src`, `frame-src` et `media-src` à `'none'`. `tests/perf.js` vérifie 0 violation et 0 erreur de console sur l'Accueil, le flux, une bataille, la Carte, la frise et les réglages. |
+| Majeur 9, documentation | README : « Contribuer » (carte Accueil/Régions, bataille, onglet ou section, avec exemples réels et tests) et « Limites connues ». Nouveau `CHANGELOG.md` (versions majeures). |
+| Acceptés / V3 si pertinent | Mineur 1 (logo), mineur 8 (frise à 54 im/s), 84 liens non testables. |
+
+> ⚠️ À VÉRIFIER (V2.3)
+> - **Haute-Vienne** : Turgot n'apparaît plus. La source précise (« Porcelaine de Limoges ») ne le cite pas ; l'article « Turgot » dit seulement qu'il encourage les manufactures de porcelaine, sans date.
+> - **Tuile Personnages** : libellé choisi « 31 fiches, de Cro-Magnon à Simone Veil ».
+> - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
+> - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
+
 ## Scores par section
 
 | Section | Score | Statut | Base de la note |
@@ -93,26 +113,26 @@ Le cache passe de `histoswip-v19` (PR #26) à `histoswip-v20` pour que les appar
 4. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Un seul `main` et un seul `h1`** pour toute l'app. Seul l'Accueil est un `main` avec un `h1`. Les 6 autres sections sont des `section` hors `main`, avec un `h2` comme titre principal (axe : `landmark-one-main` et `page-has-heading-one` sur 66 écrans sur 70). La navigation par repères des lecteurs d'écran ne trouve pas le contenu. Piste : un `main` unique qui contient tous les écrans, et un `h1` par écran.
 5. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Échap sans effet**. Aucun écran ne se ferme avec Échap (flux, fiches, infobulle de la Carte, filtres). Les boutons Retour marchent au clavier. Dans le flux, ↓ et ↑ (et Espace, Page suivante) passent d'une carte à l'autre ; ← et → ne font rien, ce qui est cohérent avec un flux vertical.
 6. ✅ **Résolu en V2.2** (voir « Suivi V2 »). **Carte des batailles : contrôles imbriqués** (axe `nested-interactive`, sérieux). Le SVG `#bat-map` est focalisable et contient les marqueurs focalisables. Les lecteurs d'écran peuvent annoncer les marqueurs de manière incohérente.
-7. **iOS / Safari, Firefox et Safari desktop non testés**. Aucun navigateur WebKit ni Firefox n'est installé dans l'environnement d'audit, et BrowserStack n'est pas disponible. Points à vérifier en priorité sur iPhone : synthèse vocale (`speechSynthesis` sous iOS), `content-visibility` de la frise, installation « Sur l'écran d'accueil », mode hors ligne.
-8. **Android réel à reconfirmer après le lot 4** : non testé ici. À faire par Tim : installation, hors ligne, voix française, photos des Lieux.
-9. **Documentation incomplète** (voir I) : manquent l'ajout d'une carte Accueil/Régions pas à pas, l'ajout d'une bataille, l'ajout d'un onglet ou d'une section, et un CHANGELOG.
+7. ⏸️ *Hors V2.3 (tests réels réservés à Tim).* **iOS / Safari, Firefox et Safari desktop non testés**. Aucun navigateur WebKit ni Firefox n'est installé dans l'environnement d'audit, et BrowserStack n'est pas disponible. Points à vérifier en priorité sur iPhone : synthèse vocale (`speechSynthesis` sous iOS), `content-visibility` de la frise, installation « Sur l'écran d'accueil », mode hors ligne.
+8. ⏸️ *Hors V2.3 (tests réels réservés à Tim).* **Android réel à reconfirmer après le lot 4** : non testé ici. À faire par Tim : installation, hors ligne, voix française, photos des Lieux.
+9. ✅ **Résolu en V2.3** (voir « Suivi V2 »). **Documentation incomplète** (voir I) : manquent l'ajout d'une carte Accueil/Régions pas à pas, l'ajout d'une bataille, l'ajout d'un onglet ou d'une section, et un CHANGELOG.
 
 ## Problèmes mineurs (nice to have)
 
-1. Logo « Swip » ambre sur crème : contraste 1,83:1. C'est un logo, exempté par le WCAG (1.4.3). Signalé par axe et Lighthouse.
+1. 🟰 *Accepté / V3 si pertinent.* Logo « Swip » ambre sur crème : contraste 1,83:1. C'est un logo, exempté par le WCAG (1.4.3). Signalé par axe et Lighthouse.
 2. ✅ *Traité en V2.2.* Personnages et Lieux : les titres d'étape sont des `h3` sous le `h3` « Récit » (ils devraient être des `h4`).
 3. ✅ *Traité en V2.2.* Flux : la barre de progression et le compteur d'XP sont hors de tout repère (axe `region`, 18 nœuds).
 4. ✅ *Traité en V2.2.* Portraits des belligérants dans les fiches de bataille : images sans `width`/`height` (risque de petit décalage), déjà en `loading="lazy"`.
 5. ✅ *Traité en V2.2.* `icons/icon-maskable-512.png` n'est pas mis en cache par le service worker (l'icône est déjà installée, impact nul hors ligne).
 6. ✅ *Traité en V2.2.* iOS : ni `apple-mobile-web-app-capable`, ni `apple-mobile-web-app-status-bar-style`, ni écran de démarrage (`apple-touch-startup-image`). L'icône Apple est en 192 px (180 recommandé).
-7. Pas de Content-Security-Policy (GitHub Pages ne permet pas d'en-têtes ; une balise `<meta http-equiv>` est possible).
-8. Frise en vue liste : 54 im/s en moyenne avec le CPU ×6, contre 59-60 ailleurs (2 images de plus de 50 ms en 3 s). Mesure sans interface, indicative.
-9. Napoléon III : « La France gagne Nice et la Savoie après la victoire de Solférino (1859) ». C'est exact, mais l'annexion date de 1860 (traité de Turin) : ajouter l'année éviterait une confusion.
-10. Haute-Vienne : « Turgot soutient la naissance de l'industrie porcelainière limousine en 1765 » reprend fidèlement la source citée, qui reste vague (gisement de kaolin, première manufacture en 1771). Une source plus précise serait préférable.
-11. README, section Tester : il parle encore du hors ligne « des trois onglets ».
-12. Le compteur « 30 figures de l'Histoire de France » de la tuile Personnages exclut Cro-Magnon (31 fiches) : cohérent avec le choix du lot 3, mais peut surprendre.
-13. Rangées de filtres (frise, Personnages, Lieux) : elles défilent horizontalement par conception, sans indice visuel de débordement à 320-414 px.
-14. 42 liens Wikipédia passent par une redirection (pages renommées) : à remplacer par l'adresse finale.
+7. ✅ *Résolu en V2.3.* Pas de Content-Security-Policy (GitHub Pages ne permet pas d'en-têtes ; une balise `<meta http-equiv>` est possible).
+8. 🟰 *Accepté / V3 si pertinent.* Frise en vue liste : 54 im/s en moyenne avec le CPU ×6, contre 59-60 ailleurs (2 images de plus de 50 ms en 3 s). Mesure sans interface, indicative.
+9. ✅ *Résolu en V2.3.* Napoléon III : « La France gagne Nice et la Savoie après la victoire de Solférino (1859) ». C'est exact, mais l'annexion date de 1860 (traité de Turin) : ajouter l'année éviterait une confusion.
+10. ✅ *Résolu en V2.3.* Haute-Vienne : « Turgot soutient la naissance de l'industrie porcelainière limousine en 1765 » reprend fidèlement la source citée, qui reste vague (gisement de kaolin, première manufacture en 1771). Une source plus précise serait préférable.
+11. ✅ *Résolu en V2.3.* README, section Tester : il parle encore du hors ligne « des trois onglets ».
+12. ✅ *Résolu en V2.3.* Le compteur « 30 figures de l'Histoire de France » de la tuile Personnages exclut Cro-Magnon (31 fiches) : cohérent avec le choix du lot 3, mais peut surprendre.
+13. ✅ *Résolu en V2.3.* Rangées de filtres (frise, Personnages, Lieux) : elles défilent horizontalement par conception, sans indice visuel de débordement à 320-414 px.
+14. ✅ *Résolu en V2.3.* 42 liens Wikipédia passent par une redirection (pages renommées) : à remplacer par l'adresse finale.
 
 ## Points forts
 
@@ -431,9 +451,10 @@ Bilan : 1 erreur factuelle sur 28 (corrigée), 2 imprécisions mineures, 0 faute
 | README : déploiement GitHub Pages | ✅ |
 | README : structure du projet | ✅ (complétée avec `tests/parcours.js` et `AUDIT.md`) |
 | Ajouter un personnage / un lieu | ✅ pas à pas |
-| Ajouter une carte Accueil / Régions | ⚠️ format décrit, pas de procédure pas à pas |
-| Ajouter une bataille | ⚠️ format décrit, pas de procédure |
+| Ajouter une carte Accueil / Régions | ✅ pas à pas avec exemple réel (V2.3) |
+| Ajouter une bataille | ✅ pas à pas avec exemple (V2.3) |
 | Ajouter un composant (audio, thème) | ✅ |
-| Ajouter un onglet ou une section | ❌ absent |
+| Ajouter un onglet ou une section | ✅ (V2.3) |
 | SOURCES.md : sources par onglet, crédits photo complets | ✅ (vérifié par les tests ; raisons des 5 photos alternatives ajoutées par la PR #26) |
-| CHANGELOG | ❌ absent (optionnel) |
+| CHANGELOG | ✅ `CHANGELOG.md` (V2.3) |
+| Limites connues | ✅ section du README renvoyant à cet audit (V2.3) |
