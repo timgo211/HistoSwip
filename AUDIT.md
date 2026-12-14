@@ -1,6 +1,6 @@
 # Audit HistoSwip — 14 décembre 2026
 
-Version auditée : `main` après le lot 4 (PR #25) et les corrections Lascaux II / crédits (PR #26), cache `histoswip-v19` après cette PR.
+Version auditée : `main` après le lot 4 (PR #25) et les corrections Lascaux II / crédits (PR #26), cache `histoswip-v20` après cette PR.
 Périmètre : 5 onglets + 2 sections de l'Accueil, soit 993 cartes (128 Accueil + 865 Régions), 20 batailles, 178 événements de frise, 31 personnages et 31 lieux, ~1 233 contenus au total.
 
 > ⚠️ Tim indiquait « 903 cartes » : le décompte réel est 993 (128 + 865), vérifié par `tests/lieux.js`. Le total des contenus est donc ~1 233 et non ~1 163.
@@ -36,7 +36,7 @@ Environnement de l'audit : Chromium 1243 sans interface (Playwright), Pixel 7 é
 1. **Focus perdu à l'ouverture d'une fiche Personnage** (accessibilité cassée). `personnages.js` appelle `#pe-name.focus()`, mais le `h2` n'était pas focalisable : le focus retombait sur `body`. Un lecteur d'écran n'annonçait pas la fiche, et la touche Tab repartait du haut de la page. La section Lieux avait déjà `tabindex="-1"`. Correction : `tabindex="-1"` sur le titre. Test ajouté : `tests/parcours.js` échoue sans la correction et passe avec.
 2. **Erreur factuelle dans la Carte (infobulle Flandre)** : « 1668 : Lille conquise ». Lille capitule le 27 août 1667 et n'est cédée qu'au traité d'Aix-la-Chapelle de 1668 ([Guerre de Dévolution, Wikipédia](https://fr.wikipedia.org/wiki/Guerre_de_D%C3%A9volution)). Correction : « 1667 : Lille conquise ; 1668 : traité d'Aix-la-Chapelle ; 1678 : traités de Nimègue ». L'année de réunion (1668) utilisée par la Carte ne change pas.
 
-Le cache passe de `histoswip-v18` à `histoswip-v19` pour que les appareils installés reçoivent ces deux corrections.
+Le cache passe de `histoswip-v19` (PR #26) à `histoswip-v20` pour que les appareils installés reçoivent ces deux corrections.
 
 ## Problèmes majeurs (à corriger en V2)
 
@@ -311,8 +311,8 @@ Restent non couverts : Échap (non implémenté), lecteur d'écran réel, iOS, F
 | Manifest : `name`, `short_name`, `description`, `lang`, `start_url`, `scope`, `display: standalone`, `orientation`, `theme_color`, `background_color` | ✅ |
 | Icônes : 192, 512, 512 maskable, SVG | ✅ (la maskable n'est pas en cache : mineur n° 5) |
 | Service worker : réseau d'abord pour l'app (`cache: no-cache`), cache d'abord pour les polices, 94 fichiers mis en cache à l'installation | ✅ |
-| Versionnage : `histoswip-v18` → **`histoswip-v19`** dans cette PR | ✅ |
-| Mise à jour du cache : ancienne version supprimée, nouvelle active, Accueil hors ligne OK (15 chapitres) | ✅ testé (v18 → v99 sur une copie) |
+| Versionnage : `histoswip-v19` (PR #26) → **`histoswip-v20`** dans cette PR | ✅ |
+| Mise à jour du cache : ancienne version supprimée, nouvelle active, Accueil hors ligne OK (15 chapitres) | ✅ testé (v18 → v99 sur une copie de l'app) |
 | Installabilité Chrome : 0 erreur (`tests/qa.js`) | ✅ |
 | Installation Android réelle | **Non retestée ici** (OK avant le lot 4, à reconfirmer) |
 | Installation iOS « Sur l'écran d'accueil » | **Non testé** |
