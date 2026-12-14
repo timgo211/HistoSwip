@@ -56,8 +56,12 @@ const SCREENS = [
   /* ===== 2. Aucune requête externe : premier chargement puis chaque écran ===== */
   {
     const ctx = await b.newContext({ ...devices['Pixel 7'], deviceScaleFactor: 1 });
+    // CSP (V2.3) : toute violation est relevée, sur chaque écran.
+    await ctx.addInitScript(() => { window.__csp = []; document.addEventListener('securitypolicyviolation', (e) => window.__csp.push(`${e.violatedDirective} ${e.blockedURI}`)); });
     const p = await ctx.newPage(); p.setDefaultTimeout(8000);
     p.on('pageerror', (e) => errs.push(e.message));
+    const consoleErr = [];
+    p.on('console', (m) => { if (m.type() === 'error') consoleErr.push(m.text()); });
     const external = [];
     const fontReqs = new Set();
     ctx.on('request', (r) => {
@@ -67,6 +71,7 @@ const SCREENS = [
     });
     await p.goto(URL, { waitUntil: 'networkidle' });
     ok(external.length === 0, `premier chargement : 0 requête externe ${external.slice(0, 3).join(' ')}`);
+    ok(/<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self';/.test(html), 'CSP déclarée dans index.html (script-src \'self\', sans unsafe-inline pour les scripts)');
     for (const [name, open] of SCREENS) {
       const before = external.length;
       await open(p); await W(p, 700);
@@ -79,6 +84,15 @@ const SCREENS = [
         .map((f) => document.fonts.load(f, 'Aa').then((r) => [f, r.length > 0 && r.every((x) => x.status === 'loaded')])));
     });
     for (const [f, ok1] of loaded) ok(ok1, `police chargée : ${f}`);
+    // Écrans supplémentaires pour la CSP : fiche de bataille (styles en ligne), carte et son infobulle, paramètres.
+    await p.click('#tabbar [data-tab=batailles]'); await W(p, 500); await p.click('#bat-views [data-view=liste]'); await W(p, 300);
+    await p.click('#bat-list [data-open=austerlitz]'); await W(p, 1200); await p.click('#bat-next'); await W(p, 400);
+    await p.click('#tabbar [data-tab=map]'); await W(p, 500); await p.dispatchEvent('#map-depts [data-code="33"]', 'click'); await W(p, 300);
+    await p.click('#tabbar [data-tab=frise]'); await W(p, 400); await p.click('#fr-views [data-view=compacte]'); await W(p, 400);
+    await p.click('#tabbar [data-tab=home]'); await W(p, 300); await p.click('#open-settings'); await W(p, 300);
+    const csp = await p.evaluate(() => window.__csp);
+    ok(csp.length === 0, `CSP : aucune violation sur les écrans parcourus ${csp.slice(0, 3).join(' | ')}`);
+    ok(consoleErr.length === 0, `console : aucune erreur ${consoleErr.slice(0, 3).join(' | ')}`);
     ok([...fontReqs].every((f) => f.startsWith('assets/fonts/')), `polices servies depuis assets/fonts (${fontReqs.size} fichiers, préchargement du service worker compris)`);
     // « ł » (Skłodowska) : le sous-ensemble latin-ext se charge à la demande.
     const ext = await p.evaluate(() => [...document.fonts].some((f) => f.family.includes('IBM Plex Sans') && f.unicodeRange.includes('U+100-2BA') && f.status === 'loaded'));

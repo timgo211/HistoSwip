@@ -118,9 +118,9 @@ Récapitulatif généré à partir de `data/main.json`, par période. Chaque car
 
 - [« Baptême de Clovis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis)
 - [« Bataille de Poitiers (732) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732))
-- [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_1er)
-- [« Carolingiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Carolingien)
-- [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Ier_(roi_de_France))
+- [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier)
+- [« Carolingiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Carolingiens)
+- [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne)
 - [« Traité de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun)
 
 ## Les premiers Capétiens (987 – 1328)
@@ -128,9 +128,9 @@ Récapitulatif généré à partir de `data/main.json`, par période. Chaque car
 - [« Hugues Capet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hugues_Capet)
 - [« Siège de Rouen (1204) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204))
 - [« Bataille de Bouvines », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bouvines)
-- [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX_(Saint_Louis))
+- [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX)
 - [« Philippe IV le Bel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel)
-- [« Capétiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cap%C3%A9tien)
+- [« Capétiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cap%C3%A9tiens)
 - [« Blanche de Castille », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Blanche_de_Castille)
 
 ## La guerre de Cent Ans (1337 – 1453)
@@ -143,7 +143,7 @@ Récapitulatif généré à partir de `data/main.json`, par période. Chaque car
 ## La Renaissance (1494 – 1559)
 
 - [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
-- [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_de_Chambord)
+- [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord)
 - [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France))
 - [« Léonard de Vinci », Wikipédia (fr)](https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci)
 - [« Ordonnance de Villers-Cotterêts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts)
@@ -160,16 +160,16 @@ Récapitulatif généré à partir de `data/main.json`, par période. Chaque car
 ## Le Grand Siècle (1643 – 1715)
 
 - [« Liste des règnes français par durée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_r%C3%A8gnes_fran%C3%A7ais_par_dur%C3%A9e)
-- [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Roi-Soleil)
+- [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV)
 - [« Château de Versailles », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles)
 - [« Révocation de l'édit de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l'%C3%A9dit_de_Nantes)
 
 ## Le siècle des Lumières (1715 – 1789)
 
-- [« Louis XV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XV_de_France)
+- [« Louis XV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XV)
 - [« Encyclopédie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Encyclop%C3%A9die)
 - [« Guerre de Sept Ans », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Sept_Ans)
-- [« Formation territoriale de la France métropolitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine)
+- [« Formation territoriale de la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France)
 - [« Révolution française », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise)
 
 ## La Révolution (1789 – 1799)
@@ -192,8 +192,8 @@ Récapitulatif généré à partir de `data/main.json`, par période. Chaque car
 - [« Trois Glorieuses », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trois_Glorieuses)
 - [« Décret d'abolition de l'esclavage du 27 avril 1848 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9cret_d'abolition_de_l'esclavage_du_27_avril_1848)
 - [« Élection présidentielle française de 1848 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848)
-- [« Lois Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Loi_Jules_Ferry_(obligatoire_et_la%C3%AFque))
-- [« Commune de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Commune_de_Paris_(1871))
+- [« Lois Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lois_Jules_Ferry)
+- [« Commune de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Commune_de_Paris)
 - [« Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l%27%C3%89tat)
 
 ## La Grande Guerre (1914 – 1918)
@@ -214,7 +214,7 @@ Récapitulatif généré à partir de `data/main.json`, par période. Chaque car
 
 ## La Ve République (Depuis 1958)
 
-- [« Constitution française du 4 octobre 1958 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Constitution_du_4_octobre_1958)
+- [« Constitution française du 4 octobre 1958 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise)
 - [« Cinquième République (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France))
 - [« Abolition de la peine de mort en France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France)
 - [« Euro en France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Euro_en_France)
@@ -234,20 +234,20 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 
 - [« Royaumes francs », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Royaumes_francs)
 - [« Gaule romaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gaule_romaine)
-- [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_1er)
+- [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier)
 - [« Traité de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun)
 - [« Liste des rois puis ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_rois_puis_ducs_de_Bretagne)
-- [« Capétiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cap%C3%A9tien)
+- [« Capétiens », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cap%C3%A9tiens)
 - [« Royaume d'Arles », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Royaume_d%27Arles)
 - [« Liste des comtes de Flandre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Flandre)
-- [« Ducs de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ducs_de_Normandie)
-- [« Formation territoriale de la France métropolitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine)
+- [« Liste des ducs de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_ducs_de_Normandie)
+- [« Formation territoriale de la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France)
 - [« Liste des ducs de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_ducs_de_Bourgogne)
 - [« Liste des ducs d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_ducs_d'Aquitaine)
 - [« Histoire du Béarn », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_B%C3%A9arn)
 - [« Liste des comtes de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Toulouse)
-- [« Liste des comtes de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Provence)
-- [« Comtes de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Comtes_de_Bourgogne)
+- [« Liste des souverains de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_souverains_de_Provence)
+- [« Liste des comtes palatins de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_palatins_de_Bourgogne)
 - [« Histoire de l'Alsace », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l'Alsace)
 - [« Liste des comtes de Champagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Champagne)
 - [« Roussillon (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Roussillon_(province))
@@ -266,12 +266,12 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 
 ### Ancien Régime (1492 – 1789)
 
-- [« Formation territoriale de la France métropolitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine)
+- [« Formation territoriale de la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France)
 - [« Liste des rois puis ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_rois_puis_ducs_de_Bretagne)
 - [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France))
 - [« Artois (pays d'états) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Artois_(pays_d'%C3%A9tats))
 - [« Liste des comtes de Flandre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Flandre)
-- [« Ducs de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ducs_de_Normandie)
+- [« Liste des ducs de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_ducs_de_Normandie)
 - [« Liste des comtes de Champagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Champagne)
 - [« Liste des ducs de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_ducs_de_Bourgogne)
 - [« Liste des comtes et ducs de Savoie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_et_ducs_de_Savoie)
@@ -279,11 +279,11 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [« Histoire du Béarn », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_B%C3%A9arn)
 - [« Liste des comtes de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Toulouse)
 - [« Roussillon (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Roussillon_(province))
-- [« Liste des comtes de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Provence)
+- [« Liste des souverains de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_souverains_de_Provence)
 - [« Comté de Nice », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Nice)
 - [« Histoire d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_d'Avignon)
 - [« Liste des comtes d'Albon puis dauphins de Viennois », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_d'Albon_puis_dauphins_de_Viennois)
-- [« Comtes de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Comtes_de_Bourgogne)
+- [« Liste des comtes palatins de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_comtes_palatins_de_Bourgogne)
 - [« Liste des ducs de Lorraine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_ducs_de_Lorraine)
 - [« Histoire de l'Alsace », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l'Alsace)
 - [« Traité de Versailles (1768) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1768))
@@ -304,15 +304,15 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [« Évolution territoriale de la France contemporaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89volution_territoriale_de_la_France_contemporaine)
 - [« Traité de Turin (1860) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Turin_(1860))
 - [« Traité de Francfort », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort)
-- [« Annexions de l'Alsace-Lorraine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Annexions_de_l%E2%80%99Alsace-Lorraine)
+- [« Annexions de l'Alsace-Lorraine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Annexions_de_l%27Alsace-Lorraine)
 
 ### XXe et XXIe siècles
 
 - [« Évolution territoriale de la France contemporaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89volution_territoriale_de_la_France_contemporaine)
-- [« Annexions de l'Alsace-Lorraine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Annexions_de_l%E2%80%99Alsace-Lorraine)
+- [« Annexions de l'Alsace-Lorraine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Annexions_de_l%27Alsace-Lorraine)
 - [« Ligne de démarcation (France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ligne_de_d%C3%A9marcation_(France))
 - [« Armistice du 22 juin 1940 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armistice_du_22_juin_1940)
-- [« Zone libre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Zone_Sud)
+- [« Zone libre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Zone_libre)
 - [« Zone d'occupation italienne en France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Zone_d'occupation_italienne_en_France)
 - [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris)
 - [« Région française », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9gion_fran%C3%A7aise)
@@ -355,7 +355,7 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [Décret du 24 juin 2026 portant nomination du préfet de la région Pays de la Loire – Laurent Hottiaux, Légifrance](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054306149)
 - [« Préfets des régions françaises 2026 », regions-et-departements.fr (recoupement)](https://www.regions-et-departements.fr/prefets-regions)
 - [« Verninac Saint-Maur (Raymond de) », Dictionnaire historique des académiciens de Lyon](https://academie-sbla-lyon.fr/Dictionnaire/entree/598/pdf)
-- [« Jacques-Claude Beugnot », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques-Claude_Beugnot)
+- [« Jacques Claude Beugnot », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Claude_Beugnot)
 - [« Étienne-François Letourneur », Wikipédia (en)](https://en.wikipedia.org/wiki/%C3%89tienne-Fran%C3%A7ois_Letourneur)
 
 <!-- regions:start -->
@@ -396,7 +396,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Cantal (15)** (14 cartes)
 
 - [« Aurillac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Aurillac) — L'abbaye de Géraud · Quiz : Que se passe-t-il à Aurillac en 1569 ? · Le train à Aurillac
-- [« Sylvestre II », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gerbert_d%27Aurillac) — Un élève d'Aurillac · Quiz : Quel nom prend Gerbert d'Aurillac en devenant pape en 999 ? · Quiz : Quel titre la page Wikipédia attribue-t-elle à Sylvestre II ?
+- [« Sylvestre II », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Sylvestre_II) — Un élève d'Aurillac · Quiz : Quel nom prend Gerbert d'Aurillac en devenant pape en 999 ? · Quiz : Quel titre la page Wikipédia attribue-t-elle à Sylvestre II ?
 - [« Saint-Flour (Cantal) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Saint-Flour_(Cantal)) — Quiz : Quel pape consacre la cathédrale romane de Saint-Flour, le 7 décembre 1095 ? · Quiz : Que devient Saint-Flour en 1317, lorsque le pape Jean XXII divise le diocèse de Clermont ? · Une ville frontière
 - [« Cantal (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cantal_(d%C3%A9partement)) — Deux chefs-lieux en alternance · Quiz : Quelle ville la loi du 19 messidor an II fixe-t-elle comme chef-lieu du Cantal ? · Le pic de population
 - [« Viaduc de Garabit », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Viaduc_de_Garabit) — Le viaduc de Garabit · Quiz : À qui l'ingénieur Léon Boyer confie-t-il la réalisation du viaduc de Garabit ?
@@ -458,7 +458,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Côte-d'Or (21)** (14 cartes)
 
 - [« État bourguignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89tat_bourguignon) — L'État bourguignon · Quiz : Quelle prisonnière les troupes bourguignonnes capturent-elles en 1430 ? · Quiz : Où meurt Charles le Téméraire, dernier duc Valois de Bourgogne, en 1477 ?
-- [« Palais des ducs et des États de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_ducs_de_Bourgogne) — Le palais des ducs à Dijon · Quiz : Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ? · Quiz : Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ? · Les états de Bourgogne au palais · Quiz : Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ?
+- [« Palais des ducs et des États de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne) — Le palais des ducs à Dijon · Quiz : Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ? · Quiz : Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ? · Les états de Bourgogne au palais · Quiz : Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ?
 - [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or) — Une côte sur les cartes · Quiz : Quelle ville est la préfecture de la Côte-d'Or ? · L'occupation autrichienne · Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? · Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ? · La Cité de la gastronomie
 
 **Doubs (25)** (6 cartes)
@@ -496,27 +496,27 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Alignements de Carnac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Alignements_de_Carnac) — Les alignements de Carnac
 - [« Anne de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Anne_de_Bretagne) — Quiz : Quels rois de France Anne de Bretagne épouse-t-elle successivement ?
-- [« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Union_de_la_Bretagne_%C3%A0_la_France) — L'union de la Bretagne à la France
+- [« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Union_du_duch%C3%A9_de_Bretagne_%C3%A0_la_couronne_de_France) — L'union de la Bretagne à la France
 - [« Chronologie de la Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_la_Bretagne) — Quiz : De quel port breton part Jacques Cartier pour explorer le Canada en 1534 ?
 - [« La Révolte des bonnets rouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges) — La révolte des Bonnets rouges
 - [« Ordre de la Libération », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordre_de_la_Lib%C3%A9ration) — Quiz : Quelle île bretonne est l'une des cinq communes Compagnons de la Libération ?
 - [« Usine marémotrice de la Rance », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance) — L'usine marémotrice de la Rance
-- [« Amoco Cadiz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Naufrage_de_l'Amoco_Cadiz) — Quiz : Quel pétrolier provoque une immense marée noire sur les côtes du Finistère en 1978 ?
+- [« Amoco Cadiz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Amoco_Cadiz) — Quiz : Quel pétrolier provoque une immense marée noire sur les côtes du Finistère en 1978 ?
 - [« Incendie du palais du Parlement de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Incendie_du_palais_du_Parlement_de_Bretagne) — L'incendie du parlement de Bretagne
-- [« Château des ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_des_ducs_de_Bretagne) — Quiz : Dans quelle ville, aujourd'hui en Pays de la Loire, se dresse le château des ducs de Bretagne ?
+- [« Château des ducs de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_ducs_de_Bretagne) — Quiz : Dans quelle ville, aujourd'hui en Pays de la Loire, se dresse le château des ducs de Bretagne ?
 
 **Côtes-d'Armor (22)** (8 cartes)
 
 - [« Château de la Motte-Broons », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Motte-Broons) — Du Guesclin naît à Broons · Quiz : En quelle année le château natal de Du Guesclin est-il détruit ?
-- [« Saint-Brieuc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/St-Brieuc) — Le monastère de Brioc · Quiz : De quel département Saint-Brieuc devient-il le chef-lieu en 1790 ? · Quiz : Quelle première se déroule à Saint-Brieuc en 1592 ?
+- [« Saint-Brieuc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Saint-Brieuc) — Le monastère de Brioc · Quiz : De quel département Saint-Brieuc devient-il le chef-lieu en 1790 ? · Quiz : Quelle première se déroule à Saint-Brieuc en 1592 ?
 - [« Centre de télécommunication par satellite de Pleumeur-Bodou », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre_de_t%C3%A9l%C3%A9communication_par_satellite_de_Pleumeur-Bodou) — Le radôme de Pleumeur-Bodou · Quiz : Que devient le site de Pleumeur-Bodou après sa fermeture progressive (1999-2003) ?
 - [Décret n° 90-201 du 27 février 1990 portant changement de nom de département, Légifrance](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000707929) — Des Côtes-du-Nord aux Côtes-d'Armor
 
 **Finistère (29)** (7 cartes)
 
-- [« Bagne de Brest », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bagne_de_brest) — Le bagne de Brest · Quiz : Où sont envoyés les forçats après la fermeture du bagne de Brest, en 1858 ?
+- [« Bagne de Brest », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bagne_de_Brest) — Le bagne de Brest · Quiz : Où sont envoyés les forçats après la fermeture du bagne de Brest, en 1858 ?
 - [« École de Pont-Aven », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89cole_de_Pont-Aven) — Gauguin à Pont-Aven · Quiz : Quel peintre Gauguin rencontre-t-il à la pension Gloanec, à Pont-Aven ?
-- [« Finistère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Finistere) — Le port des Américains · Quiz : Quelle ville est choisie comme chef-lieu du Finistère, face à Landerneau et Carhaix ?
+- [« Finistère », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Finist%C3%A8re) — Le port des Américains · Quiz : Quelle ville est choisie comme chef-lieu du Finistère, face à Landerneau et Carhaix ?
 - [« Bataille de Brest (1944) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Brest_(1944)) — Quiz : Quel général allemand commande la garnison de Brest assiégée par les Américains en 1944 ?
 
 **Ille-et-Vilaine (35)** (6 cartes)
@@ -540,10 +540,10 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Martin de Tours », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Martin_de_Tours) — Quiz : Quel évêque de Tours, au IVe siècle, devient l'un des saints les plus vénérés de Gaule ?
 - [« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres) — La cathédrale de Chartres
 - [« Siège d'Orléans (1428-1429) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)) — Quiz : Quelle ville Jeanne d'Arc fait-elle libérer du siège anglais en mai 1429 ?
-- [« Jacques Cœur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Coeur) — Jacques Cœur, l'argentier du roi · Quiz : Quel souverain est surnommé le « roi de Bourges » avant d'être sacré à Reims en 1429 ?
-- [« Château du Clos-Lucé », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos_Luc%C3%A9) — Quiz : Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ?
-- [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_de_Chambord) — Chambord, le rêve de François Ier
-- [« Château de Chenonceau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_de_Chenonceau) — Quiz : Quel château de la Loire enjambe le Cher sur une galerie à arches ?
+- [« Jacques Cœur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_C%C5%93ur) — Jacques Cœur, l'argentier du roi · Quiz : Quel souverain est surnommé le « roi de Bourges » avant d'être sacré à Reims en 1429 ?
+- [« Château du Clos-Lucé », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos-Luc%C3%A9) — Quiz : Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ?
+- [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord) — Chambord, le rêve de François Ier
+- [« Château de Chenonceau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau) — Quiz : Quel château de la Loire enjambe le Cher sur une galerie à arches ?
 - [« Domaine de George Sand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Domaine_de_George_Sand) — George Sand à Nohant
 
 **Cher (18)** (6 cartes)
@@ -557,7 +557,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Indre (36)** (6 cartes)
 
-- [« Château de Valençay », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chateau_de_Valencay) — Talleyrand à Valençay · Quiz : Quel souverain étranger est assigné à résidence à Valençay à partir de 1808 ? · Quiz : Quel traité, signé au château, rend sa couronne à Ferdinand VII ?
+- [« Château de Valençay », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Valen%C3%A7ay) — Talleyrand à Valençay · Quiz : Quel souverain étranger est assigné à résidence à Valençay à partir de 1808 ? · Quiz : Quel traité, signé au château, rend sa couronne à Ferdinand VII ?
 - [« Histoire de l'Indre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Indre) — Des pilotes américains · Dassault à Châteauroux · Quiz : À qui la France confie-t-elle en 1951 le site de La Martinerie, à Châteauroux ?
 
 **Indre-et-Loire (37)** (6 cartes)
@@ -599,7 +599,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Haute-Corse (2B)** (6 cartes)
 
 - [« Citadelle de Bastia », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Citadelle_de_Bastia) — La citadelle de Bastia · Quiz : Où résident les gouverneurs génois quand le fort de Bastia est construit ? · Le palais des Gouverneurs
-- [« Siège de Calvi (1794) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi) — Quiz : Quel futur amiral britannique perd un œil au siège de Calvi, le 12 juillet 1794 ? · Calvi capitule
+- [« Siège de Calvi (1794) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi_(1794)) — Quiz : Quel futur amiral britannique perd un œil au siège de Calvi, le 12 juillet 1794 ? · Calvi capitule
 - [« Corse (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Corse_(d%C3%A9partement)) — Quiz : En quels deux départements la Corse est-elle divisée en 1793 ?
 
 ### Grand Est — 73 cartes
@@ -610,7 +610,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Serments de Strasbourg », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Serments_de_Strasbourg) — Quiz : Quel texte de 842, prononcé à Strasbourg, est l'un des plus anciens écrits en langue romane ?
 - [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc) — Jeanne d'Arc naît à Domrémy
 - [« Stanislas Leszczynski », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Stanislas_Leszczynski) — Quiz : Quel duc de Lorraine, ancien roi de Pologne, donne son nom à la grande place de Nancy ?
-- [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hymne_national_de_la_France) — La Marseillaise naît à Strasbourg
+- [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_Marseillaise) — La Marseillaise naît à Strasbourg
 - [« Bataille de Valmy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Valmy) — Quiz : Dans quel département se déroule la bataille de Valmy, le 20 septembre 1792 ?
 - [« Traité de Francfort », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort) — L'annexion de l'Alsace-Moselle
 - [« Bataille de Verdun », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Verdun) — Quiz : Quelle bataille de 1916, dans la Meuse, dure près de dix mois ?
@@ -680,7 +680,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Aisne (02)** (7 cartes)
 
 - [« Aisne (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Aisne_(d%C3%A9partement)) — Charles Martel meurt à Quierzy · Quiz : Quel frère de Charlemagne naît à Soissons en 751 ? · Quiz : Quelle ville est le chef-lieu de l'Aisne ?
-- [« Villers-Cotterêts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Villers_Cotterets) — L'ordonnance de Villers-Cotterêts · Quiz : Que trouve-t-on depuis 2023 au château de Villers-Cotterêts ?
+- [« Villers-Cotterêts », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Villers-Cotter%C3%AAts) — L'ordonnance de Villers-Cotterêts · Quiz : Que trouve-t-on depuis 2023 au château de Villers-Cotterêts ?
 - [« Bataille du Chemin des Dames », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_du_Chemin_des_Dames) — Le Chemin des Dames
 - [« Donjon de Vincennes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Donjon_de_Vincennes) — Quiz : Quel donjon de l'Aisne, haut de 54 mètres, est détruit en 1917 ?
 
@@ -752,7 +752,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Val-d'Oise (95)** (6 cartes)
 
 - [« Abbaye de Royaumont », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_de_Royaumont) — L'abbaye de Royaumont · Quiz : Que devient l'abbaye de Royaumont à partir de décembre 1914 ?
-- [« Maison du docteur Gachet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_du_Docteur_Gachet) — Van Gogh à Auvers-sur-Oise · Quiz : Quel médecin, ami des peintres, accueille Van Gogh à Auvers-sur-Oise ?
+- [« Maison du docteur Gachet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_du_docteur_Gachet) — Van Gogh à Auvers-sur-Oise · Quiz : Quel médecin, ami des peintres, accueille Van Gogh à Auvers-sur-Oise ?
 - [« Hôtel de préfecture du Val-d'Oise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/H%C3%B4tel_de_pr%C3%A9fecture_du_Val-d'Oise) — La préfecture de Cergy · Quiz : Quand la création du Val-d'Oise devient-elle effective ?
 
 ### Normandie — 44 cartes
@@ -765,7 +765,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Siège de Rouen (1204) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)) — Quiz : Quel roi de France prend Rouen et conquiert la Normandie en 1204 ?
 - [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc) — Jeanne d'Arc brûlée à Rouen
 - [« Histoire du Havre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Havre) — Quiz : Quel roi fonde le port du Havre, d'abord appelé Havre de Grâce ?
-- [« Impression, soleil levant », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Impression,_soleil_levant) — Impression, soleil levant
+- [« Impression, Soleil levant », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Impression,_Soleil_levant) — Impression, soleil levant
 - [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie) — Quiz : Quel jour a lieu le débarquement allié sur les plages normandes ?
 - [« Centre-ville reconstruit du Havre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre-ville_reconstruit_du_Havre) — Le Havre reconstruit par Perret
 - [« Réunification de la Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9unification_de_la_Normandie) — Quiz : En quelle année la Basse-Normandie et la Haute-Normandie fusionnent-elles en une seule région ?
@@ -795,7 +795,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Seine-Maritime (76)** (6 cartes)
 
-- [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
+- [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Maritime) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
 - [« Raid de Dieppe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Raid_de_Dieppe) — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? · L'opération Jubilee
 
 ### Nouvelle-Aquitaine — 87 cartes
@@ -866,7 +866,8 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Haute-Vienne (87)** (6 cartes)
 
-- [« Histoire de la Haute-Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne) — La croisade prêchée à Limoges · Quiz : Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ? · Quiz : Qui met Limoges à sac en 1370 ? · La porcelaine de Limoges · Quiz : Quelle organisation syndicale est créée à Limoges en 1895 ? · Les grèves de Limoges
+- [« Histoire de la Haute-Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne) — La croisade prêchée à Limoges · Quiz : Quel roi meurt en 1199 des suites du siège du château de Châlus-Chabrol ? · Quiz : Qui met Limoges à sac en 1370 ? · Quiz : Quelle organisation syndicale est créée à Limoges en 1895 ? · Les grèves de Limoges
+- [« Porcelaine de Limoges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Porcelaine_de_Limoges) — La porcelaine de Limoges
 
 ### Occitanie — 125 cartes
 
@@ -874,10 +875,10 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Homme de Tautavel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Tautavel) — L'Homme de Tautavel
 - [« Gaule narbonnaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gaule_narbonnaise) — Quiz : En quelle année est fondée Narbo Martius (Narbonne), chef-lieu de la Narbonnaise ?
-- [« Cité de Carcassonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Carcassonne) — La cité de Carcassonne
+- [« Cité de Carcassonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne) — La cité de Carcassonne
 - [« Siège de Béziers », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_B%C3%A9ziers) — Quiz : Quelle ville est saccagée en 1209, au début de la croisade des albigeois ?
 - [« Siège de Montségur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Monts%C3%A9gur) — La chute de Montségur
-- [« Canal du Midi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Canal_du_Languedoc) — Quiz : Qui conçoit le canal du Midi, construit de 1666 à 1681 ?
+- [« Canal du Midi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Canal_du_Midi) — Quiz : Qui conçoit le canal du Midi, construit de 1666 à 1681 ?
 - [« Apparitions mariales de Lourdes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes) — Les apparitions de Lourdes
 - [« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895) — Quiz : De quelle ville minière du Tarn Jean Jaurès est-il le député ?
 - [« Révolte des vignerons de 1907 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907) — La révolte des vignerons
@@ -908,7 +909,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Auch », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Auch) — Augusta Auscorum · Quiz : Quel titre le diocèse d'Auch hérite-t-il en 856 ? · Le collège d'Auch · Quiz : De quelle généralité celle d'Auch est-elle séparée en 1715 ? · Quiz : Quel chant est imprimé pour la première fois en France à Auch, le 25 septembre 1943 ? · Auch libérée
 - [« Armagnac (province) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armagnac_(province)) — Le comté d'Armagnac · Quiz : Quel comté Géraud III réunit-il à l'Armagnac vers 1140 ? · La mort de Jean V · Quiz : Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?
-- [« Charles de Batz de Castelmore d'Artagnan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Batz_de_Castelmore_d%27Artagnan) — D'Artagnan, le Gascon · Quiz : Devant quelle ville d'Artagnan est-il tué, le 25 juin 1673 ?
+- [« D'Artagnan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%27Artagnan) — D'Artagnan, le Gascon · Quiz : Devant quelle ville d'Artagnan est-il tué, le 25 juin 1673 ?
 - [« Gers (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gers_(d%C3%A9partement)) — Six districts · Quiz : Quel nom porte d'abord le département du Gers ? · Quiz : Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ?
 
 **Hérault (34)** (13 cartes)
@@ -950,7 +951,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Montauban », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Montauban) — La fondation de Montauban · Quiz : Quel ouvrage est bâti à Montauban de 1304 à 1335 ? · Quiz : Quel pape crée le diocèse de Montauban en 1317 ? · Quiz : Qui tente en vain d'assiéger Montauban à trois reprises en 1562 ? · L'académie protestante
 - [« Siège de Montauban », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Montauban) — Le siège de Montauban · Quiz : Quel duc protestant défend Montauban en 1621 ? · Montauban se rend
 - [« Histoire du Lot-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Lot-et-Garonne) — Un département impérial
-- [« Histoire du Tarn-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Tarn-et-Garonne) — Quiz : De quel département la ville de Montauban n'était-elle qu'une sous-préfecture avant 1808 ? · Quiz : Quel canton est pris au Lot-et-Garonne pour former le Tarn-et-Garonne ?
+- [« Histoire de Tarn-et-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Tarn-et-Garonne) — Quiz : De quel département la ville de Montauban n'était-elle qu'une sous-préfecture avant 1808 ? · Quiz : Quel canton est pris au Lot-et-Garonne pour former le Tarn-et-Garonne ?
 
 ### Pays de la Loire — 40 cartes
 
@@ -979,7 +980,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Mayenne (53)** (6 cartes)
 
 - [« Histoire de la Mayenne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Mayenne) — Les Aulerques et Vercingétorix · Quiz : Quel duc s'empare du Mans en 1063, avant de faire capituler le château de Mayenne par un incendie ? · Le comté de Laval
-- [« Jean Chouan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Cottereau) — Quiz : Quel chef, né près de Laval, donne son nom à la chouannerie ? · La mort de Jean Chouan
+- [« Jean Chouan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Chouan) — Quiz : Quel chef, né près de Laval, donne son nom à la chouannerie ? · La mort de Jean Chouan
 - [« Apparition mariale de Pontmain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Apparition_mariale_de_Pontmain) — Quiz : Dans quel village de la Mayenne quatre voyants disent-ils voir la Vierge pendant la guerre de 1870-1871 ?
 
 **Sarthe (72)** (6 cartes)
@@ -1003,7 +1004,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Théâtre antique d'Orange », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_d'Orange) — Le théâtre antique d'Orange
 - [« Palais des papes d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_papes_d'Avignon) — Quiz : Quelle ville accueille les papes au XIVe siècle, qui y font bâtir un immense palais ?
 - [« Comté de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Provence) — La Provence devient française
-- [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Hymne_national_de_la_France) — Quiz : Quels soldats popularisent en 1792 le chant qui deviendra La Marseillaise ?
+- [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_Marseillaise) — Quiz : Quels soldats popularisent en 1792 le chant qui deviendra La Marseillaise ?
 - [« Annexion du comté de Nice à la France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Annexion_du_comt%C3%A9_de_Nice_%C3%A0_la_France) — Nice choisit la France
 - [« Montagne Sainte-Victoire (Cézanne) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Montagne_Sainte-Victoire_(C%C3%A9zanne)) — Quiz : Quelle montagne Paul Cézanne a-t-il peinte des dizaines de fois ?
 - [« Débarquement de Provence », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence) — Le débarquement de Provence
@@ -1034,7 +1035,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 **Vaucluse (84)** (14 cartes)
 
-- [« Histoire du Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse) — Le Mourre de Pradel · La voie Domitienne · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ?
+- [« Histoire du département de Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_de_Vaucluse) — Le Mourre de Pradel · La voie Domitienne · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ?
 - [« Palais des papes d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_papes_d%27Avignon) — Le palais de Benoît XII · Quiz : À qui le pape Clément VI achète-t-il Avignon, pour 80 000 florins ? · Quiz : Quel pape ramène la papauté d'Avignon à Rome, où il meurt en 1378 ? · Le palais caserne · Quiz : En quelle année le palais des papes est-il classé au patrimoine mondial, avec le centre historique d'Avignon ?
 - [« Légation d'Avignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/L%C3%A9gation_d%27Avignon) — Des Avignonnais régnicoles · Quiz : Combien de temps durent les troubles de la « Fronde avignonnaise » ? · Avignon et le Comtat deviennent français
 
@@ -1763,7 +1764,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Blaise Pascal, 1623 (`regions:d63-4`)
 - Louis XIV prend Lille, 1667 (`regions:d59-1`)
 - Pascal Paoli et la Corse indépendante, 1755 (`regions:cor-3`)
-- La porcelaine de Limoges, 1765 (`regions:d87-4`)
+- La porcelaine de Limoges, 1771 (`regions:d87-4`)
 - L'expédition de Quiberon, 1795 (`regions:d56-5`)
 - Le phylloxéra, 1863 (`regions:d30-6`)
 - Michelin à Clermont-Ferrand, 1889 (`regions:ara-7`)

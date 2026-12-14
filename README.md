@@ -350,6 +350,135 @@ HistoAudio.arrive(el.querySelector("[data-audio-scope]"));
 
 `arrive()` arrête la lecture d'une autre carte et lit celle-ci si la lecture automatique est activée. Les clics sur les boutons sont gérés par `audio.js`, et changer d'écran avec `show()` arrête la lecture. Autres fonctions : `HistoAudio.stop()`, `.play(scope)`, `.pause()`, `.resume()`, `.status()` (`loading`, `ready`, `novoice`, `unsupported`), `.state()`, `.voices()`, `.settings()`, `.set({ autoplay, voice })`.
 
+## Contribuer : ajouter du contenu
+
+Règle commune : chaque information a une source vérifiable. Sans source fiable, la case reste vide et elle est signalée dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées). Après toute modification, augmentez `CACHE` dans `sw.js` (`histoswip-vN`), puis lancez les tests (section « Tester »).
+
+### Ajouter une carte Accueil / Régions
+
+**Où.** Les cartes de l'Accueil sont dans `data/main.json`, qui s'édite directement. Les cartes des Régions sont générées : on ne modifie pas `data/regions.json` à la main, mais les fichiers de `tools/regions/` (`lot1.mjs` pour les régions, `lot2a.mjs` à `lot2f.mjs` pour les départements, `lot3.mjs` pour l'outre-mer).
+
+**Format.** Deux types de carte, avec un `id` unique et stable (la progression est enregistrée par `id`) et une `icon` prise dans `icons.js` :
+
+| Champ | Récit (`recit`) | Quiz (`quiz`) |
+|---|---|---|
+| `date` | date affichée (« 1214 », « 58 av. J.-C. ») | — |
+| `title` / `question` | titre court | question |
+| `text` / `explanation` | 1 à 3 phrases | explication affichée après la réponse |
+| `choices`, `answer` | — | 4 choix ; `answer` = index de la bonne réponse, à partir de 0 |
+| `source` | clé de `sources` | clé de `sources` |
+
+L'époque n'est pas portée par la carte : elle vient du chapitre (`epoque` du chapitre dans `main.json`) ou de la région. Les 7 époques sont listées dans `epoques.js`.
+
+**Pas à pas (Accueil).**
+1. Ajoutez la source dans `sources` si elle n'existe pas : `"cle": { "label": "« Titre exact de l'article », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/…" }`. Utilisez l'adresse finale de l'article, pas une redirection.
+2. Ajoutez la carte dans `cards` du chapitre, à sa place chronologique.
+3. Mettez à jour le tableau de l'Accueil dans `SOURCES.md` (nombre de cartes et de quiz) et la source dans la section de la période.
+
+**Pas à pas (Régions).**
+1. Si la source est nouvelle, ajoutez-la à `tools/regions/urls.txt` (`clé|Titre de l'article|Slug_Wikipédia`) ou au tableau `extraUrls` du lot.
+2. Ajoutez la carte avec les fonctions du lot : `R(id, icône, date, titre, texte, source)` pour un récit, `Q(id, icône, question, [4 choix], index, explication, source)` pour un quiz. Identifiant : `d<département>-<n>` (par exemple `d87-7`) ou `<région>-<n>`.
+3. `node tools/build-regions.mjs` : le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère `data/regions.json` et la section Régions de `SOURCES.md`.
+4. Si la carte doit apparaître dans la frise, ajoutez-la dans `tools/frise/selection.mjs`, puis `node tools/build-frise.mjs`.
+
+**Exemple complet (cartes réelles du chapitre « Les premiers Capétiens »).**
+
+```json
+"sources": {
+  "bouvines": { "label": "« Bataille de Bouvines », Wikipédia (fr)", "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines" }
+},
+…
+{ "type": "recit", "id": "cap-2", "icon": "sword", "date": "1214", "title": "Bouvines",
+  "text": "Le 27 juillet 1214, à Bouvines, près de Lille, Philippe Auguste bat la coalition de l'empereur Otton IV et de ses alliés. Cette victoire renforce durablement le pouvoir royal.",
+  "source": "bouvines" },
+{ "type": "quiz", "id": "cap-q2", "icon": "sword", "question": "Quel roi remporte la bataille de Bouvines ?",
+  "choices": ["Louis IX", "Philippe le Bel", "Philippe Auguste", "Hugues Capet"], "answer": 2,
+  "explanation": "C'est Philippe II, dit Philippe Auguste, qui l'emporte à Bouvines le 27 juillet 1214.", "source": "bouvines" }
+```
+
+Côté Régions, une carte réelle du département de l'Ain, dans `tools/regions/lot2f.mjs` :
+
+```js
+R("d01-3", "bell", "1506", "L'église de Brou", "En 1506, Marguerite d'Autriche pose la première pierre de l'église de Brou.", "h01"),
+```
+
+**Tester.** `node tests/qa.js` (parcours d'une série de l'Accueil et d'un département, progression, hors ligne), `node tests/personnages.js` (les 7 époques dans tous les onglets), `node tests/frise.js` si la frise a changé, et `node tests/lieux.js`, qui vérifie le nombre total de cartes : mettez à jour ce total (993) si vous en ajoutez.
+
+### Ajouter une bataille
+
+**Où.** `data/batailles.json`, qui s'édite directement. La section Batailles de `SOURCES.md` se régénère ensuite avec `node tools/build-batailles-sources.mjs`.
+
+**Format d'une entrée de `battles[]`.**
+
+| Champ | Contenu |
+|---|---|
+| `id`, `name`, `short` | identifiant stable, nom complet, nom court (étiquette sur la carte) |
+| `year`, `month`, `date` | année et mois (tri), date affichée |
+| `epoque`, `types[]`, `result`, `resultLabel` | valeurs des listes `epoques`, `types`, `results` du fichier |
+| `place` | `label`, `lat`, `lon` ; en France : `dept`, `deptName`, `region`, `regionName` (lien vers l'onglet Régions) |
+| `sides[]` | 2 camps : `id` (`a`, `b`), `name`, `color` (`blue` pour le camp français, `red` pour l'adversaire), `leaders[]` |
+| `summary`, `strength` | résumé, effectifs et pertes |
+| `steps[]` | 3 à 5 étapes : `kind` (`contexte`, `deroulement`, `issue`, `consequences`…), `phase` (index dans `tactical.phases`), `title`, `text` (2-3 phrases), `sources[]` |
+| `tactical` | schéma : `basis` et `basisSources` (d'où vient le tracé), `terrain[]`, `units[]`, `phases[]` (positions `pos` dans une boîte de 100 × 70 et flèches `arrows`) |
+| `uncertain[]`, `notConsulted[]` | points incertains non cartographiés, sources connues mais non lues |
+| `*Sources` | `sources`, `summarySources`, `placeSources`, `sidesSources`, `strengthSources` : clés de `sources` |
+
+Le détail des éléments de terrain, d'unités et de flèches est dans « Données (`data/batailles.json`, `data/batailles-geo.json`) » plus haut.
+
+**Pas à pas.**
+1. Ajoutez les sources dans `sources` (`label`, `url`, `kind`).
+2. Copiez une bataille proche (même type de terrain) et remplacez chaque champ. Les identifiants d'étape (`bat:<id>:<n>`) servent à la progression : ne renommez pas les étapes d'une bataille existante.
+3. Placez les unités phase par phase : une unité absente d'une phase est masquée ; `[x, y, "out"]` la passe en pointillés (vaincue, prise, en fuite).
+4. `node tools/build-batailles-sources.mjs`, puis augmentez `CACHE` dans `sw.js`.
+5. Si la bataille a un personnage ou un lieu de mémoire associé, ajoutez son `id` dans la fiche (`tools/personnages/`, `tools/lieux/`), puis régénérez. Pour la frise : `tools/frise/selection.mjs`, puis `node tools/build-frise.mjs`.
+
+**Exemple complet (squelette réduit d'après Valmy ; une vraie fiche a 5 étapes et 4 à 6 phases).**
+
+```json
+{
+  "id": "valmy", "name": "Bataille de Valmy", "short": "Valmy", "year": 1792, "month": 9, "date": "20 septembre 1792",
+  "epoque": "revolution-empire", "types": ["france"], "result": "victoire", "resultLabel": "Victoire française",
+  "place": { "label": "Valmy, Marne", "lat": 49.083, "lon": 4.766, "dept": "51", "deptName": "Marne", "region": "ges", "regionName": "Grand Est" },
+  "placeSources": ["wp-valmy"],
+  "sides": [
+    { "id": "a", "name": "Armée française", "color": "blue", "leaders": ["Kellermann", "Dumouriez"] },
+    { "id": "b", "name": "Prusse (et Autriche)", "color": "red", "leaders": ["le duc de Brunswick"] }
+  ],
+  "sidesSources": ["wp-valmy"],
+  "summary": "Le 20 septembre 1792, à Valmy, les soldats de Kellermann et Dumouriez arrêtent l'armée prussienne qui marchait sur Paris.",
+  "summarySources": ["wp-valmy"],
+  "strength": "…", "strengthSources": ["wp-valmy"],
+  "steps": [
+    { "kind": "contexte", "phase": 0, "title": "La route de Paris", "text": "…", "sources": ["wp-valmy"] }
+  ],
+  "tactical": {
+    "basis": "D'après l'article Wikipédia ; emplacements reconstitués à partir des sources textuelles.", "basisSources": ["wp-valmy"],
+    "terrain": [ { "t": "town", "x": 30, "y": 40, "label": "Valmy", "lx": 27, "ly": 41, "anchor": "end" } ],
+    "units": [ { "id": "kel", "side": "a", "kind": "inf", "label": "Kellermann", "lp": "t" },
+               { "id": "bru", "side": "b", "kind": "inf", "label": "Brunswick", "lp": "t" } ],
+    "phases": [ { "label": "Brunswick marche sur Paris", "pos": { "kel": [22, 52], "bru": [88, 36] },
+                  "arrows": [ { "side": "b", "kind": "move", "pts": [[99, 40], [92, 38]] } ] } ]
+  },
+  "uncertain": ["Raisons de la retraite prussienne : hypothèses non retenues."],
+  "sources": ["wp-valmy"], "notConsulted": []
+}
+```
+
+**Tester.** `node tests/batailles.js` vérifie chaque fiche (3 à 5 étapes, sources présentes, schéma qui bouge, résultat), la carte, les filtres, le lien Régions et le hors ligne. Mettez à jour le total attendu (20 batailles) dans `tests/batailles.js` et `tests/lieux.js`. Lancez aussi `node tests/a11y.js` et `node tests/theme-audio.js` (contrastes du schéma).
+
+### Ajouter un onglet ou une section
+
+La barre du bas a déjà 5 onglets (Accueil, Carte, Régions, Batailles, Frise), soit le maximum lisible sur mobile. Une nouvelle rubrique devient donc une **section ouverte par une tuile « Explorer » de l'Accueil**, comme Personnages et Lieux de mémoire. Pour remplacer un onglet, suivez les mêmes étapes en ajoutant un bouton `data-tab` dans `#tabbar` et une branche dans son gestionnaire (`app.js`, « Barre d'onglets »).
+
+1. **Données** : `data/<section>.json`. Si les données sont générées, mettez le générateur dans `tools/build-<section>.mjs` et ses fichiers sources dans `tools/<section>/` ; le générateur régénère aussi la section de `SOURCES.md` entre deux marqueurs `<!-- <section>:start -->` / `<!-- <section>:end -->`.
+2. **Écrans** (`index.html`) : un `<section id="<section>-screen" class="screen" hidden aria-labelledby="…">` par écran (liste, fiche), **à l'intérieur de `<main id="app-main">`**, avec un seul `h1` (le titre de l'écran) et des titres `h2`, `h3` sans saut de niveau.
+3. **Navigation** : une tuile `<button id="open-<section>" class="explore-tile">` dans `.explore-grid`. Dans `app.js` : ajoutez les id des écrans à `screens`, à `TAB_OF` (onglet actif : `home`), à `FICHE_SCREENS` si la fiche peut s'ouvrir depuis la frise, et à `CLOSE_OF` pour que Échap ferme la fiche. Puis `window.Histo<Section>.init({ show, goHome, … })` et l'écouteur de la tuile, sur le modèle de Lieux.
+4. **Code** : `<section>.js` (module `window.Histo<Section> = (() => { … return { init, open, openFiche }; })()`), chargé avec `<script src="<section>.js" defer>` **avant** `app.js` ; `<section>.css` lié dans `<head>`. Couleurs : uniquement les variables de `theme.css`. Une nouvelle couleur s'ajoute dans les deux blocs, clair et sombre. Audio : `data-audio-scope`, `data-speak` et `HistoAudio.button()` (section « Mode audio »). Époques : `window.HistoEpoques`.
+5. **Accessibilité** : le nom accessible d'un bouton (`aria-label`) commence par son texte visible ; à l'ouverture d'une fiche, le focus va sur son titre (`tabindex="-1"`), et il revient sur la vignette à la fermeture.
+6. **Service worker** (`sw.js`) : ajoutez `<section>.js`, `<section>.css`, `data/<section>.json` et les images à `ASSETS`, puis augmentez `CACHE`.
+7. **Tests** : `tests/<section>.js` sur le modèle de `tests/lieux.js` (données, grille, filtres, fiche, audio, liens croisés, hors ligne). Ajoutez les nouveaux écrans à la liste `SCREENS` de `tests/a11y.js` et aux contrôles de contraste de `tests/theme-audio.js`.
+8. **Documentation** : une section dans ce README, une entrée dans [CHANGELOG.md](CHANGELOG.md), la section dans [SOURCES.md](SOURCES.md).
+
 ## Installer en local
 
 Prérequis : Python 3, ou tout autre serveur de fichiers statiques. Node.js n'est utile que pour régénérer les données.
@@ -393,7 +522,7 @@ Les tests de bout en bout utilisent Playwright, avec un Pixel 7 émulé. Ils vé
 - les cinq onglets ;
 - un compteur d'XP et une série uniques ;
 - la progression conservée après fermeture et réouverture ;
-- le fonctionnement hors ligne des trois onglets ;
+- le fonctionnement hors ligne des cinq onglets et des deux sections de l'Accueil (Personnages, Lieux) ;
 - l'absence d'erreur d'installabilité PWA dans Chrome.
 
 Le serveur local doit tourner (voir plus haut). Ensuite :
@@ -412,6 +541,22 @@ node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
+
+## Limites connues
+
+Limites assumées de l'app ; le détail et les mesures sont dans [AUDIT.md](AUDIT.md).
+
+- **Cases vides** : quand aucune source fiable n'a été trouvée, la case reste vide plutôt que d'être devinée. C'est le cas de plusieurs préfets (préfets de 1800 et préfets de région non identifiés, préfets actuels seulement pour les régions sourcées). La liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Sources** : beaucoup de cartes reposent sur un article de Wikipédia en français. Les ouvrages, l'Encyclopædia Universalis ou des sites officiels complètent certaines fiches (batailles, personnages, lieux, préfets).
+- **Relecture** : pas de relecture humaine complète. L'audit a relu 28 contenus tirés au hasard ; une relecture par un historien est prévue en V3.
+- **Liens non testables** : 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être vérifiés depuis l'environnement de test, dont le réseau les bloque. Ils fonctionnent depuis l'app.
+- **Navigateurs et appareils** : testé dans Chromium (Pixel 7 émulé) et sur un téléphone Android. **iOS / Safari et Firefox ne sont pas testés.** L'écran de démarrage iOS n'est pas fourni.
+- **Lecteurs d'écran** : pas testé avec VoiceOver ni TalkBack. L'accessibilité est vérifiée par axe-core, au clavier et par l'arbre d'accessibilité de Chromium.
+- **Audio** : la voix dépend de la synthèse vocale installée sur l'appareil ; l'écoute réelle n'est vérifiée que sur Android.
+- **Carte** : les tracés sont faits à la maille des départements actuels, donc approximatifs ; les infobulles se calculent à la date exacte.
+- **Schémas de bataille** : reconstitutions pédagogiques, pas à l'échelle.
+- **Logo** : « Swip » en ambre sur crème a un contraste de 1,83:1 ; un logotype est exempté par le WCAG.
+- **Frise** : environ 54 images/s en vue liste avec le processeur bridé ×6, contre 60 ailleurs (mesure sans interface, indicative).
 
 ## Structure
 
@@ -454,6 +599,8 @@ tests/personnages.js  tests des Personnages et des 7 époques (Playwright)
 tests/lieux.js        tests des Lieux de mémoire (Playwright)
 tests/parcours.js     tests des parcours critiques de l'audit (Playwright)
 tests/a11y.js         tests d'accessibilité WCAG A : axe-core, noms accessibles, titres, Échap (Playwright + axe-core)
+CHANGELOG.md          journal des grandes versions
+AUDIT.md              audit (accessibilité, performance, liens, sécurité…) et suivi V2
 tests/perf.js         tests de performance et RGPD : polices locales, 0 requête externe, CLS (Playwright)
 assets/fonts/         polices auto-hébergées en WOFF2 (licence OFL, voir SOURCES.md)
 SOURCES.md            récapitulatif des sources par période, carte et région

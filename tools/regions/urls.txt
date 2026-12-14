@@ -19,18 +19,18 @@ anneBretagne|Anne de Bretagne|Anne_de_Bretagne
 chronoBretagne|Chronologie de la Bretagne|Chronologie_de_la_Bretagne
 bonnetsRouges|La Révolte des bonnets rouges|La_R%C3%A9volte_des_bonnets_rouges
 rance|Usine marémotrice de la Rance|Usine_mar%C3%A9motrice_de_la_Rance
-amoco|Amoco Cadiz|Naufrage_de_l'Amoco_Cadiz
-unionBretagne|Union du duché de Bretagne à la couronne de France|Union_de_la_Bretagne_%C3%A0_la_France
+amoco|Amoco Cadiz|Amoco_Cadiz
+unionBretagne|Union du duché de Bretagne à la couronne de France|Union_du_duch%C3%A9_de_Bretagne_%C3%A0_la_couronne_de_France
 incendieRennes|Incendie du palais du Parlement de Bretagne|Incendie_du_palais_du_Parlement_de_Bretagne
-chateauDucs|Château des ducs de Bretagne|Chateau_des_ducs_de_Bretagne
+chateauDucs|Château des ducs de Bretagne|Ch%C3%A2teau_des_ducs_de_Bretagne
 avaricum|Siège d'Avaricum|Si%C3%A8ge_d'Avaricum
 sein|Île-de-Sein|S%C3%A9nan
 ordreLib|Ordre de la Libération|Ordre_de_la_Lib%C3%A9ration
 martinTours|Martin de Tours|Martin_de_Tours
 chartres|Cathédrale Notre-Dame de Chartres|Cath%C3%A9drale_Notre-Dame_de_Chartres
-jacquesCoeur|Jacques Cœur|Jacques_Coeur
-closLuce|Château du Clos-Lucé|Ch%C3%A2teau_du_Clos_Luc%C3%A9
-chenonceau|Château de Chenonceau|Palais_de_Chenonceau
+jacquesCoeur|Jacques Cœur|Jacques_C%C5%93ur
+closLuce|Château du Clos-Lucé|Ch%C3%A2teau_du_Clos-Luc%C3%A9
+chenonceau|Château de Chenonceau|Ch%C3%A2teau_de_Chenonceau
 georgeSand|Domaine de George Sand|Domaine_de_George_Sand
 statuesCorse|Statues-menhirs du groupe corse|Statues-menhirs_du_groupe_corse
 alalia|Alalia (Aléria)|Alalia_(Al%C3%A9ria)
@@ -41,7 +41,7 @@ univCorse|Université de Corse-Pascal-Paoli|Universit%C3%A9_de_Corse-Pascal-Paol
 ctu|Collectivité territoriale unique|Collectivit%C3%A9_territoriale_unique
 sermentsStrasbourg|Serments de Strasbourg|Serments_de_Strasbourg
 stanislas|Stanislas Leszczynski|Stanislas_Leszczynski
-marseillaise|La Marseillaise|Hymne_national_de_la_France
+marseillaise|La Marseillaise|La_Marseillaise
 valmy|Bataille de Valmy|Bataille_de_Valmy
 struthof|Camp de concentration de Natzweiler-Struthof|Camp_de_concentration_de_Natzweiler-Struthof
 institEurStras|Institutions européennes à Strasbourg|Institutions_europ%C3%A9ennes_%C3%A0_Strasbourg
@@ -63,7 +63,7 @@ montStMichel|Abbaye du Mont-Saint-Michel|Abbaye_du_Mont-Saint-Michel
 stClair|Traité de Saint-Clair-sur-Epte|Trait%C3%A9_de_Saint-Clair-sur-Epte
 bayeux|Tapisserie de Bayeux|Tapisserie_de_Bayeux
 histHavre|Histoire du Havre|Histoire_du_Havre
-impression|Impression, soleil levant|Impression,_soleil_levant
+impression|Impression, Soleil levant|Impression,_Soleil_levant
 perret|Centre-ville reconstruit du Havre|Centre-ville_reconstruit_du_Havre
 normandieReg|Réunification de la Normandie|R%C3%A9unification_de_la_Normandie
 alienor|Aliénor d'Aquitaine|Ali%C3%A9nor_d%27Aquitaine
@@ -75,10 +75,10 @@ gironde|Gironde (Révolution française)|Gironde_(R%C3%A9volution_fran%C3%A7aise
 oradour|Massacre d'Oradour-sur-Glane|Massacre_d'Oradour-sur-Glane
 pilat|Dune du Pilat|Dune_du_Pilat
 tautavel|Homme de Tautavel|Homme_de_Tautavel
-carcassonne|Cité de Carcassonne|Ch%C3%A2teau_de_Carcassonne
+carcassonne|Cité de Carcassonne|Cit%C3%A9_de_Carcassonne
 beziers|Siège de Béziers|Si%C3%A8ge_de_B%C3%A9ziers
 montsegur|Siège de Montségur|Si%C3%A8ge_de_Monts%C3%A9gur
-canalMidi|Canal du Midi|Canal_du_Languedoc
+canalMidi|Canal du Midi|Canal_du_Midi
 lourdes|Apparitions mariales de Lourdes|Apparitions_mariales_de_Lourdes
 vignerons|Révolte des vignerons de 1907|R%C3%A9volte_des_vignerons_de_1907
 jauresMaison|Maison natale de Jean Jaurès|Maison_natale_de_Jean_Jaur%C3%A8s

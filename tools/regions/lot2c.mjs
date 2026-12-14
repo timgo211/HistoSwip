@@ -24,7 +24,7 @@ export const extraUrls = [
   ["h90", "Histoire du Territoire de Belfort", "Histoire_du_Territoire_de_Belfort"],
   ["clairvaux", "Histoire de Clairvaux", "", "https://www.abbayedeclairvaux.com/presentation-de-clairvaux/histoire-de-clairvaux/"],
   ["mai1871", "Mai 1871", "Mai_1871"],
-  ["xPalaisDucs", "Palais des ducs et des États de Bourgogne", "Palais_des_ducs_de_Bourgogne"],
+  ["xPalaisDucs", "Palais des ducs et des États de Bourgogne", "Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne"],
   ["xEtatBourg", "État bourguignon", "%C3%89tat_bourguignon"],
 ];
 export const depts = {

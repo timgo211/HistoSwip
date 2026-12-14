@@ -1,0 +1,69 @@
+# Journal des versions
+
+Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
+
+## V2.3 — Mineurs de l'audit et documentation (14/12/2026, cache v23)
+
+- Contenu : Napoléon III, l'annexion de Nice et de la Savoie est datée (1860, traité de Turin). Haute-Vienne : la carte sur la porcelaine de Limoges est réécrite avec une source précise (kaolin découvert en 1767, première manufacture en 1771).
+- 42 liens Wikipédia qui passaient par une redirection pointent vers l'adresse finale, avec le titre actuel de l'article.
+- Tuile Personnages : « 31 fiches, de Cro-Magnon à Simone Veil ».
+- Rangées de filtres (frise, Personnages, Lieux) : fondu sur le bord droit tant qu'il reste des filtres à droite.
+- Sécurité : Content-Security-Policy en balise `meta` (tout est servi par le site lui-même).
+- Documentation : ajouter une carte, une bataille, un onglet ou une section ; limites connues ; ce journal.
+
+## V2.2 — Accessibilité WCAG A (14/12/2026, PR #29, cache v22)
+
+- Noms accessibles qui commencent par le texte visible (902 boutons corrigés).
+- Un seul `main` pour toute l'app, un `h1` par écran, titres sans saut de niveau.
+- Échap ferme l'infobulle de la Carte, les filtres, le choix d'onglet de la frise et les fiches ; le focus revient sur l'élément d'origine.
+- Carte des batailles sans contrôle imbriqué. Méta iOS et icône Apple 180 px.
+- axe-core : 0 violation sur 35 écrans, en clair et en sombre. Nouvelle suite `tests/a11y.js`.
+
+## V2.1 — Performance et RGPD (14/12/2026, PR #28, cache v21)
+
+- Polices auto-hébergées (Space Grotesk, IBM Plex Sans, IBM Plex Mono) : plus aucune requête vers Google.
+- Décalage de mise en page de l'Accueil supprimé (CLS 0,52 → 0). Lighthouse mobile : Performance 99.
+- Scripts différés. Nouvelle suite `tests/perf.js`.
+
+## Audit complet (14/12/2026, PR #27, cache v20)
+
+- [AUDIT.md](AUDIT.md) : accessibilité, performance, compatibilité, liens, tests, sécurité, PWA, relecture, documentation.
+- 2 problèmes critiques corrigés : focus des fiches Personnages, date de la prise de Lille (1667). Nouvelle suite `tests/parcours.js`.
+
+## Lieux de mémoire (14/12/2026, PR #25 et #26)
+
+- 31 lieux, de Lascaux au MuCEM, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages. Tuile sur l'Accueil.
+
+## Personnages (14/12/2026, PR #24)
+
+- 31 fiches, de Cro-Magnon à Simone Veil, avec portrait, récit en étapes, points débattus et liens croisés. Les 7 époques sont communes à toute l'app.
+
+## Frise chronologique (14/12/2026, PR #23)
+
+- 5e onglet : les grands repères de toute l'app sur une ligne du temps, chacun relié à sa fiche. Vue liste et vue compacte, filtres.
+
+## Mode sombre et mode audio (14/12/2026, PR #22)
+
+- Thème clair, sombre ou automatique ; toutes les couleurs dans `theme.css`, contrastes AA vérifiés.
+- Lecture à voix haute des cartes (synthèse vocale du téléphone).
+
+## Batailles (14/12/2026, PR #17 à #20)
+
+- Onglet Batailles : 20 batailles, de Gergovie à Diên Biên Phu, sur une carte du monde, avec un récit en 5 étapes animé sur un schéma tactique. Filtres, liste, lien vers l'onglet Régions.
+
+## Régions et départements (13-14/12/2026, PR #5 à #16 et #21)
+
+- 13 régions, 96 départements et 5 territoires d'outre-mer : 865 cartes, dont 447 quiz. Cases sans source fiable laissées vides et listées dans [SOURCES.md](SOURCES.md).
+- Corrections de contenu et préfets (PR #14 à #16), premiers préfets de région (PR #21).
+
+## Carte interactive (13/12/2026, PR #4)
+
+- La France de la Préhistoire à aujourd'hui : tracés par date, souverains, fiefs et préfets en infobulles, hors ligne.
+
+## Lot quiz (13/12/2026, PR #2 et #3)
+
+- Quiz triplés (28 → 84) et barre d'onglets. Service worker qui récupère toujours la dernière version.
+
+## V1 initiale (13/12/2026, PR #1)
+
+- PWA installable : 15 périodes de l'Histoire de France en récits courts et quiz sourcés, XP et série, hors ligne.

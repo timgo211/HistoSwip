@@ -7,7 +7,7 @@ export const extraUrls = [
   ["ducheBourbon", "Duché de Bourbon", "Duch%C3%A9_de_Bourbon"],
   ["h07", "Histoire de l'Ardèche", "Histoire_de_l%27Ard%C3%A8che"],
   ["d15", "Cantal (département)", "Cantal_(d%C3%A9partement)"],
-  ["gerbert", "Sylvestre II", "Gerbert_d%27Aurillac"],
+  ["gerbert", "Sylvestre II", "Sylvestre_II"],
   ["h26", "Histoire de la Drôme", "Histoire_de_la_Dr%C3%B4me"],
   ["h38", "Histoire de l'Isère", "Histoire_de_l%27Is%C3%A8re"],
   ["revLoire", "Révolution française dans la Loire", "R%C3%A9volution_fran%C3%A7aise_dans_la_Loire"],

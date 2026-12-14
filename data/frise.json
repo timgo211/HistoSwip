@@ -640,8 +640,8 @@
    "source": {
     "fiche": "regions:d84-4",
     "cle": "h84",
-    "label": "« Histoire du Vaucluse », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse"
+    "label": "« Histoire du département de Vaucluse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_de_Vaucluse"
    },
    "icone": "column"
   },
@@ -1009,7 +1009,7 @@
     "fiche": "accueil:fra-3",
     "cle": "charlemagne",
     "label": "« Charlemagne », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Charles_Ier_(roi_de_France)"
+    "url": "https://fr.wikipedia.org/wiki/Charlemagne"
    },
    "icone": "crown"
   },
@@ -1356,8 +1356,8 @@
    "source": {
     "fiche": "carte:1229",
     "cle": "formation",
-    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+    "label": "« Formation territoriale de la France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
    },
    "icone": "carte"
   },
@@ -1409,7 +1409,7 @@
     "fiche": "accueil:cap-3",
     "cle": "louisIX",
     "label": "« Louis IX », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Louis_IX_(Saint_Louis)"
+    "url": "https://fr.wikipedia.org/wiki/Louis_IX"
    },
    "icone": "tower"
   },
@@ -1659,8 +1659,8 @@
    "source": {
     "fiche": "carte:1477",
     "cle": "formation",
-    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+    "label": "« Formation territoriale de la France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
    },
    "icone": "carte"
   },
@@ -1799,7 +1799,7 @@
     "fiche": "regions:bre-3",
     "cle": "unionBretagne",
     "label": "« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Union_de_la_Bretagne_%C3%A0_la_France"
+    "url": "https://fr.wikipedia.org/wiki/Union_du_duch%C3%A9_de_Bretagne_%C3%A0_la_couronne_de_France"
    },
    "icone": "scroll"
   },
@@ -1965,8 +1965,8 @@
    "source": {
     "fiche": "carte:1601",
     "cle": "formation",
-    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+    "label": "« Formation territoriale de la France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
    },
    "icone": "carte"
   },
@@ -2208,8 +2208,8 @@
    "source": {
     "fiche": "carte:1659",
     "cle": "formation",
-    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+    "label": "« Formation territoriale de la France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
    },
    "icone": "carte"
   },
@@ -2455,7 +2455,7 @@
     "fiche": "accueil:lum-1",
     "cle": "louisXV",
     "label": "« Louis XV », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Louis_XV_de_France"
+    "url": "https://fr.wikipedia.org/wiki/Louis_XV"
    },
    "icone": "crown"
   },
@@ -2617,8 +2617,8 @@
    "source": {
     "fiche": "carte:1766",
     "cle": "formation",
-    "label": "« Formation territoriale de la France métropolitaine », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
+    "label": "« Formation territoriale de la France », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
    },
    "icone": "carte"
   },
@@ -2896,7 +2896,7 @@
     "fiche": "regions:ges-5",
     "cle": "marseillaise",
     "label": "« La Marseillaise », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Hymne_national_de_la_France"
+    "url": "https://fr.wikipedia.org/wiki/La_Marseillaise"
    },
    "icone": "cockade"
   },
@@ -3861,8 +3861,8 @@
    "source": {
     "fiche": "regions:nor-7",
     "cle": "impression",
-    "label": "« Impression, soleil levant », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Impression,_soleil_levant"
+    "label": "« Impression, Soleil levant », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Impression,_Soleil_levant"
    },
    "icone": "sun"
   },
@@ -3915,7 +3915,7 @@
     "fiche": "accueil:xix-3",
     "cle": "ferry",
     "label": "« Lois Jules Ferry », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Loi_Jules_Ferry_(obligatoire_et_la%C3%AFque)"
+    "url": "https://fr.wikipedia.org/wiki/Lois_Jules_Ferry"
    },
    "icone": "school"
   },
@@ -4725,7 +4725,7 @@
     "fiche": "accueil:ve-1",
     "cle": "constitution1958",
     "label": "« Constitution française du 4 octobre 1958 », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Constitution_du_4_octobre_1958"
+    "url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise"
    },
    "icone": "scroll"
   },

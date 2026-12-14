@@ -501,6 +501,16 @@
     if (CLOSE_OF[visible]) { $(CLOSE_OF[visible]).click(); return done(); }
   });
 
+  // Rangées de filtres (V2.3) : « has-more » tant qu'il reste du contenu caché à droite.
+  function watchOverflow(row) {
+    const update = () => row.classList.toggle("has-more", row.scrollWidth - row.clientWidth - row.scrollLeft > 4);
+    row.addEventListener("scroll", update, { passive: true });
+    if (window.ResizeObserver) new ResizeObserver(update).observe(row);
+    new MutationObserver(update).observe(row, { childList: true });
+    update();
+  }
+  document.querySelectorAll(".chip-row, .fr-row:not(.fr-row-last)").forEach(watchOverflow);
+
   // Barre d'onglets
   document.querySelectorAll("#tabbar [data-tab]").forEach((b) => b.addEventListener("click", () => {
     const tab = b.dataset.tab;

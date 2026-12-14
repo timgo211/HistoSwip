@@ -3,11 +3,11 @@ const R = (id, icon, date, title, text, source) => ({ type: "recit", id, icon, d
 const Q = (id, icon, question, choices, answer, explanation, source) => ({ type: "quiz", id, icon, question, choices, answer, explanation, source });
 export const extraUrls = [
   ["motteBroons", "Château de la Motte-Broons", "Ch%C3%A2teau_de_la_Motte-Broons"],
-  ["stBrieuc", "Saint-Brieuc", "St-Brieuc"],
+  ["stBrieuc", "Saint-Brieuc", "Saint-Brieuc"],
   ["pleumeur", "Centre de télécommunication par satellite de Pleumeur-Bodou", "Centre_de_t%C3%A9l%C3%A9communication_par_satellite_de_Pleumeur-Bodou"],
   ["pontAven", "École de Pont-Aven", "%C3%89cole_de_Pont-Aven"],
-  ["bagneBrest", "Bagne de Brest", "Bagne_de_brest"],
-  ["d29", "Finistère", "Finistere"],
+  ["bagneBrest", "Bagne de Brest", "Bagne_de_Brest"],
+  ["d29", "Finistère", "Finist%C3%A8re"],
   ["brest1944", "Bataille de Brest (1944)", "Bataille_de_Brest_(1944)"],
   ["fougeres1488", "Siège de Fougères (1488)", "Si%C3%A8ge_de_Foug%C3%A8res_(1488)"],
   ["hStMalo", "Histoire de Saint-Malo", "Histoire_de_Saint-Malo"],
@@ -21,7 +21,7 @@ export const extraUrls = [
   ["hNantes", "Histoire de Nantes", "Histoire_de_Nantes"],
   ["saumur1940", "Combats de Saumur", "Combats_de_Saumur"],
   ["h53", "Histoire de la Mayenne", "Histoire_de_la_Mayenne"],
-  ["jeanChouan", "Jean Chouan", "Jean_Cottereau"],
+  ["jeanChouan", "Jean Chouan", "Jean_Chouan"],
   ["pontmain", "Apparition mariale de Pontmain", "Apparition_mariale_de_Pontmain"],
   ["h72", "Histoire de la Sarthe", "Histoire_de_la_Sarthe"],
   ["hunaudieres", "Hunaudières", "Hunaudi%C3%A8res"],
@@ -32,7 +32,7 @@ export const extraUrls = [
   ["bourgesCath", "Cathédrale Saint-Étienne de Bourges", "Cath%C3%A9drale_Saint-%C3%89tienne_de_Bourges"],
   ["pragmatique", "Pragmatique Sanction de Bourges", "Pragmatique_Sanction_de_Bourges"],
   ["h28", "Histoire d'Eure-et-Loir", "Histoire_d%27Eure-et-Loir"],
-  ["valencay", "Château de Valençay", "Chateau_de_Valencay"],
+  ["valencay", "Château de Valençay", "Ch%C3%A2teau_de_Valen%C3%A7ay"],
   ["h36", "Histoire de l'Indre", "Histoire_de_l%27Indre"],
   ["amboise1560", "Conjuration d'Amboise", "Conjuration_d%27Amboise"],
   ["h37", "Histoire d'Indre-et-Loire", "Histoire_d%27Indre-et-Loire"],
@@ -44,7 +44,7 @@ export const extraUrls = [
   ["statuesMenhirs", "Statues-menhirs du groupe corse", "Statues-menhirs_du_groupe_corse"],
   ["corseDep", "Corse (département)", "Corse_(d%C3%A9partement)"],
   ["citadelleBastia", "Citadelle de Bastia", "Citadelle_de_Bastia"],
-  ["calvi1794", "Siège de Calvi (1794)", "Si%C3%A8ge_de_Calvi"],
+  ["calvi1794", "Siège de Calvi (1794)", "Si%C3%A8ge_de_Calvi_(1794)"],
   ["decret90201", "Décret n° 90-201 du 27 février 1990 portant changement de nom de département, Légifrance", "", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000707929"],
 ];
 export const depts = {
