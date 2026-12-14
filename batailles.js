@@ -14,6 +14,7 @@ window.HistoBatailles = (() => {
   const SVGNS = "http://www.w3.org/2000/svg";
   const XP_STEP = 5;
   const AUTO_DELAY = 8000; // lecture automatique : une étape toutes les 8 s
+  const audioBtn = () => (window.HistoAudio ? window.HistoAudio.button() : "");
   const reduced = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   let DATA = null, GEO = null, loading = null, api = null;
@@ -428,7 +429,7 @@ window.HistoBatailles = (() => {
     const t = b.tactical;
     const svg = $("#bat-tac");
     svg.classList.toggle("is-static", reduced());
-    svg.innerHTML = `<defs><pattern id="tac-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="3" fill="#EFE6D3"/><line x1="0" y1="0" x2="0" y2="3" stroke="#D8CBB0" stroke-width="1.2"/></pattern></defs>
+    svg.innerHTML = `<defs><pattern id="tac-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="tac-hatch-bg" width="3" height="3"/><line class="tac-hatch-line" x1="0" y1="0" x2="0" y2="3" stroke-width="1.2"/></pattern></defs>
       <rect class="tac-bg" x="0" y="0" width="100" height="70" rx="2"/>
       <g class="tac-terrain">${terrainSvg(t, 0)}</g>
       <g class="tac-arrows" id="tac-arrows"></g>
@@ -491,9 +492,10 @@ window.HistoBatailles = (() => {
     const kind = DATA.stepKinds[s.kind] || s.kind;
     const el = $("#bat-step");
     el.classList.remove("bat-swap"); void el.offsetWidth; if (animate) el.classList.add("bat-swap");
-    el.innerHTML = `<p class="tip-eyebrow">Étape ${i + 1}/${b.steps.length} · ${esc(kind)}</p>
-      <h3>${esc(s.title)}</h3>
-      <p class="bat-text">${esc(s.text)}</p>
+    el.dataset.audioKey = stepId(b, i);
+    el.innerHTML = `<div class="bat-step-head"><p class="tip-eyebrow">Étape ${i + 1}/${b.steps.length} · ${esc(kind)}</p>${audioBtn()}</div>
+      <h3 data-speak>${esc(s.title)}</h3>
+      <p class="bat-text" data-speak>${esc(s.text)}</p>
       <p class="tip-source">Source : ${srcLinks(s.sources)}</p>`;
     document.querySelectorAll("#bat-dots [data-step]").forEach((d) => {
       const n = Number(d.dataset.step);
@@ -502,6 +504,8 @@ window.HistoBatailles = (() => {
     });
     $("#bat-prev").disabled = i === 0;
     $("#bat-next").disabled = i === b.steps.length - 1;
+    // Audio : une étape à la fois (la lecture s'arrête à la fin de l'étape, sans enchaîner).
+    if (window.HistoAudio) window.HistoAudio.arrive(el);
     // XP : +5 par étape, une seule fois (compteur commun à toute l'app)
     if (api.award(stepId(b, i), XP_STEP)) {
       toast(`+${XP_STEP} XP`);

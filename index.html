@@ -6,12 +6,14 @@
   <title>HistoSwip — l'Histoire de France, une carte à la fois</title>
   <meta name="description" content="HistoSwip : apprenez l'Histoire de France de la Préhistoire à nos jours, en récits courts et en quiz sourcés.">
   <meta name="theme-color" content="#F6F1E7">
+  <script src="theme.js"></script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="batailles.css">
 </head>
@@ -19,6 +21,12 @@
   <!-- Accueil -->
   <main id="home" class="screen">
     <header class="home-head">
+      <div class="home-tools">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Changer de thème"></button>
+        <button id="open-settings" class="icon-btn" type="button" aria-label="Paramètres">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5 L13.6 5.2 L16.7 4.4 L17.3 7.5 L20.2 8.7 L18.9 11.6 L20.9 14 L18.3 15.8 L18.4 19 L15.3 19 L13.7 21.6 L12 20.2 L10.3 21.6 L8.7 19 L5.6 19 L5.7 15.8 L3.1 14 L5.1 11.6 L3.8 8.7 L6.7 7.5 L7.3 4.4 L10.4 5.2Z"/></svg>
+        </button>
+      </div>
       <h1 class="logo">Histo<span>Swip</span></h1>
       <p class="tagline">L'Histoire de France, une carte à la fois.</p>
     </header>
@@ -104,6 +112,37 @@
     </div>
     <p class="sources-intro">Chaque carte renvoie à une source consultable en ligne : articles de Wikipédia en français et textes officiels. Les liens s'ouvrent dans un nouvel onglet.</p>
     <div id="sources-list" class="sources-list"></div>
+  </section>
+
+  <!-- Paramètres : thème et audio -->
+  <section id="settings-screen" class="screen settings-screen" hidden aria-labelledby="settings-h">
+    <div class="sources-top">
+      <button id="close-settings" class="icon-btn" type="button" aria-label="Retour">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <h2 id="settings-h">Paramètres</h2>
+    </div>
+    <section class="set-group" aria-labelledby="set-theme-h">
+      <h3 id="set-theme-h">Thème</h3>
+      <div class="seg" id="theme-seg" role="group" aria-labelledby="set-theme-h">
+        <button type="button" data-theme-set="light" aria-pressed="false">Clair</button>
+        <button type="button" data-theme-set="dark" aria-pressed="false">Sombre</button>
+        <button type="button" data-theme-set="auto" aria-pressed="false">Auto</button>
+      </div>
+      <p class="set-note" id="theme-note"></p>
+    </section>
+    <section class="set-group" aria-labelledby="set-audio-h">
+      <h3 id="set-audio-h">Audio</h3>
+      <label class="set-row">
+        <span><b>Lecture automatique</b><small>Chaque carte est lue à voix haute dès qu'elle s'affiche.</small></span>
+        <input type="checkbox" id="audio-autoplay" role="switch">
+      </label>
+      <label class="set-row" id="voice-row" hidden>
+        <span><b>Voix</b><small>Voix françaises installées sur cet appareil.</small></span>
+        <select id="audio-voice"></select>
+      </label>
+      <p class="set-note" id="audio-status" role="status"></p>
+    </section>
   </section>
 
   <!-- Onglet Carte (étape 2) -->
@@ -216,7 +255,7 @@
       <div class="bat-dots" id="bat-dots" role="tablist" aria-label="Étapes du récit"></div>
       <button type="button" class="step" id="bat-next" aria-label="Étape suivante">›</button>
     </div>
-    <article class="bat-step" id="bat-step" aria-live="polite"></article>
+    <article class="bat-step" id="bat-step" aria-live="polite" data-audio-scope></article>
     <button type="button" class="link-btn bat-auto" id="bat-auto" aria-pressed="false">▶ Lecture automatique</button>
     <div id="bat-details"></div>
     <div id="bat-toast" class="toast" aria-hidden="true"></div>
@@ -243,6 +282,7 @@
   </nav>
 
   <script src="icons.js"></script>
+  <script src="audio.js"></script>
   <script src="map.js"></script>
   <script src="regions.js"></script>
   <script src="batailles.js"></script>
