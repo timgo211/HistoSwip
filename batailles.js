@@ -48,7 +48,7 @@ window.HistoBatailles = (() => {
   }
   const PRESETS = { // [lonMin, latMin, lonMax, latMax]
     france: [-5.5, 41.2, 10, 51.4],
-    europe: [-12, 34, 33, 60],
+    europe: [-12, 30, 33, 60],
     monde: [-180, -56, 180, 78],
   };
   let vb = null; // viewBox courant {x, y, w, h}
@@ -112,13 +112,20 @@ window.HistoBatailles = (() => {
       const t = m.g.querySelector(".bat-mk-label");
       let tw = +m.g.dataset.tw || 0;
       if (!tw) { t.style.display = ""; tw = t.getComputedTextLength(); if (tw) m.g.dataset.tw = tw; else continue; }
-      const right = [m.x + 12, m.y - 9, m.x + 14 + tw, m.y + 6], left = [m.x - 14 - tw, m.y - 9, m.x - 12, m.y + 6];
-      const side = free(right) ? right : free(left) ? left : null;
-      t.style.display = side ? "" : "none";
-      if (!side) continue;
-      boxes.push(side);
-      t.setAttribute("x", side === right ? 13 : -13);
-      t.setAttribute("text-anchor", side === right ? "start" : "end");
+      // à droite, à gauche, au-dessus, en dessous : [boîte, x, y, ancrage]
+      const spots = [
+        [[m.x + 12, m.y - 9, m.x + 14 + tw, m.y + 6], 13, 4, "start"],
+        [[m.x - 14 - tw, m.y - 9, m.x - 12, m.y + 6], -13, 4, "end"],
+        [[m.x - tw / 2 - 2, m.y - 27, m.x + tw / 2 + 2, m.y - 11], 0, -14, "middle"],
+        [[m.x - tw / 2 - 2, m.y + 11, m.x + tw / 2 + 2, m.y + 27], 0, 24, "middle"],
+      ];
+      const spot = spots.find((c) => free(c[0]));
+      t.style.display = spot ? "" : "none";
+      if (!spot) continue;
+      boxes.push(spot[0]);
+      t.setAttribute("x", spot[1]);
+      t.setAttribute("y", spot[2]);
+      t.setAttribute("text-anchor", spot[3]);
     }
   }
   let currentPreset = "europe";
@@ -293,7 +300,7 @@ window.HistoBatailles = (() => {
   }
 
   function renderBrowse() {
-    const list = DATA.battles.filter(matches).sort((a, b) => a.year - b.year || (a.month || 0) - (b.month || 0));
+    const list = DATA.battles.filter(matches).sort((a, b) => a.year - b.year || (a.month ?? 13) - (b.month ?? 13));
     renderFilters();
     document.querySelectorAll("#bat-views [data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === ui.view)));
     $("#bat-mapwrap").hidden = ui.view !== "carte";
