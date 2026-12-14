@@ -241,7 +241,8 @@ Méthode : pour chaque carte, la notice Larousse, Universalis ou le site institu
 | Accueil (cartes) | 128 | 55 | 72 | 1 |
 | Batailles (étapes) | 30 sur 100 | 0 | 30 | 70 |
 | Frise (événements issus de l'Accueil, suivent leur fiche) | 35 | 16 | 19 | — |
-| Personnages, Lieux, Régions | non traités (V3.1b) | — | — | — |
+| Personnages (V3.1b, voir section Personnages) | 31 fiches | 1 | 30 | 0 |
+| Lieux, Régions | non traités (V3.1b-suite, V3.1c) | — | — | — |
 
 Nouvelles sources (36) :
 
@@ -1945,7 +1946,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 <!-- personnages:start -->
 ## Personnages
 
-Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.
+Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.
 
 **Portraits** : 31 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 0 médaillons SVG. Aucune image générée par IA.
 
@@ -1987,37 +1988,85 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 
 ### Sources des fiches
 
-- **L'homme de Cro-Magnon** : [« Homme de Cro-Magnon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon)
-- **Vercingétorix** : [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix) ; Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001.
-- **Clovis Ier** : [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) ; Michel Rouche, Clovis, Fayard, 1996.
-- **Charlemagne** : [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne) ; Jean Favier, Charlemagne, Fayard, 1999.
-- **Aliénor d'Aquitaine** : [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) ; Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004.
-- **Philippe Auguste** : [« Philippe II Auguste », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_II_Auguste) ; John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991.
-- **Saint Louis** : [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX) ; Jacques Le Goff, Saint Louis, Gallimard, 1996.
-- **Jeanne d'Arc** : [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d%27Arc) ; Colette Beaune, Jeanne d'Arc, Perrin, 2004.
-- **François Ier** : [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)) ; Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998.
-- **Jacques Cartier** : [« Jacques Cartier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Cartier) ; Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966.
-- **Henri IV** : [« Henri IV (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)) ; Jean-Pierre Babelon, Henri IV, Fayard, 1982.
-- **Richelieu** : [« Armand Jean du Plessis de Richelieu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu) ; Françoise Hildesheimer, Richelieu, Flammarion, 2004.
-- **Colbert** : [« Jean-Baptiste Colbert », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert) ; Inès Murat, Colbert, Fayard, 1980.
-- **Molière** : [« Molière », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Moli%C3%A8re) ; Georges Forestier, Molière, Gallimard, 2018.
-- **Louis XIV** : [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV) ; François Bluche, Louis XIV, Fayard, 1986.
-- **Voltaire** : [« Voltaire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Voltaire) ; René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes).
-- **La Fayette** : [« Gilbert du Motier de La Fayette », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette) ; Étienne Taillemite, La Fayette, Fayard, 1989.
-- **Robespierre** : [« Maximilien de Robespierre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre) ; Hervé Leuwers, Robespierre, Fayard, 2014.
-- **Olympe de Gouges** : [« Olympe de Gouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Olympe_de_Gouges) ; Olivier Blanc, Olympe de Gouges, Syros, 1981.
-- **Joséphine de Beauharnais** : [« Joséphine de Beauharnais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais) ; Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016.
-- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) ; Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977.
-- **Victor Hugo** : [« Victor Hugo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Victor_Hugo) ; Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus).
-- **Napoléon III** : [« Napoléon III », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_III) ; Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008.
-- **Louis Pasteur** : [« Louis Pasteur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Pasteur) ; Patrice Debré, Louis Pasteur, Flammarion, 1994.
-- **Jules Ferry** : [« Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jules_Ferry) ; Jean-Michel Gaillard, Jules Ferry, Fayard, 1989.
-- **Marie Curie** : [« Marie Curie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marie_Curie) ; Susan Quinn, Marie Curie, Odile Jacob, 1996.
-- **Charles de Gaulle** : [« Charles de Gaulle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Gaulle) ; Éric Roussel, Charles de Gaulle, Gallimard, 2002.
-- **Jean Moulin** : [« Jean Moulin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Moulin) ; Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999.
-- **Joséphine Baker** : [« Joséphine Baker », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker) ; Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs).
-- **François Mitterrand** : [« François Mitterrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) ; Michel Winock, François Mitterrand, Gallimard, 2015.
-- **Simone Veil** : [« Simone Veil », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Simone_Veil) ; Simone Veil, Une vie, Stock, 2007 (autobiographie).
+- **L'homme de Cro-Magnon** : [« Homme de Cro-Magnon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Vercingétorix** : [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix) ; Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Clovis Ier** : [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) ; Michel Rouche, Clovis, Fayard, 1996. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Charlemagne** : [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne) ; Jean Favier, Charlemagne, Fayard, 1999. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Aliénor d'Aquitaine** : [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) ; Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Philippe Auguste** : [« Philippe II Auguste », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_II_Auguste) ; John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Saint Louis** : [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX) ; Jacques Le Goff, Saint Louis, Gallimard, 1996. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jeanne d'Arc** : [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d%27Arc) ; Colette Beaune, Jeanne d'Arc, Perrin, 2004. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **François Ier** : [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)) ; Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jacques Cartier** : [« Jacques Cartier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Cartier) ; Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Henri IV** : [« Henri IV (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)) ; Jean-Pierre Babelon, Henri IV, Fayard, 1982. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Richelieu** : [« Armand Jean du Plessis de Richelieu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu) ; Françoise Hildesheimer, Richelieu, Flammarion, 2004. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Colbert** : [« Jean-Baptiste Colbert », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert) ; Inès Murat, Colbert, Fayard, 1980. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Molière** : [« Molière », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Moli%C3%A8re) ; Georges Forestier, Molière, Gallimard, 2018. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Louis XIV** : [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV) ; François Bluche, Louis XIV, Fayard, 1986. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Voltaire** : [« Voltaire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Voltaire) ; René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes). — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **La Fayette** : [« Gilbert du Motier de La Fayette », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette) ; Étienne Taillemite, La Fayette, Fayard, 1989. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Robespierre** : [« Maximilien de Robespierre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre) ; Hervé Leuwers, Robespierre, Fayard, 2014. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Olympe de Gouges** : [« Olympe de Gouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Olympe_de_Gouges) ; Olivier Blanc, Olympe de Gouges, Syros, 1981. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Joséphine de Beauharnais** : [« Joséphine de Beauharnais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais) ; Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) ; Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Victor Hugo** : [« Victor Hugo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Victor_Hugo) ; Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus). — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Napoléon III** : [« Napoléon III », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_III) ; Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Louis Pasteur** : [« Louis Pasteur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Pasteur) ; Patrice Debré, Louis Pasteur, Flammarion, 1994. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jules Ferry** : [« Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jules_Ferry) ; Jean-Michel Gaillard, Jules Ferry, Fayard, 1989. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Marie Curie** : [« Marie Curie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marie_Curie) ; Susan Quinn, Marie Curie, Odile Jacob, 1996. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Charles de Gaulle** : [« Charles de Gaulle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Gaulle) ; Éric Roussel, Charles de Gaulle, Gallimard, 2002. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Jean Moulin** : [« Jean Moulin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Moulin) ; Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Joséphine Baker** : [« Joséphine Baker », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker) ; Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs). — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **François Mitterrand** : [« François Mitterrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) ; Michel Winock, François Mitterrand, Gallimard, 2015. — *Wikipédia : source secondaire, aucune source académique accessible trouvée*
+- **Simone Veil** : [« 1927-2017 : c'était Simone Veil », info.gouv.fr (Service d'information du Gouvernement), 2024](https://www.info.gouv.fr/actualite/1927-2017-cetait-simone-veil) ; [« Simone Veil (1927-2017), un parcours d'engagement », Assemblée nationale](https://www2.assemblee-nationale.fr/17/evenements/2024/cinquantenaire-de-la-loi-veil-relative-a-l-ivg/simone-veil-1927-2017-un-parcours-d-engagement) ; Simone Veil, Une vie, Stock, 2007 (autobiographie).
+
+### Bilan du lot V3.1b (Personnages)
+
+Règle : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). Aucun texte n'a été modifié. Décisions et passages cités : `tools/sources/personnages-lieux-v31b.mjs`. Les liens institutionnels et Larousse sont « non testables » depuis l'environnement de test (proxy), mais lus en entier par WebFetch le 14/12/2026.
+
+| Personnages | Fiches | Remplacées | Restées sur Wikipédia | Étapes couvertes dans les fiches restées |
+|---|---|---|---|---|
+| Personnages | 31 | 1 | 30 | 9 |
+
+**Fiches remplacées**
+
+- **Simone Veil** : [« 1927-2017 : c'était Simone Veil », info.gouv.fr (Service d'information du Gouvernement), 2024](https://www.info.gouv.fr/actualite/1927-2017-cetait-simone-veil) ; [« Simone Veil (1927-2017), un parcours d'engagement », Assemblée nationale](https://www2.assemblee-nationale.fr/17/evenements/2024/cinquantenaire-de-la-loi-veil-relative-a-l-ivg/simone-veil-1927-2017-un-parcours-d-engagement)
+
+**Fiches restées sur Wikipédia** (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la fiche)
+
+- **L'homme de Cro-Magnon** : Larousse : notice brève ; aucune étape couverte (ni Louis Lartet, ni « Cro-Magnon 1 », ni datation, ni lieu de conservation). Pages lues : [« homme de Cro-Magnon », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/homme_de_Cro-Magnon/38643).
+- **Vercingétorix** : Larousse : aucune étape couverte en entier ; Avaricum, « près de Clermont-Ferrand », « six ans » absents ou divergents. Pages lues : [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580).
+- **Clovis Ier** : Larousse : aucune étape couverte ; « vers 465 », coutume « germanique », baptême non situé à Reims. Pages lues : [« Clovis Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Clovis/187404).
+- **Charlemagne** : Larousse : 2 étapes sur 5 ; manquent « premier roi carolingien », la résidence « favorite », le 28 janvier 814 et le partage « entre ses petits-fils ». Étapes couvertes : 2, 3. Pages lues : [« Charlemagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charlemagne/112805).
+- **Aliénor d'Aquitaine** : Larousse : 1 étape sur 5 ; divergences sur la captivité (« seize ans ») et la date de mort (« 31 mars 1204 »). Étape couverte : 2. Pages lues : [« Aliénor d'Aquitaine », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Ali%C3%A9nor_dAquitaine/104832).
+- **Philippe Auguste** : Larousse : aucune étape couverte en entier ; naissance « Paris 1165 » (fiche : Gonesse, 21 août), Rouen absent, jour de la mort absent. Pages lues : [« Philippe II Auguste », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Philippe_II_Auguste/137967).
+- **Saint Louis** : Larousse : 1 étape sur 5 ; Sainte-Chapelle « entre 1241 et 1248 » sans consécration, séjour en Terre sainte non écrit, chêne de Vincennes absent, mort de la « peste ». Étape couverte : 1. Pages lues : [« Louis IX ou Saint Louis », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_IX/130421).
+- **Jeanne d'Arc** : Larousse : aucune étape couverte en entier ; présence au sacre attestée seulement par une légende de tableau, « procès en nullité » non écrit (« réhabilitation »), commandement officiel confié au duc d'Alençon. Pages lues : [« sainte Jeanne d'Arc », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788).
+- **François Ier** : Larousse : aucune étape couverte ; « cousin » de Louis XII, 14 septembre, Clos Lucé, 31 mars 1547 absents. Pages lues : [« François Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/wd/120185).
+- **Jacques Cartier** : Larousse : aucune étape couverte ; remède « tisane de feuilles de cèdre blanc », « pyrites et des micas », naissance « 1491 ? ». Pages lues : [« Jacques Cartier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jacques_Cartier/111926).
+- **Henri IV** : Larousse : aucune étape couverte ; « liberté de conscience », « places de sûreté », « moine » et date de l'attentat non écrits. Pages lues : [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595).
+- **Richelieu** : Larousse : 1 étape sur 5 ; Luçon « de 1608 à 1623 », journée des Dupes « 10 novembre 1630 », Académie française non datée. Étape couverte : 2. Pages lues : [« Richelieu », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Armand_Jean_du_Plessis_cardinal_de_Richelieu/140941).
+- **Colbert** : Larousse : aucune étape couverte ; date de naissance, drapiers, canal du Midi, Saint-Gobain, 1685 absents. Pages lues : [« Jean-Baptiste Colbert », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Colbert/114048).
+- **Molière** : Larousse : aucune étape couverte ; baptême du 15 janvier, Pézenas, Louvre, Lully hors Bourgeois gentilhomme absents. Pages lues : [« Molière », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Poquelin_dit_Moli%C3%A8re/133609).
+- **Louis XIV** : Larousse : 1 étape sur 5 ; « roi à cinq ans » (fiche : quatre ans), Flandre et édit de Fontainebleau absents. Étape couverte : 5. Pages lues : [« Louis XIV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_XIV/130427).
+- **Voltaire** : Larousse : aucune étape couverte ; affaire Calas non détaillée, transfert de 1791 non attribué à la Révolution, sortie de la Bastille en 1718 absente. Pages lues : [« Voltaire », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Fran%C3%A7ois_Marie_Arouet_dit_Voltaire/149270).
+- **La Fayette** : Larousse : aucune étape couverte ; Chavaniac, Brandywine, 11 juillet 1789, terre d'Amérique absents ; cocarde « remise » au roi. Pages lues : [« La Fayette », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Marie_Joseph_Paul_Yves_Roch_Gilbert_Motier_marquis_de_La_Fayette/128396).
+- **Robespierre** : Larousse : aucune étape couverte en entier ; « grand-père maternel », fête de l'Être suprême « réglée par David », arrestation et non mise en accusation. Pages lues : [« Maximilien de Robespierre », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Maximilien_de_Robespierre/141190).
+- **Olympe de Gouges** : Larousse : notice brève ; Déclaration datée de 1792 (fiche : septembre 1791). Pages lues : [« Olympe de Gouges », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Marie_Gouze_dite_Olympe_de_Gouges/121930).
+- **Joséphine de Beauharnais** : Larousse : notice brève ; aucune date précise, prison des Carmes et roseraie absentes. Pages lues : [« Joséphine », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jos%C3%A9phine/126125).
+- **Napoléon Bonaparte** : Larousse : 1 étape sur 5 ; « sacré par le pape Pie VII » (fiche : « il se sacre »), préfets et date de naissance absents. Étape couverte : 5. Pages lues : [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747).
+- **Victor Hugo** : Larousse : 1 étape sur 5 ; Notre-Dame de Paris datée « (1831-1832) », « élu député après 1848 », 26 février et septembre 1870 absents. Étape couverte : 4. Pages lues : [« Victor Hugo », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Victor_Hugo/124393).
+- **Napoléon III** : Larousse : 1 étape sur 5 ; « neveu », « trois quarts des voix », traité de 1860 et date du 4 septembre non écrits. Étape couverte : 2. Pages lues : [« Napoléon III », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_III/134750).
+- **Louis Pasteur** : Larousse : aucune étape couverte ; Pouilly-le-Fort daté de « juin 1882 » (fiche : 1881), « ballons », pasteurisation du lait absente. Site de l'Institut Pasteur en erreur. Pages lues : [« Louis Pasteur », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Louis_Pasteur/137210).
+- **Jules Ferry** : Larousse : notice brève ; lois de 1881-1882, Tunisie, Tonkin, discours de 1885 absents. Pages lues : [« Jules Ferry », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jules_Fran%C3%A7ois_Camille_Ferry/119381).
+- **Marie Curie** : Larousse : notice brève ; site du prix Nobel en erreur. Pages lues : [« Marie Curie », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Marie_Curie/111228).
+- **Charles de Gaulle** : Larousse et Élysée : aucune étape couverte en entier ; Douaumont, « trois fois », 8 janvier 1959, « entre dans Paris » le 25 août absents. Pages lues : [« Charles de Gaulle », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Charles_de_Gaulle/120946) ; [« Charles de Gaulle », portrait officiel, Élysée](https://www.elysee.fr/la-presidence/charles-de-gaulle/).
+- **Jean Moulin** : Larousse et musée de la Libération : aucune étape couverte ; Aveyron, nuit du 1er au 2 janvier, partis et syndicats, « cendres présumées » absents ; « Romanin » = galerie, pas pseudonyme (Larousse). Pages lues : [« Jean Moulin », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/_/126779) ; [« Jean Moulin (1899-1943) », musée de la Libération de Paris – musée du Général Leclerc – musée Jean Moulin (en anglais)](https://www.museeliberation-leclerc-moulin.paris.fr/en/museum/jean-moulin).
+- **Joséphine Baker** : Larousse et ministère de la Culture : aucune étape couverte en entier ; nom de naissance, 1937, sous-lieutenant, 28 août 1963, 12 avril 1975 absents. Pages lues : [« Joséphine Baker », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Jos%C3%A9phine_Baker/98787) ; [« Joséphine Baker, un destin français », ministère de la Culture](https://www.culture.gouv.fr/Actualites/Josephine-Baker-un-destin-francais).
+- **François Mitterrand** : Larousse et Élysée : aucune étape couverte ; « dix fois ministre » (fiche : onze), loi du 9 octobre 1981, Badinter absents. Pages lues : [« François Mitterrand », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Fran%C3%A7ois_Mitterrand/133465) ; [« François Mitterrand », portrait officiel, Élysée](https://www.elysee.fr/francois-mitterrand).
+
+**Lieux de mémoire** : Analyse des 31 fiches Lieux reportée au lot V3.1b-suite (consigne de Tim : limiter la PR aux Personnages si besoin).
+
 <!-- personnages:end -->
 
 <!-- lieux:start -->

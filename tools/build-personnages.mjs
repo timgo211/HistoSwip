@@ -5,7 +5,9 @@
 //  - tools/personnages/fiches-1.mjs, fiches-2.mjs, fiches-3.mjs : le contenu des fiches ;
 //  - tools/personnages/portraits.mjs : l'article Wikipédia de chaque personnage ;
 //  - tools/personnages/wiki.json : URL canonique des articles (node tools/fetch-portraits.mjs --wiki) ;
-//  - tools/personnages/credits.json : crédits des portraits (node tools/fetch-portraits.mjs).
+//  - tools/personnages/credits.json : crédits des portraits (node tools/fetch-portraits.mjs) ;
+//  - tools/sources/personnages-lieux-v31b.mjs : décisions du lot V3.1b (source académique
+//    qui remplace Wikipédia quand elle couvre toute la fiche, sinon raison du maintien).
 //
 // Le script refuse : un identifiant en double, une époque ou un type inconnus, moins de 4 ou
 // plus de 6 étapes, une étape sans source, une clé de source inconnue, une bataille ou une
@@ -20,6 +22,7 @@ import f2 from "./personnages/fiches-2.mjs";
 import f3 from "./personnages/fiches-3.mjs";
 import portraits from "./personnages/portraits.mjs";
 import legendes from "./personnages/legendes.mjs";
+import * as v31b from "./sources/personnages-lieux-v31b.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -86,6 +89,24 @@ const out = fiches.map((p, order) => {
   if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
   else fail(p.id, "URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --wiki)");
   p.refs.forEach((label, i) => { sources[`ref${i + 1}`] = { label }; });
+  // Lot V3.1b : chaque fiche a une décision ; une fiche remplacée perd Wikipédia,
+  // chaque étape cite la source académique qui la couvre (les ouvrages restent).
+  const rep = v31b.remplacees[p.id];
+  if (!rep && !v31b.conservees[p.id]) fail(p.id, "aucune décision V3.1b (tools/sources/personnages-lieux-v31b.mjs)");
+  let principale = "wp";
+  if (rep) {
+    if (rep.etapes.length !== p.etapes.length) fail(p.id, "V3.1b : nombre d'étapes différent de la fiche");
+    const cles = [rep.resume[0], ...rep.etapes.map((e) => e[0])];
+    cles.forEach((k) => { if (!v31b.sources[k]) fail(p.id, `V3.1b : source inconnue ${k}`); });
+    delete sources.wp;
+    const nouv = {};
+    [...new Set(cles)].forEach((k) => { const { label, url } = v31b.sources[k]; nouv[k] = { label, url }; });
+    Object.assign(nouv, sources);
+    Object.keys(sources).forEach((k) => delete sources[k]);
+    Object.assign(sources, nouv);
+    principale = rep.resume[0];
+    p = { ...p, etapes: p.etapes.map(([t, x, src], i) => [t, x, [rep.etapes[i][0], ...src.filter((k) => k !== "wp")]]) };
+  }
   const etapes = p.etapes.map(([titre, texte, src], i) => {
     if (!titre || !texte) fail(p.id, `étape ${i + 1} incomplète`);
     if (!src || !src.length) fail(p.id, `étape ${i + 1} sans source`);
@@ -127,7 +148,7 @@ const out = fiches.map((p, order) => {
     ...(p.representant ? { representant: p.representant } : {}),
     epoque: p.epoque, types: p.types, resume: p.resume,
     frise: { date: p.frise[0], affichage: p.frise[1] },
-    portrait, etapes, incertitudes: p.incertitudes, sources, batailles, liens, ordre: order,
+    portrait, etapes, incertitudes: p.incertitudes, sources, principale, batailles, liens, ordre: order,
   };
 });
 
@@ -159,7 +180,7 @@ const tally = (k) => out.reduce((m, p) => { m[p.portrait.statut] = (m[p.portrait
 const st = tally();
 const esc = (s) => String(s || "").replace(/\|/g, "\\|");
 const md = ["<!-- personnages:start -->", "## Personnages", "",
-  "Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.", "",
+  "Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.", "",
   `**Portraits** : ${st.local || 0} téléchargés (WEBP dans \`assets/images/personnages/\`), ${st.externe || 0} servis depuis Wikimedia Commons (⚠️ à vérifier), ${st.svg || 0} médaillons SVG. Aucune image générée par IA.`, "",
   "### Crédits photographiques / Personnages", "",
   "| Personnage | Œuvre (fichier Commons) | Auteur | Date | Licence | Fichier |",
@@ -170,8 +191,29 @@ const md = ["<!-- personnages:start -->", "## Personnages", "",
     return `| ${esc(p.nom)} | [${esc(c.fichier)}](${c.page}) | ${esc(c.auteur)} | ${esc(c.date || "—")} | ${c.licenceUrl ? `[${esc(c.licence)}](${c.licenceUrl})` : esc(c.licence)} | ${c.statut === "local" ? "`" + c.src + "`" : "⚠️ À VÉRIFIER : URL externe"} |`;
   }),
   "", "### Sources des fiches", "",
-  ...out.map((p) => `- **${p.nom}** : ${Object.values(p.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}`),
+  ...out.map((p) => `- **${p.nom}** : ${Object.values(p.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${p.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}`),
+  ...bilanV31b(),
   "<!-- personnages:end -->"];
+function bilanV31b() {
+  const rem = out.filter((p) => !p.sources.wp);
+  const cons = out.filter((p) => p.sources.wp);
+  const nbEt = Object.values(v31b.conservees).reduce((n, c) => n + Object.keys(c.couvertes || {}).length, 0);
+  const lien = (s) => (s.url ? `[${s.label}](${s.url})` : s.label);
+  return ["", "### Bilan du lot V3.1b (Personnages)", "",
+    "Règle : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). Aucun texte n'a été modifié. Décisions et passages cités : `tools/sources/personnages-lieux-v31b.mjs`. Les liens institutionnels et Larousse sont « non testables » depuis l'environnement de test (proxy), mais lus en entier par WebFetch le 14/12/2026.", "",
+    "| Personnages | Fiches | Remplacées | Restées sur Wikipédia | Étapes couvertes dans les fiches restées |", "|---|---|---|---|---|",
+    `| Personnages | ${out.length} | ${rem.length} | ${cons.length} | ${nbEt} |`, "",
+    "**Fiches remplacées**", "",
+    ...rem.map((p) => `- **${p.nom}** : ${Object.entries(p.sources).filter(([k]) => !/^ref\d/.test(k)).map(([, s]) => lien(s)).join(" ; ")}`), "",
+    "**Fiches restées sur Wikipédia** (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la fiche)", "",
+    ...cons.map((p) => {
+      const c = v31b.conservees[p.id];
+      const pages = (v31b.consultees[p.id] || []).map(lien).join(" ; ");
+      const et = Object.keys(c.couvertes || {});
+      return `- **${p.nom}** : ${c.raison}${et.length ? ` Étape${et.length > 1 ? "s" : ""} couverte${et.length > 1 ? "s" : ""} : ${et.join(", ")}.` : ""} Pages lues : ${pages}.`;
+    }), "",
+    "**Lieux de mémoire** : " + v31b.lieux.raison, ""];
+}
 const sp = path.join(root, "SOURCES.md");
 let src = fs.readFileSync(sp, "utf8");
 const block = md.join("\n");

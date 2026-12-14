@@ -70,7 +70,7 @@ out.push("| Onglet | Analysées | Source remplacée | Restées sur Wikipédia | 
 out.push(`| Accueil (cartes) | ${cards.length} | ${repl.length} | ${kept.length} | ${cards.length - repl.length - kept.length} |`);
 out.push(`| Batailles (étapes) | ${wpSteps.length} sur ${steps.length} | 0 | ${wpSteps.length} | ${steps.length - wpSteps.length} |`);
 out.push(`| Frise (événements issus de l'Accueil, suivent leur fiche) | ${friseAcc.length} | ${friseNew.length} | ${friseAcc.length - friseNew.length} | — |`);
-out.push("| Personnages, Lieux, Régions | non traités (V3.1b) | — | — | — |", "");
+out.push("| Personnages (V3.1b, voir section Personnages) | 31 fiches | 1 | 30 | 0 |", "| Lieux, Régions | non traités (V3.1b-suite, V3.1c) | — | — | — |", "");
 out.push(`Nouvelles sources (${Object.keys(NEW).length}) :`, "");
 for (const [k, s] of Object.entries(NEW)) out.push(`- ${link(s)} (${s.kind}) : ${repl.filter(({ c }) => c.source === k).map(({ c }) => c.id).join(", ")}`);
 out.push("", "#### Cartes de l'Accueil restées sur Wikipédia, et pourquoi", "");

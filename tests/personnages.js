@@ -19,7 +19,9 @@ const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolutio
 ok(EP.every((e) => P.some((p) => p.epoque === e)), 'les 7 époques sont couvertes');
 ok(P.every((p) => p.etapes.length >= 4 && p.etapes.length <= 6), 'chaque fiche a 4 à 6 étapes');
 ok(P.every((p) => p.etapes.every((s) => s.sources.length && s.sources.every((k) => p.sources[k]))), 'chaque étape cite au moins une source existante');
-ok(P.every((p) => p.sources.wp && /^https:\/\/fr\.wikipedia\.org\/wiki\//.test(p.sources.wp.url)), 'chaque fiche cite son article de Wikipédia (fr)');
+ok(P.every((p) => (p.sources.wp && /^https:\/\/fr\.wikipedia\.org\/wiki\//.test(p.sources.wp.url)) || (!p.sources.wp && p.principale && p.sources[p.principale] && /^https:\/\//.test(p.sources[p.principale].url))), 'chaque fiche cite son article de Wikipédia (fr) ou, depuis la V3.1b, une source académique');
+ok(P.every((p) => p.sources[p.principale]), 'chaque fiche a une source principale existante');
+ok(P.filter((p) => !p.sources.wp).every((p) => p.etapes.every((s) => !s.sources.includes('wp'))), 'une fiche remplacée (V3.1b) ne cite plus Wikipédia');
 ok(P.every((p) => p.portrait.statut === 'svg' || (p.portrait.page && p.portrait.licence && p.portrait.auteur)), 'chaque portrait a un auteur, une licence et sa page Commons');
 ok(P.every((p) => p.portrait.statut === 'svg' || /^(public domain|pd|cc0|cc[ -]by)/i.test(p.portrait.licence)), 'licences libres uniquement (domaine public, CC0, CC BY, CC BY-SA)');
 const local = P.filter((p) => p.portrait.statut === 'local');

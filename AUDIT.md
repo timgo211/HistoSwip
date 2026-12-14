@@ -92,7 +92,7 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 | Accueil (cartes) | 127 (+1 déjà au Conseil constitutionnel) | 55 | 72 |
 | Batailles (étapes sur Wikipédia seule) | 30 | 0 | 30 |
 | Frise (événements issus de l'Accueil) | 35 | 16 (automatique) | 19 |
-| Personnages, Lieux, Régions | reportés en V3.1b | — | — |
+| Personnages, Lieux, Régions | reportés en V3.1b (voir ci-dessous) | — | — |
 
 Règle appliquée : une carte ne change de source que si la nouvelle page contient tous ses faits. Aucun texte de carte n'a été modifié. Détail et raisons carte par carte : `SOURCES.md`, section « Bilan du lot V3.1 ».
 
@@ -106,6 +106,40 @@ Règle appliquée : une carte ne change de source que si la nouvelle page contie
 > - **Lascaux** : Universalis Junior situe la fermeture « 43 ans » après la découverte, soit 1983, contre 1963 partout ailleurs (Larousse, site de Lascaux IV). Carte inchangée, Universalis Junior non retenue.
 > - **Remplacements à la limite, re-vérifiés à la demande de Tim (14/12)** : rel-3, rel-q2, fra-q2 et emp-q1 sont remis sur Wikipédia. Relecture mot pour mot : Larousse ne date pas l'attentat contre Henri IV (seulement « Le 14 mai, Henri IV décide d'aller rendre visite à Sully ») et n'écrit pas « Paris » ; la notice Carolingiens n'écrit pas « petits-fils de Charlemagne » ; la notice Napoléon Ier ne dit pas que Pie VII « se déplace à Paris ».
 > - **Langue** : la décision de l'Unesco (pre-q1) est citée dans sa version anglaise, la seule lue ; le libellé le précise.
+
+### V3.1b — Sources académiques des Personnages (cache `histoswip-v25`)
+
+| Onglet | Analysés | Source remplacée | Restés sur Wikipédia |
+|---|---:|---:|---:|
+| Personnages (fiches) | 31 | 1 (Simone Veil) | 30 |
+| Lieux de mémoire | reportés en V3.1b-suite | — | — |
+| Régions | non touchées (V3.1c) | — | — |
+
+Règle appliquée : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). 31 notices Larousse lues paragraphe par paragraphe, plus 6 pages institutionnelles pour les fiches contemporaines (Élysée ×2, Assemblée nationale, info.gouv.fr, ministère de la Culture, musée de la Libération de Paris). Seule la fiche Simone Veil est couverte en entier (info.gouv.fr pour le résumé et les étapes 1 à 4, Assemblée nationale pour l'étape 5). Dans les 30 autres fiches, 9 étapes sont couvertes par Larousse (Charlemagne 2 et 3, Aliénor 2, Saint Louis 1, Richelieu 2, Louis XIV 5, Napoléon 5, Victor Hugo 4, Napoléon III 2) ; ces fiches restent sur Wikipédia, conformément à la règle de la fiche entière. Détail et passages : `tools/sources/personnages-lieux-v31b.mjs` et `SOURCES.md`, « Bilan du lot V3.1b ».
+
+> ⚠️ À VÉRIFIER (V3.1b)
+> - **Divergences source académique ≠ fiche** (textes inchangés, à trancher en V3.3) :
+>   - **L'homme de Cro-Magnon** : Larousse rattache Cro-Magnon à l'aurignacien ; la fiche dit culture gravettienne (datation d'un coquillage).
+>   - **Vercingétorix** : Larousse : né « vers 72 » av. J.-C. (fiche : vers 82) ; Gergovie « en juin 52 » (fiche : printemps) ; captif « deux ans » à la suite de l'armée de César puis au cachot (fiche : six ans à Rome).
+>   - **Clovis Ier** : Larousse : né « vers 465 » (fiche : vers 466) ; partage « selon la coutume germanique » (fiche : franque).
+>   - **Aliénor d'Aquitaine** : Larousse : prisonnière « durant seize ans » (fiche : une quinzaine d'années) ; morte « le 31 mars 1204 » (fiche : 1er avril).
+>   - **Philippe Auguste** : Larousse : né à « Paris 1165 » (fiche : Gonesse).
+>   - **Saint Louis** : Larousse : traité de Paris « 28 mai 1258, ratifié en décembre 1259 » (fiche : 1259) ; mort de la « peste » (fiche : maladie ; incertitudes : dysenterie ou typhus).
+>   - **Jeanne d'Arc** : Larousse : « n'avoir jamais exercé officiellement le commandement », commandement « confié au duc d'Alençon » (résumé : le roi « lui confie une armée ») ; capturée et livrée à Jean de Luxembourg.
+>   - **François Ier** : Larousse : Villers-Cotterêts impose le français dans les « actes officiels » (fiche : actes de justice).
+>   - **Jacques Cartier** : Larousse : remède « tisane de feuilles de cèdre blanc » des « Amérindiens » (fiche : annedda, Iroquoiens) ; « pyrites et des micas » (fiche : pyrite et quartz).
+>   - **Richelieu** : Larousse : évêque de Luçon « de 1608 à 1623 » (fiche : 1607) ; journée des Dupes « 10 novembre 1630 » (fiche : 11 novembre).
+>   - **Louis XIV** : Larousse : « devient roi à cinq ans » (fiche : à quatre ans ; déjà signalé en V3.1).
+>   - **Olympe de Gouges** : Larousse : Déclaration datée de 1792 (fiche : septembre 1791) ; naissance « 1748 ou 1755 ».
+>   - **Robespierre** : Larousse : élevé « par son grand-père maternel » (fiche : ses grands-parents) ; « très tôt orphelin (en fait, le père a abandonné les siens) ».
+>   - **Napoléon Bonaparte** : Larousse : « sacré par le pape Pie VII à Notre-Dame » (fiche : « il se sacre empereur »).
+>   - **Victor Hugo** : Larousse : Notre-Dame de Paris datée « (1831-1832) » et « (1832) » (fiche : 1831) ; « élu député après 1848 ».
+>   - **Louis Pasteur** : Larousse : Pouilly-le-Fort en « juin 1882 » (fiche : 1881) ; « suppléant de chimie » à Strasbourg (fiche : professeur).
+>   - **Jean Moulin** : Larousse : « Romanin » est la galerie dont il confie la gestion à Colette Pons (fiche : son nom de dessinateur) ; parachuté « le 1er janvier 1942 » (fiche : nuit du 1er au 2).
+>   - **François Mitterrand** : Larousse : « Nommé dix fois ministre » (fiche : onze fois).
+> - **Ouvrages de référence non lus** : chaque fiche Personnages cite, à côté de Wikipédia, un ouvrage (`ref1`, ex. « Christian Goudineau, Le Dossier Vercingétorix ») qui n'a pas été lu pour rédiger la fiche. C'est contraire à la consigne « ne jamais citer un ouvrage que tu n'as pas lu ». Rien n'a été retiré dans ce lot (hors périmètre) : à décider (retrait, ou mention « lecture complémentaire »). Les fiches Lieux citent aussi des références sans URL (à examiner en V3.1b-suite).
+> - **Étapes couvertes dans des fiches restées sur Wikipédia** : 9 (liste ci-dessus). Une bascule étape par étape est possible si Tim l'accepte ; elle n'a pas été faite.
+> - **Lieux de mémoire** : non analysés dans cette PR (consigne : limiter aux Personnages si besoin), reportés en V3.1b-suite.
 
 ## Scores par section
 
@@ -350,6 +384,33 @@ Seules les rangées de filtres débordent, à toutes les largeurs : elles défil
 
 ## D. Liens et sources
 
+### Mise à jour V3.1b (14/12/2026, cache `histoswip-v25`) : Personnages
+
+**661 URL uniques** (635 après V3.1). Les pages lues sans remplacement sont listées dans `SOURCES.md` (« Pages lues »), d'où la hausse.
+
+| Domaine | Après V3.1 | Après V3.1b | Testables depuis l'environnement |
+|---|---:|---:|---|
+| fr.wikipedia.org | 448 | 447 | oui (API MediaWiki) |
+| www.larousse.fr | 37 | 58 | non (bloqué par le proxy) |
+| www.elysee.fr | 1 | 3 | non |
+| Assemblée nationale (www, www2) | 3 | 4 | non |
+| www.info.gouv.fr | 0 | 1 | non |
+| www.culture.gouv.fr | 0 | 1 | non |
+| www.museeliberation-leclerc-moulin.paris.fr | 0 | 1 | non |
+
+- **Personnages** : Wikipédia reste la source de 30 fiches sur 31. La fiche Simone Veil cite info.gouv.fr et l'Assemblée nationale ; son événement de la frise suit (source principale `sig-veil`).
+- Les 27 nouveaux liens ont été ouverts et lus le 14/12/2026 avec l'outil de lecture web ; ils restent « non testables » par requête directe (proxy).
+
+**Sources inaccessibles ou inutilisables (V3.1b)** :
+
+| Source | Problème |
+|---|---|
+| nobelprize.org (biographie de Marie Curie) | erreur du site à la lecture |
+| pasteur.fr (« La vie et l'œuvre de Louis Pasteur ») | erreur du site à la lecture |
+| Chemins de mémoire, defense.gouv.fr | voir V3.1 (instable, JavaScript exigé) |
+| Universalis | introduction seule (paywall) : jamais suffisante pour une fiche de 5 étapes |
+| Larousse, Élysée, Assemblée nationale, info.gouv.fr, culture.gouv.fr, musée de la Libération | lisibles par l'outil de lecture web, bloqués par le proxy pour les requêtes directes |
+
 ### Mise à jour V3.1 (14/12/2026, cache `histoswip-v24`) : sources académiques
 
 Décompte refait sur `SOURCES.md` et tous les `data/*.json` (même méthode : URL extraites en parcourant le JSON). **635 URL uniques** (618 avant V3.1) :
@@ -372,7 +433,7 @@ Décompte refait sur `SOURCES.md` et tous les `data/*.json` (même méthode : UR
 - **Les 32 nouveaux liens** ont tous été ouverts et lus le 14/12/2026 avec l'outil de lecture web (le passage qui couvre chaque carte est noté dans `tools/sources/accueil-v31.mjs`). Ils restent « non testables » par requête directe, car le proxy de l'environnement bloque ces domaines.
 - **Batailles** : 30 étapes sur 100 restent sourcées par Wikipédia seule. Les sources académiques déjà citées par ces batailles ont été relues : aucune ne couvre ces étapes en entier (détail dans `SOURCES.md`, bilan V3.1).
 - **Frise** : 35 événements reprennent la source d'une carte de l'Accueil ; 16 suivent désormais une source académique.
-- **Personnages, Lieux, Régions** : non traités dans ce lot (V3.1b).
+- **Personnages, Lieux, Régions** : non traités dans ce lot (Personnages : V3.1b ci-dessus ; Lieux : V3.1b-suite ; Régions : V3.1c).
 
 **Sources inaccessibles depuis l'environnement** (constat du 14/12/2026) :
 

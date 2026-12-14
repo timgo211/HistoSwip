@@ -57,7 +57,7 @@ const ctxBad = EV.filter((e) => {
   const l = e.lien_fiche[0], kind = l.slice(0, l.indexOf('-')), k = l.slice(l.indexOf('-') + 1);
   if (kind === 'accueil' || kind === 'regions') { const x = cards.get(k); return !x.c.text.replace(/\s+/g, ' ').startsWith(e.contexte.split(' ').slice(0, 6).join(' ')) || x.src.url !== e.source.url; }
   if (kind === 'bataille') { const b = B.battles.find((y) => y.id === k); return !b.summary.startsWith(e.contexte.split(' ').slice(0, 6).join(' ')); }
-  if (kind === 'personnage') { const x = PE.personnages.find((y) => y.id === k); return x.resume !== e.contexte || x.sources.wp.url !== e.source.url; }
+  if (kind === 'personnage') { const x = PE.personnages.find((y) => y.id === k); return x.resume !== e.contexte || x.sources[x.principale || 'wp'].url !== e.source.url; }
   const s = C.snapshots.find((y) => String(y.from) === k); return !e.contexte.includes(s.label) || C.sources[s.src].url !== e.source.url;
 }).map((e) => e.id);
 ok(ctxBad.length === 0, `contexte et source repris de la fiche liée${ctxBad.length ? ' : ' + ctxBad.join(', ') : ''}`);

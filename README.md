@@ -12,7 +12,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
 - **Lieux de mémoire** : 31 lieux, de Lascaux au MuCEM, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
-- Chaque carte cite sa source, avec un lien : encyclopédie Larousse, sites institutionnels (Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle), textes antiques (Wikisource) et articles de Wikipédia en français. Depuis la V3.1, 55 des 128 cartes de l'Accueil citent une source académique ou institutionnelle ; les autres restent sur Wikipédia, faute de source accessible qui couvre toute la carte. La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période, avec le bilan carte par carte.
+- Chaque carte cite sa source, avec un lien : encyclopédie Larousse, sites institutionnels (Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle, info.gouv.fr), textes antiques (Wikisource) et articles de Wikipédia en français. Depuis la V3.1, 55 des 128 cartes de l'Accueil citent une source académique ou institutionnelle ; les autres restent sur Wikipédia, faute de source accessible qui couvre toute la carte. Depuis la V3.1b, la même règle s'applique aux fiches Personnages (décisions dans `tools/sources/personnages-lieux-v31b.mjs`). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période, avec le bilan carte par carte.
 
 ### Format des données (`data/main.json`)
 
@@ -228,8 +228,9 @@ Le script refuse un identifiant en double, une époque ou un type inconnus, moin
 1. Ajoutez sa fiche dans `tools/personnages/fiches-*.mjs` (copiez une fiche existante) : 4 à 6 étapes, chacune avec ses clés de sources (`wp` = son article de Wikipédia, `ref1`… = les ouvrages de `refs`), ses points débattus, ses batailles (`id` de `batailles.json`) et ses fiches liées.
 2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/personnages/portraits.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image).
 3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --wiki` et `node tools/fetch-portraits.mjs <id>` (télécharge l'image, la réduit à 300 px de large et 30 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
-4. `node tools/build-personnages.mjs`, puis `node tools/build-frise.mjs` (la frise reprend le personnage), et augmentez `CACHE` dans `sw.js`.
-5. `node tests/personnages.js`.
+4. Ajoutez sa décision de source dans `tools/sources/personnages-lieux-v31b.mjs` : dans `conservees` (raison du maintien de Wikipédia), ou dans `remplacees` si une source académique couvre tout le résumé et chaque étape (clé de la source et passage cité par étape). Le script refuse une fiche sans décision.
+5. `node tools/build-personnages.mjs`, puis `node tools/build-frise.mjs` (la frise reprend le personnage et sa source principale), et augmentez `CACHE` dans `sw.js`.
+6. `node tests/personnages.js`.
 
 Choix des images : photo ou portrait réel d'abord (après 1820 environ) ; sinon portrait d'époque, enluminure, sceau ou portrait posthume du domaine public ; à défaut, médaillon SVG aux initiales. Jamais d'image générée par IA. Les portraits ne sont jamais filtrés en mode sombre : seuls fonds et textes changent.
 

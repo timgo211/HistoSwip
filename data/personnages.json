@@ -111,6 +111,7 @@
      "url": "https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon"
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -209,6 +210,7 @@
      "label": "Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "gergovie",
@@ -324,6 +326,7 @@
      "label": "Michel Rouche, Clovis, Fayard, 1996."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -431,6 +434,7 @@
      "label": "Jean Favier, Charlemagne, Fayard, 1999."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -529,6 +533,7 @@
      "label": "Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -631,6 +636,7 @@
      "label": "John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "bouvines",
@@ -739,6 +745,7 @@
      "label": "Jacques Le Goff, Saint Louis, Gallimard, 1996."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -837,6 +844,7 @@
      "label": "Colette Beaune, Jeanne d'Arc, Perrin, 2004."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -939,6 +947,7 @@
      "label": "Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "marignan",
@@ -1048,6 +1057,7 @@
      "label": "Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1142,6 +1152,7 @@
      "label": "Jean-Pierre Babelon, Henri IV, Fayard, 1982."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1239,6 +1250,7 @@
      "label": "Françoise Hildesheimer, Richelieu, Flammarion, 2004."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1332,6 +1344,7 @@
      "label": "Inès Murat, Colbert, Fayard, 1980."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1434,6 +1447,7 @@
      "label": "Georges Forestier, Molière, Gallimard, 2018."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1527,6 +1541,7 @@
      "label": "François Bluche, Louis XIV, Fayard, 1986."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "rocroi",
@@ -1641,6 +1656,7 @@
      "label": "René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes)."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1739,6 +1755,7 @@
      "label": "Étienne Taillemite, La Fayette, Fayard, 1989."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1832,6 +1849,7 @@
      "label": "Hervé Leuwers, Robespierre, Fayard, 2014."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -1926,6 +1944,7 @@
      "label": "Olivier Blanc, Olympe de Gouges, Syros, 1981."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2019,6 +2038,7 @@
      "label": "Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2114,6 +2134,7 @@
      "label": "Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "austerlitz",
@@ -2234,6 +2255,7 @@
      "label": "Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus)."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2327,6 +2349,7 @@
      "label": "Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "solferino",
@@ -2435,6 +2458,7 @@
      "label": "Patrice Debré, Louis Pasteur, Flammarion, 1994."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2528,6 +2552,7 @@
      "label": "Jean-Michel Gaillard, Jules Ferry, Fayard, 1989."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2624,6 +2649,7 @@
      "label": "Susan Quinn, Marie Curie, Odile Jacob, 1996."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2719,6 +2745,7 @@
      "label": "Éric Roussel, Charles de Gaulle, Gallimard, 2002."
     }
    },
+   "principale": "wp",
    "batailles": [
     {
      "id": "verdun",
@@ -2837,6 +2864,7 @@
      "label": "Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -2943,6 +2971,7 @@
      "label": "Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs)."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -3037,6 +3066,7 @@
      "label": "Michel Winock, François Mitterrand, Gallimard, 2015."
     }
    },
+   "principale": "wp",
    "batailles": [],
    "liens": [
     {
@@ -3084,7 +3114,7 @@
      "titre": "Nice",
      "texte": "Simone Jacob naît le 13 juillet 1927 à Nice, dans une famille juive laïque. Le 30 mars 1944, le lendemain de son baccalauréat, elle est arrêtée par la Gestapo.",
      "sources": [
-      "wp",
+      "sig-veil",
       "ref1"
      ]
     },
@@ -3092,7 +3122,7 @@
      "titre": "Auschwitz",
      "texte": "Déportée à Auschwitz-Birkenau avec sa mère et sa sœur, puis à Bergen-Belsen, elle survit. Sa mère meurt du typhus ; son père et son frère, déportés dans un autre convoi, ne reviennent pas.",
      "sources": [
-      "wp",
+      "sig-veil",
       "ref1"
      ]
     },
@@ -3100,7 +3130,7 @@
      "titre": "La loi de 1975",
      "texte": "Magistrate, puis ministre de la Santé en 1974, elle défend le 26 novembre 1974 devant les députés le projet de loi sur l'interruption volontaire de grossesse, sous les attaques. La loi est promulguée le 17 janvier 1975.",
      "sources": [
-      "wp",
+      "sig-veil",
       "ref1"
      ]
     },
@@ -3108,7 +3138,7 @@
      "titre": "L'Europe",
      "texte": "En 1979, elle devient la première présidente du Parlement européen élu au suffrage universel. Elle siège ensuite au Conseil constitutionnel et préside la Fondation pour la mémoire de la Shoah.",
      "sources": [
-      "wp",
+      "sig-veil",
       "ref1"
      ]
     },
@@ -3116,21 +3146,26 @@
      "titre": "L'Académie et le Panthéon",
      "texte": "Élue à l'Académie française en 2008, elle meurt le 30 juin 2017. Le 1er juillet 2018, elle entre au Panthéon avec son mari, Antoine Veil.",
      "sources": [
-      "wp",
+      "an-veil",
       "ref1"
      ]
     }
    ],
    "incertitudes": [],
    "sources": {
-    "wp": {
-     "label": "« Simone Veil », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Simone_Veil"
+    "sig-veil": {
+     "label": "« 1927-2017 : c'était Simone Veil », info.gouv.fr (Service d'information du Gouvernement), 2024",
+     "url": "https://www.info.gouv.fr/actualite/1927-2017-cetait-simone-veil"
+    },
+    "an-veil": {
+     "label": "« Simone Veil (1927-2017), un parcours d'engagement », Assemblée nationale",
+     "url": "https://www2.assemblee-nationale.fr/17/evenements/2024/cinquantenaire-de-la-loi-veil-relative-a-l-ivg/simone-veil-1927-2017-un-parcours-d-engagement"
     },
     "ref1": {
      "label": "Simone Veil, Une vie, Stock, 2007 (autobiographie)."
     }
    },
+   "principale": "sig-veil",
    "batailles": [],
    "liens": [
     {

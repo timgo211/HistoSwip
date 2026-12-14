@@ -2,6 +2,13 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.1b — Sources académiques des Personnages (14/12/2026, cache v25)
+
+- Personnages : les 31 fiches comparées paragraphe par paragraphe aux notices Larousse et, pour les fiches contemporaines, à des pages institutionnelles. La fiche Simone Veil, couverte en entier, cite désormais info.gouv.fr et l'Assemblée nationale ; son événement de la frise suit. Les 30 autres restent sur Wikipédia, avec la raison et les étapes déjà couvertes dans SOURCES.md.
+- Décisions et passages cités : `tools/sources/personnages-lieux-v31b.mjs`, appliqué par `tools/build-personnages.mjs` (qui refuse une fiche sans décision).
+- AUDIT.md : 18 divergences entre Larousse et les fiches, à trancher en V3.3 (textes inchangés) ; ouvrages de référence des fiches non lus signalés.
+- Lieux de mémoire reportés au lot V3.1b-suite ; Régions non touchées (V3.1c).
+
 ## V3.1 — Sources académiques (14/12/2026, cache v24)
 
 - Accueil : 55 cartes sur 128 passent de Wikipédia à une source académique ou institutionnelle (Larousse 46, dont 1 entrée du Dictionnaire de l'Histoire de France, Assemblée nationale 4, Fondation Charles de Gaulle 2, Conseil constitutionnel 1, Unesco 1, Wikisource 1). Une carte ne change de source que si la nouvelle page contient tous ses faits ; aucun texte n'a changé.
