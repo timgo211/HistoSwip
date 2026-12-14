@@ -239,6 +239,101 @@
    "label": "Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis",
    "url": "https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/",
    "kind": "encyclopédie, article d'universitaire"
+  },
+  "wp-gergovie": {
+   "label": "« Siège de Gergovie », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie",
+   "kind": "encyclopédie"
+  },
+  "univ-gergovie": {
+   "label": "Vincent Guichard (Bibracte, centre archéologique européen), « Gergovie », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/gergovie/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "larousse-vercingetorix": {
+   "label": "« Vercingétorix », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580",
+   "kind": "encyclopédie"
+  },
+  "wp-castillon": {
+   "label": "« Bataille de Castillon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Castillon",
+   "kind": "encyclopédie"
+  },
+  "larousse-cent-ans": {
+   "label": "« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327",
+   "kind": "encyclopédie"
+  },
+  "univ-cent-ans-chrono": {
+   "label": "Vincent Gourdon, « Guerre de Cent Ans : repères chronologiques », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/guerre-de-cent-ans-reperes-chronologiques/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "wp-denain": {
+   "label": "« Bataille de Denain », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Denain",
+   "kind": "encyclopédie"
+  },
+  "larousse-denain": {
+   "label": "« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100",
+   "kind": "encyclopédie"
+  },
+  "wp-iena": {
+   "label": "« Bataille d'Iéna », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na",
+   "kind": "encyclopédie"
+  },
+  "larousse-iena": {
+   "label": "« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729",
+   "kind": "encyclopédie"
+  },
+  "wp-solferino": {
+   "label": "« Bataille de Solférino », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino",
+   "kind": "encyclopédie"
+  },
+  "larousse-solferino": {
+   "label": "« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737",
+   "kind": "encyclopédie"
+  },
+  "univ-solferino": {
+   "label": "« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/bataille-de-solferino/",
+   "kind": "encyclopédie"
+  },
+  "wp-dbp": {
+   "label": "« Bataille de Diên Biên Phu », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu",
+   "kind": "encyclopédie"
+  },
+  "larousse-dbp": {
+   "label": "« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476",
+   "kind": "encyclopédie"
+  },
+  "univ-dbp": {
+   "label": "Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/",
+   "kind": "encyclopédie, article d'universitaire"
+  },
+  "wp-birhakeim": {
+   "label": "« Bataille de Bir Hakeim », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim",
+   "kind": "encyclopédie"
+  },
+  "larousse-birhakeim": {
+   "label": "« Bir Hakeim », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/Bir_Hakeim/108925",
+   "kind": "encyclopédie"
+  },
+  "univ-koenig": {
+   "label": "Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/pierre-koenig/",
+   "kind": "encyclopédie, article d'universitaire"
   }
  },
  "battles": [
@@ -7822,6 +7917,3715 @@
    ],
    "notConsulted": [
     "Histoire officielle britannique (citée par Wikipédia pour les effectifs)"
+   ]
+  },
+  {
+   "id": "gergovie",
+   "name": "Siège de Gergovie",
+   "short": "Gergovie",
+   "year": -52,
+   "month": 6,
+   "date": "printemps 52 av. J.-C.",
+   "dateNote": "« Printemps 52 av. J.-C. » selon Universalis ; « juin 52 av. J.-C. » selon le Larousse. Le jour n'est pas connu.",
+   "epoque": "antiquite",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire gauloise",
+   "place": {
+    "label": "Plateau de Gergovie (La Roche-Blanche), Puy-de-Dôme",
+    "lat": 45.709,
+    "lon": 3.123,
+    "dept": "63",
+    "deptName": "Puy-de-Dôme",
+    "region": "ara",
+    "regionName": "Auvergne-Rhône-Alpes",
+    "note": "Localisation traditionnelle, à quelques kilomètres au sud de Clermont-Ferrand, appuyée par les fouilles. Une thèse minoritaire (côtes de Clermont) existe (Wikipédia, Universalis)."
+   },
+   "placeSources": [
+    "wp-gergovie",
+    "univ-gergovie"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Coalition gauloise (Arvernes)",
+     "color": "blue",
+     "leaders": [
+      "Vercingétorix"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "République romaine",
+     "color": "red",
+     "leaders": [
+      "Jules César",
+      "Caius Fabius (légat)"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-gergovie",
+    "larousse-vercingetorix"
+   ],
+   "strength": "César dispose de six légions ; la cavalerie éduenne, alors alliée de Rome, compte dix mille hommes. L'effectif gaulois est inconnu. Pertes romaines selon César : 700 légionnaires et 46 centurions, chiffres jugés probablement faux par Wikipédia ; pertes gauloises inconnues, jugées faibles.",
+   "strengthSources": [
+    "wp-gergovie"
+   ],
+   "summary": "Au printemps 52 av. J.-C., Vercingétorix et la coalition gauloise repoussent les légions de César devant Gergovie, principal oppidum des Arvernes, au sud de l'actuelle Clermont-Ferrand. César lève le siège, et les Éduens, ses alliés, rejoignent les Gaulois.",
+   "summarySources": [
+    "univ-gergovie",
+    "larousse-vercingetorix",
+    "wp-gergovie"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "César devant Gergovie",
+     "text": "Au printemps 52 av. J.-C., César remonte l'Allier jusqu'à Gergovie, principal oppidum des Arvernes. Vercingétorix tient le plateau, d'environ 70 hectares, et les sommets voisins. César dispose de six légions.",
+     "sources": [
+      "wp-gergovie",
+      "univ-gergovie"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Deux camps et un double fossé",
+     "text": "César installe un grand camp, puis prend une colline proche avec deux légions. Il y établit un petit camp, relié au grand par un double fossé de douze pieds de large. Les fouilles de Stoffel, en 1862, placent le grand camp sur la Serre (environ 35 ha) et le petit sur la colline de La Roche-Blanche (environ 5 ha).",
+     "sources": [
+      "wp-gergovie",
+      "univ-gergovie"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Les Éduens vacillent",
+     "text": "L'Éduen Litaviccos entraîne une partie des siens vers Vercingétorix. César part à sa rencontre avec quatre légions et toute la cavalerie, laissant deux légions au légat Caius Fabius. Les Gaulois attaquent alors les camps ; César revient de nuit, avant le lever du soleil.",
+     "sources": [
+      "wp-gergovie"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "L'assaut manqué",
+     "text": "César feint de menacer une autre colline, fait passer ses troupes du grand camp au petit par le double fossé, puis lance l'attaque. Il fait sonner la fin du combat, mais la Xe et la VIIIe légion poursuivent jusqu'aux remparts. Les Éduens, arrivés par la droite, sont pris pour des ennemis.",
+     "sources": [
+      "wp-gergovie"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "César lève le siège",
+     "text": "Vercingétorix contre-attaque avec sa cavalerie et la retraite romaine tourne au désordre. César quitte l'Arvernie. Cette victoire entraîne le ralliement des Éduens à Vercingétorix, qui fait confirmer son commandement à Bibracte.",
+     "sources": [
+      "wp-gergovie",
+      "larousse-vercingetorix"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (grand camp, petit camp relié par un double fossé, diversion, assaut, contre-attaque de la cavalerie gauloise) et l'article de Vincent Guichard (Universalis : grand camp sur la Serre, petit camp sur La Roche-Blanche). Orientation, distances et emplacement de la colline de la diversion : aucune source lue ne les donne, reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-gergovie",
+     "univ-gergovie"
+    ],
+    "terrain": [
+     {
+      "t": "hill",
+      "cx": 50,
+      "cy": 16,
+      "rx": 24,
+      "ry": 8,
+      "label": "plateau de Gergovie",
+      "lx": 50,
+      "ly": 6
+     },
+     {
+      "t": "hill",
+      "cx": 36,
+      "cy": 50,
+      "rx": 7,
+      "ry": 4,
+      "label": "La Roche-Blanche",
+      "lx": 36,
+      "ly": 58
+     },
+     {
+      "t": "hill",
+      "cx": 80,
+      "cy": 54,
+      "rx": 9,
+      "ry": 5,
+      "label": "",
+      "lx": 80,
+      "ly": 63
+     },
+     {
+      "t": "road",
+      "d": "M42 50 C54 54 64 56 72 55",
+      "label": "double fossé",
+      "lx": 56,
+      "ly": 49,
+      "from": 1
+     },
+     {
+      "t": "plain",
+      "x": 12,
+      "y": 26,
+      "label": "diversion",
+      "from": 3,
+      "to": 3
+     }
+    ],
+    "units": [
+     {
+      "id": "gaul",
+      "side": "a",
+      "kind": "inf",
+      "label": "Vercingétorix",
+      "lp": "r"
+     },
+     {
+      "id": "gcav",
+      "side": "a",
+      "kind": "cav",
+      "label": "cavalerie gauloise",
+      "lp": "b"
+     },
+     {
+      "id": "gc",
+      "side": "b",
+      "kind": "camp",
+      "label": "grand camp (la Serre)",
+      "lp": "t"
+     },
+     {
+      "id": "pc",
+      "side": "b",
+      "kind": "camp",
+      "label": "petit camp",
+      "lp": "t",
+      "small": true
+     },
+     {
+      "id": "ces",
+      "side": "b",
+      "kind": "inf",
+      "label": "César",
+      "lp": "b"
+     },
+     {
+      "id": "fab",
+      "side": "b",
+      "kind": "inf",
+      "label": "Fabius (2 légions)",
+      "lp": "b"
+     },
+     {
+      "id": "l10",
+      "side": "b",
+      "kind": "inf",
+      "label": "Xe et VIIIe légions",
+      "lp": "l"
+     },
+     {
+      "id": "edu",
+      "side": "b",
+      "kind": "cav",
+      "label": "Éduens",
+      "lp": "r",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "César devant Gergovie",
+      "pos": {
+       "gaul": [
+        50,
+        16
+       ],
+       "gc": [
+        80,
+        52
+       ],
+       "ces": [
+        66,
+        62
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          96,
+          68
+         ],
+         [
+          72,
+          63
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Deux camps",
+      "pos": {
+       "gaul": [
+        50,
+        16
+       ],
+       "gc": [
+        80,
+        52
+       ],
+       "pc": [
+        36,
+        48
+       ],
+       "ces": [
+        58,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          64,
+          60
+         ],
+         [
+          44,
+          52
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Les Gaulois attaquent les camps",
+      "pos": {
+       "gaul": [
+        50,
+        16
+       ],
+       "gc": [
+        80,
+        52
+       ],
+       "pc": [
+        36,
+        48
+       ],
+       "ces": [
+        90,
+        64
+       ],
+       "fab": [
+        58,
+        40
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          70,
+          62
+         ],
+         [
+          86,
+          64
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          22
+         ],
+         [
+          38,
+          42
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          58,
+          22
+         ],
+         [
+          74,
+          46
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'assaut des légions",
+      "pos": {
+       "gaul": [
+        50,
+        16
+       ],
+       "gc": [
+        80,
+        52
+       ],
+       "pc": [
+        36,
+        48
+       ],
+       "ces": [
+        56,
+        56
+       ],
+       "l10": [
+        42,
+        30
+       ],
+       "edu": [
+        70,
+        32
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          38,
+          44
+         ],
+         [
+          42,
+          33
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          76,
+          48
+         ],
+         [
+          72,
+          36
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          46
+         ],
+         [
+          14,
+          34
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Retraite romaine",
+      "pos": {
+       "gaul": [
+        50,
+        16
+       ],
+       "gcav": [
+        28,
+        30
+       ],
+       "gc": [
+        80,
+        52
+       ],
+       "pc": [
+        36,
+        48
+       ],
+       "ces": [
+        86,
+        64
+       ],
+       "l10": [
+        40,
+        40,
+        "out"
+       ],
+       "edu": [
+        72,
+        36,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          22,
+          20
+         ],
+         [
+          27,
+          26
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          42,
+          32
+         ],
+         [
+          40,
+          37
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          64,
+          58
+         ],
+         [
+          84,
+          64
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Localisation : la thèse des côtes de Clermont (Chanturgue) reste défendue par des associations locales ; la carte suit l'identification traditionnelle.",
+    "Positions des camps par rapport au plateau, colline de la diversion : non données par les passages lus ; schéma libre.",
+    "Pertes : les chiffres de César (700 légionnaires, 46 centurions) sont jugés probablement faux ; pertes gauloises inconnues.",
+    "Date : printemps (Universalis) ou juin (Larousse) 52 av. J.-C."
+   ],
+   "sources": [
+    "wp-gergovie",
+    "univ-gergovie",
+    "larousse-vercingetorix"
+   ],
+   "notConsulted": [
+    "César, Guerre des Gaules, livre VII, 34-53 (source principale citée par Wikipédia et Universalis ; ces chapitres n'ont pas été relus pour ce lot)",
+    "Y. Deberge et T. Pertwieser (dir.), Les fortifications de l'oppidum de Gergovie (cité par Wikipédia)",
+    "Suite de l'article Universalis de Vincent Guichard sur le débat de localisation (réservée aux abonnés)"
+   ]
+  },
+  {
+   "id": "castillon",
+   "name": "Bataille de Castillon",
+   "short": "Castillon",
+   "year": 1453,
+   "month": 7,
+   "date": "17 juillet 1453",
+   "epoque": "moyen-age",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Castillon-la-Bataille, Gironde",
+    "lat": 44.854,
+    "lon": -0.042,
+    "dept": "33",
+    "deptName": "Gironde",
+    "region": "naq",
+    "regionName": "Nouvelle-Aquitaine",
+    "note": "Une partie du champ de bataille, la plaine de Colle, est sur la commune de Lamothe-Montravel, en Dordogne (Wikipédia)."
+   },
+   "placeSources": [
+    "wp-castillon",
+    "larousse-cent-ans"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "Jean Bureau et Gaspard Bureau (artillerie)",
+      "l'amiral Jean de Bueil (commandement probable)"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Anglo-Gascons (Henri VI d'Angleterre)",
+     "color": "red",
+     "leaders": [
+      "John Talbot"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-castillon"
+   ],
+   "strength": "Selon le texte de Wikipédia : côté français, 1 800 lances (7 200 combattants), 800 francs-archers, des Bretons et 700 servants d'artillerie ; côté anglo-gascon, 800 à 1 000 cavaliers et 4 000 à 5 000 fantassins, plus 3 000 à 4 000 Gascons. Pertes françaises : une centaine de tués et de blessés. Pertes anglaises : 4 000 hommes, dont 500 à 600 morts selon le texte, 7 000 selon l'encadré.",
+   "strengthSources": [
+    "wp-castillon"
+   ],
+   "summary": "Le 17 juillet 1453, devant Castillon, l'armée de Charles VII et son artillerie écrasent les Anglo-Gascons de John Talbot, qui est tué. C'est la dernière bataille de la guerre de Cent Ans : les Anglais perdent la Guyenne et ne gardent que Calais.",
+   "summarySources": [
+    "wp-castillon",
+    "larousse-cent-ans",
+    "univ-cent-ans-chrono"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Castillon assiégée",
+     "text": "En 1453, les Anglais tiennent encore la Guyenne : John Talbot a repris Bordeaux en 1452. L'armée de Charles VII descend la vallée de la Dordogne et assiège Castillon, depuis un camp retranché garni d'artillerie, servie par 700 manœuvriers sous Jean Bureau et son frère Gaspard.",
+     "sources": [
+      "wp-castillon",
+      "larousse-cent-ans"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Talbot accourt",
+     "text": "Talbot quitte Bordeaux et marche sur Castillon. Son avant-garde surprend des francs-archers postés aux Carmes, à l'ouest de la ville ; ils se replient dans le camp.",
+     "sources": [
+      "wp-castillon"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "L'assaut du camp",
+     "text": "Le 17 juillet, Talbot charge le camp sans attendre toute son armée ni son artillerie. Ses assauts sont repoussés au corps à corps, et Jean Bureau ouvre un tir en enfilade, presque à bout portant.",
+     "sources": [
+      "wp-castillon"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La mort de Talbot",
+     "text": "Un boulet de couleuvrine tue le cheval de Talbot et lui brise une jambe ; il est achevé par un archer. La cavalerie bretonne, postée derrière le camp, charge, et les Français sortent du camp : l'armée anglo-gasconne est disloquée.",
+     "sources": [
+      "wp-castillon",
+      "larousse-cent-ans"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La fin de la guerre de Cent Ans",
+     "text": "Castillon se rend deux jours plus tard, puis Bordeaux, assiégée, se soumet. Seul Calais reste anglais. Aucun traité n'est signé avant celui de Picquigny, en 1475.",
+     "sources": [
+      "wp-castillon",
+      "larousse-cent-ans",
+      "univ-cent-ans-chrono"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (camp retranché et artillerie des Bureau, francs-archers surpris aux Carmes à l'ouest de la ville, charge de Talbot, cavalerie bretonne postée derrière le camp). L'emplacement du camp fait l'objet de deux hypothèses ; le schéma n'en suit aucune précisément. Distances et orientation : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-castillon"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M0 62 C30 58 60 66 100 61",
+      "label": "la Dordogne",
+      "lx": 96,
+      "ly": 68,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 26,
+      "y": 54,
+      "label": "Castillon",
+      "lx": 26,
+      "ly": 50
+     },
+     {
+      "t": "town",
+      "x": 12,
+      "y": 46,
+      "label": "les Carmes",
+      "lx": 12,
+      "ly": 50,
+      "to": 1
+     },
+     {
+      "t": "town",
+      "x": 3,
+      "y": 18,
+      "label": "vers Bordeaux",
+      "lx": 6,
+      "ly": 17,
+      "anchor": "start"
+     }
+    ],
+    "units": [
+     {
+      "id": "camp",
+      "side": "a",
+      "kind": "camp",
+      "label": "camp retranché",
+      "lp": "b"
+     },
+     {
+      "id": "art",
+      "side": "a",
+      "kind": "art",
+      "label": "artillerie (Bureau)",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "fa",
+      "side": "a",
+      "kind": "inf",
+      "label": "francs-archers",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "bret",
+      "side": "a",
+      "kind": "cav",
+      "label": "cavalerie bretonne",
+      "lp": "r"
+     },
+     {
+      "id": "tal",
+      "side": "b",
+      "kind": "cav",
+      "label": "Talbot",
+      "lp": "t"
+     },
+     {
+      "id": "ang",
+      "side": "b",
+      "kind": "inf",
+      "label": "Anglo-Gascons",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Castillon assiégée",
+      "pos": {
+       "camp": [
+        66,
+        38
+       ],
+       "art": [
+        62,
+        30
+       ],
+       "fa": [
+        14,
+        38
+       ],
+       "bret": [
+        72,
+        10
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Les francs-archers surpris",
+      "pos": {
+       "camp": [
+        66,
+        38
+       ],
+       "art": [
+        62,
+        30
+       ],
+       "fa": [
+        52,
+        46
+       ],
+       "bret": [
+        72,
+        10
+       ],
+       "tal": [
+        10,
+        30
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          2,
+          22
+         ],
+         [
+          8,
+          28
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          18,
+          44
+         ],
+         [
+          48,
+          46
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'assaut du camp",
+      "pos": {
+       "camp": [
+        66,
+        38
+       ],
+       "art": [
+        62,
+        30
+       ],
+       "bret": [
+        72,
+        10
+       ],
+       "tal": [
+        46,
+        32
+       ],
+       "ang": [
+        42,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          14,
+          32
+         ],
+         [
+          43,
+          32
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          14,
+          44
+         ],
+         [
+          38,
+          44
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          59,
+          31
+         ],
+         [
+          50,
+          32
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Talbot tué",
+      "pos": {
+       "camp": [
+        66,
+        38
+       ],
+       "art": [
+        62,
+        30
+       ],
+       "bret": [
+        72,
+        10
+       ],
+       "tal": [
+        46,
+        32,
+        "out"
+       ],
+       "ang": [
+        42,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          59,
+          32
+         ],
+         [
+          50,
+          33
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          59,
+          34
+         ],
+         [
+          46,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Charge bretonne, déroute",
+      "pos": {
+       "camp": [
+        66,
+        38
+       ],
+       "art": [
+        62,
+        30
+       ],
+       "bret": [
+        40,
+        20
+       ],
+       "tal": [
+        46,
+        32,
+        "out"
+       ],
+       "ang": [
+        38,
+        40,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          68,
+          12
+         ],
+         [
+          46,
+          19
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          36,
+          44
+         ],
+         [
+          29,
+          51
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Emplacement du camp français : deux hypothèses (derrière un ancien méandre de la Lidoire selon Léo Drouyn, ou à environ 200 m de la ville) ; non tranché, schéma libre.",
+    "Direction de la charge bretonne (par l'est ou par l'ouest du camp) : débattue ; flèche schématique.",
+    "Commandement français : collégial ou confié à Jean de Bueil.",
+    "Morts anglais : 500 à 600, ou 2 000 et plus selon une chronique ; l'encadré de Wikipédia donne 7 000 pertes.",
+    "Date de la reddition de Bordeaux : absente des passages lus."
+   ],
+   "sources": [
+    "wp-castillon",
+    "larousse-cent-ans",
+    "univ-cent-ans-chrono"
+   ],
+   "notConsulted": [
+    "Alfred H. Burne, La bataille de Castillon, 1453 (trad. A. Bardon), cité par Wikipédia",
+    "Philippe Contamine, « La place de la bataille de Castillon dans l'art de la guerre » (cité par Wikipédia)",
+    "Léo Drouyn, Bataille de Castillon en Périgord, 1876 (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "denain",
+   "name": "Bataille de Denain",
+   "short": "Denain",
+   "year": 1712,
+   "month": 7,
+   "date": "24 juillet 1712",
+   "epoque": "ancien-regime",
+   "types": [
+    "france"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Denain, Nord",
+    "lat": 50.329,
+    "lon": 3.394,
+    "dept": "59",
+    "deptName": "Nord",
+    "region": "hdf",
+    "regionName": "Hauts-de-France"
+   },
+   "placeSources": [
+    "wp-denain",
+    "larousse-denain"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "le maréchal de Villars",
+      "Pierre de Montesquiou d'Artagnan",
+      "le prince de Tingry"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Coalition (Empire, Provinces-Unies)",
+     "color": "red",
+     "leaders": [
+      "le prince Eugène",
+      "le comte d'Albemarle"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-denain",
+    "larousse-denain"
+   ],
+   "strength": "Selon le Larousse, le prince Eugène commande 135 000 impériaux et Hollandais ; Wikipédia indique que les coalisés avaient deux fois plus de troupes que les Français avant la manœuvre. L'encadré de Wikipédia donne 100 000 et 120 000 hommes, puis 880 morts et 1 186 blessés contre 6 500 morts, blessés ou prisonniers, sans attribuer clairement les colonnes.",
+   "strengthSources": [
+    "larousse-denain",
+    "wp-denain"
+   ],
+   "summary": "Le 24 juillet 1712, pendant la guerre de Succession d'Espagne, le maréchal de Villars trompe le prince Eugène par une feinte, franchit l'Escaut et enlève le camp coalisé de Denain. Coupé de ses magasins, Eugène lève le siège de Landrecies ; la victoire facilite la paix d'Utrecht.",
+   "summarySources": [
+    "larousse-denain",
+    "wp-denain"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Landrecies assiégée",
+     "text": "Depuis 1701, la France mène la guerre de Succession d'Espagne et a perdu des places du Nord. Les Anglais viennent de se retirer de la coalition. Après la prise du Quesnoy, le 4 juillet 1712, le prince Eugène assiège Landrecies le 17 juillet ; ses magasins sont à Marchiennes, et Denain est tenu par les coalisés.",
+     "sources": [
+      "larousse-denain",
+      "wp-denain"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "La feinte",
+     "text": "Le maréchal de Villars feint d'attaquer les assiégeants de Landrecies pour attirer l'ennemi. Son second, Pierre de Montesquiou d'Artagnan, a une part dans cette tactique.",
+     "sources": [
+      "larousse-denain",
+      "wp-denain"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Marche de nuit et passage de l'Escaut",
+     "text": "Dans la nuit, l'armée marche en trois colonnes le long de la Selle. Vers 7 heures, elle franchit l'Escaut sur des ponts ; vers 8 heures, les coalisés sont surpris.",
+     "sources": [
+      "wp-denain"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "L'assaut de Denain",
+     "text": "Vers 13 heures, les Français donnent l'assaut à la palissade de Denain. Les coalisés fuient ; le pont du moulin s'effondre et des centaines de fantassins se noient.",
+     "sources": [
+      "wp-denain",
+      "larousse-denain"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Eugène arrive trop tard",
+     "text": "Eugène tente de franchir l'Escaut à Prouvy, mais le prince de Tingry le repousse. Villars prend Marchiennes le 30 juillet ; privé de ravitaillement, Eugène lève le siège de Landrecies le 2 août. La victoire facilite les traités d'Utrecht et de Rastatt.",
+     "sources": [
+      "larousse-denain",
+      "wp-denain"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après la notice Larousse (feinte sur Landrecies, passage de l'Escaut, prise du camp de Denain) et l'article Wikipédia (marche de nuit en trois colonnes, ponts, assaut de la palissade, Eugène repoussé à Prouvy). Positions et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "larousse-denain",
+     "wp-denain"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M48 0 C44 20 54 46 48 70",
+      "label": "l'Escaut",
+      "lx": 46,
+      "ly": 66,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 70,
+      "y": 20,
+      "label": "Denain",
+      "lx": 73,
+      "ly": 19,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 92,
+      "y": 64,
+      "label": "Landrecies",
+      "lx": 89,
+      "ly": 69,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 4,
+      "y": 4,
+      "label": "vers Marchiennes",
+      "lx": 7,
+      "ly": 5,
+      "anchor": "start"
+     },
+     {
+      "t": "bridge",
+      "x": 49,
+      "y": 40,
+      "label": "ponts",
+      "lx": 44,
+      "ly": 37,
+      "anchor": "end",
+      "from": 2
+     }
+    ],
+    "units": [
+     {
+      "id": "vil",
+      "side": "a",
+      "kind": "inf",
+      "label": "Villars",
+      "lp": "b"
+     },
+     {
+      "id": "fe",
+      "side": "a",
+      "kind": "cav",
+      "label": "feinte",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "tin",
+      "side": "a",
+      "kind": "inf",
+      "label": "Tingry",
+      "lp": "l",
+      "small": true
+     },
+     {
+      "id": "cmp",
+      "side": "b",
+      "kind": "camp",
+      "label": "camp de Denain",
+      "lp": "t"
+     },
+     {
+      "id": "eug",
+      "side": "b",
+      "kind": "inf",
+      "label": "Eugène",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Landrecies assiégée",
+      "pos": {
+       "vil": [
+        22,
+        56
+       ],
+       "cmp": [
+        62,
+        28
+       ],
+       "eug": [
+        82,
+        56
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "La feinte",
+      "pos": {
+       "vil": [
+        22,
+        56
+       ],
+       "fe": [
+        62,
+        62
+       ],
+       "cmp": [
+        62,
+        28
+       ],
+       "eug": [
+        82,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          58
+         ],
+         [
+          58,
+          62
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Passage de l'Escaut",
+      "pos": {
+       "vil": [
+        40,
+        40
+       ],
+       "cmp": [
+        62,
+        28
+       ],
+       "eug": [
+        82,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          52
+         ],
+         [
+          36,
+          43
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          40
+         ],
+         [
+          52,
+          38
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'assaut de Denain",
+      "pos": {
+       "vil": [
+        60,
+        36
+       ],
+       "cmp": [
+        62,
+        28,
+        "out"
+       ],
+       "eug": [
+        82,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          52,
+          38
+         ],
+         [
+          57,
+          35
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          66,
+          26
+         ],
+         [
+          74,
+          12
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Eugène repoussé",
+      "pos": {
+       "vil": [
+        60,
+        36
+       ],
+       "tin": [
+        58,
+        46
+       ],
+       "cmp": [
+        62,
+        28,
+        "out"
+       ],
+       "eug": [
+        74,
+        48
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          80,
+          54
+         ],
+         [
+          71,
+          50
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          62,
+          48
+         ],
+         [
+          68,
+          49
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Pertes : l'encadré de Wikipédia n'attribue pas clairement ses chiffres ; une note cite « 8 000 tués ou noyés contre 500 ».",
+    "Emplacement des ponts, du pont du moulin et de Prouvy : non situés par les sources lues ; noyades non tracées.",
+    "Orientation et distances : schématiques."
+   ],
+   "sources": [
+    "larousse-denain",
+    "wp-denain"
+   ],
+   "notConsulted": [
+    "Anne-Marie Lesage, Denain : 1712 (cité par Wikipédia)",
+    "John A. Lynn, Les guerres de Louis XIV (cité par Wikipédia)",
+    "Lucien Bély (dir.), Dictionnaire Louis XIV (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "iena",
+   "name": "Bataille d'Iéna",
+   "short": "Iéna",
+   "year": 1806,
+   "month": 10,
+   "date": "14 octobre 1806",
+   "epoque": "revolution-empire",
+   "types": [
+    "europe"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Iéna, Thuringe, Allemagne",
+    "lat": 50.94,
+    "lon": 11.53,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "wp-iena",
+    "larousse-iena"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Empire français",
+     "color": "blue",
+     "leaders": [
+      "Napoléon",
+      "Lannes",
+      "Ney",
+      "Soult",
+      "Augereau",
+      "Murat"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Prusse et Saxe",
+     "color": "red",
+     "leaders": [
+      "le prince de Hohenlohe",
+      "Rüchel",
+      "Tauentzien"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-iena",
+    "larousse-iena"
+   ],
+   "strength": "Selon le Larousse : environ 56 000 Français contre 50 000 Prussiens de Hohenlohe. Wikipédia donne d'autres chiffres dans le texte (55 000 Français et 10 000 cavaliers ; Hohenlohe 50 000, Rüchel 30 000) et dans l'encadré. Pertes françaises : 2 480 morts selon l'encadré, 6 087 tués ou blessés selon le texte ; pertes prussiennes et saxonnes : 25 000 tués, blessés ou prisonniers selon l'encadré.",
+   "strengthSources": [
+    "larousse-iena",
+    "wp-iena"
+   ],
+   "summary": "Le 14 octobre 1806, près d'Iéna, Napoléon écrase l'armée prussienne du prince de Hohenlohe ; le même jour, Davout bat Brunswick à Auerstedt. La Prusse s'effondre et Napoléon entre à Berlin le 27 octobre.",
+   "summarySources": [
+    "larousse-iena",
+    "wp-iena"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "La montée du Landgrafenberg",
+     "text": "En octobre 1806, Napoléon mène campagne contre la Prusse et descend la vallée de la Saale. Le 13 au soir, Lannes arrive devant Iéna. Dans la nuit, Napoléon fait élargir un sentier pour hisser son artillerie sur le Landgrafenberg, un plateau qui domine la vallée.",
+     "sources": [
+      "larousse-iena",
+      "wp-iena"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Six heures, dans le brouillard",
+     "text": "Le 14 octobre à 6 heures, dans un brouillard très dense, Napoléon lance l'attaque. La brigade Claparède prend Closewitz ; Napoléon tient le sommet et laisse arriver les corps de Soult et de Ney.",
+     "sources": [
+      "wp-iena"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Vierzehnheiligen",
+     "text": "Lannes prend Vierzehnheiligen, au centre du dispositif prussien, tandis qu'Augereau attaque à gauche et se heurte aux Saxons. Ney, parti trop loin, est contre-attaqué par la cavalerie de Hohenlohe ; l'artillerie rétablit la situation.",
+     "sources": [
+      "wp-iena"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La ligne prussienne cède",
+     "text": "Vers midi, les lignes prussiennes sont enfoncées et la cavalerie de Murat charge. Rüchel arrive près de Kapellendorf, trop tard. Le même jour, à une vingtaine de kilomètres au nord, Davout bat Brunswick à Auerstedt.",
+     "sources": [
+      "wp-iena",
+      "larousse-iena"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La Prusse s'effondre",
+     "text": "La cavalerie française poursuit les fuyards jusqu'à Weimar et transforme la retraite en débâcle. Les places fortes tombent en quelques semaines, et Napoléon entre à Berlin le 27 octobre 1806.",
+     "sources": [
+      "larousse-iena",
+      "wp-iena"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (Landgrafenberg au nord-ouest d'Iéna, Closewitz, Vierzehnheiligen au centre prussien, Augereau à gauche, Soult à droite, Rüchel par Kapellendorf, poursuite vers Weimar) et la notice Larousse. Distances et emplacements précis : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-iena",
+     "larousse-iena"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M90 0 C86 24 94 46 88 70",
+      "label": "la Saale",
+      "lx": 86,
+      "ly": 4,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 92,
+      "y": 60,
+      "label": "Iéna",
+      "lx": 96,
+      "ly": 56,
+      "anchor": "end"
+     },
+     {
+      "t": "hill",
+      "cx": 72,
+      "cy": 44,
+      "rx": 8,
+      "ry": 5,
+      "label": "Landgrafenberg",
+      "lx": 72,
+      "ly": 54
+     },
+     {
+      "t": "town",
+      "x": 66,
+      "y": 20,
+      "label": "Closewitz",
+      "lx": 69,
+      "ly": 19,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 44,
+      "y": 42,
+      "label": "Vierzehnheiligen",
+      "lx": 44,
+      "ly": 48
+     },
+     {
+      "t": "town",
+      "x": 12,
+      "y": 30,
+      "label": "Kapellendorf",
+      "lx": 12,
+      "ly": 26
+     },
+     {
+      "t": "town",
+      "x": 3,
+      "y": 60,
+      "label": "vers Weimar",
+      "lx": 6,
+      "ly": 65,
+      "anchor": "start"
+     }
+    ],
+    "units": [
+     {
+      "id": "lan",
+      "side": "a",
+      "kind": "inf",
+      "label": "Lannes",
+      "lp": "t"
+     },
+     {
+      "id": "sou",
+      "side": "a",
+      "kind": "inf",
+      "label": "Soult",
+      "lp": "t"
+     },
+     {
+      "id": "ney",
+      "side": "a",
+      "kind": "inf",
+      "label": "Ney",
+      "lp": "t"
+     },
+     {
+      "id": "aug",
+      "side": "a",
+      "kind": "inf",
+      "label": "Augereau",
+      "lp": "b"
+     },
+     {
+      "id": "mur",
+      "side": "a",
+      "kind": "cav",
+      "label": "Murat",
+      "lp": "b"
+     },
+     {
+      "id": "hoh",
+      "side": "b",
+      "kind": "inf",
+      "label": "Hohenlohe",
+      "lp": "t"
+     },
+     {
+      "id": "tau",
+      "side": "b",
+      "kind": "inf",
+      "label": "Tauentzien",
+      "lp": "t",
+      "small": true
+     },
+     {
+      "id": "sax",
+      "side": "b",
+      "kind": "inf",
+      "label": "Saxons",
+      "lp": "b"
+     },
+     {
+      "id": "ruc",
+      "side": "b",
+      "kind": "inf",
+      "label": "Rüchel",
+      "lp": "t"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Sur le Landgrafenberg",
+      "pos": {
+       "lan": [
+        74,
+        38
+       ],
+       "hoh": [
+        32,
+        36
+       ],
+       "tau": [
+        58,
+        30
+       ],
+       "sax": [
+        40,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          90,
+          52
+         ],
+         [
+          78,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Closewitz, dans le brouillard",
+      "pos": {
+       "lan": [
+        66,
+        30
+       ],
+       "sou": [
+        80,
+        14
+       ],
+       "ney": [
+        84,
+        64
+       ],
+       "hoh": [
+        32,
+        36
+       ],
+       "tau": [
+        52,
+        30
+       ],
+       "sax": [
+        40,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          72,
+          36
+         ],
+         [
+          68,
+          33
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          92,
+          8
+         ],
+         [
+          84,
+          12
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          58,
+          30
+         ],
+         [
+          54,
+          30
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Vierzehnheiligen",
+      "pos": {
+       "lan": [
+        50,
+        36
+       ],
+       "sou": [
+        62,
+        14
+       ],
+       "ney": [
+        36,
+        22
+       ],
+       "aug": [
+        58,
+        60
+       ],
+       "hoh": [
+        30,
+        36
+       ],
+       "tau": [
+        50,
+        26,
+        "out"
+       ],
+       "sax": [
+        40,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          62,
+          32
+         ],
+         [
+          54,
+          35
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          68,
+          58
+         ],
+         [
+          62,
+          59
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          26,
+          32
+         ],
+         [
+          33,
+          25
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La ligne prussienne cède",
+      "pos": {
+       "lan": [
+        42,
+        34
+       ],
+       "sou": [
+        54,
+        16
+       ],
+       "ney": [
+        32,
+        20
+       ],
+       "aug": [
+        52,
+        60
+       ],
+       "mur": [
+        28,
+        50
+       ],
+       "hoh": [
+        26,
+        36,
+        "out"
+       ],
+       "tau": [
+        50,
+        26,
+        "out"
+       ],
+       "sax": [
+        34,
+        60,
+        "out"
+       ],
+       "ruc": [
+        10,
+        42
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          48,
+          50
+         ],
+         [
+          32,
+          50
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          2,
+          42
+         ],
+         [
+          6,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Poursuite vers Weimar",
+      "pos": {
+       "lan": [
+        42,
+        34
+       ],
+       "sou": [
+        54,
+        16
+       ],
+       "ney": [
+        32,
+        20
+       ],
+       "aug": [
+        52,
+        60
+       ],
+       "mur": [
+        14,
+        56
+       ],
+       "hoh": [
+        26,
+        36,
+        "out"
+       ],
+       "sax": [
+        34,
+        60,
+        "out"
+       ],
+       "ruc": [
+        10,
+        42,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          26,
+          52
+         ],
+         [
+          18,
+          55
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          20,
+          44
+         ],
+         [
+          6,
+          58
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Chemin de montée sur le Landgrafenberg : indiqué par un prêtre saxon (Marbot) ou par les éclaireurs de Suchet (journal du 5e corps).",
+    "Effectifs et pertes : chiffres contradictoires entre le texte et l'encadré de Wikipédia, et avec le Larousse.",
+    "Auerstedt (Davout contre Brunswick) : livrée à une vingtaine de kilomètres au nord, hors du schéma.",
+    "Positions et distances : schématiques."
+   ],
+   "sources": [
+    "wp-iena",
+    "larousse-iena"
+   ],
+   "notConsulted": [
+    "Henry Houssaye, Iéna et la campagne de 1806 (cité par Wikipédia)",
+    "Henry Lachouque, Iéna (cité par Wikipédia)",
+    "Article « Guerres de coalition » de l'Encyclopædia Universalis (non lu)"
+   ]
+  },
+  {
+   "id": "solferino",
+   "name": "Bataille de Solférino",
+   "short": "Solférino",
+   "year": 1859,
+   "month": 6,
+   "date": "24 juin 1859",
+   "epoque": "xixe",
+   "types": [
+    "europe"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire franco-sarde",
+   "place": {
+    "label": "Solférino, province de Mantoue, Lombardie, Italie",
+    "lat": 45.372,
+    "lon": 10.567,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "wp-solferino",
+    "univ-solferino"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "France et Piémont-Sardaigne",
+     "color": "blue",
+     "leaders": [
+      "Napoléon III",
+      "Victor-Emmanuel II",
+      "Mac-Mahon",
+      "Niel",
+      "Baraguey d'Hilliers",
+      "Canrobert"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Empire d'Autriche",
+     "color": "red",
+     "leaders": [
+      "l'empereur François-Joseph"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "larousse-solferino",
+    "univ-solferino",
+    "wp-solferino"
+   ],
+   "strength": "Environ 133 000 Franco-Sardes contre 150 000 Autrichiens selon le Larousse ; environ 120 000 Autrichiens et une armée franco-piémontaise équivalente selon Universalis. Pertes : environ 17 000 Français et 22 000 Autrichiens selon le Larousse ; environ 14 000 Autrichiens tués ou blessés et 2 000 prisonniers, pertes franco-sardes du même ordre, selon Universalis. Wikipédia juge fausse la légende de pertes énormes (environ 12,5 % de victimes).",
+   "strengthSources": [
+    "larousse-solferino",
+    "univ-solferino",
+    "wp-solferino"
+   ],
+   "summary": "Le 24 juin 1859, en Lombardie, les armées de Napoléon III et de Victor-Emmanuel II battent l'armée autrichienne de François-Joseph après une rencontre imprévue sur un front d'une vingtaine de kilomètres. La victoire prépare l'unité italienne ; le carnage inspire à Henri Dunant la Croix-Rouge.",
+   "summarySources": [
+    "univ-solferino",
+    "larousse-solferino",
+    "wp-solferino"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "La guerre d'Italie",
+     "text": "En 1859, la France de Napoléon III soutient le Piémont-Sardaigne contre l'Autriche. Après la victoire française de Magenta, le 4 juin, les Autrichiens, d'abord en repli, repassent à l'offensive ; François-Joseph a pris lui-même le commandement.",
+     "sources": [
+      "larousse-solferino",
+      "univ-solferino"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Une rencontre imprévue",
+     "text": "Le 24 juin 1859, aucun des deux camps ne connaît précisément les mouvements de l'autre. Vers 4 heures, Niel engage le combat à Medole ; les corps de Baraguey d'Hilliers et de Mac-Mahon se heurtent aux Autrichiens au centre, sur un front d'une vingtaine de kilomètres.",
+     "sources": [
+      "univ-solferino",
+      "wp-solferino"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "San Martino",
+     "text": "Au nord, les Piémontais de Victor-Emmanuel II attaquent vers San Martino sans parvenir à progresser. Les combats restent confus jusqu'au milieu de la journée.",
+     "sources": [
+      "larousse-solferino",
+      "univ-solferino",
+      "wp-solferino"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Le centre autrichien cède",
+     "text": "Vers 14 heures selon le Larousse, une attaque française perce le centre autrichien : Solférino est reprise et la Garde impériale prend la tour qui domine le village. Cavriana est occupée peu avant 18 heures.",
+     "sources": [
+      "larousse-solferino",
+      "wp-solferino"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Villafranca et la Croix-Rouge",
+     "text": "François-Joseph ordonne le repli derrière le Mincio. Napoléon III signe les préliminaires de Villafranca le 11 juillet ; le Piémont annexe la plus grande partie de la Lombardie. Témoin du carnage, Henri Dunant publie Un souvenir de Solférino (1862), à l'origine de la Croix-Rouge.",
+     "sources": [
+      "univ-solferino",
+      "wp-solferino",
+      "larousse-solferino"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après la notice Larousse (Piémontais au nord vers San Martino, corps français au centre sur la ligne Cavriana-Medole, Canrobert au sud, percée au centre) et l'article Wikipédia (secteurs nord, centre et sud, repli derrière le Mincio). Distances et positions des corps : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "larousse-solferino",
+     "wp-solferino"
+    ],
+    "terrain": [
+     {
+      "t": "water",
+      "cx": 36,
+      "cy": 0,
+      "rx": 24,
+      "ry": 6,
+      "label": "lac de Garde",
+      "lx": 4,
+      "ly": 8,
+      "anchor": "start"
+     },
+     {
+      "t": "river",
+      "d": "M92 0 C96 20 88 44 94 70",
+      "label": "le Mincio",
+      "lx": 90,
+      "ly": 66,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 40,
+      "y": 20,
+      "label": "San Martino",
+      "lx": 43,
+      "ly": 19,
+      "anchor": "start"
+     },
+     {
+      "t": "fort",
+      "x": 54,
+      "y": 34,
+      "label": "Solférino",
+      "lx": 51,
+      "ly": 34,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 70,
+      "y": 40,
+      "label": "Cavriana",
+      "lx": 73,
+      "ly": 39,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 38,
+      "y": 62,
+      "label": "Medole",
+      "lx": 38,
+      "ly": 68
+     },
+     {
+      "t": "town",
+      "x": 66,
+      "y": 60,
+      "label": "Guidizzolo",
+      "lx": 66,
+      "ly": 66
+     }
+    ],
+    "units": [
+     {
+      "id": "sar",
+      "side": "a",
+      "kind": "inf",
+      "label": "Piémontais",
+      "lp": "b"
+     },
+     {
+      "id": "bh",
+      "side": "a",
+      "kind": "inf",
+      "label": "Baraguey d'Hilliers",
+      "lp": "b"
+     },
+     {
+      "id": "mm",
+      "side": "a",
+      "kind": "inf",
+      "label": "Mac-Mahon",
+      "lp": "b"
+     },
+     {
+      "id": "nie",
+      "side": "a",
+      "kind": "inf",
+      "label": "Niel",
+      "lp": "b"
+     },
+     {
+      "id": "can",
+      "side": "a",
+      "kind": "inf",
+      "label": "Canrobert",
+      "lp": "r"
+     },
+     {
+      "id": "gar",
+      "side": "a",
+      "kind": "inf",
+      "label": "Garde",
+      "lp": "t",
+      "small": true
+     },
+     {
+      "id": "an",
+      "side": "b",
+      "kind": "inf",
+      "label": "Autrichiens",
+      "lp": "t"
+     },
+     {
+      "id": "ac",
+      "side": "b",
+      "kind": "inf",
+      "label": "Autrichiens",
+      "lp": "r"
+     },
+     {
+      "id": "as",
+      "side": "b",
+      "kind": "inf",
+      "label": "Autrichiens",
+      "lp": "r"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Avant l'aube",
+      "pos": {
+       "sar": [
+        14,
+        18
+       ],
+       "bh": [
+        14,
+        34
+       ],
+       "mm": [
+        16,
+        46
+       ],
+       "nie": [
+        16,
+        56
+       ],
+       "can": [
+        8,
+        66
+       ],
+       "an": [
+        48,
+        14
+       ],
+       "ac": [
+        60,
+        30
+       ],
+       "as": [
+        60,
+        54
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Une rencontre imprévue",
+      "pos": {
+       "sar": [
+        14,
+        18
+       ],
+       "bh": [
+        36,
+        34
+       ],
+       "mm": [
+        40,
+        46
+       ],
+       "nie": [
+        32,
+        58
+       ],
+       "can": [
+        8,
+        66
+       ],
+       "an": [
+        48,
+        14
+       ],
+       "ac": [
+        60,
+        30
+       ],
+       "as": [
+        60,
+        54
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          22,
+          34
+         ],
+         [
+          32,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          24,
+          46
+         ],
+         [
+          36,
+          46
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          22,
+          57
+         ],
+         [
+          28,
+          58
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "San Martino",
+      "pos": {
+       "sar": [
+        28,
+        22
+       ],
+       "bh": [
+        36,
+        34
+       ],
+       "mm": [
+        42,
+        46
+       ],
+       "nie": [
+        34,
+        58
+       ],
+       "can": [
+        14,
+        66
+       ],
+       "an": [
+        48,
+        14
+       ],
+       "ac": [
+        60,
+        30
+       ],
+       "as": [
+        60,
+        54
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          18,
+          20
+         ],
+         [
+          25,
+          22
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          44,
+          16
+         ],
+         [
+          33,
+          21
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le centre percé",
+      "pos": {
+       "sar": [
+        28,
+        22
+       ],
+       "bh": [
+        48,
+        38
+       ],
+       "mm": [
+        44,
+        50
+       ],
+       "nie": [
+        30,
+        56
+       ],
+       "can": [
+        14,
+        64
+       ],
+       "gar": [
+        56,
+        28
+       ],
+       "an": [
+        48,
+        14
+       ],
+       "ac": [
+        72,
+        32,
+        "out"
+       ],
+       "as": [
+        60,
+        54
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          40
+         ],
+         [
+          53,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          64,
+          30
+         ],
+         [
+          70,
+          32
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          8,
+          65
+         ],
+         [
+          11,
+          64.5
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Repli derrière le Mincio",
+      "pos": {
+       "sar": [
+        36,
+        24
+       ],
+       "bh": [
+        48,
+        38
+       ],
+       "mm": [
+        60,
+        48
+       ],
+       "nie": [
+        44,
+        56
+       ],
+       "can": [
+        20,
+        52
+       ],
+       "gar": [
+        56,
+        28
+       ],
+       "an": [
+        80,
+        14,
+        "out"
+       ],
+       "ac": [
+        80,
+        32,
+        "out"
+       ],
+       "as": [
+        80,
+        54,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          56,
+          14
+         ],
+         [
+          76,
+          14
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          68,
+          54
+         ],
+         [
+          76,
+          54
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Heure de la percée : vers 14 heures (Larousse) ou au milieu de l'après-midi (Universalis).",
+    "Effectifs et pertes : chiffres différents selon le Larousse, Universalis et Wikipédia (dont le tableau ne précise pas ses colonnes).",
+    "Rôle du général piémontais Mollard dans la victoire : évoqué par Wikipédia de façon peu claire, non retenu.",
+    "Positions et distances : schématiques ; le front réel s'étend sur environ 20 km du nord au sud."
+   ],
+   "sources": [
+    "larousse-solferino",
+    "univ-solferino",
+    "wp-solferino"
+   ],
+   "notConsulted": [
+    "Henri Dunant, Un souvenir de Solférino, 1862 (cité par Wikipédia et Universalis)",
+    "Pierre Pélissier, Solférino, 24 juin 1859, Perrin (cité par Wikipédia)",
+    "Suite de l'article Universalis réservée aux abonnés (auteur non affiché)"
+   ]
+  },
+  {
+   "id": "dienbienphu",
+   "name": "Bataille de Diên Biên Phu",
+   "short": "Diên Biên Phu",
+   "year": 1954,
+   "month": 3,
+   "date": "13 mars – 7 mai 1954",
+   "dateNote": "Le camp retranché est établi à partir du 20 novembre 1953 (opération Castor) ; l'assaut viêt-minh commence le 13 mars 1954.",
+   "epoque": "xxe",
+   "types": [
+    "hors-europe",
+    "coloniale"
+   ],
+   "result": "defaite",
+   "resultLabel": "Défaite française (victoire du Viêt Minh)",
+   "place": {
+    "label": "Cuvette de Diên Biên Phu, haut Tonkin, Viêt Nam",
+    "lat": 21.386,
+    "lon": 103.017,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "wp-dbp",
+    "larousse-dbp"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Union française (corps expéditionnaire)",
+     "color": "blue",
+     "leaders": [
+      "le colonel puis général de Castries",
+      "le général Navarre",
+      "le lieutenant-colonel Langlais",
+      "Bigeard"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Viêt Minh",
+     "color": "red",
+     "leaders": [
+      "le général Võ Nguyên Giáp"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-dbp",
+    "larousse-dbp",
+    "univ-dbp"
+   ],
+   "strength": "Camp français : environ 10 000 hommes selon le Larousse (10 800 le 13 mars et 14 014 le 7 mai selon Wikipédia ; 16 000 engagés au total selon le Larousse). Viêt Minh : près de 100 000 hommes selon Universalis ; le Larousse donne plusieurs chiffres. Pertes françaises : 3 420 tués et disparus et 11 721 prisonniers selon Universalis. Pertes viêt-minh : plus de 10 000 tués et près de 20 000 blessés selon Universalis ; 4 020 morts selon les chiffres officiels vietnamiens cités par Wikipédia.",
+   "strengthSources": [
+    "larousse-dbp",
+    "univ-dbp",
+    "wp-dbp"
+   ],
+   "summary": "De mars à mai 1954, le Viêt Minh du général Giáp encercle et pilonne le camp retranché français de Diên Biên Phu, au Tonkin. Le camp tombe le 7 mai après cinquante-sept jours de siège ; cette défaite précède les accords de Genève et la fin de l'Indochine française.",
+   "summarySources": [
+    "univ-dbp",
+    "larousse-dbp",
+    "wp-dbp"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "L'opération Castor",
+     "text": "Le 20 novembre 1953, le général Navarre lance l'opération aéroportée Castor : des parachutistes, dont le bataillon de Bigeard, s'installent dans la cuvette de Diên Biên Phu, dans le haut Tonkin, près du Laos. Le camp retranché du colonel de Castries est ravitaillé par avion.",
+     "sources": [
+      "larousse-dbp",
+      "wp-dbp"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "13 mars 1954 : Béatrice tombe",
+     "text": "Le Viêt Minh du général Giáp a installé son artillerie sur les collines qui entourent la cuvette. Le 13 mars à 17 h 15, il attaque le point d'appui Béatrice, au nord-est, qui tombe peu avant minuit.",
+     "sources": [
+      "wp-dbp",
+      "univ-dbp"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Gabrielle, puis la piste",
+     "text": "Le 14 mars au soir, Gabrielle, au nord, est attaquée ; elle est abandonnée au matin du 15. Fin mars, la piste d'aviation est neutralisée : le dernier avion décolle et le camp est coupé de Hanoï.",
+     "sources": [
+      "wp-dbp"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La bataille des collines",
+     "text": "Les combats se concentrent sur les collines Éliane et Dominique, à l'est de la Nam Youm ; le 10 avril, le bataillon de Bigeard reprend Éliane 1. Fin avril, la pluie transforme les positions en bourbier, et les Viêt-minh creusent environ 400 km de tranchées.",
+     "sources": [
+      "wp-dbp",
+      "univ-dbp"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "7 mai 1954",
+     "text": "Du 1er au 4 mai, plusieurs points d'appui tombent. Le 7 mai, de Castries reçoit l'ordre de cesser le feu ; 11 721 hommes sont faits prisonniers et beaucoup meurent en captivité. Les accords de Genève, le 20 juillet 1954, partagent le Viêt Nam au 17e parallèle.",
+     "sources": [
+      "univ-dbp",
+      "wp-dbp",
+      "larousse-dbp"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (piste nord-sud parallèle à la Nam Youm ; Gabrielle au nord, Béatrice au nord-est, Dominique à l'est de la rivière, Éliane au sud-est, Isabelle à 5 km au sud) et l'article de Pascal Le Pautremat (Universalis : artillerie sur les collines voisines). Distances, contours et positions viêt-minh : reconstitution libre à partir des sources textuelles. Anne-Marie, Huguette et Claudine ne sont pas dessinés, pour la lisibilité.",
+    "basisSources": [
+     "wp-dbp",
+     "univ-dbp"
+    ],
+    "terrain": [
+     {
+      "t": "hill",
+      "cx": 6,
+      "cy": 34,
+      "rx": 8,
+      "ry": 30,
+      "label": "",
+      "lx": 0,
+      "ly": 0
+     },
+     {
+      "t": "hill",
+      "cx": 94,
+      "cy": 34,
+      "rx": 8,
+      "ry": 30,
+      "label": "collines",
+      "lx": 92,
+      "ly": 68,
+      "anchor": "end"
+     },
+     {
+      "t": "river",
+      "d": "M58 0 C54 20 62 44 56 70",
+      "label": "la Nam Youm",
+      "lx": 60,
+      "ly": 68,
+      "anchor": "start"
+     },
+     {
+      "t": "road",
+      "d": "M46 14 L46 48",
+      "label": "piste",
+      "lx": 43,
+      "ly": 30,
+      "anchor": "end"
+     },
+     {
+      "t": "fort",
+      "x": 46,
+      "y": 8,
+      "label": "Gabrielle",
+      "lx": 43,
+      "ly": 7,
+      "anchor": "end"
+     },
+     {
+      "t": "fort",
+      "x": 72,
+      "y": 12,
+      "label": "Béatrice",
+      "lx": 75,
+      "ly": 11,
+      "anchor": "start"
+     },
+     {
+      "t": "fort",
+      "x": 68,
+      "y": 32,
+      "label": "Dominique",
+      "lx": 71,
+      "ly": 31,
+      "anchor": "start"
+     },
+     {
+      "t": "fort",
+      "x": 68,
+      "y": 48,
+      "label": "Éliane",
+      "lx": 71,
+      "ly": 48,
+      "anchor": "start"
+     },
+     {
+      "t": "fort",
+      "x": 50,
+      "y": 64,
+      "label": "Isabelle",
+      "lx": 47,
+      "ly": 64,
+      "anchor": "end"
+     }
+    ],
+    "units": [
+     {
+      "id": "cas",
+      "side": "a",
+      "kind": "inf",
+      "label": "de Castries",
+      "lp": "b"
+     },
+     {
+      "id": "par",
+      "side": "a",
+      "kind": "cav",
+      "label": "paras (Bigeard)",
+      "lp": "r"
+     },
+     {
+      "id": "vm1",
+      "side": "b",
+      "kind": "inf",
+      "label": "Viêt Minh",
+      "lp": "r"
+     },
+     {
+      "id": "vm2",
+      "side": "b",
+      "kind": "inf",
+      "label": "Viêt Minh",
+      "lp": "b"
+     },
+     {
+      "id": "vm3",
+      "side": "b",
+      "kind": "inf",
+      "label": "Viêt Minh",
+      "lp": "t"
+     },
+     {
+      "id": "vart",
+      "side": "b",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "b",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "Opération Castor",
+      "pos": {
+       "cas": [
+        50,
+        40
+       ],
+       "par": [
+        40,
+        22
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          22,
+          2
+         ],
+         [
+          37,
+          19
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Béatrice",
+      "pos": {
+       "cas": [
+        50,
+        40
+       ],
+       "par": [
+        40,
+        22
+       ],
+       "vart": [
+        90,
+        22
+       ],
+       "vm1": [
+        82,
+        6
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          86,
+          21
+         ],
+         [
+          74,
+          14
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          78,
+          7
+         ],
+         [
+          74,
+          10
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Gabrielle, la piste",
+      "pos": {
+       "cas": [
+        50,
+        40
+       ],
+       "par": [
+        40,
+        22
+       ],
+       "vart": [
+        90,
+        22
+       ],
+       "vm1": [
+        80,
+        16
+       ],
+       "vm2": [
+        26,
+        8
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          30,
+          8
+         ],
+         [
+          43,
+          8
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          86,
+          24
+         ],
+         [
+          49,
+          28
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Les collines Éliane",
+      "pos": {
+       "cas": [
+        50,
+        40
+       ],
+       "par": [
+        62,
+        42
+       ],
+       "vart": [
+        90,
+        22
+       ],
+       "vm1": [
+        80,
+        16
+       ],
+       "vm2": [
+        36,
+        12
+       ],
+       "vm3": [
+        86,
+        50
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          52,
+          38
+         ],
+         [
+          58,
+          41
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          82,
+          50
+         ],
+         [
+          72,
+          48
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          84,
+          30
+         ],
+         [
+          71,
+          33
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "7 mai",
+      "pos": {
+       "cas": [
+        50,
+        40,
+        "out"
+       ],
+       "par": [
+        62,
+        42,
+        "out"
+       ],
+       "vart": [
+        90,
+        22
+       ],
+       "vm1": [
+        62,
+        24
+       ],
+       "vm2": [
+        44,
+        18
+       ],
+       "vm3": [
+        74,
+        56
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          76,
+          17
+         ],
+         [
+          65,
+          22
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          10
+         ],
+         [
+          44,
+          15
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          84,
+          52
+         ],
+         [
+          78,
+          55
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Pertes et effectifs : chiffres incohérents entre Wikipédia (tableau sans en-têtes), le Larousse et Universalis.",
+    "Points d'appui : orientations reprises de Wikipédia, mais contours, distances et positions viêt-minh sont schématiques ; Anne-Marie, Huguette et Claudine ne sont pas dessinés.",
+    "Rôle de l'état-major dans la sous-estimation de l'artillerie viêt-minh et refus américain d'intervenir : débattus, non représentés."
+   ],
+   "sources": [
+    "univ-dbp",
+    "larousse-dbp",
+    "wp-dbp"
+   ],
+   "notConsulted": [
+    "Bernard Fall, Dien Bien Phu, un coin d'enfer (cité par Wikipédia)",
+    "Võ Nguyên Giáp, Mémoires 1946-1954 (cité par Wikipédia)",
+    "Pierre Pellissier, Diên Biên Phu (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "birhakeim",
+   "name": "Bataille de Bir Hakeim",
+   "short": "Bir Hakeim",
+   "year": 1942,
+   "month": 5,
+   "date": "27 mai – 11 juin 1942",
+   "dateNote": "Dates de l'encadré de Wikipédia ; d'autres sources donnent 26 mai – 10 juin.",
+   "epoque": "xxe",
+   "types": [
+    "hors-europe"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire stratégique française (France libre), position évacuée",
+   "place": {
+    "label": "Bir Hakeim, Cyrénaïque, Libye",
+    "lat": 31.6,
+    "lon": 23.48,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "larousse-birhakeim",
+    "wp-birhakeim"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "France libre (avec les Britanniques)",
+     "color": "blue",
+     "leaders": [
+      "le général Kœnig",
+      "le lieutenant-colonel Amilakvari"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Axe (Allemagne, Italie)",
+     "color": "red",
+     "leaders": [
+      "le général Rommel"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-birhakeim",
+    "univ-koenig"
+   ],
+   "strength": "Français libres : 3 723 hommes au départ selon Wikipédia, environ 5 000 selon Universalis. Pertes françaises selon le texte de Wikipédia : 99 tués et 109 blessés pendant le siège, puis 41 tués, 21 blessés et 763 disparus lors de la sortie. Pertes de l'Axe : environ 3 300 tués, blessés ou disparus et 52 chars détruits selon le texte ; l'encadré donne d'autres chiffres.",
+   "strengthSources": [
+    "wp-birhakeim",
+    "univ-koenig"
+   ],
+   "summary": "Du 27 mai au 11 juin 1942, en Libye, la 1re brigade française libre du général Kœnig tient le point d'appui de Bir Hakeim face aux forces de Rommel, puis sort de vive force. C'est la première victoire de la France libre, au retentissement mondial.",
+   "summarySources": [
+    "univ-koenig",
+    "larousse-birhakeim",
+    "wp-birhakeim"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Le verrou sud",
+     "text": "Au printemps 1942, la 1re brigade française libre du général Kœnig tient Bir Hakeim, un ancien point d'eau du désert libyen, au sud-ouest de Tobrouk. C'est l'extrémité sud du dispositif britannique de la ligne de Gazala ; la position est entourée d'un vaste « marais de mines ».",
+     "sources": [
+      "wp-birhakeim",
+      "larousse-birhakeim",
+      "univ-koenig"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "27 mai : l'Ariete repoussée",
+     "text": "Dans la nuit du 26 au 27 mai, Rommel lance une offensive qui contourne la ligne par le sud. Le 27, vers 9 h 30, la division blindée italienne Ariete attaque Bir Hakeim par le sud-est et perd de nombreux chars.",
+     "sources": [
+      "wp-birhakeim"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Encerclés et bombardés",
+     "text": "Les Français libres sont encerclés. Ils subissent les bombardements des Stukas et un duel d'artillerie : plus de 40 000 obus lourds tirés par l'Axe selon Wikipédia. Au début de juin, un convoi de camions apporte de l'eau.",
+     "sources": [
+      "wp-birhakeim"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Les ultimatums refusés",
+     "text": "Kœnig refuse les demandes de reddition ; à un message de Rommel, les Français répondent par une salve d'artillerie. La garnison tient seize jours face à des forces très supérieures.",
+     "sources": [
+      "wp-birhakeim",
+      "univ-koenig",
+      "larousse-birhakeim"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La sortie de vive force",
+     "text": "Dans la nuit du 10 au 11 juin, la garnison sort par un étroit couloir déminé ; environ 2 619 hommes rejoignent les lignes britanniques, au prix de lourdes pertes. Selon Churchill, cité par Wikipédia, la résistance a fait gagner quinze jours. C'est la première victoire de la France libre.",
+     "sources": [
+      "wp-birhakeim",
+      "univ-koenig",
+      "larousse-birhakeim"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (point d'appui au sud de la ligne de Gazala, champs de mines, attaque de l'Ariete par le sud-est, encerclement, sortie par un couloir déminé) et la notice Larousse (extrême gauche du dispositif britannique). Direction de la sortie, positions des unités de l'Axe et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-birhakeim",
+     "larousse-birhakeim"
+    ],
+    "terrain": [
+     {
+      "t": "front",
+      "d": "M50 0 C48 8 52 14 50 20",
+      "to": 3
+     },
+     {
+      "t": "plain",
+      "x": 53,
+      "y": 14,
+      "label": "ligne de Gazala (au nord)",
+      "anchor": "start",
+      "to": 3
+     },
+     {
+      "t": "line",
+      "cx": 50,
+      "cy": 38,
+      "rx": 16,
+      "ry": 12,
+      "label": "champs de mines",
+      "lx": 50,
+      "ly": 54
+     },
+     {
+      "t": "fort",
+      "x": 50,
+      "y": 38,
+      "label": "Bir Hakeim",
+      "lx": 53,
+      "ly": 44,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 96,
+      "y": 4,
+      "label": "vers Tobrouk",
+      "lx": 93,
+      "ly": 5,
+      "anchor": "end"
+     },
+     {
+      "t": "plain",
+      "x": 14,
+      "y": 66,
+      "label": "désert de Libye"
+     },
+     {
+      "t": "plain",
+      "x": 24,
+      "y": 10,
+      "label": "Stukas",
+      "from": 2,
+      "to": 3
+     },
+     {
+      "t": "town",
+      "x": 92,
+      "y": 64,
+      "label": "lignes britanniques",
+      "lx": 89,
+      "ly": 69,
+      "anchor": "end",
+      "from": 4
+     }
+    ],
+    "units": [
+     {
+      "id": "fr",
+      "side": "a",
+      "kind": "inf",
+      "label": "1re BFL (Kœnig)",
+      "lp": "t"
+     },
+     {
+      "id": "ari",
+      "side": "b",
+      "kind": "cav",
+      "label": "Ariete",
+      "lp": "b"
+     },
+     {
+      "id": "afk",
+      "side": "b",
+      "kind": "cav",
+      "label": "Afrika Korps",
+      "lp": "r"
+     },
+     {
+      "id": "tri",
+      "side": "b",
+      "kind": "inf",
+      "label": "Trieste",
+      "lp": "b"
+     },
+     {
+      "id": "arx",
+      "side": "b",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "b",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "Le verrou sud",
+      "pos": {
+       "fr": [
+        50,
+        32
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "L'Ariete",
+      "pos": {
+       "fr": [
+        50,
+        32
+       ],
+       "ari": [
+        76,
+        60
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          92,
+          68
+         ],
+         [
+          80,
+          62
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          72,
+          58
+         ],
+         [
+          62,
+          48
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          54,
+          40
+         ],
+         [
+          68,
+          54
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Encerclés",
+      "pos": {
+       "fr": [
+        50,
+        32
+       ],
+       "ari": [
+        76,
+        60,
+        "out"
+       ],
+       "afk": [
+        80,
+        30
+       ],
+       "tri": [
+        24,
+        52
+       ],
+       "arx": [
+        22,
+        26
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          26,
+          12
+         ],
+         [
+          46,
+          32
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          76,
+          30
+         ],
+         [
+          60,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          26,
+          26
+         ],
+         [
+          40,
+          32
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'assaut",
+      "pos": {
+       "fr": [
+        50,
+        32
+       ],
+       "afk": [
+        72,
+        34
+       ],
+       "tri": [
+        32,
+        48
+       ],
+       "arx": [
+        22,
+        26
+       ],
+       "ari": [
+        76,
+        60,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          26,
+          12
+         ],
+         [
+          46,
+          32
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          68,
+          34
+         ],
+         [
+          60,
+          35
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          35,
+          46
+         ],
+         [
+          42,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La sortie",
+      "pos": {
+       "fr": [
+        86,
+        50
+       ],
+       "afk": [
+        72,
+        34
+       ],
+       "tri": [
+        32,
+        48
+       ],
+       "arx": [
+        22,
+        26
+       ],
+       "ari": [
+        76,
+        60,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          54,
+          40
+         ],
+         [
+          66,
+          46
+         ],
+         [
+          82,
+          50
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Dates : 27 mai – 11 juin (encadré de Wikipédia) ou 26 mai – 10 juin (Grand'Combe) ; le texte parle de « seize jours ».",
+    "Direction et tracé de la sortie, positions de l'Axe autour du point d'appui : non donnés par les sources lues ; schéma libre.",
+    "Effectifs et pertes : chiffres différents entre le texte et l'encadré de Wikipédia, et avec Universalis.",
+    "Portée de la résistance : Playfair et Churchill lui donnent un rôle important ; l'historien Benoît Rondeau la nuance (Wikipédia).",
+    "La chronologie de la page Larousse date aussi la résistance du « 7 février » 1942, en contradiction avec sa propre notice ; non retenu."
+   ],
+   "sources": [
+    "wp-birhakeim",
+    "larousse-birhakeim",
+    "univ-koenig"
+   ],
+   "notConsulted": [
+    "Pierre Kœnig, Bir Hakeim, 10 juin 1942, Laffont, 1971 (cité par Wikipédia)",
+    "Benoît Rondeau, Afrikakorps, Tallandier, 2013 (cité par Wikipédia)"
    ]
   }
  ]

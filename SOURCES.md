@@ -13,7 +13,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Régions : outre-mer (5 territoires) | 40 | — | — |
 | **Régions, total** | **775** | **398** | **300** |
 | **Total des cartes** | **903** | **482** | |
-| Batailles (lots 1 et 2) : 13 batailles, 65 étapes | — | — | 32 |
+| Batailles (lots 1 à 3) : 20 batailles, 100 étapes | — | — | 51 |
 
 ### Accueil, par période
 
@@ -1047,11 +1047,30 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 <!-- regions:end -->
 
 <!-- batailles:start -->
-## Onglet Batailles (lots 1 et 2)
+## Onglet Batailles (lots 1 à 3)
 
-13 batailles, 65 étapes, 32 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
+20 batailles, 100 étapes, 51 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
 
 Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatique. Les ouvrages universitaires cités par les articles ont donc été listés comme « non consultés directement ». Certaines notices de l'Encyclopædia Universalis (Azincourt, Rocroi) refusent aussi la lecture automatique ; elles sont signalées dans la fiche concernée. Les autres articles Universalis signés par des universitaires ont été lus dans leur partie en accès libre.
+
+### Siège de Gergovie (printemps 52 av. J.-C.)
+
+- **Lieu** : Plateau de Gergovie (La Roche-Blanche), Puy-de-Dôme — [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie), [Vincent Guichard (Bibracte, centre archéologique européen), « Gergovie », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/gergovie/)
+- **Camps** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie), [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580)
+- **Résumé** : [Vincent Guichard (Bibracte, centre archéologique européen), « Gergovie », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/gergovie/), [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580), [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie)
+- **Étape 1, César devant Gergovie** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie), [Vincent Guichard (Bibracte, centre archéologique européen), « Gergovie », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/gergovie/)
+- **Étape 2, Deux camps et un double fossé** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie), [Vincent Guichard (Bibracte, centre archéologique européen), « Gergovie », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/gergovie/)
+- **Étape 3, Les Éduens vacillent** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie)
+- **Étape 4, L'assaut manqué** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie)
+- **Étape 5, César lève le siège** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie), [« Vercingétorix », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580)
+- **Effectifs** : [« Siège de Gergovie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie)
+- **Tracé tactique** : D'après l'article Wikipédia (grand camp, petit camp relié par un double fossé, diversion, assaut, contre-attaque de la cavalerie gauloise) et l'article de Vincent Guichard (Universalis : grand camp sur la Serre, petit camp sur La Roche-Blanche). Orientation, distances et emplacement de la colline de la diversion : aucune source lue ne les donne, reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Localisation : la thèse des côtes de Clermont (Chanturgue) reste défendue par des associations locales ; la carte suit l'identification traditionnelle.
+  - Positions des camps par rapport au plateau, colline de la diversion : non données par les passages lus ; schéma libre.
+  - Pertes : les chiffres de César (700 légionnaires, 46 centurions) sont jugés probablement faux ; pertes gauloises inconnues.
+  - Date : printemps (Universalis) ou juin (Larousse) 52 av. J.-C.
+- **Ouvrages de référence non consultés directement** : César, Guerre des Gaules, livre VII, 34-53 (source principale citée par Wikipédia et Universalis ; ces chapitres n'ont pas été relus pour ce lot) ; Y. Deberge et T. Pertwieser (dir.), Les fortifications de l'oppidum de Gergovie (cité par Wikipédia) ; Suite de l'article Universalis de Vincent Guichard sur le débat de localisation (réservée aux abonnés)
 
 ### Siège d'Alésia (52 av. J.-C.)
 
@@ -1112,6 +1131,26 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Rôle de l'absence de Jean sans Peur et lecture d'Azincourt comme « fin de la chevalerie » : débattus, non retenus.
 - **Ouvrages de référence non consultés directement** : Anne Curry, travaux sur Azincourt (cités par Wikipédia) ; Article « Bataille d'Azincourt » de l'Encyclopædia Universalis : refuse la lecture automatique (seule la date du titre a été vue)
 
+### Bataille de Castillon (17 juillet 1453)
+
+- **Lieu** : Castillon-la-Bataille, Gironde — [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon), [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327)
+- **Camps** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon)
+- **Résumé** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon), [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327), [Vincent Gourdon, « Guerre de Cent Ans : repères chronologiques », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/guerre-de-cent-ans-reperes-chronologiques/)
+- **Étape 1, Castillon assiégée** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon), [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327)
+- **Étape 2, Talbot accourt** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon)
+- **Étape 3, L'assaut du camp** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon)
+- **Étape 4, La mort de Talbot** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon), [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327)
+- **Étape 5, La fin de la guerre de Cent Ans** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon), [« guerre de Cent Ans 1337-1453 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/guerre_de_Cent_Ans/112327), [Vincent Gourdon, « Guerre de Cent Ans : repères chronologiques », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/guerre-de-cent-ans-reperes-chronologiques/)
+- **Effectifs** : [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon)
+- **Tracé tactique** : D'après l'article Wikipédia (camp retranché et artillerie des Bureau, francs-archers surpris aux Carmes à l'ouest de la ville, charge de Talbot, cavalerie bretonne postée derrière le camp). L'emplacement du camp fait l'objet de deux hypothèses ; le schéma n'en suit aucune précisément. Distances et orientation : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Emplacement du camp français : deux hypothèses (derrière un ancien méandre de la Lidoire selon Léo Drouyn, ou à environ 200 m de la ville) ; non tranché, schéma libre.
+  - Direction de la charge bretonne (par l'est ou par l'ouest du camp) : débattue ; flèche schématique.
+  - Commandement français : collégial ou confié à Jean de Bueil.
+  - Morts anglais : 500 à 600, ou 2 000 et plus selon une chronique ; l'encadré de Wikipédia donne 7 000 pertes.
+  - Date de la reddition de Bordeaux : absente des passages lus.
+- **Ouvrages de référence non consultés directement** : Alfred H. Burne, La bataille de Castillon, 1453 (trad. A. Bardon), cité par Wikipédia ; Philippe Contamine, « La place de la bataille de Castillon dans l'art de la guerre » (cité par Wikipédia) ; Léo Drouyn, Bataille de Castillon en Périgord, 1876 (cité par Wikipédia)
+
 ### Bataille de Marignan (13 et 14 septembre 1515)
 
 - **Lieu** : Marignan (Melegnano), près de Milan, Lombardie, Italie — [« Marignan », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Marignan/131893), [« Bataille de Marignan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Marignan)
@@ -1150,6 +1189,24 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Orientation du champ de bataille : non donnée par les sources lues ; schéma libre (Rocroi au nord).
   - Date : 19 mai selon Wikipédia ; la notice Larousse de la ville indique « du 10 au 19 mai ».
 - **Ouvrages de référence non consultés directement** : Article « Bataille de Rocroi » de l'Encyclopædia Universalis : refuse la lecture automatique
+
+### Bataille de Denain (24 juillet 1712)
+
+- **Lieu** : Denain, Nord — [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain), [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100)
+- **Camps** : [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain), [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100)
+- **Résumé** : [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100), [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain)
+- **Étape 1, Landrecies assiégée** : [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100), [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain)
+- **Étape 2, La feinte** : [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100), [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain)
+- **Étape 3, Marche de nuit et passage de l'Escaut** : [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain)
+- **Étape 4, L'assaut de Denain** : [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain), [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100)
+- **Étape 5, Eugène arrive trop tard** : [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100), [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain)
+- **Effectifs** : [« bataille de Denain, 24 juillet 1712 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Denain/116100), [« Bataille de Denain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Denain)
+- **Tracé tactique** : D'après la notice Larousse (feinte sur Landrecies, passage de l'Escaut, prise du camp de Denain) et l'article Wikipédia (marche de nuit en trois colonnes, ponts, assaut de la palissade, Eugène repoussé à Prouvy). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Pertes : l'encadré de Wikipédia n'attribue pas clairement ses chiffres ; une note cite « 8 000 tués ou noyés contre 500 ».
+  - Emplacement des ponts, du pont du moulin et de Prouvy : non situés par les sources lues ; noyades non tracées.
+  - Orientation et distances : schématiques.
+- **Ouvrages de référence non consultés directement** : Anne-Marie Lesage, Denain : 1712 (cité par Wikipédia) ; John A. Lynn, Les guerres de Louis XIV (cité par Wikipédia) ; Lucien Bély (dir.), Dictionnaire Louis XIV (cité par Wikipédia)
 
 ### Bataille de Fontenoy (11 mai 1745)
 
@@ -1226,6 +1283,25 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Butte du Santon et nom du ruisseau : absents des sources consultées, donc non nommés.
 - **Ouvrages de référence non consultés directement** : Jacques Garnier, Austerlitz, 2 décembre 1805, Fayard, 2005 (cité par Wikipédia) ; David G. Chandler, The Campaigns of Napoleon (cité par Wikipédia)
 
+### Bataille d'Iéna (14 octobre 1806)
+
+- **Lieu** : Iéna, Thuringe, Allemagne — [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na), [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729)
+- **Camps** : [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na), [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729)
+- **Résumé** : [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729), [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na)
+- **Étape 1, La montée du Landgrafenberg** : [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729), [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na)
+- **Étape 2, Six heures, dans le brouillard** : [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na)
+- **Étape 3, Vierzehnheiligen** : [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na)
+- **Étape 4, La ligne prussienne cède** : [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na), [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729)
+- **Étape 5, La Prusse s'effondre** : [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729), [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na)
+- **Effectifs** : [« bataille d'Iéna, 14 octobre 1806 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_d_I%C3%A9na/124729), [« Bataille d'Iéna », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na)
+- **Tracé tactique** : D'après l'article Wikipédia (Landgrafenberg au nord-ouest d'Iéna, Closewitz, Vierzehnheiligen au centre prussien, Augereau à gauche, Soult à droite, Rüchel par Kapellendorf, poursuite vers Weimar) et la notice Larousse. Distances et emplacements précis : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Chemin de montée sur le Landgrafenberg : indiqué par un prêtre saxon (Marbot) ou par les éclaireurs de Suchet (journal du 5e corps).
+  - Effectifs et pertes : chiffres contradictoires entre le texte et l'encadré de Wikipédia, et avec le Larousse.
+  - Auerstedt (Davout contre Brunswick) : livrée à une vingtaine de kilomètres au nord, hors du schéma.
+  - Positions et distances : schématiques.
+- **Ouvrages de référence non consultés directement** : Henry Houssaye, Iéna et la campagne de 1806 (cité par Wikipédia) ; Henry Lachouque, Iéna (cité par Wikipédia) ; Article « Guerres de coalition » de l'Encyclopædia Universalis (non lu)
+
 ### Bataille de Waterloo (18 juin 1815)
 
 - **Lieu** : Au sud de Waterloo (Lasne, Braine-l'Alleud, Genappe), Brabant wallon, Belgique — [« Bataille de Waterloo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Waterloo)
@@ -1244,6 +1320,25 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Réplique de Cambronne (« La Garde meurt mais ne se rend pas ! ») : jugée apocryphe, non retenue. Hypothèse du laudanum : non confirmée, non retenue.
   - Positions et distances : schématiques.
 - **Ouvrages de référence non consultés directement** : Jacques Logie (cité par Wikipédia pour les pertes)
+
+### Bataille de Solférino (24 juin 1859)
+
+- **Lieu** : Solférino, province de Mantoue, Lombardie, Italie — [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino), [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/)
+- **Camps** : [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737), [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino)
+- **Résumé** : [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/), [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino)
+- **Étape 1, La guerre d'Italie** : [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737), [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/)
+- **Étape 2, Une rencontre imprévue** : [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino)
+- **Étape 3, San Martino** : [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737), [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino)
+- **Étape 4, Le centre autrichien cède** : [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino)
+- **Étape 5, Villafranca et la Croix-Rouge** : [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino), [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737)
+- **Effectifs** : [« bataille de Solferino, 24 juin 1859 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737), [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/), [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino)
+- **Tracé tactique** : D'après la notice Larousse (Piémontais au nord vers San Martino, corps français au centre sur la ligne Cavriana-Medole, Canrobert au sud, percée au centre) et l'article Wikipédia (secteurs nord, centre et sud, repli derrière le Mincio). Distances et positions des corps : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Heure de la percée : vers 14 heures (Larousse) ou au milieu de l'après-midi (Universalis).
+  - Effectifs et pertes : chiffres différents selon le Larousse, Universalis et Wikipédia (dont le tableau ne précise pas ses colonnes).
+  - Rôle du général piémontais Mollard dans la victoire : évoqué par Wikipédia de façon peu claire, non retenu.
+  - Positions et distances : schématiques ; le front réel s'étend sur environ 20 km du nord au sud.
+- **Ouvrages de référence non consultés directement** : Henri Dunant, Un souvenir de Solférino, 1862 (cité par Wikipédia et Universalis) ; Pierre Pélissier, Solférino, 24 juin 1859, Perrin (cité par Wikipédia) ; Suite de l'article Universalis réservée aux abonnés (auteur non affiché)
 
 ### Bataille de Verdun (21 février – décembre 1916)
 
@@ -1283,6 +1378,26 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Pertes : les chiffres varient selon les sources.
 - **Ouvrages de référence non consultés directement** : aucun signalé par les articles lus
 
+### Bataille de Bir Hakeim (27 mai – 11 juin 1942)
+
+- **Lieu** : Bir Hakeim, Cyrénaïque, Libye — [« Bir Hakeim », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Bir_Hakeim/108925), [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim)
+- **Camps** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim), [Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/pierre-koenig/)
+- **Résumé** : [Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/pierre-koenig/), [« Bir Hakeim », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Bir_Hakeim/108925), [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim)
+- **Étape 1, Le verrou sud** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim), [« Bir Hakeim », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Bir_Hakeim/108925), [Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/pierre-koenig/)
+- **Étape 2, 27 mai : l'Ariete repoussée** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim)
+- **Étape 3, Encerclés et bombardés** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim)
+- **Étape 4, Les ultimatums refusés** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim), [Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/pierre-koenig/), [« Bir Hakeim », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Bir_Hakeim/108925)
+- **Étape 5, La sortie de vive force** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim), [Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/pierre-koenig/), [« Bir Hakeim », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/Bir_Hakeim/108925)
+- **Effectifs** : [« Bataille de Bir Hakeim », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Bir_Hakeim), [Pierre Gobert (général), « Pierre Kœnig », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/pierre-koenig/)
+- **Tracé tactique** : D'après l'article Wikipédia (point d'appui au sud de la ligne de Gazala, champs de mines, attaque de l'Ariete par le sud-est, encerclement, sortie par un couloir déminé) et la notice Larousse (extrême gauche du dispositif britannique). Direction de la sortie, positions des unités de l'Axe et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Dates : 27 mai – 11 juin (encadré de Wikipédia) ou 26 mai – 10 juin (Grand'Combe) ; le texte parle de « seize jours ».
+  - Direction et tracé de la sortie, positions de l'Axe autour du point d'appui : non donnés par les sources lues ; schéma libre.
+  - Effectifs et pertes : chiffres différents entre le texte et l'encadré de Wikipédia, et avec Universalis.
+  - Portée de la résistance : Playfair et Churchill lui donnent un rôle important ; l'historien Benoît Rondeau la nuance (Wikipédia).
+  - La chronologie de la page Larousse date aussi la résistance du « 7 février » 1942, en contradiction avec sa propre notice ; non retenu.
+- **Ouvrages de référence non consultés directement** : Pierre Kœnig, Bir Hakeim, 10 juin 1942, Laffont, 1971 (cité par Wikipédia) ; Benoît Rondeau, Afrikakorps, Tallandier, 2013 (cité par Wikipédia)
+
 ### Débarquement de Normandie (6 juin 1944)
 
 - **Lieu** : Côtes du Calvados et de la Manche (Cotentin), Normandie — [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie), [Jean-Luc Leleu (CNRS), « Débarquement et bataille de Normandie : le 6 juin », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/debarquement-et-bataille-de-normandie/7-le-6-juin/)
@@ -1301,10 +1416,30 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Pertes : l'estimation initiale (10 000 pertes, 2 500 tués) a été revue à la hausse (Wikipédia).
 - **Ouvrages de référence non consultés directement** : Histoire officielle britannique (citée par Wikipédia pour les effectifs)
 
-### Cases sans source (lots 1 et 2)
+### Bataille de Diên Biên Phu (13 mars – 7 mai 1954)
 
-- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 13 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
+- **Lieu** : Cuvette de Diên Biên Phu, haut Tonkin, Viêt Nam — [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu), [« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476)
+- **Camps** : [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu), [« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476), [Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/)
+- **Résumé** : [Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/), [« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476), [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu)
+- **Étape 1, L'opération Castor** : [« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476), [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu)
+- **Étape 2, 13 mars 1954 : Béatrice tombe** : [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu), [Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/)
+- **Étape 3, Gabrielle, puis la piste** : [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu)
+- **Étape 4, La bataille des collines** : [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu), [Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/)
+- **Étape 5, 7 mai 1954** : [Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/), [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu), [« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476)
+- **Effectifs** : [« bataille de Diên Biên Phu, novembre 1953-mai 1954 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu/116476), [Pascal Le Pautremat (docteur en histoire), « Diên Biên Phu (bataille de) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/dien-bien-phu-bataille-de/), [« Bataille de Diên Biên Phu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu)
+- **Tracé tactique** : D'après l'article Wikipédia (piste nord-sud parallèle à la Nam Youm ; Gabrielle au nord, Béatrice au nord-est, Dominique à l'est de la rivière, Éliane au sud-est, Isabelle à 5 km au sud) et l'article de Pascal Le Pautremat (Universalis : artillerie sur les collines voisines). Distances, contours et positions viêt-minh : reconstitution libre à partir des sources textuelles. Anne-Marie, Huguette et Claudine ne sont pas dessinés, pour la lisibilité.
+- **Non cartographié ou incertain** :
+  - Pertes et effectifs : chiffres incohérents entre Wikipédia (tableau sans en-têtes), le Larousse et Universalis.
+  - Points d'appui : orientations reprises de Wikipédia, mais contours, distances et positions viêt-minh sont schématiques ; Anne-Marie, Huguette et Claudine ne sont pas dessinés.
+  - Rôle de l'état-major dans la sous-estimation de l'artillerie viêt-minh et refus américain d'intervenir : débattus, non représentés.
+- **Ouvrages de référence non consultés directement** : Bernard Fall, Dien Bien Phu, un coin d'enfer (cité par Wikipédia) ; Võ Nguyên Giáp, Mémoires 1946-1954 (cité par Wikipédia) ; Pierre Pellissier, Diên Biên Phu (cité par Wikipédia)
+
+### Cases sans source (lots 1 à 3)
+
+- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 20 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
 - **Lignes de front de Verdun et de la Somme** : approximatives, aucune carte de référence consultée.
+- **Emplacements discutés** : camps romains de Gergovie par rapport au plateau, camp français de Castillon (deux hypothèses), direction de la sortie de Bir Hakeim : non donnés ou non tranchés par les sources lues, schémas libres.
+- **Diên Biên Phu** : seuls les points d'appui orientés par Wikipédia sont dessinés (Gabrielle, Béatrice, Dominique, Éliane, Isabelle) ; Anne-Marie, Huguette et Claudine sont omis pour la lisibilité.
 - **Noms des rivières d'Alésia, du ruisseau d'Austerlitz, butte du Santon** : absents des sources lues, donc non nommés.
 - **Effectifs** : seuls les chiffres des sources sont donnés, avec leurs incertitudes ; les unités du schéma ne sont pas à l'échelle.
 - **Fond de carte** : Natural Earth 1:50m (domaine public), via le paquet world-atlas.
