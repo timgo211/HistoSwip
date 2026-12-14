@@ -45,6 +45,7 @@ export const extraUrls = [
   ["corseDep", "Corse (département)", "Corse_(d%C3%A9partement)"],
   ["citadelleBastia", "Citadelle de Bastia", "Citadelle_de_Bastia"],
   ["calvi1794", "Siège de Calvi (1794)", "Si%C3%A8ge_de_Calvi"],
+  ["decret90201", "Décret n° 90-201 du 27 février 1990 portant changement de nom de département, Légifrance", "", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000707929"],
 ];
 export const depts = {
 "22": { cards: [
@@ -55,6 +56,7 @@ export const depts = {
   Q("d22-5", "sword", "Quelle première se déroule à Saint-Brieuc en 1592 ?", ["La première bataille rangée des guerres de la Ligue", "Le premier procès de sorcellerie breton", "La première foire aux chevaux", "Le premier parlement de Bretagne"], 0, "En 1592, Saint-Brieuc devient le lieu de la première bataille rangée des guerres de la Ligue.", "stBrieuc"),
   R("d22-6", "radio", "1962", "Le radôme de Pleumeur-Bodou", "En 1962, le centre de Pleumeur-Bodou et son radôme réalisent la première transmission télévisée en mondovision via le satellite Telstar.", "pleumeur"),
   Q("d22-7", "radio", "Que devient le site de Pleumeur-Bodou après sa fermeture progressive (1999-2003) ?", ["Une base militaire", "Un musée, la Cité des Télécoms", "Un observatoire", "Une centrale solaire"], 1, "Le radôme et l'antenne cornet sont classés monuments historiques en 2000 ; le site est transformé en musée, la Cité des Télécoms.", "pleumeur"),
+  R("d22-8", "ballot", "27 février 1990", "Des Côtes-du-Nord aux Côtes-d'Armor", "Par le décret n° 90-201 du 27 février 1990, le département des Côtes-du-Nord prend le nom de Côtes-d'Armor, après une délibération du conseil général du 22 janvier 1988.", "decret90201"),
 ]},
 "29": { cards: [
   R("d29-1", "chain", "1749-1858", "Le bagne de Brest", "Le bagne de Brest fonctionne de 1749 à 1858. Il pouvait loger 3 700 forçats et en a accueilli près de 60 000 en un siècle.", "bagneBrest"),

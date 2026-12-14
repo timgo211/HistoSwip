@@ -6,8 +6,8 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 - **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
-- **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 10 cartes chacun) et 5 territoires d'outre-mer, soit 771 cartes, dont 397 quiz.
-- Au total, 899 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 10 cartes chacun) et 5 territoires d'outre-mer, soit 775 cartes, dont 398 quiz.
+- Au total, 903 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
 ### Format des données (`data/main.json`)

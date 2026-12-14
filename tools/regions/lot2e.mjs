@@ -21,6 +21,7 @@ export const extraUrls = [
   ["h81", "Histoire du Tarn", "Histoire_du_Tarn"],
   ["h82", "Histoire du Tarn-et-Garonne", "Histoire_du_Tarn-et-Garonne"],
   ["siegeMontauban", "Siège de Montauban", "Si%C3%A8ge_de_Montauban"],
+  ["herodoteGevaudan", "« 30 juin 1764 : la Bête du Gévaudan fait sa première victime », Hérodote", "", "https://www.herodote.net/30_juin_1764-evenement-17640630.php"],
 ];
 export const depts = {
 "09": { cards: [
@@ -70,6 +71,7 @@ export const depts = {
   Q("d32-4", "ballot", "Quel nom porte d'abord le département du Gers ?", ["Département de Gascogne", "Département d'Armagnac", "Département d'Auch", "Département de la Baïse"], 1, "Le Gers porte initialement le nom de département d'Armagnac.", "d32"),
   Q("d32-5", "ballot", "Quel canton le Gers perd-il en 1808, au profit du Tarn-et-Garonne ?", ["Lectoure", "Lavit", "Nogaro", "Condom"], 1, "En 1808, le département est amputé du canton de Lavit, qui sert à créer le Tarn-et-Garonne.", "d32"),
   R("d32-6", "ballot", "1790", "Six districts", "Le Gers est divisé en six districts : Auch, Condom, Lectoure, L'Isle-Jourdain, Mirande et Nogaro.", "d32"),
+  Q("d32-7", "crown", "Quel roi déclare en 1481 l'Armagnac réuni à la couronne, après la mort de Jean V ?", ["Louis XI", "Charles VIII", "François Ier", "Henri IV"], 0, "Après la mort de Jean V (1473), Louis XI déclare en 1481 l'Armagnac réuni à la couronne. Charles VIII le rend ensuite à Charles Ier, frère de Jean V ; la réunion définitive vient avec l'avènement d'Henri IV en 1589.", "armagnac"),
 ]},
 "34": { cards: [
   R("d34-1", "bell", "804", "Saint-Guilhem-le-Désert", "En 804 débute la construction de l'abbaye de Saint-Guilhem-le-Désert.", "c34"),
@@ -89,7 +91,7 @@ export const depts = {
 ]},
 "48": { cards: [
   R("d48-1", "skull", "30 juin 1764", "La première victime", "Le 30 juin 1764, Jeanne Boulet, âgée de quatorze ans, est tuée près de Langogne : c'est la première victime attribuée à la Bête du Gévaudan.", "beteGevaudan"),
-  Q("d48-2", "skull", "Combien de personnes tuées les documents officiels attribuent-ils à la Bête du Gévaudan ?", ["Une dizaine", "Un peu plus de 80", "Environ 300", "Plus de 1 000"], 1, "Les documents qualifiés d'officiels font état d'un peu plus de 80 personnes tuées.", "beteGevaudan"),
+  Q("d48-2", "skull", "Combien de décès attribue-t-on à la Bête du Gévaudan, en trois ans ?", ["Une dizaine", "Entre 80 et 100", "Environ 300", "Plus de 1 000"], 1, "On attribue à la Bête du Gévaudan entre 80 et 100 décès en trois ans. Les bilans varient selon les sources.", "herodoteGevaudan"),
   Q("d48-3", "sword", "Qui abat l'animal à la Sogne d'Auvers, après quoi les attaques cessent ?", ["François Antoine", "Jean Chastel", "Le capitaine Duhamel", "Louis XV"], 1, "Jean Chastel abat l'animal à la Sogne d'Auvers ; les attaques en Gévaudan cessent ensuite définitivement.", "beteGevaudan"),
   R("d48-4", "bell", "Ancien Régime", "Mende, capitale du Gévaudan", "Mende, chef-lieu de la Lozère, est siège épiscopal et était la capitale du Gévaudan.", "h48"),
   Q("d48-5", "cockade", "Combien de bataillons de volontaires nationaux la Lozère fournit-elle de 1791 à 1793 ?", ["2", "5", "10", "11"], 0, "De 1791 à 1793, les 7 districts du département fournissent 2 bataillons de volontaires nationaux.", "h48"),
@@ -104,7 +106,7 @@ export const depts = {
   R("d65-6", "cockade", "1791-1793", "Cinq bataillons", "De 1791 à 1793, les cinq districts du département fournissent cinq bataillons de volontaires nationaux.", "h65"),
 ]},
 "66": { cards: [
-  R("d66-1", "biface", "−400 000", "L'Homme de Tautavel", "L'Homme de Tautavel, vers −400 000, est présenté comme le premier Européen.", "h66"),
+  R("d66-1", "biface", "Vers 450 000 ans", "L'Homme de Tautavel", "Dans la caune de l'Arago, à Tautavel, un crâne humain daté d'environ 450 000 ans est mis au jour en 1971 (datation communément admise ; les estimations varient selon les auteurs).", "tautavel"),
   Q("d66-2", "bell", "Quelle abbaye est fondée en 879 ?", ["Saint-Martin-du-Canigou", "Saint-Michel de Cuxa", "Sainte-Marie d'Arles-sur-Tech", "Saint-Génis-des-Fontaines"], 1, "L'abbaye Saint-Michel de Cuxa est fondée en 879.", "h66"),
   Q("d66-3", "crown", "Quel royaume Jacques II établit-il en 1262 ?", ["Le royaume de Majorque", "Le royaume de Navarre", "Le royaume d'Aragon", "Le royaume de Valence"], 0, "Le royaume de Majorque est établi par Jacques II, fils de Jacques Ier d'Aragon, en 1262 ; il est annexé en 1344.", "h66"),
   R("d66-4", "tower", "1642", "Perpignan prise", "En 1642, pendant la guerre de Trente Ans, Perpignan est assiégée et prise.", "h66"),
