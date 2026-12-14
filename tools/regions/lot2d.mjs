@@ -1,5 +1,5 @@
 // Lot 2D : Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur.
-// Livré partiellement : 79 et 13 restent vides (sources insuffisantes ou inaccessibles).
+// 79 et 13 ajoutés après les corrections de Tim (14/12/2026).
 const R = (id, icon, date, title, text, source) => ({ type: "recit", id, icon, date, title, text, source });
 const Q = (id, icon, question, choices, answer, explanation, source) => ({ type: "quiz", id, icon, question, choices, answer, explanation, source });
 export const extraUrls = [
@@ -19,6 +19,14 @@ export const extraUrls = [
   ["h05", "Histoire des Hautes-Alpes", "Histoire_des_Hautes-Alpes"],
   ["h06", "Histoire des Alpes-Maritimes", "Histoire_des_Alpes-Maritimes"],
   ["h83", "Histoire du Var", "Histoire_du_Var"],
+  ["en79", "Deux-Sèvres (English Wikipedia)", "", "https://en.wikipedia.org/wiki/Deux-S%C3%A8vres"],
+  ["d79", "Deux-Sèvres", "Deux-S%C3%A8vres"],
+  ["mauze", "Mauzé-sur-le-Mignon", "Mauz%C3%A9-sur-le-Mignon"],
+  ["en86", "Vienne (department) (English Wikipedia)", "", "https://en.wikipedia.org/wiki/Vienne_(department)"],
+  ["aups1851", "Paul Maurel, « L'insurrection dans le Var contre le coup d'État du 2 décembre 1851 », Association 1851", "", "https://1851.fr/auteurs/maurel/"],
+  ["peste1720", "Peste de Marseille (1720)", "Peste_de_Marseille_(1720)"],
+  ["elyseeMarseillaise", "« La Marseillaise by Rouget de Lisle », présidence de la République (elysee.fr)", "", "https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle"],
+  ["lambesc", "« Répression du maquis de Sainte-Anne, 12 juin 1944 », Musée de la Résistance en ligne", "", "https://museedelaresistanceenligne.org/media7676-Rpression-du-maquis-de-Sainte-Anne-12-juin-1944"],
 ];
 export const depts = {
 "16": { cards: [
@@ -97,9 +105,10 @@ export const depts = {
   R("d86-1", "ballot", "1790", "Le Loudunais dans la Vienne", "En 1790, le Loudunais est rattaché au nouveau département de la Vienne.", "h86"),
   Q("d86-2", "cockade", "Combien de bataillons de volontaires nationaux la Vienne fournit-elle de 1791 à 1793 ?", ["2", "5", "10", "20"], 1, "De 1791 à 1793, les six districts du département fournissent 5 bataillons de volontaires nationaux.", "h86"),
   Q("d86-3", "ballot", "Quels arrondissements de la Vienne sont supprimés en 1926 ?", ["Loudun et Civray", "Châtellerault et Montmorillon", "Poitiers et Loudun", "Civray et Montmorillon"], 0, "En 1926, les arrondissements de Loudun et de Civray sont supprimés.", "h86"),
-  R("d86-4", "banner", "1940", "Coupée en deux", "Après l'armistice de 1940, le département de la Vienne est coupé en deux par la ligne de démarcation.", "h86"),
+  R("d86-4", "banner", "Juin 1940", "Coupée en deux", "Après l'armistice de juin 1940, le département de la Vienne est coupé en deux par la ligne de démarcation.", "h86"),
   Q("d86-5", "chain", "Combien d'hommes de la Vienne le STO astreint-il environ au travail en Allemagne en 1943 ?", ["400", "4 000", "40 000", "100 000"], 1, "En 1943, le STO impose à environ 4 000 hommes des classes 41, 42 et 43 de travailler en Allemagne.", "h86"),
   R("d86-6", "radio", "1942-1944", "Lise de Baissac", "De 1942 à 1944, Lise de Baissac agit dans la Vienne comme agent de liaison avec Londres.", "h86"),
+  Q("d86-7", "ballot", "De quelles anciennes provinces la Vienne est-elle formée le 4 mars 1790 ?", ["Poitou, Touraine et Berry", "Poitou seul", "Anjou et Maine", "Saintonge et Angoumois"], 0, "Créée le 4 mars 1790, la Vienne est formée de parties des anciennes provinces du Poitou, de la Touraine et du Berry.", "en86"),
 ]},
 "87": { cards: [
   R("d87-1", "bell", "1095", "La croisade prêchée à Limoges", "Le pape Urbain II vient prêcher la première croisade à Limoges en 1095.", "h87"),
@@ -148,5 +157,24 @@ export const depts = {
   Q("d83-4", "ballot", "Quel arrondissement le Var perd-il en 1860 au profit des Alpes-Maritimes ?", ["Toulon", "Brignoles", "Grasse", "Draguignan"], 2, "En 1860, la création des Alpes-Maritimes prend au Var l'arrondissement de Grasse.", "h83"),
   Q("d83-5", "skull", "Quel homme politique se fait connaître lors de l'épidémie de choléra de Toulon, en 1884 ?", ["Jean Jaurès", "Georges Clemenceau", "Léon Gambetta", "Jules Ferry"], 1, "Lors de l'épidémie de choléra de 1884 à Toulon, Georges Clemenceau se fait connaître ; il est ensuite député du Var de 1888 à 1893.", "h83"),
   R("d83-6", "train", "1859", "Le rail à Toulon", "Le chemin de fer parvient à Toulon en 1859.", "h83"),
+  R("d83-7", "ballot", "1793", "Toulon puis Draguignan", "Toulon est d'abord le chef-lieu du Var. Il en est privé en 1793, en punition de la livraison de la ville aux Britanniques ; Draguignan devient chef-lieu en 1797.", "h83"),
+  Q("d83-8", "banner", "Où l'insurrection varoise contre le coup d'État de 1851 est-elle vaincue, le 10 décembre ?", ["À Aups", "À Draguignan", "À Toulon", "À Brignoles"], 0, "Le 10 décembre 1851 au matin, la colonne insurgée est surprise à Aups par les fantassins amenés par le préfet : l'insurrection est vaincue.", "aups1851"),
+]},
+"79": { cards: [
+  R("d79-1", "ballot", "4 mars 1790", "Naissance des Deux-Sèvres", "Les Deux-Sèvres sont l'un des 83 départements créés le 4 mars 1790, pendant la Révolution française.", "en79"),
+  Q("d79-2", "crown", "De quelle ancienne province le territoire des Deux-Sèvres faisait-il partie ?", ["Le Poitou", "L'Anjou", "La Saintonge", "Le Limousin"], 0, "Le territoire des Deux-Sèvres faisait partie de l'ancienne province du Poitou.", "en79"),
+  R("d79-3", "boat", "1799-1838", "René Caillié", "L'explorateur René Caillié (1799-1838) est né à Mauzé-sur-le-Mignon.", "mauze"),
+  Q("d79-4", "boat", "Pour quel exploit René Caillié, né à Mauzé-sur-le-Mignon, est-il connu ?", ["Premier Occidental revenu de Tombouctou", "Premier à remonter le Nil", "Premier tour du monde en ballon", "Découverte des sources du Niger"], 0, "René Caillié est connu pour avoir été le premier Occidental à revenir de Tombouctou.", "mauze"),
+  Q("d79-5", "ballot", "Que décident en 1973 les habitants du Puy-Saint-Bonnet ?", ["Quitter les Deux-Sèvres pour le Maine-et-Loire", "Fusionner avec Niort", "Créer un parc naturel", "Rejoindre la Vendée"], 0, "En 1973, les habitants du Puy-Saint-Bonnet décident de quitter les Deux-Sèvres pour rejoindre le Maine-et-Loire.", "d79"),
+  R("d79-6", "ballot", "1823", "Saint-Pierre-des-Échaubrognes", "Saint-Pierre-des-Échaubrognes, aujourd'hui dans les Deux-Sèvres, était une commune de Maine-et-Loire jusqu'en 1823.", "d79"),
+]},
+"13": { cards: [
+  R("d13-1", "skull", "1720", "La peste de Marseille", "En 1720, la peste arrive à Marseille avec le Grand-Saint-Antoine, navire venu du Proche-Orient, puis gagne la Provence.", "peste1720"),
+  Q("d13-2", "skull", "Combien de morts la peste de 1720 fait-elle à Marseille ?", ["Environ 3 000", "Entre 30 000 et 40 000", "Plus de 100 000", "Environ 400"], 1, "La peste fait entre 30 000 et 40 000 morts à Marseille, sur 80 000 à 90 000 habitants, et entre 90 000 et 120 000 en Provence.", "peste1720"),
+  Q("d13-3", "bell", "Quel évêque de Marseille se distingue en secourant les malades de la peste de 1720 ?", ["Mgr de Belsunce", "Mgr de Juigné", "Mgr Dupanloup", "Mgr de Quélen"], 0, "L'évêque de Marseille, Mgr de Belsunce, se signale par son zèle et son dévouement à secourir les malades.", "peste1720"),
+  R("d13-4", "cockade", "10 août 1792", "Les volontaires marseillais", "Composé à Strasbourg dans la nuit du 25 au 26 avril 1792 sous le titre « Chant de guerre pour l'armée du Rhin », l'hymne est chanté par les volontaires de Marseille lors de l'insurrection des Tuileries, le 10 août 1792.", "elyseeMarseillaise"),
+  Q("d13-5", "cockade", "Quel était le titre d'origine de La Marseillaise ?", ["Chant de guerre pour l'armée du Rhin", "Hymne des Marseillais", "Chant du départ", "Ça ira"], 0, "Rouget de Lisle compose à Strasbourg le « Chant de guerre pour l'armée du Rhin », chanté ensuite par les volontaires de Marseille ; il est déclaré hymne national le 14 juillet 1795.", "elyseeMarseillaise"),
+  R("d13-6", "banner", "12 juin 1944", "Le maquis de Sainte-Anne", "Le 12 juin 1944, les troupes allemandes attaquent le maquis de Sainte-Anne, dans la chaîne des Côtes, autour de Lambesc, La Roque-d'Anthéron et Charleval.", "lambesc"),
+  Q("d13-7", "banner", "Quel bilan le sous-préfet donne-t-il de la répression dans la chaîne des Côtes en juin 1944 ?", ["85 victimes, dont 28 fusillées au Fenouillet", "12 victimes", "300 victimes", "Aucune victime"], 0, "Selon le sous-préfet, le bilan s'élève à 85 victimes, dont 28 fusillées au Fenouillet ; ce décompte est incomplet.", "lambesc"),
 ]},
 };

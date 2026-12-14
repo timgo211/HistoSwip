@@ -68,6 +68,10 @@
    "label": "« Armistice du 11 novembre 1918 », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918"
   },
+  "aups1851": {
+   "label": "Paul Maurel, « L'insurrection dans le Var contre le coup d'État du 2 décembre 1851 », Association 1851",
+   "url": "https://1851.fr/auteurs/maurel/"
+  },
   "avaricum": {
    "label": "« Siège d'Avaricum », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Avaricum"
@@ -224,6 +228,10 @@
    "label": "« Abbaye de Cîteaux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux"
   },
+  "clairvaux": {
+   "label": "Histoire de Clairvaux",
+   "url": "https://www.abbayedeclairvaux.com/presentation-de-clairvaux/histoire-de-clairvaux/"
+  },
   "clermont1095": {
    "label": "« Concile de Clermont », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Concile_de_Clermont"
@@ -324,6 +332,10 @@
    "label": "« Seine-Maritime », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure"
   },
+  "d79": {
+   "label": "« Deux-Sèvres », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Deux-S%C3%A8vres"
+  },
   "d91": {
    "label": "« Essonne (département) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Essonne_(d%C3%A9partement)"
@@ -355,6 +367,18 @@
   "edouardMichelin": {
    "label": "« Édouard Michelin (1859-1940) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Michelin_(1859-1940)"
+  },
+  "elyseeMarseillaise": {
+   "label": "« La Marseillaise by Rouget de Lisle », présidence de la République (elysee.fr)",
+   "url": "https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle"
+  },
+  "en79": {
+   "label": "Deux-Sèvres (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Deux-S%C3%A8vres"
+  },
+  "en86": {
+   "label": "Vienne (department) (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vienne_(department)"
   },
   "expo1889": {
    "label": "« Exposition universelle de 1889 », Wikipédia (fr)",
@@ -780,6 +804,10 @@
    "label": "« Siège de La Rochelle (1627-1628) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_La_Rochelle_(1627-1628)"
   },
+  "lambesc": {
+   "label": "« Répression du maquis de Sainte-Anne, 12 juin 1944 », Musée de la Résistance en ligne",
+   "url": "https://museedelaresistanceenligne.org/media7676-Rpression-du-maquis-de-Sainte-Anne-12-juin-1944"
+  },
   "lascaux": {
    "label": "« Grotte de Lascaux », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
@@ -792,6 +820,10 @@
    "label": "« Libération de Paris », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris"
   },
+  "loi1946": {
+   "label": "Loi n° 46-451 du 19 mars 1946 (texte), Université de Perpignan, « La France d'outre-mer »",
+   "url": "https://mjp.univ-perp.fr/france/loi1946-451.htm"
+  },
   "lourdes": {
    "label": "« Apparitions mariales de Lourdes », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes"
@@ -803,6 +835,10 @@
   "lyonAntique": {
    "label": "« Lyon pendant l'Antiquité », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Lyon_pendant_l'Antiquit%C3%A9"
+  },
+  "mai1871": {
+   "label": "« Mai 1871 », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Mai_1871"
   },
   "mairesBordeaux": {
    "label": "« Liste des maires de Bordeaux », Wikipédia (fr)",
@@ -831,6 +867,10 @@
   "martinTours": {
    "label": "« Martin de Tours », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Martin_de_Tours"
+  },
+  "mauze": {
+   "label": "« Mauzé-sur-le-Mignon », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Mauz%C3%A9-sur-le-Mignon"
   },
   "mineLimousin": {
    "label": "« Industrie minière en Limousin », Wikipédia (fr)",
@@ -928,9 +968,17 @@
    "label": "« Maison de Louis Pasteur à Dole », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Maison_de_Louis_Pasteur_%C3%A0_Dole"
   },
+  "pelee": {
+   "label": "« 8 mai 1902 : éruption de la montagne Pelée », Herodote.net",
+   "url": "https://www.herodote.net/8_mai_1902-evenement-19020508.php"
+  },
   "perret": {
    "label": "« Centre-ville reconstruit du Havre », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Centre-ville_reconstruit_du_Havre"
+  },
+  "peste1720": {
+   "label": "« Peste de Marseille (1720) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)"
   },
   "pilat": {
    "label": "« Dune du Pilat », Wikipédia (fr)",
@@ -979,6 +1027,10 @@
   "rance": {
    "label": "« Usine marémotrice de la Rance », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance"
+  },
+  "retro1794": {
+   "label": "« 1794 : première abolition de l'esclavage », RetroNews (BnF)",
+   "url": "https://www.retronews.fr/colonies/long-format/2018/03/14/1794-premiere-abolition-de-lesclavage"
   },
   "revLoire": {
    "label": "« Révolution française dans la Loire », Wikipédia (fr)",
@@ -4623,6 +4675,30 @@
        "answer": 1,
        "explanation": "Le 26 août 1944, Troyes est délivrée par les troupes du général Patton.",
        "source": "h10"
+      },
+      {
+       "type": "recit",
+       "id": "d10-7",
+       "icon": "bell",
+       "date": "1115",
+       "title": "La fondation de Clairvaux",
+       "text": "Saint Bernard fonde l'abbaye de Clairvaux en 1115 (date précise non établie ; le 25 juin relève de la tradition).",
+       "source": "clairvaux"
+      },
+      {
+       "type": "quiz",
+       "id": "d10-8",
+       "icon": "bell",
+       "question": "Qui fonde l'abbaye de Clairvaux en 1115 ?",
+       "choices": [
+        "Saint Bernard",
+        "Robert de Molesme",
+        "Saint Benoît",
+        "Pierre le Vénérable"
+       ],
+       "answer": 0,
+       "explanation": "L'abbaye de Clairvaux est fondée par saint Bernard en 1115.",
+       "source": "clairvaux"
       }
      ]
     },
@@ -5072,7 +5148,7 @@
        "type": "recit",
        "id": "d67-5",
        "icon": "scroll",
-       "date": "Traité de Francfort",
+       "date": "10 mai 1871",
        "title": "Le Bas-Rhin allemand",
        "text": "Le traité de Francfort, qui suit la guerre de 1870, attribue la totalité du département du Bas-Rhin à l'Empire allemand.",
        "source": "h67"
@@ -5091,6 +5167,21 @@
        "answer": 0,
        "explanation": "La Moselle, le Bas-Rhin et le Haut-Rhin sont annexés de fait par le régime nazi entre 1940 et 1944.",
        "source": "h54"
+      },
+      {
+       "type": "quiz",
+       "id": "d67-7",
+       "icon": "scroll",
+       "question": "Signé le 10 mai 1871, le traité de Francfort est ratifié par l'Assemblée nationale à Versailles. Quand ?",
+       "choices": [
+        "Le 18 mai 1871",
+        "Le 28 janvier 1871",
+        "Le 1er mars 1871",
+        "Le 28 juin 1919"
+       ],
+       "answer": 0,
+       "explanation": "Le 18 mai 1871, l'Assemblée nationale, réunie à Versailles, ratifie le traité de Francfort, qui met fin à la guerre franco-prussienne et enlève à la France l'Alsace et une partie de la Lorraine.",
+       "source": "mai1871"
       }
      ]
     },
@@ -8033,7 +8124,80 @@
     {
      "code": "79",
      "name": "Deux-Sèvres",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d79-1",
+       "icon": "ballot",
+       "date": "4 mars 1790",
+       "title": "Naissance des Deux-Sèvres",
+       "text": "Les Deux-Sèvres sont l'un des 83 départements créés le 4 mars 1790, pendant la Révolution française.",
+       "source": "en79"
+      },
+      {
+       "type": "quiz",
+       "id": "d79-2",
+       "icon": "crown",
+       "question": "De quelle ancienne province le territoire des Deux-Sèvres faisait-il partie ?",
+       "choices": [
+        "Le Poitou",
+        "L'Anjou",
+        "La Saintonge",
+        "Le Limousin"
+       ],
+       "answer": 0,
+       "explanation": "Le territoire des Deux-Sèvres faisait partie de l'ancienne province du Poitou.",
+       "source": "en79"
+      },
+      {
+       "type": "recit",
+       "id": "d79-3",
+       "icon": "boat",
+       "date": "1799-1838",
+       "title": "René Caillié",
+       "text": "L'explorateur René Caillié (1799-1838) est né à Mauzé-sur-le-Mignon.",
+       "source": "mauze"
+      },
+      {
+       "type": "quiz",
+       "id": "d79-4",
+       "icon": "boat",
+       "question": "Pour quel exploit René Caillié, né à Mauzé-sur-le-Mignon, est-il connu ?",
+       "choices": [
+        "Premier Occidental revenu de Tombouctou",
+        "Premier à remonter le Nil",
+        "Premier tour du monde en ballon",
+        "Découverte des sources du Niger"
+       ],
+       "answer": 0,
+       "explanation": "René Caillié est connu pour avoir été le premier Occidental à revenir de Tombouctou.",
+       "source": "mauze"
+      },
+      {
+       "type": "quiz",
+       "id": "d79-5",
+       "icon": "ballot",
+       "question": "Que décident en 1973 les habitants du Puy-Saint-Bonnet ?",
+       "choices": [
+        "Quitter les Deux-Sèvres pour le Maine-et-Loire",
+        "Fusionner avec Niort",
+        "Créer un parc naturel",
+        "Rejoindre la Vendée"
+       ],
+       "answer": 0,
+       "explanation": "En 1973, les habitants du Puy-Saint-Bonnet décident de quitter les Deux-Sèvres pour rejoindre le Maine-et-Loire.",
+       "source": "d79"
+      },
+      {
+       "type": "recit",
+       "id": "d79-6",
+       "icon": "ballot",
+       "date": "1823",
+       "title": "Saint-Pierre-des-Échaubrognes",
+       "text": "Saint-Pierre-des-Échaubrognes, aujourd'hui dans les Deux-Sèvres, était une commune de Maine-et-Loire jusqu'en 1823.",
+       "source": "d79"
+      }
+     ]
     },
     {
      "code": "86",
@@ -8082,9 +8246,9 @@
        "type": "recit",
        "id": "d86-4",
        "icon": "banner",
-       "date": "1940",
+       "date": "Juin 1940",
        "title": "Coupée en deux",
-       "text": "Après l'armistice de 1940, le département de la Vienne est coupé en deux par la ligne de démarcation.",
+       "text": "Après l'armistice de juin 1940, le département de la Vienne est coupé en deux par la ligne de démarcation.",
        "source": "h86"
       },
       {
@@ -8110,6 +8274,21 @@
        "title": "Lise de Baissac",
        "text": "De 1942 à 1944, Lise de Baissac agit dans la Vienne comme agent de liaison avec Londres.",
        "source": "h86"
+      },
+      {
+       "type": "quiz",
+       "id": "d86-7",
+       "icon": "ballot",
+       "question": "De quelles anciennes provinces la Vienne est-elle formée le 4 mars 1790 ?",
+       "choices": [
+        "Poitou, Touraine et Berry",
+        "Poitou seul",
+        "Anjou et Maine",
+        "Saintonge et Angoumois"
+       ],
+       "answer": 0,
+       "explanation": "Créée le 4 mars 1790, la Vienne est formée de parties des anciennes provinces du Poitou, de la Touraine et du Berry.",
+       "source": "en86"
       }
      ]
     },
@@ -10231,7 +10410,95 @@
     {
      "code": "13",
      "name": "Bouches-du-Rhône",
-     "cards": []
+     "cards": [
+      {
+       "type": "recit",
+       "id": "d13-1",
+       "icon": "skull",
+       "date": "1720",
+       "title": "La peste de Marseille",
+       "text": "En 1720, la peste arrive à Marseille avec le Grand-Saint-Antoine, navire venu du Proche-Orient, puis gagne la Provence.",
+       "source": "peste1720"
+      },
+      {
+       "type": "quiz",
+       "id": "d13-2",
+       "icon": "skull",
+       "question": "Combien de morts la peste de 1720 fait-elle à Marseille ?",
+       "choices": [
+        "Environ 3 000",
+        "Entre 30 000 et 40 000",
+        "Plus de 100 000",
+        "Environ 400"
+       ],
+       "answer": 1,
+       "explanation": "La peste fait entre 30 000 et 40 000 morts à Marseille, sur 80 000 à 90 000 habitants, et entre 90 000 et 120 000 en Provence.",
+       "source": "peste1720"
+      },
+      {
+       "type": "quiz",
+       "id": "d13-3",
+       "icon": "bell",
+       "question": "Quel évêque de Marseille se distingue en secourant les malades de la peste de 1720 ?",
+       "choices": [
+        "Mgr de Belsunce",
+        "Mgr de Juigné",
+        "Mgr Dupanloup",
+        "Mgr de Quélen"
+       ],
+       "answer": 0,
+       "explanation": "L'évêque de Marseille, Mgr de Belsunce, se signale par son zèle et son dévouement à secourir les malades.",
+       "source": "peste1720"
+      },
+      {
+       "type": "recit",
+       "id": "d13-4",
+       "icon": "cockade",
+       "date": "10 août 1792",
+       "title": "Les volontaires marseillais",
+       "text": "Composé à Strasbourg dans la nuit du 25 au 26 avril 1792 sous le titre « Chant de guerre pour l'armée du Rhin », l'hymne est chanté par les volontaires de Marseille lors de l'insurrection des Tuileries, le 10 août 1792.",
+       "source": "elyseeMarseillaise"
+      },
+      {
+       "type": "quiz",
+       "id": "d13-5",
+       "icon": "cockade",
+       "question": "Quel était le titre d'origine de La Marseillaise ?",
+       "choices": [
+        "Chant de guerre pour l'armée du Rhin",
+        "Hymne des Marseillais",
+        "Chant du départ",
+        "Ça ira"
+       ],
+       "answer": 0,
+       "explanation": "Rouget de Lisle compose à Strasbourg le « Chant de guerre pour l'armée du Rhin », chanté ensuite par les volontaires de Marseille ; il est déclaré hymne national le 14 juillet 1795.",
+       "source": "elyseeMarseillaise"
+      },
+      {
+       "type": "recit",
+       "id": "d13-6",
+       "icon": "banner",
+       "date": "12 juin 1944",
+       "title": "Le maquis de Sainte-Anne",
+       "text": "Le 12 juin 1944, les troupes allemandes attaquent le maquis de Sainte-Anne, dans la chaîne des Côtes, autour de Lambesc, La Roque-d'Anthéron et Charleval.",
+       "source": "lambesc"
+      },
+      {
+       "type": "quiz",
+       "id": "d13-7",
+       "icon": "banner",
+       "question": "Quel bilan le sous-préfet donne-t-il de la répression dans la chaîne des Côtes en juin 1944 ?",
+       "choices": [
+        "85 victimes, dont 28 fusillées au Fenouillet",
+        "12 victimes",
+        "300 victimes",
+        "Aucune victime"
+       ],
+       "answer": 0,
+       "explanation": "Selon le sous-préfet, le bilan s'élève à 85 victimes, dont 28 fusillées au Fenouillet ; ce décompte est incomplet.",
+       "source": "lambesc"
+      }
+     ]
     },
     {
      "code": "83",
@@ -10308,6 +10575,30 @@
        "title": "Le rail à Toulon",
        "text": "Le chemin de fer parvient à Toulon en 1859.",
        "source": "h83"
+      },
+      {
+       "type": "recit",
+       "id": "d83-7",
+       "icon": "ballot",
+       "date": "1793",
+       "title": "Toulon puis Draguignan",
+       "text": "Toulon est d'abord le chef-lieu du Var. Il en est privé en 1793, en punition de la livraison de la ville aux Britanniques ; Draguignan devient chef-lieu en 1797.",
+       "source": "h83"
+      },
+      {
+       "type": "quiz",
+       "id": "d83-8",
+       "icon": "banner",
+       "question": "Où l'insurrection varoise contre le coup d'État de 1851 est-elle vaincue, le 10 décembre ?",
+       "choices": [
+        "À Aups",
+        "À Draguignan",
+        "À Toulon",
+        "À Brignoles"
+       ],
+       "answer": 0,
+       "explanation": "Le 10 décembre 1851 au matin, la colonne insurgée est surprise à Aups par les fantassins amenés par le préfet : l'insurrection est vaincue.",
+       "source": "aups1851"
       }
      ]
     },
@@ -10397,7 +10688,7 @@
    "id": "gp",
    "name": "Guadeloupe",
    "code": "971",
-   "chefLieu": "",
+   "chefLieu": "Basse-Terre",
    "status": "Département et région d'outre-mer",
    "icon": "island",
    "cards": [
@@ -10465,6 +10756,21 @@
      "source": "fmeFouillole"
     },
     {
+     "type": "quiz",
+     "id": "gp-9",
+     "icon": "chain",
+     "question": "Quel décret abolit une première fois l'esclavage dans les colonies françaises, appliqué notamment en Guadeloupe ?",
+     "choices": [
+      "Le décret du 16 pluviôse an II (4 février 1794)",
+      "Le décret du 27 avril 1848",
+      "La loi du 20 mai 1802",
+      "Le Code noir de 1685"
+     ],
+     "answer": 0,
+     "explanation": "Le décret de la Convention du 16 pluviôse an II (4 février 1794) abolit l'esclavage dans toutes les colonies françaises ; il est appliqué en Guadeloupe. L'esclavage y est rétabli en 1802.",
+     "source": "retro1794"
+    },
+    {
      "type": "recit",
      "id": "gp-5",
      "icon": "chain",
@@ -10520,7 +10826,7 @@
    "id": "mq",
    "name": "Martinique",
    "code": "972",
-   "chefLieu": "",
+   "chefLieu": "Fort-de-France",
    "status": "Collectivité unique (art. 73)",
    "icon": "island",
    "cards": [
@@ -10610,6 +10916,45 @@
      "answer": 2,
      "explanation": "Prévue pour mars 2014, la fusion des conseils est reportée et prend effet avec les élections régionales de décembre 2015.",
      "source": "ctu"
+    },
+    {
+     "type": "recit",
+     "id": "mq-8",
+     "icon": "skull",
+     "date": "8 mai 1902",
+     "title": "La montagne Pelée",
+     "text": "Le 8 mai 1902, à 8 h 02, une nuée ardente s'échappe de la montagne Pelée et anéantit la ville de Saint-Pierre et ses 28 000 habitants.",
+     "source": "pelee"
+    },
+    {
+     "type": "quiz",
+     "id": "mq-9",
+     "icon": "skull",
+     "question": "Quelle ville la nuée ardente de la montagne Pelée anéantit-elle le 8 mai 1902 ?",
+     "choices": [
+      "Saint-Pierre",
+      "Fort-de-France",
+      "Le Lamentin",
+      "Le Prêcheur"
+     ],
+     "answer": 0,
+     "explanation": "Le 8 mai 1902, l'éruption anéantit Saint-Pierre ; dans la ville, on ne retrouve que deux rescapés, un cordonnier et un prisonnier.",
+     "source": "pelee"
+    },
+    {
+     "type": "quiz",
+     "id": "mq-10",
+     "icon": "ballot",
+     "question": "Quelle loi érige la Martinique en département français ?",
+     "choices": [
+      "La loi n° 46-451 du 19 mars 1946",
+      "La loi du 27 juillet 2011",
+      "Le décret du 27 avril 1848",
+      "La Constitution de 1958"
+     ],
+     "answer": 0,
+     "explanation": "La loi n° 46-451 du 19 mars 1946 érige en départements français les colonies de la Guadeloupe, de la Martinique, de la Réunion et de la Guyane française.",
+     "source": "loi1946"
     }
    ]
   },
@@ -10619,7 +10964,7 @@
    "id": "gf",
    "name": "Guyane",
    "code": "973",
-   "chefLieu": "",
+   "chefLieu": "Cayenne",
    "status": "Collectivité unique",
    "icon": "island",
    "cards": [
@@ -10694,6 +11039,15 @@
      "title": "Une collectivité unique",
      "text": "Avec les élections de décembre 2015, le conseil régional et le conseil général de Guyane fusionnent en une collectivité unique.",
      "source": "ctu"
+    },
+    {
+     "type": "recit",
+     "id": "gf-7",
+     "icon": "ballot",
+     "date": "19 mars 1946",
+     "title": "Département français",
+     "text": "La loi n° 46-451 du 19 mars 1946 érige la Guyane française, avec la Guadeloupe, la Martinique et la Réunion, en département français.",
+     "source": "loi1946"
     }
    ]
   },
@@ -10703,7 +11057,7 @@
    "id": "re",
    "name": "La Réunion",
    "code": "974",
-   "chefLieu": "",
+   "chefLieu": "Saint-Denis",
    "status": "Département et région d'outre-mer",
    "icon": "island",
    "cards": [
@@ -10802,7 +11156,7 @@
    "id": "yt",
    "name": "Mayotte",
    "code": "976",
-   "chefLieu": "",
+   "chefLieu": "Mamoudzou",
    "status": "Département depuis 2011",
    "icon": "island",
    "cards": [

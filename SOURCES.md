@@ -9,10 +9,10 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Accueil (15 périodes) | 128 | 84 | 73 |
 | Carte (infobulles, pas de cartes de quiz) | — | — | 75 |
 | Régions : vues d'ensemble des 13 régions | 130 | — | — |
-| Régions : 94 départements renseignés sur 96 | 578 | — | — |
-| Régions : outre-mer (5 territoires) | 35 | — | — |
-| **Régions, total** | **743** | **381** | **279** |
-| **Total des cartes** | **871** | **465** | |
+| Régions : 96 départements sur 96 | 597 | — | — |
+| Régions : outre-mer (5 territoires) | 40 | — | — |
+| **Régions, total** | **767** | **395** | **292** |
+| **Total des cartes** | **895** | **479** | |
 
 ### Accueil, par période
 
@@ -45,17 +45,17 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 | Bretagne | 10 | 4 | 27 | 20 |
 | Centre-Val de Loire | 10 | 6 | 36 | 23 |
 | Corse | 10 | 2 | 13 | 12 |
-| Grand Est | 10 | 10 | 60 | 35 |
+| Grand Est | 10 | 10 | 63 | 37 |
 | Hauts-de-France | 10 | 5 | 34 | 24 |
 | Île-de-France | 10 | 8 | 50 | 31 |
 | Normandie | 10 | 5 | 34 | 24 |
-| Nouvelle-Aquitaine | 10 | 12 (dont 1 vide) | 66 | 38 |
+| Nouvelle-Aquitaine | 10 | 12 | 73 | 42 |
 | Occitanie | 10 | 13 | 78 | 44 |
 | Pays de la Loire | 10 | 5 | 30 | 20 |
-| Provence-Alpes-Côte d'Azur | 10 | 6 (dont 1 vide) | 30 | 21 |
-| Guadeloupe (outre-mer) | 9 | — | — | 5 |
-| Martinique (outre-mer) | 7 | — | — | 4 |
-| Guyane (outre-mer) | 6 | — | — | 3 |
+| Provence-Alpes-Côte d'Azur | 10 | 6 | 39 | 26 |
+| Guadeloupe (outre-mer) | 10 | — | — | 6 |
+| Martinique (outre-mer) | 10 | — | — | 6 |
+| Guyane (outre-mer) | 7 | — | — | 3 |
 | La Réunion (outre-mer) | 7 | — | — | 4 |
 | Mayotte (outre-mer) | 6 | — | — | 3 |
 
@@ -63,23 +63,24 @@ Les cartes des régions ne sont pas classées par période : seuls les récits p
 
 Aucune de ces cases n'a été comblée par approximation. Elles restent vides dans l'app.
 
-- **Onglet Régions, départements sans carte** (affichés « À venir ») :
-  - Deux-Sèvres (79) : la page « Histoire des Deux-Sèvres » n'a aucun fait daté ;
-  - Bouches-du-Rhône (13) : la page d'histoire est introuvable, et la page générale n'a pas pu être lue.
+- **Onglet Régions** : les 96 départements ont des cartes. Les Deux-Sèvres et les Bouches-du-Rhône ont été ajoutés le 14/12/2026.
+  - Deux-Sèvres : pas de carte sur Louis Tardy, car aucune source lue ne le rattache au département. Pas de carte non plus sur les comtes de Poitou, les guerres de Religion ou l'insurrection vendéenne, car les pages des Archives départementales citées n'ont pas pu être lues (JavaScript obligatoire).
 - **Outre-mer** :
-  - chef-lieu non affiché pour les cinq territoires, faute de source lue ;
-  - pas de carte sur la départementalisation de 1946 pour la Guyane et la Martinique ;
-  - pas de carte sur l'éruption de la montagne Pelée (1902) ;
-  - pas de carte sur la première abolition (1794) en Guadeloupe.
+  - chefs-lieux affichés d'après le Code officiel géographique de l'Insee : [Basse-Terre](https://www.insee.fr/fr/metadonnees/geographie/departement/971-guadeloupe), [Fort-de-France](https://www.insee.fr/fr/metadonnees/geographie/departement/972-martinique), [Cayenne](https://www.insee.fr/fr/metadonnees/geographie/departement/973-guyane), [Saint-Denis](https://www.insee.fr/fr/metadonnees/geographie/departement/974-la-reunion), [Mamoudzou](https://www.insee.fr/fr/metadonnees/geographie/departement/976-mayotte) ;
+  - plus aucune case vide parmi celles signalées à l'étape 3.
 - **Onglet Carte, premiers préfets de 1800** :
-  - vides : Rhône, Nord, Seine-Inférieure, Bouches-du-Rhône ;
-  - partiels (nom connu, date exacte non confirmée) : Côte-d'Or, Ille-et-Vilaine, Liamone, Seine, Loire-Inférieure.
+  - vides : Rhône, Nord ;
+  - partiels (nom connu, date exacte non confirmée) : Côte-d'Or, Ille-et-Vilaine, Liamone, Loire-Inférieure, Seine-Inférieure (Beugnot).
+  - Le jeu de données des Archives nationales sur data.gouv.fr n'a pas pu être téléchargé : l'hôte est bloqué par le réseau de travail.
 - **Onglet Carte, premiers préfets de région** :
   - vides : Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Corse, Grand Est, Normandie, Occitanie, Pays de la Loire ;
-  - déduits d'une liste (en poste à une date donnée) : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
+  - déduits d'une liste : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
   - partiel : Île-de-France.
-- **Onglet Carte, préfets actuels** : non inclus, faute de pouvoir les vérifier.
-- **Faits écartés pour discordance entre sources** : Clairvaux (1114 ou 1115), Labienus (53 av. J.-C.), Empire allemand (« 18 juin 1871 »), chiffre de la traite à Nantes (1 427 ou 1 744), explosion d'Amiens (1944), saint Martin (346), bilan de la Bête du Gévaudan (« 88 à 124 » ou « un peu plus de 80 » : seul le second est retenu), réunion de l'Armagnac à la couronne (1481 ou 1589).
+- **Onglet Carte, préfets de région en poste** :
+  - renseignés : Île-de-France (Georges-François Leclerc, depuis le 15 juin 2026) et Provence-Alpes-Côte d'Azur (Jacques Witkowski, depuis le 1er décembre 2025), d'après les sites des préfectures de région ;
+  - vides pour les 11 autres régions, dont les pages n'ont pas pu être lues (erreurs du site prefectures-regions.gouv.fr).
+- **Faits écartés pour discordance entre sources** : Labienus (53 av. J.-C.), Empire allemand (« 18 juin 1871 »), chiffre de la traite à Nantes (1 427 ou 1 744), explosion d'Amiens (1944), saint Martin (346), bilan de la Bête du Gévaudan (« 88 à 124 » ou « un peu plus de 80 » : seul le second est retenu), réunion de l'Armagnac à la couronne (1481 ou 1589).
+- **Tranchés par Tim le 14/12/2026** : Clairvaux (1115), traité de Francfort (signé le 10 mai 1871, ratifié le 18 mai), Vienne (juin 1940 ; créée le 4 mars 1790 à partir du Poitou, de la Touraine et du Berry), Var (Toulon puis Draguignan ; insurrection de 1851 vaincue à Aups).
 
 ## Accueil, sources par période
 
@@ -321,6 +322,9 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 - [« Liste des préfets de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_de_la_Haute-Garonne)
 - [« Liste des préfets de la Loire-Atlantique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_de_la_Loire-Atlantique)
 - [« Liste des préfets des Bouches-du-Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_des_Bouches-du-Rh%C3%B4ne)
+- [Jacques-Olivier Boudon, « La création du corps préfectoral en l'an VIII », Revue du Souvenir napoléonien n° 428 (napoleon.org)](https://www.napoleon.org/histoire-des-2-empires/articles/la-creation-du-corps-prefectoral-en-lan-viii/)
+- [« Le préfet de la région d'Île-de-France, préfet de Paris en fonction », préfecture de région](https://www.prefectures-regions.gouv.fr/ile-de-france/Region-et-institutions/La-prefecture-de-Paris-et-d-Ile-de-France/Le-role-du-prefet/Le-prefet-de-la-region-d-Ile-de-France-prefet-de-Paris-en-fonction)
+- [« Le préfet et ses missions », préfecture de la région Provence-Alpes-Côte d'Azur](https://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/Region-et-institutions/Organisation-administrative-de-la-region/Le-prefet-et-ses-missions)
 
 <!-- regions:start -->
 ## Onglet Régions
@@ -554,7 +558,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Siège de Calvi (1794) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calvi) — Quiz : Quel futur amiral britannique perd un œil au siège de Calvi, le 12 juillet 1794 ? · Calvi capitule
 - [« Corse (département) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Corse_(d%C3%A9partement)) — Quiz : En quels deux départements la Corse est-elle divisée en 1793 ?
 
-### Grand Est — 70 cartes
+### Grand Est — 73 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -573,9 +577,10 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire du département des Ardennes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_d%C3%A9partement_des_Ardennes) — Widukind à Attigny · Quiz : Quel traité de 843 partage l'empire carolingien entre les petits-fils de Charlemagne ? · La paix d'Arras · Quiz : Quel prince remporte la victoire de Rocroi en 1643, à l'avènement de Louis XIV ? · Naissance des départements · Quiz : Quels arrondissements ardennais le gouvernement Poincaré supprime-t-il en 1926 ?
 
-**Aube (10)** (6 cartes)
+**Aube (10)** (8 cartes)
 
 - [« Histoire de l'Aube », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_l%27Aube) — Le comté de Champagne · Quiz : En quelle année le rattachement de la Champagne au royaume devient-il définitif ? · L'Aube et le champagne · Quiz : En quelle année un décret autorise-t-il pour la première fois l'Aube à produire du champagne ? · Le massacre de Buchères · Quiz : Par les troupes de quel général Troyes est-elle délivrée le 26 août 1944 ?
+- [Histoire de Clairvaux](https://www.abbayedeclairvaux.com/presentation-de-clairvaux/histoire-de-clairvaux/) — La fondation de Clairvaux · Quiz : Qui fonde l'abbaye de Clairvaux en 1115 ?
 
 **Marne (51)** (6 cartes)
 
@@ -598,10 +603,11 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire de la Moselle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Moselle) — Une « Lorraine allemande » ? · Quiz : Quel comte est l'un des premiers préfets de la Moselle, de 1805 à 1814 ? · Le retour à la France · Quiz : Que subit la Moselle entre 1940 et 1945 ? · L'évacuation des villages frontaliers · Quiz : Que vote le département de la Moselle le 9 mai 2019 ?
 
-**Bas-Rhin (67)** (6 cartes)
+**Bas-Rhin (67)** (7 cartes)
 
 - [« Histoire du Bas-Rhin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Bas-Rhin) — De la Basse-Alsace au Bas-Rhin · Quiz : En 1806, quelle part des Bas-Rhinois est germanophone ? · Le comté de Sarrewerden · Quiz : Combien de communes le traité de Paris de 1815 enlève-t-il au Bas-Rhin ? · Le Bas-Rhin allemand
 - [« Histoire de Meurthe-et-Moselle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Meurthe-et-Moselle) — Quiz : Quels départements le régime nazi annexe-t-il de fait entre 1940 et 1944 ?
+- [« Mai 1871 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mai_1871) — Quiz : Signé le 10 mai 1871, le traité de Francfort est ratifié par l'Assemblée nationale à Versailles. Quand ?
 
 **Haut-Rhin (68)** (6 cartes)
 
@@ -744,7 +750,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Inf%C3%A9rieure) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
 - [« Raid de Dieppe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Raid_de_Dieppe) — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? · L'opération Jubilee
 
-### Nouvelle-Aquitaine — 76 cartes
+### Nouvelle-Aquitaine — 83 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -795,11 +801,16 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire des Pyrénées-Atlantiques », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques) — Le Béarn rattaché · Quiz : Qui Wellington bat-il à la bataille d'Orthez, en 1814 ? · Quiz : Quel couple impérial découvre Biarritz et les Eaux-Bonnes entre 1854 et 1870 ? · Le premier golf du continent · Quiz : Quel était le nom du département avant 1969 ? · Les FFI des Basses-Pyrénées
 
-**Deux-Sèvres (79)** : à venir.
+**Deux-Sèvres (79)** (6 cartes)
 
-**Vienne (86)** (6 cartes)
+- [Deux-Sèvres (English Wikipedia)](https://en.wikipedia.org/wiki/Deux-S%C3%A8vres) — Naissance des Deux-Sèvres · Quiz : De quelle ancienne province le territoire des Deux-Sèvres faisait-il partie ?
+- [« Mauzé-sur-le-Mignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mauz%C3%A9-sur-le-Mignon) — René Caillié · Quiz : Pour quel exploit René Caillié, né à Mauzé-sur-le-Mignon, est-il connu ?
+- [« Deux-Sèvres », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Deux-S%C3%A8vres) — Quiz : Que décident en 1973 les habitants du Puy-Saint-Bonnet ? · Saint-Pierre-des-Échaubrognes
+
+**Vienne (86)** (7 cartes)
 
 - [« Histoire de la Vienne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Vienne) — Le Loudunais dans la Vienne · Quiz : Combien de bataillons de volontaires nationaux la Vienne fournit-elle de 1791 à 1793 ? · Quiz : Quels arrondissements de la Vienne sont supprimés en 1926 ? · Coupée en deux · Quiz : Combien d'hommes de la Vienne le STO astreint-il environ au travail en Allemagne en 1943 ? · Lise de Baissac
+- [Vienne (department) (English Wikipedia)](https://en.wikipedia.org/wiki/Vienne_(department)) — Quiz : De quelles anciennes provinces la Vienne est-elle formée le 4 mars 1790 ?
 
 **Haute-Vienne (87)** (6 cartes)
 
@@ -921,7 +932,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Bataille de La Chabotterie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_La_Chabotterie) — Charette capturé · Quiz : Sur quelle place de Nantes Charette est-il fusillé en 1796 ?
 - [« Musée national Clemenceau-de-Lattre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Clemenceau-de-Lattre) — Un village, deux grands hommes · Quiz : Quels deux grands personnages sont nés à Mouilleron-en-Pareds ?
 
-### Provence-Alpes-Côte d'Azur — 40 cartes
+### Provence-Alpes-Côte d'Azur — 49 cartes
 
 **Vue d'ensemble** (10 cartes)
 
@@ -948,38 +959,47 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Histoire des Alpes-Maritimes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_des_Alpes-Maritimes) — La province des Alpes-Maritimes · Quiz : En l'honneur de quel empereur le trophée de La Turbie est-il élevé ? · Quiz : Qui fonde le monastère de Lérins vers 410 ? · Nice passe à la Savoie · Quiz : Quelles armées assiègent Nice en 1543 ? · Quiz : Sur ordre de quel roi le château de Nice est-il rasé en 1706 ?
 
-**Bouches-du-Rhône (13)** : à venir.
+**Bouches-du-Rhône (13)** (7 cartes)
 
-**Var (83)** (6 cartes)
+- [« Peste de Marseille (1720) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)) — La peste de Marseille · Quiz : Combien de morts la peste de 1720 fait-elle à Marseille ? · Quiz : Quel évêque de Marseille se distingue en secourant les malades de la peste de 1720 ?
+- [« La Marseillaise by Rouget de Lisle », présidence de la République (elysee.fr)](https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle) — Les volontaires marseillais · Quiz : Quel était le titre d'origine de La Marseillaise ?
+- [« Répression du maquis de Sainte-Anne, 12 juin 1944 », Musée de la Résistance en ligne](https://museedelaresistanceenligne.org/media7676-Rpression-du-maquis-de-Sainte-Anne-12-juin-1944) — Le maquis de Sainte-Anne · Quiz : Quel bilan le sous-préfet donne-t-il de la répression dans la chaîne des Côtes en juin 1944 ?
 
-- [« Histoire du Var », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Var) — Les volontaires du Var · Quiz : Quelle ville devient chef-lieu du Var en 1797 ? · Le soulèvement de 1851 · Quiz : Quel arrondissement le Var perd-il en 1860 au profit des Alpes-Maritimes ? · Quiz : Quel homme politique se fait connaître lors de l'épidémie de choléra de Toulon, en 1884 ? · Le rail à Toulon
+**Var (83)** (8 cartes)
+
+- [« Histoire du Var », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Var) — Les volontaires du Var · Quiz : Quelle ville devient chef-lieu du Var en 1797 ? · Le soulèvement de 1851 · Quiz : Quel arrondissement le Var perd-il en 1860 au profit des Alpes-Maritimes ? · Quiz : Quel homme politique se fait connaître lors de l'épidémie de choléra de Toulon, en 1884 ? · Le rail à Toulon · Toulon puis Draguignan
+- [Paul Maurel, « L'insurrection dans le Var contre le coup d'État du 2 décembre 1851 », Association 1851](https://1851.fr/auteurs/maurel/) — Quiz : Où l'insurrection varoise contre le coup d'État de 1851 est-elle vaincue, le 10 décembre ?
 
 **Vaucluse (84)** (6 cartes)
 
 - [« Histoire du Vaucluse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Vaucluse) — Le Mourre de Pradel · Quiz : Qui écrase les légions romaines à la bataille d'Orange, en 105 av. J.-C. ? · Quiz : Quelle cité, fondée en 69 av. J.-C., est la première cité gallo-romaine à obtenir le statut de cité fédérée ? · La colonie d'Orange · Quiz : Sur quelle rivière est construit le pont Julien, près d'Apt ? · La voie Domitienne
 
-### Guadeloupe (outre-mer) — 9 cartes
+### Guadeloupe (outre-mer) — 10 cartes
 
-**Vue d'ensemble** (9 cartes)
+**Vue d'ensemble** (10 cartes)
 
 - [« Histoire de la Guadeloupe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Guadeloupe) — Quiz : Quel navigateur débarque sur l'île principale de la Guadeloupe le 4 novembre 1493 et lui donne son nom ?
 - [« Mémorial des fusillés de Fouillole », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/memorial-des-fusilles-de-fouillole) — La déclaration de Delgrès · Quiz : Quel général assiège Delgrès au fort Saint-Charles à partir du 14 mai 1802 ? · Le sacrifice du Matouba · Quiz : Que se passe-t-il à Fouillole le 27 mai 1802 ? · Le rétablissement de l'esclavage
+- [« 1794 : première abolition de l'esclavage », RetroNews (BnF)](https://www.retronews.fr/colonies/long-format/2018/03/14/1794-premiere-abolition-de-lesclavage) — Quiz : Quel décret abolit une première fois l'esclavage dans les colonies françaises, appliqué notamment en Guadeloupe ?
 - [« Commémoration de l'abolition de l'esclavage en Guadeloupe », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/commemoration-de-labolition-de-lesclavage-en-guadeloupe) — Quiz : À quelle date l'esclavage est-il aboli en Guadeloupe, pour la seconde fois de son histoire ? · Quiz : Combien de personnes sont libérées en Guadeloupe en mai 1848 ? · Une abolition avancée
 
-### Martinique (outre-mer) — 7 cartes
+### Martinique (outre-mer) — 10 cartes
 
-**Vue d'ensemble** (7 cartes)
+**Vue d'ensemble** (10 cartes)
 
 - [« Martinique », ministère des Outre-mer](https://www.outre-mer.gouv.fr/territoires/martinique) — La colonie de Martinique · Quiz : Qui fonde la colonie de Martinique en 1635 ? · Quiz : Par quoi les électeurs de Martinique décident-ils, le 24 janvier 2010, de faire évoluer leur statut ?
 - [« Martinique 22 mé : abolition de l'esclavage », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/martinique-22-me-abolition-de-lesclavage) — Le 22 mai · Quiz : Quelle date est commémorée en Martinique pour l'abolition de l'esclavage ?
 - [« Collectivité territoriale unique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique) — La loi de 2011 · Quiz : Quand la collectivité territoriale de Martinique se met-elle en place ?
+- [« 8 mai 1902 : éruption de la montagne Pelée », Herodote.net](https://www.herodote.net/8_mai_1902-evenement-19020508.php) — La montagne Pelée · Quiz : Quelle ville la nuée ardente de la montagne Pelée anéantit-elle le 8 mai 1902 ?
+- [Loi n° 46-451 du 19 mars 1946 (texte), Université de Perpignan, « La France d'outre-mer »](https://mjp.univ-perp.fr/france/loi1946-451.htm) — Quiz : Quelle loi érige la Martinique en département français ?
 
-### Guyane (outre-mer) — 6 cartes
+### Guyane (outre-mer) — 7 cartes
 
-**Vue d'ensemble** (6 cartes)
+**Vue d'ensemble** (7 cartes)
 
 - [« Le mémorial des libres et citoyens en 1848 », Fondation pour la mémoire de l'esclavage](https://memoire-esclavage.org/le-memorial-des-libres-et-citoyens-en-1848) — Le décret d'abolition · Quiz : À quelle date l'abolition devient-elle effective en Guyane ? · Quiz : Pourquoi le 10 juin est-il le jour de commémoration de l'abolition en Guyane ? · Le mémorial de Cayenne · Quiz : Combien de noms d'esclaves affranchis figurent sur le mémorial de Cayenne ?
 - [« Collectivité territoriale unique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_unique) — Une collectivité unique
+- [Loi n° 46-451 du 19 mars 1946 (texte), Université de Perpignan, « La France d'outre-mer »](https://mjp.univ-perp.fr/france/loi1946-451.htm) — Département français
 
 ### La Réunion (outre-mer) — 7 cartes
 

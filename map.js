@@ -150,7 +150,8 @@
     };
     return `<div class="tip-block"><p class="tip-k">Préfets · région actuelle : ${esc(MAP.regionNames13[rk])}</p>
       <p class="tip-v"><b>Premier préfet du département chef-lieu (${esc(p.clName)}, 1800)</b><br>${cell(p.first1800)}</p>
-      <p class="tip-v"><b>Premier préfet de région (${p.regionYear})</b><br>${cell(p.firstRegion)}</p></div>`;
+      <p class="tip-v"><b>Premier préfet de région (${p.regionYear})</b><br>${cell(p.firstRegion)}</p>
+      <p class="tip-v"><b>Préfet de région en poste</b><br>${cell(p.current)}</p></div>`;
   }
 
   function row(k, v, src, empty) {

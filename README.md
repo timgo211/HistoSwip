@@ -6,8 +6,8 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 
 - **Accueil** : 15 périodes, 128 cartes (44 récits, 84 quiz), dans l'ordre chronologique.
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
-- **Régions** : 13 régions (10 cartes chacune), 94 départements sur 96 (6 cartes chacun) et 5 territoires d'outre-mer, soit 743 cartes, dont 381 quiz.
-- Au total, 871 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 8 cartes chacun) et 5 territoires d'outre-mer, soit 767 cartes, dont 395 quiz.
+- Au total, 895 cartes. Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : articles de Wikipédia en français et textes officiels (Conseil constitutionnel). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période.
 
 ### Format des données (`data/main.json`)
@@ -58,7 +58,7 @@ Carte de France en SVG, sans dépendance externe : elle fonctionne hors ligne ap
 
 **Tracés et infobulles sont indépendants.** Le dessin ne change qu'aux dates clés. Les infobulles et l'encart, eux, sont recalculés à chaque cran du curseur à partir des listes datées : passer d'Henri IV à Louis XIV garde le même tracé mais change le souverain, le titulaire du fief (Béarn, Lorraine, Savoie…) et les dates. Les frontières sont dessinées à partir des arcs : un arc est tracé s'il sépare deux zones, en gras s'il sépare deux pouvoirs différents. Une province dont le titulaire à la date est le roi est dessinée comme domaine royal.
 
-Limites assumées : maille des départements actuels (les tracés sont approximatifs), territoire limité à la France métropolitaine actuelle (les conquêtes hors de ces limites ne sont pas dessinées), apanages royaux non détaillés, cases vides pour les préfets sans source fiable.
+Limites assumées : maille des départements actuels (les tracés sont approximatifs), territoire limité à la France métropolitaine actuelle (les conquêtes hors de ces limites ne sont pas dessinées), apanages royaux non détaillés, cases vides pour les préfets sans source fiable. Chaque infobulle donne le premier préfet du chef-lieu (1800), le premier préfet de région et le préfet de région en poste.
 
 ## Onglet Régions
 
@@ -71,7 +71,7 @@ Histoire des 13 régions métropolitaines et de leurs départements, plus un gro
 3. Le flux est celui de l'accueil : récits et quiz alternés, un quiz à répondre pour continuer, source sous chaque carte. **×** ramène à la région.
 4. En fin de série, le bilan affiche la progression de la série et de la région entière ; **Continuer** enchaîne sur le département suivant non terminé.
 5. La flèche **‹** revient à la liste des régions. En rouvrant l'onglet, vous retrouvez la dernière région ouverte.
-6. Le groupe **Outre-mer** (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) affiche le statut de chaque territoire ; **Commencer** lance sa série.
+6. Le groupe **Outre-mer** (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) affiche le statut et le chef-lieu (Insee) de chaque territoire ; **Commencer** lance sa série.
 
 XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une seule fois par carte). La progression est enregistrée carte par carte dans `localStorage` : chaque région et chaque département gardent leur pourcentage après fermeture de l'app.
 
