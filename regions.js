@@ -32,7 +32,7 @@ window.HistoRegions = (() => {
     $("#regions-groups").innerHTML = data.groups.map((g) => {
       const regs = data.regions.filter((r) => r.group === g.id);
       return `<section class="reg-group" aria-labelledby="g-${g.id}">
-        <h3 id="g-${g.id}">${esc(g.title)}<small>${regs.length}</small></h3>
+        <h2 id="g-${g.id}">${esc(g.title)}<small>${regs.length}</small></h2>
         <ol class="chapter-list">${regs.map((r) => {
           const cards = allCards(r);
           const pct = pctOf(cards);

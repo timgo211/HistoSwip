@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v21";
+const CACHE = "histoswip-v22";
 const ASSETS = [
   "./",
   "index.html",
@@ -33,6 +33,8 @@ const ASSETS = [
   "icons/icon.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",
+  "icons/icon-maskable-512.png",
+  "icons/apple-touch-icon-180.png",
   // Polices auto-hébergées (V2.1)
   "assets/fonts/ibm-plex-mono-latin-500-normal.woff2",
   "assets/fonts/ibm-plex-mono-latin-ext-500-normal.woff2",

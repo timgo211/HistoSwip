@@ -4,7 +4,7 @@
 /* Couleurs des camps et des époques : voir theme.css (--color-camp-*, --color-era-*). */
 
 .bat-screen { padding: calc(28px + var(--safe-top)) 16px calc(96px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 12px; max-width: 640px; }
-#battles-screen .reg-head h2 { margin: 0; font: 700 30px/1.1 var(--font-title); letter-spacing: -0.02em; }
+#battles-screen .reg-head h1 { margin: 0; font: 700 30px/1.1 var(--font-title); letter-spacing: -0.02em; }
 .bat-views { grid-template-columns: repeat(2, 1fr); }
 
 /* Filtres */
@@ -55,7 +55,7 @@
 .bat-era { font: 500 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; background: var(--era); color: var(--color-text); border-radius: 99px; padding: 6px 10px; }
 .bat-head { border-radius: 18px; padding: 12px 14px; background: linear-gradient(160deg, var(--era) 0%, var(--color-surface) 75%); border: 1px solid var(--color-border); }
 .bat-head .bat-place, .bat-head .tip-note, .bat-head .bat-vs { color: var(--color-text); }
-.bat-head h2 { margin: 0; font: 700 27px/1.08 var(--font-title); letter-spacing: -0.02em; }
+.bat-head h1 { margin: 0; font: 700 27px/1.08 var(--font-title); letter-spacing: -0.02em; }
 .bat-date { margin: 4px 0 0; font: 600 16px var(--font-mono); }
 .bat-place { margin: 2px 0 0; color: var(--color-text-2); font-size: 14px; }
 .bat-in { opacity: 1; animation: bat-in .55s ease-out both; animation-delay: calc(var(--d, 0) * 110ms); }
@@ -134,7 +134,7 @@
 .bat-dot-btn[aria-selected="true"] span { background: var(--color-accent); transform: scale(1.25); box-shadow: none; }
 .bat-step { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 18px; padding: 14px 16px 12px; box-shadow: var(--shadow-card); }
 .bat-step-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.bat-step h3 { margin: 4px 0 6px; font: 700 22px/1.15 var(--font-title); }
+.bat-step h2 { margin: 4px 0 6px; font: 700 22px/1.15 var(--font-title); }
 .bat-text { margin: 0; font-size: 16.5px; line-height: 1.55; }
 .bat-step .tip-source a, .bat-block a { color: var(--color-text-2); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 2px; }
 .bat-swap { animation: bat-in .4s ease-out both; }

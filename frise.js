@@ -40,8 +40,13 @@ window.HistoFrise = (() => {
     if (tab === "regions" && ev.region_nom) return `Régions · ${ev.region_nom}`;
     return ongletLabel(tab);
   };
-  const ariaOf = (ev) => [ev.titre, ev.date_affichage, ev.resultat].filter(Boolean).join(", ")
-    + `. ${epoque(ev.epoque).label}. ${ev.onglet_source.length > 1 ? "Disponible dans " + ev.onglet_source.map(ongletLabel).join(" et ") : "Ouvrir dans " + ongletLabel(ev.onglet_source[0])}.`;
+  // Nom accessible (WCAG 2.5.3, V2.2) : il commence par le texte visible du bouton, dans le
+  // même ordre (titre, date ; contexte et onglets sont hors du bouton), puis ajoute ce que
+  // l'écran ne montre pas : « Bataille d'Austerlitz, 2 décembre 1805, victoire française. … »
+  const extraOf = (ev) => `${epoque(ev.epoque).label}. ${ev.onglet_source.length > 1 ? "Disponible dans " + ev.onglet_source.map(ongletLabel).join(" et ") : "Ouvrir dans " + ongletLabel(ev.onglet_source[0])}.`;
+  const ariaOf = (ev) => `${[ev.titre, ev.date_affichage, ev.resultat].filter(Boolean).join(", ")}. ${extraOf(ev)}`;
+  // Vue compacte : la date est affichée avant le titre.
+  const ariaOfPt = (ev) => `${[ev.date_affichage, ev.titre, ev.resultat].filter(Boolean).join(", ")}. ${extraOf(ev)}`;
 
   function filtered() {
     return DATA.evenements.filter((e) =>
@@ -76,7 +81,7 @@ window.HistoFrise = (() => {
   /* ---------- Vue liste (verticale) ---------- */
   function itemHtml(ev) {
     const multi = ev.onglet_source.length > 1;
-    const tabs = ev.onglet_source.map((t) => `<span class="fr-tab">${esc(ongletLabel(t))}</span>`).join("");
+    const tabs = ev.onglet_source.map((t) => `<span class="fr-tab">${esc(ongletLabel(t))}</span>`).join(" "); // espace : « Régions Accueil » et non « RégionsAccueil » pour les aides techniques
     return `<li class="fr-item era-${ev.epoque}" id="fr-${ev.id}" data-audio-scope data-audio-key="frise:${ev.id}">
       <span class="fr-dot" aria-hidden="true"></span>
       <div class="fr-card"><div class="fr-main">
@@ -85,10 +90,12 @@ window.HistoFrise = (() => {
           <span class="fr-body">
             <span class="fr-title" data-speak>${esc(ev.titre)}</span>
             <span class="fr-date" data-speak data-speak-prefix="${ev.date.precision === "periode" ? "Période :" : ""}">${esc(ev.date_affichage)}</span>
-            <span class="fr-ctx" data-speak>${esc(ev.contexte)}</span>
-            <span class="fr-tabs">${tabs}${multi ? '<span class="fr-more" aria-hidden="true">▾</span>' : ""}</span>
           </span>
         </button>
+        <div class="fr-extra">
+          <span class="fr-ctx" data-speak>${esc(ev.contexte)}</span>
+          <span class="fr-tabs">${tabs}${multi ? '<span class="fr-more" aria-hidden="true">▾</span>' : ""}</span>
+        </div>
         <div class="fr-side">${window.HistoAudio ? window.HistoAudio.button() : ""}</div></div>
         ${multi ? chooserHtml(ev, `fr-ch-${ev.id}`, true) : ""}
       </div>
@@ -103,7 +110,7 @@ window.HistoFrise = (() => {
   function renderList(list) {
     const groups = DATA.epoques.map((e) => [e, list.filter((x) => x.epoque === e.id)]).filter(([, l]) => l.length);
     $("#fr-list").innerHTML = groups.map(([e, l]) => `<section class="fr-era era-${e.id}" aria-labelledby="fr-h-${e.id}">
-        <h3 class="fr-era-h" id="fr-h-${e.id}">${esc(e.label)} <small>${l.length} événement${l.length > 1 ? "s" : ""}</small></h3>
+        <h2 class="fr-era-h" id="fr-h-${e.id}">${esc(e.label)} <small>${l.length} événement${l.length > 1 ? "s" : ""}</small></h2>
         <ol class="fr-items">${l.map(itemHtml).join("")}</ol>
       </section>`).join("");
   }
@@ -140,8 +147,8 @@ window.HistoFrise = (() => {
       const L = LANES[p.lane];
       const stem = L.up ? AXIS - (L.top + 50) : L.top - AXIS;
       return `<button type="button" class="fr-pt era-${p.ev.epoque} ${L.up ? "up" : "down"}${selected === p.ev.id ? " sel" : ""}" data-fr-pick="${p.ev.id}"
-        style="left:${p.x}px;top:${L.top}px;--w:${labelW}px;--stem:${stem}px" aria-label="${esc(ariaOf(p.ev))}" aria-pressed="${selected === p.ev.id}">
-        <span class="fr-pt-l"><b>${esc(p.ev.date_affichage)}</b>${esc(p.ev.titre)}</span>
+        style="left:${p.x}px;top:${L.top}px;--w:${labelW}px;--stem:${stem}px" aria-label="${esc(ariaOfPt(p.ev))}" aria-pressed="${selected === p.ev.id}">
+        <span class="fr-pt-l"><b>${esc(p.ev.date_affichage)}</b> ${esc(p.ev.titre)}</span>
       </button><span class="fr-pt-dot era-${p.ev.epoque}" style="left:${p.x}px;top:${AXIS}px" aria-hidden="true"></span>`;
     }).join("");
     $("#fr-track").style.width = W + "px";

@@ -2,7 +2,7 @@
    (--color-era-* pour les époques), donc clair et sombre sans autre réglage. */
 
 .frise-screen { padding: calc(28px + var(--safe-top)) 16px calc(96px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 12px; max-width: 640px; }
-.frise-screen .reg-head h2 { margin: 0; font: 700 30px/1.1 var(--font-title); letter-spacing: -0.02em; }
+.frise-screen .reg-head h1 { margin: 0; font: 700 30px/1.1 var(--font-title); letter-spacing: -0.02em; }
 .fr-views { grid-template-columns: 1fr 1fr; }
 
 /* Filtres : trois rangées compactes, défilables horizontalement */
@@ -29,7 +29,14 @@
 .fr-item { position: relative; padding-left: 30px; content-visibility: auto; contain-intrinsic-size: auto 112px; }
 .fr-dot { position: absolute; left: 5px; top: 20px; width: 14px; height: 14px; border-radius: 50%; background: var(--era); border: 2px solid var(--color-text-2); }
 .fr-card { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 6px solid var(--era); border-radius: 14px; box-shadow: var(--shadow-card); }
-.fr-open { width: 100%; display: flex; gap: 10px; align-items: flex-start; text-align: left; background: none; border: 0; padding: 10px 10px 10px 10px; color: var(--color-text); font: inherit; cursor: pointer; min-width: 0; border-radius: 12px; }
+.fr-open { width: 100%; display: flex; gap: 10px; align-items: flex-start; text-align: left; background: none; border: 0; padding: 10px 10px 0; color: var(--color-text); font: inherit; cursor: pointer; min-width: 0; border-radius: 12px; }
+/* V2.2 : contexte et onglets sont hors du bouton (nom accessible court, qui commence par le
+   texte visible) ; le bouton couvre quand même toute la carte grâce à ::after. */
+.fr-item .fr-open::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+.fr-item .fr-open:focus-visible { outline: none; }
+.fr-item .fr-open:focus-visible::after { outline: 3px solid var(--color-text); outline-offset: 2px; }
+.fr-extra { display: flex; flex-direction: column; gap: 2px; padding: 2px 10px 10px 54px; min-width: 0; }
+.fr-item .fr-side { z-index: 1; }
 .fr-open:focus-visible, .fr-go:focus-visible, .fr-chip:focus-visible, .fr-select:focus-visible, .fr-pt:focus-visible, .fr-track-wrap:focus-visible, .frise-back:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
 .fr-ico { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--era); display: grid; place-items: center; }
 .fr-ico .ico { width: 26px; height: 26px; stroke-width: 3; }

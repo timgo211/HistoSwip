@@ -72,7 +72,36 @@
   // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
   const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen", "personnage-screen"];
   let fromFrise = false;
+  // Fiches qu'Échap ferme, et élément qui les a ouvertes (le focus y revient à la fermeture).
+  const CLOSE_OF = { "battle-screen": "#close-battle", "personnage-screen": "#close-personnage", "lieu-screen": "#close-lieu" };
+  const OPENER_ATTRS = ["open", "battle", "battleOpen", "pe", "li", "person", "lieu", "frOpen", "frGo", "frPick"];
+  const openers = {};
+  function rememberOpener(id) {
+    const el = document.activeElement;
+    if (!CLOSE_OF[id] || !el || !el.dataset) return;
+    // Seul un élément « ouvrant » (vignette, ligne, marqueur, lien croisé) est retenu : un
+    // retour depuis une fiche imbriquée (bouton Retour, Échap) garde l'élément d'origine.
+    const a = OPENER_ATTRS.find((k) => el.dataset[k]);
+    if (!a) return;
+    const attr = "data-" + a.replace(/[A-Z]/g, (m) => "-" + m.toLowerCase());
+    openers[id] = { el, sel: `[${attr}="${CSS.escape(el.dataset[a])}"]` };
+  }
+  const shown = (el) => el && el.isConnected && el.getClientRects().length > 0 && !el.closest("[hidden]");
+  function restoreOpener(closed) {
+    const o = openers[closed];
+    if (!o) return;
+    // Après le rendu de l'écran de retour (requestAnimationFrame dans les modules).
+    setTimeout(() => {
+      const a = document.activeElement;
+      // Le module a déjà placé le focus (vignette d'origine) : on le laisse. Le titre d'une
+      // fiche rouverte (retour Personnage → Bataille) ne compte pas : on revient au lien croisé.
+      if (a && a !== document.body && shown(a) && !/^(bat|pe|li)-name$/.test(a.id)) return;
+      const el = shown(o.el) ? o.el : [...document.querySelectorAll(o.sel)].find(shown);
+      if (el) el.focus();
+    }, 150);
+  }
   function show(id) {
+    rememberOpener(id);
     // Changer d'écran arrête la lecture audio en cours.
     if (window.HistoAudio) window.HistoAudio.stop();
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
@@ -148,6 +177,7 @@
     save();
 
     $("#feed").innerHTML = "";
+    $("#feed-h").textContent = ch.title; // titre de l'écran (h1 masqué visuellement)
     $("#session-xp").textContent = "0";
     setupObserver();
     appendUntilQuiz();
@@ -201,7 +231,7 @@
         <div class="card-head"><span class="card-kind">Récit</span>${audio}</div>
         <div class="card-illu">${icon(card.icon)}</div>
         <p class="card-date">${esc(card.date)}</p>
-        <h3 class="card-title" data-speak>${esc(card.title)}</h3>
+        <h2 class="card-title" data-speak>${esc(card.title)}</h2>
         <p class="card-text" data-speak>${esc(card.text)}</p>
         ${sourceHtml(card.source)}
         ${first ? `<div class="swipe-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14 L12 8 L18 14"/></svg>Glissez vers le haut</div>` : ""}
@@ -211,7 +241,7 @@
     return `<article class="card quiz" data-index="${index}" data-id="${card.id}" data-audio-scope data-audio-key="${esc(card.id)}">
       <div class="card-head"><span class="card-kind quiz">Quiz</span>${audio}</div>
       <div class="card-illu quiz-illu">${icon(card.icon)}</div>
-      <h3 class="quiz-q" data-speak>${esc(card.question)}</h3>
+      <h2 class="quiz-q" data-speak>${esc(card.question)}</h2>
       <div class="choices" role="group" aria-label="Réponses">
         ${card.choices.map((c, i) => `<button class="choice" type="button" data-choice="${i}"><span class="letter">${letters[i]}</span><span data-speak data-speak-prefix="Réponse ${letters[i]}.">${esc(c)}</span></button>`).join("")}
       </div>
@@ -223,7 +253,7 @@
     const { ch } = session;
     return `<article class="card finish">
       ${icon(ch.icon)}
-      <h3>${isRegional(ch) ? "Série terminée" : "Chapitre terminé"}</h3>
+      <h2>${isRegional(ch) ? "Série terminée" : "Chapitre terminé"}</h2>
       <p>Vous avez parcouru « ${esc(ch.title)} ». Voyons votre bilan.</p>
       <button class="btn-primary" type="button" data-action="end">Voir mon bilan</button>
     </article>`;
@@ -390,7 +420,7 @@
         if (!bySource.has(key)) bySource.set(key, { src: SOURCES[key], uses: [] });
         bySource.get(key).uses.push(c.type === "recit" ? c.title : "Quiz : " + c.question);
       });
-      return `<h3>${esc(ch.title)}<small>${esc(ch.period)}</small></h3><ul>${[...bySource.values()].map(({ src, uses }) =>
+      return `<h2>${esc(ch.title)}<small>${esc(ch.period)}</small></h2><ul>${[...bySource.values()].map(({ src, uses }) =>
         `<li><a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.label)}</a><span class="used">${uses.map(esc).join(" · ")}</span></li>`
       ).join("")}</ul>`;
     }).join("");
@@ -439,6 +469,36 @@
     const feed = $("#feed");
     if (["ArrowDown", "PageDown", " "].includes(e.key)) { e.preventDefault(); feed.scrollBy({ top: feed.clientHeight }); }
     if (["ArrowUp", "PageUp"].includes(e.key)) { e.preventDefault(); feed.scrollBy({ top: -feed.clientHeight }); }
+  });
+
+  // Échap (V2.2) : ferme ce qui est ouvert, du plus intérieur au plus extérieur. Rien ouvert : rien.
+  Object.entries(CLOSE_OF).forEach(([id, sel]) => $(sel).addEventListener("click", () => restoreOpener(id)));
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || e.defaultPrevented || e.isComposing) return;
+    const visible = screens.find((s) => !$("#" + s).hidden);
+    const done = () => e.preventDefault();
+    // Infobulle de la Carte
+    if (visible === "map-screen" && !$("#map-tip").hidden) {
+      const inTip = $("#map-tip").contains(document.activeElement);
+      $("#map-tip-close").click();
+      if (inTip) $("#map-range").focus();
+      return done();
+    }
+    // Filtres ouverts (Batailles)
+    const filters = $("#bat-filters");
+    if (visible === "battles-screen" && filters.open) {
+      filters.open = false;
+      filters.querySelector("summary").focus();
+      return done();
+    }
+    // Choix de l'onglet d'un événement de la frise (événements liés à plusieurs fiches)
+    if (visible === "frise-screen") {
+      const o = document.querySelector('#fr-list [data-fr-open][aria-expanded="true"]');
+      if (o) { o.click(); o.focus(); return done(); }
+      return;
+    }
+    // Fiches Batailles, Personnages, Lieux : même effet que le bouton Retour
+    if (CLOSE_OF[visible]) { $(CLOSE_OF[visible]).click(); return done(); }
   });
 
   // Barre d'onglets

@@ -169,7 +169,7 @@ window.HistoBatailles = (() => {
     g.innerHTML = list.map((b) => {
       const [x, y] = project(b.place.lon, b.place.lat);
       return `<g class="bat-mk era-${b.epoque}" data-battle="${b.id}" data-x="${x.toFixed(1)}" data-y="${y.toFixed(1)}" transform="translate(${x} ${y})"
-        role="button" tabindex="0" aria-label="${esc(b.name)}, ${esc(b.date)}">
+        role="button" tabindex="0" aria-label="${esc(b.name.includes(b.short) && b.name.startsWith(b.short) ? b.name : `${b.short}, ${b.name}`)}, ${esc(b.date)}">
         <circle class="bat-pulse" r="13"/><circle class="bat-hit" r="22"/><circle class="bat-dot" r="8"/>
         <text class="bat-mk-label" x="13" y="4">${esc(b.short)}</text>
       </g>`;
@@ -356,6 +356,8 @@ window.HistoBatailles = (() => {
       renderDetails(b);
       api.show("battle-screen");
       goStep(0, false);
+      // Comme les fiches Personnages et Lieux : le focus va sur le titre de la fiche (V2.2).
+      $("#bat-name").focus({ preventScroll: true });
     });
   }
 
@@ -368,7 +370,7 @@ window.HistoBatailles = (() => {
       : `<span class="tip-note">${esc(b.place.note || "")}</span>`;
     $("#bat-head").className = `bat-head era-${b.epoque}`;
     $("#bat-head").innerHTML = `
-      <h2 id="bat-name" class="bat-in" style="--d:0">${esc(b.name)}</h2>
+      <h1 id="bat-name" class="bat-in" style="--d:0" tabindex="-1">${esc(b.name)}</h1>
       <p class="bat-date bat-in" style="--d:1">${esc(b.date)}</p>
       <p class="bat-place bat-in" style="--d:2">${esc(b.place.label)}</p>
       <p class="bat-in" style="--d:2">${regLink}</p>
@@ -390,8 +392,8 @@ window.HistoBatailles = (() => {
       if (!box || !list.length || !cur || cur.b.id !== b.id) return;
       box.innerHTML = list.map((l) => {
         const c = l.photo;
-        const img = c.src && c.statut !== "svg" ? `<img src="${esc(c.src)}" alt="" loading="lazy" decoding="async">` : "";
-        return `<button type="button" class="bat-person" data-lieu="${l.id}" aria-label="${esc(`Lieu de mémoire : ${l.nom}`)}">${img || "🏛️"} ${esc(l.nom)}</button>`;
+        const img = c.src && c.statut !== "svg" ? `<img src="${esc(c.src)}" alt="" width="30" height="30" loading="lazy" decoding="async">` : "";
+        return `<button type="button" class="bat-person" data-lieu="${l.id}" aria-label="${esc(`${l.nom}, lieu de mémoire`)}">${img || "🏛️"} ${esc(l.nom)}</button>`;
       }).join("");
       box.hidden = false;
     }).catch(() => {});
@@ -404,9 +406,9 @@ window.HistoBatailles = (() => {
       if (!box || !list.length || !cur || cur.b.id !== b.id) return;
       box.innerHTML = list.map((p) => {
         const c = p.portrait;
-        const img = c.src && c.statut !== "svg" ? `<img src="${esc(c.src)}" alt="" loading="lazy" decoding="async">` : "";
+        const img = c.src && c.statut !== "svg" ? `<img src="${esc(c.src)}" alt="" width="30" height="30" loading="lazy" decoding="async">` : "";
         const role = p.batailles.find((x) => x.id === b.id).role;
-        return `<button type="button" class="bat-person" data-person="${p.id}" aria-label="${esc(`Personnage : ${p.nom}, ${role}`)}">${img || "👤"} ${esc(p.nom)}</button>`;
+        return `<button type="button" class="bat-person" data-person="${p.id}" aria-label="${esc(`${p.nom}, personnage : ${role}`)}">${img || "👤"} ${esc(p.nom)}</button>`;
       }).join("");
       box.hidden = false;
     }).catch(() => {});
@@ -527,7 +529,7 @@ window.HistoBatailles = (() => {
     el.classList.remove("bat-swap"); void el.offsetWidth; if (animate) el.classList.add("bat-swap");
     el.dataset.audioKey = stepId(b, i);
     el.innerHTML = `<div class="bat-step-head"><p class="tip-eyebrow">Étape ${i + 1}/${b.steps.length} · ${esc(kind)}</p>${audioBtn()}</div>
-      <h3 data-speak>${esc(s.title)}</h3>
+      <h2 data-speak>${esc(s.title)}</h2>
       <p class="bat-text" data-speak>${esc(s.text)}</p>
       <p class="tip-source">Source : ${srcLinks(s.sources)}</p>`;
     document.querySelectorAll("#bat-dots [data-step]").forEach((d) => {
