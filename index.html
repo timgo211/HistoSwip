@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="batailles.css">
   <link rel="stylesheet" href="frise.css">
+  <link rel="stylesheet" href="personnages.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -45,6 +46,21 @@
 
     <button id="start-btn" class="btn-primary" type="button">Commencer</button>
     <p id="start-hint" class="start-hint"></p>
+
+    <!-- Explorer : sections hors barre d'onglets (5 onglets maximum). Une tuile par section. -->
+    <section class="explore" aria-labelledby="explore-h">
+      <h2 id="explore-h">Explorer</h2>
+      <div class="explore-grid">
+        <button id="open-personnages" class="explore-tile" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C4 15 20 15 20 21"/></svg>
+          <span><b>Personnages</b><small id="explore-pe-sub">30 figures de l'Histoire de France</small></span>
+        </button>
+        <button class="explore-tile" type="button" disabled aria-describedby="explore-lieux-sub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 L20 21 M6 21 L6 10 M18 21 L18 10 M10 21 L10 10 M14 21 L14 10 M3 10 L12 4 L21 10Z"/></svg>
+          <span><b>Lieux de mémoire</b><small id="explore-lieux-sub">À venir</small></span>
+        </button>
+      </div>
+    </section>
 
     <section class="periods" aria-labelledby="periods-title">
       <h2 id="periods-title">Progression par période</h2>
@@ -309,6 +325,41 @@
     <p class="start-hint" id="fr-empty" hidden>Aucun événement ne correspond à ces filtres.</p>
   </section>
 
+  <!-- Personnages (lot 3) : ouverts depuis la tuile de l'Accueil -->
+  <section id="personnages-screen" class="screen pe-screen" hidden aria-labelledby="personnages-h">
+    <div class="sources-top">
+      <button id="close-personnages" class="icon-btn" type="button" aria-label="Retour à l'accueil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <h2 id="personnages-h">Personnages</h2>
+    </div>
+    <p class="reg-intro">Trente figures de l'Histoire de France, chacune avec son récit sourcé. Touchez un portrait pour ouvrir la fiche.</p>
+    <p class="map-error" id="personnages-error" hidden>Impossible de charger les personnages. Lancez l'app via un serveur web (voir README).</p>
+    <label class="visually-hidden" for="pe-q">Rechercher un personnage par son nom</label>
+    <input type="search" id="pe-q" class="pe-search" placeholder="Rechercher un nom…" autocomplete="off" enterkeyhint="search">
+    <div class="chip-row" id="pe-f-epoques" role="group" aria-label="Filtrer par époque"></div>
+    <div class="chip-row" id="pe-f-types" role="group" aria-label="Filtrer par type"></div>
+    <div class="pe-countrow">
+      <p class="fr-count" id="pe-count" role="status" tabindex="-1"></p>
+      <button type="button" class="link-btn muted" id="pe-reset" hidden>Effacer les filtres</button>
+    </div>
+    <ul class="pe-grid" id="pe-grid"></ul>
+    <p class="start-hint" id="pe-empty" hidden>Aucun personnage ne correspond à ces filtres.</p>
+  </section>
+
+  <section id="personnage-screen" class="screen pe-screen" hidden aria-labelledby="pe-name">
+    <div class="sources-top">
+      <button type="button" class="frise-back" data-frise-back>← Frise</button>
+      <button id="close-personnage" class="icon-btn" type="button" aria-label="Retour">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
+      </button>
+      <span class="bat-era" id="pe-era"></span>
+    </div>
+    <header class="pe-head" id="pe-head"></header>
+    <article class="pe-story" id="pe-story" data-audio-scope aria-label="Récit"></article>
+    <div id="pe-details"></div>
+  </section>
+
   <!-- Barre d'onglets -->
   <nav id="tabbar" class="tabbar" aria-label="Navigation principale" hidden>
     <button type="button" data-tab="home">
@@ -340,6 +391,7 @@
   <script src="regions.js"></script>
   <script src="batailles.js"></script>
   <script src="frise.js"></script>
+  <script src="personnages.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

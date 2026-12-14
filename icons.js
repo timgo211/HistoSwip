@@ -9,6 +9,7 @@ const ICONS = {
   menhir: '<path d="M14 54 C12 40 14 24 20 14 C24 24 26 40 24 54"/><path d="M30 54 C28 42 30 30 35 22 C39 30 41 42 40 54"/><path d="M46 54 C45 44 46 36 50 30 C53 36 54 44 53 54"/><path class="a" d="M6 56 L58 56"/>',
   shield: '<circle cx="32" cy="32" r="22"/><circle class="a" cx="32" cy="32" r="7"/><path d="M32 10 L32 25 M32 39 L32 54"/>',
   column: '<path d="M14 54 L50 54 M18 48 L46 48 M16 14 L48 14 M20 20 L44 20 M24 20 L24 48 M32 20 L32 48 M40 20 L40 48"/><path class="a" d="M12 14 L32 6 L52 14"/>',
+  person: '<circle cx="32" cy="22" r="10"/><path d="M14 56 C14 40 22 34 32 34 C42 34 50 40 50 56"/><path class="a" d="M24 56 L40 56"/>',
   crown: '<path d="M12 46 L10 20 L22 32 L32 14 L42 32 L54 20 L52 46Z"/><path class="a" d="M12 52 L52 52"/><circle class="a" cx="32" cy="36" r="3"/>',
   sword: '<path d="M32 6 L36 12 L36 42 L28 42 L28 12Z"/><path class="a" d="M20 42 L44 42 M32 42 L32 54"/><circle cx="32" cy="57" r="3"/>',
   tower: '<path d="M18 56 L18 22 L46 22 L46 56 M14 22 L14 14 L20 14 L20 18 L26 18 L26 14 L32 14 L32 18 L38 18 L38 14 L44 14 L44 18 L50 18 L50 22"/><path class="a" d="M28 56 L28 44 C28 40 36 40 36 44 L36 56"/><path d="M30 30 L34 30"/>',

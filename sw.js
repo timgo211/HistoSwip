@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v16";
+const CACHE = "histoswip-v17";
 const ASSETS = [
   "./",
   "index.html",
@@ -20,6 +20,9 @@ const ASSETS = [
   "frise.js",
   "frise.css",
   "data/frise.json",
+  "personnages.js",
+  "personnages.css",
+  "data/personnages.json",
   "regions.js",
   "map.js",
   "icons.js",
@@ -27,10 +30,27 @@ const ASSETS = [
   "icons/icon.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",
+  // personnages:start (généré par tools/build-personnages.mjs)
+  "assets/images/personnages/personnage-philippe-auguste.webp",
+  "assets/images/personnages/personnage-saint-louis.webp",
+  "assets/images/personnages/personnage-jeanne-darc.webp",
+  "assets/images/personnages/personnage-jules-ferry.webp",
+  "assets/images/personnages/personnage-jean-moulin.webp",
+  "assets/images/personnages/personnage-josephine-baker.webp",
+  // personnages:end
+];
+// Portraits servis depuis Wikimedia (statut « externe ») : mis en cache à l'installation,
+// sans bloquer celle-ci si Wikimedia ne répond pas. Liste générée par tools/build-personnages.mjs.
+const EXTERNAL = [
+  // externes:start
+  // externes:end
 ];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(ASSETS).then(() => Promise.all(EXTERNAL.map((u) =>
+      fetch(u, { mode: "no-cors" }).then((res) => c.put(u, res)).catch(() => {})))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
@@ -42,12 +62,13 @@ self.addEventListener("activate", (event) => {
 });
 
 // Fichiers de l'app : réseau d'abord (pour recevoir les mises à jour), cache en secours.
-// Polices Google : cache d'abord.
+// Polices Google et portraits Wikimedia : cache d'abord.
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
-  const isFont = url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com";
+  const isFont = url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com"
+    || url.hostname === "upload.wikimedia.org"; // portraits externes : même stratégie, cache d'abord
   if (url.origin !== location.origin && !isFont) return;
 
   if (isFont) {

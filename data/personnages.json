@@ -1,0 +1,2944 @@
+{
+ "_comment": "Généré par tools/build-personnages.mjs depuis tools/personnages/. Ne pas éditer à la main. Voir README, section Personnages.",
+ "version": 1,
+ "types": [
+  {
+   "id": "roi",
+   "label": "Roi ou empereur"
+  },
+  {
+   "id": "reine",
+   "label": "Reine ou impératrice"
+  },
+  {
+   "id": "militaire",
+   "label": "Militaire"
+  },
+  {
+   "id": "politique",
+   "label": "Politique"
+  },
+  {
+   "id": "scientifique",
+   "label": "Scientifique"
+  },
+  {
+   "id": "artiste",
+   "label": "Artiste ou écrivain"
+  },
+  {
+   "id": "resistant",
+   "label": "Résistant"
+  },
+  {
+   "id": "explorateur",
+   "label": "Explorateur"
+  }
+ ],
+ "personnages": [
+  {
+   "id": "cro-magnon",
+   "nom": "L'homme de Cro-Magnon",
+   "nomComplet": "Cro-Magnon 1, dit « le Vieillard » de l'abri de Cro-Magnon",
+   "dates": "Il y a environ 28 000 ans",
+   "role": "Squelette emblématique des premiers Homo sapiens d'Europe",
+   "representant": "Ce n'est pas un individu nommé : on ne connaît ni son nom ni sa vie. La fiche présente un squelette réel, devenu le symbole des premiers hommes modernes d'Europe.",
+   "epoque": "prehistoire",
+   "types": [],
+   "resume": "En 1868, aux Eyzies, en Dordogne, des ouvriers mettent au jour plusieurs squelettes d'Homo sapiens. Le crâne d'un homme âgé, « Cro-Magnon 1 », devient le symbole des premiers hommes modernes d'Europe.",
+   "frise": {
+    "date": "~-26000",
+    "affichage": "Il y a environ 28 000 ans"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de L'homme de Cro-Magnon",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Une découverte de chantier",
+     "texte": "En mars 1868, aux Eyzies-de-Tayac, en Dordogne, des ouvriers qui construisent la ligne de chemin de fer dégagent un abri sous roche, l'abri de Cro-Magnon. Le géologue Louis Lartet y fouille et met au jour des ossements humains.",
+     "sources": [
+      "wp"
+     ]
+    },
+    {
+     "titre": "Plusieurs individus",
+     "texte": "L'abri a livré les restes de plusieurs individus, adultes et enfant. Le mieux conservé est le crâne d'un homme adulte, appelé « Cro-Magnon 1 » ou « le Vieillard ». Ce sont des Homo sapiens, des hommes anatomiquement modernes, comme nous.",
+     "sources": [
+      "wp"
+     ]
+    },
+    {
+     "titre": "Des chasseurs du Paléolithique supérieur",
+     "texte": "Les objets trouvés avec les squelettes (coquillages percés, outils de silex) les rattachent au Paléolithique supérieur. Une datation par le carbone 14 d'un coquillage de la sépulture donne environ 28 000 ans, soit la culture gravettienne.",
+     "sources": [
+      "wp"
+     ]
+    },
+    {
+     "titre": "Un nom devenu générique",
+     "texte": "Le nom de l'abri a fini par désigner tous les premiers Homo sapiens d'Europe : on parlait des « hommes de Cro-Magnon ». Les préhistoriens préfèrent aujourd'hui dire « Homo sapiens du Paléolithique supérieur ».",
+     "sources": [
+      "wp"
+     ]
+    },
+    {
+     "titre": "Un héritage au musée",
+     "texte": "Les restes sont conservés au Muséum national d'histoire naturelle, à Paris (musée de l'Homme). Les Eyzies, au cœur de la vallée de la Vézère, abritent aujourd'hui le musée national de Préhistoire.",
+     "sources": [
+      "wp"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "L'âge de « Cro-Magnon 1 » à sa mort a longtemps été estimé à une cinquantaine d'années. Il est aujourd'hui revu à la baisse par plusieurs études : le surnom de « Vieillard » est discuté.",
+    "La datation repose sur un coquillage associé aux sépultures, et non sur les os eux-mêmes : elle situe l'ensemble vers 28 000 ans, avec une marge d'incertitude."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Homme de Cro-Magnon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon"
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-d24-1",
+     "label": "Le Périgord de Cro-Magnon (Dordogne)"
+    },
+    {
+     "lien": "accueil-pre-1",
+     "label": "Accueil : la Préhistoire"
+    }
+   ],
+   "ordre": 0
+  },
+  {
+   "id": "vercingetorix",
+   "nom": "Vercingétorix",
+   "nomComplet": "Vercingétorix, chef des Arvernes",
+   "dates": "Vers 82 – 46 av. J.-C.",
+   "role": "Chef arverne de la coalition gauloise contre César en 52 av. J.-C.",
+   "epoque": "antiquite",
+   "types": [
+    "militaire"
+   ],
+   "resume": "Noble arverne, Vercingétorix prend en 52 av. J.-C. la tête d'une coalition de peuples gaulois contre Jules César. Vainqueur à Gergovie, il est assiégé à Alésia et se rend aux Romains.",
+   "frise": {
+    "date": "-52",
+    "affichage": "52 av. J.-C."
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Vercingétorix",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un noble arverne",
+     "texte": "Vercingétorix naît vers 82 av. J.-C. chez les Arvernes, dans l'actuelle Auvergne. Son père, Celtillos, aurait été mis à mort par les siens pour avoir voulu devenir roi. Nous le connaissons surtout par La Guerre des Gaules de Jules César, son adversaire.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La tête de la révolte",
+     "texte": "En 52 av. J.-C., alors que César a conquis la Gaule, Vercingétorix soulève les Arvernes et rallie de nombreux peuples. Il pratique la terre brûlée pour affamer les légions. César prend tout de même Avaricum (Bourges).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Gergovie, puis Alésia",
+     "texte": "Au printemps 52 av. J.-C., Vercingétorix repousse les légions devant Gergovie, près de l'actuelle Clermont-Ferrand. Mais à l'été, il s'enferme dans l'oppidum d'Alésia. César l'encercle de fortifications, et l'armée gauloise de secours est repoussée.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La reddition et la mort",
+     "texte": "Vercingétorix se rend à César. Prisonnier pendant six ans à Rome, il figure au triomphe de César en 46 av. J.-C. puis est mis à mort.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un héros du XIXe siècle",
+     "texte": "Oublié pendant des siècles, il devient au XIXe siècle une figure de l'unité nationale. Napoléon III fait fouiller Alise-Sainte-Reine et y fait élever en 1865 sa statue par Aimé Millet.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Sa date de naissance n'est qu'estimée, d'après César, qui le dit jeune en 52 av. J.-C.",
+    "Le récit de la reddition varie selon les auteurs antiques : César la décrit sobrement, Plutarque et Dion Cassius y ajoutent une mise en scène (le chef à cheval, en armes, devant César).",
+    "Presque tout ce que l'on sait de lui vient de son adversaire : La Guerre des Gaules est aussi une œuvre de propagande de César."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Vercingétorix », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
+    },
+    "ref1": {
+     "label": "Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001."
+    }
+   },
+   "batailles": [
+    {
+     "id": "gergovie",
+     "nom": "Siège de Gergovie",
+     "date": "printemps 52 av. J.-C.",
+     "role": "Chef de l'armée gauloise, vainqueur"
+    },
+    {
+     "id": "alesia",
+     "nom": "Siège d'Alésia",
+     "date": "52 av. J.-C.",
+     "role": "Chef de l'armée gauloise assiégée"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "regions-ara-2",
+     "label": "Gergovie (Puy-de-Dôme, Auvergne-Rhône-Alpes)"
+    },
+    {
+     "lien": "regions-bfc-1",
+     "label": "Le siège d'Alésia (Côte-d'Or, Bourgogne-Franche-Comté)"
+    },
+    {
+     "lien": "accueil-gau-1",
+     "label": "Accueil : Alésia"
+    }
+   ],
+   "ordre": 1
+  },
+  {
+   "id": "clovis",
+   "nom": "Clovis Ier",
+   "nomComplet": "Clovis Ier, roi des Francs",
+   "dates": "Vers 466 – 511",
+   "role": "Roi des Francs de 481 environ à 511",
+   "epoque": "moyen-age",
+   "types": [
+    "roi"
+   ],
+   "resume": "Roi des Francs saliens, Clovis unit la plus grande partie de la Gaule par ses conquêtes. Son baptême catholique à Reims lui assure l'appui des évêques et des Gallo-Romains.",
+   "frise": {
+    "date": "~481",
+    "affichage": "Vers 481"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Clovis Ier",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Le fils de Childéric",
+     "texte": "Clovis naît vers 466. Fils de Childéric Ier, roi des Francs saliens établis autour de Tournai, il lui succède vers 481, à une quinzaine d'années.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Soissons, première conquête",
+     "texte": "Vers 486, Clovis bat Syagrius, qui gouverne le dernier territoire romain du nord de la Gaule, autour de Soissons. Il étend ensuite son pouvoir vers la Seine et la Loire.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le baptême de Reims",
+     "texte": "Époux de la princesse burgonde catholique Clotilde, Clovis se fait baptiser à Reims par l'évêque Remi, avec plusieurs milliers de guerriers selon Grégoire de Tours. Il gagne ainsi l'appui de l'Église et des Gallo-Romains.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Vouillé et Paris",
+     "texte": "En 507, il bat les Wisigoths d'Alaric II à Vouillé, près de Poitiers, et s'empare de l'Aquitaine. Il fait de Paris sa résidence principale et réunit en 511 un concile à Orléans.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'héritage mérovingien",
+     "texte": "Clovis meurt à Paris en 511. Son royaume est partagé entre ses quatre fils, selon la coutume franque. Il est considéré comme le fondateur de la dynastie mérovingienne et du royaume des Francs.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "La date du baptême est débattue : la tradition retient le 25 décembre 496, mais des historiens le placent entre 496 et 508.",
+    "Le récit de sa vie repose surtout sur Grégoire de Tours, qui écrit près d'un siècle plus tard et présente Clovis comme un nouveau Constantin.",
+    "Le « vase de Soissons » est une anecdote rapportée par Grégoire de Tours, invérifiable."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Clovis Ier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Clovis_Ier"
+    },
+    "ref1": {
+     "label": "Michel Rouche, Clovis, Fayard, 1996."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-hdf-1",
+     "label": "Clovis victorieux à Soissons (Hauts-de-France)"
+    },
+    {
+     "lien": "regions-ges-1",
+     "label": "Le baptême de Clovis à Reims (Grand Est)"
+    },
+    {
+     "lien": "regions-d75-1",
+     "label": "Paris, capitale de Clovis"
+    },
+    {
+     "lien": "accueil-fra-1",
+     "label": "Accueil : le baptême de Clovis"
+    }
+   ],
+   "ordre": 2
+  },
+  {
+   "id": "charlemagne",
+   "nom": "Charlemagne",
+   "nomComplet": "Charles Ier le Grand, dit Charlemagne",
+   "dates": "742-748 (débattu) – 814",
+   "role": "Roi des Francs à partir de 768, empereur d'Occident de 800 à 814",
+   "epoque": "moyen-age",
+   "types": [
+    "roi",
+    "militaire"
+   ],
+   "resume": "Roi des Francs, Charlemagne conquiert la Lombardie et la Saxe et est couronné empereur à Rome en 800. Il gouverne un vaste empire et encourage le renouveau des écoles et des lettres.",
+   "frise": {
+    "date": "768",
+    "affichage": "768"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Charlemagne",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Le fils de Pépin le Bref",
+     "texte": "Charles est le fils aîné de Pépin le Bref, premier roi carolingien, et de Berthe. À la mort de son père en 768, il partage le royaume avec son frère Carloman, qui meurt en 771 : Charles règne alors seul.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un roi conquérant",
+     "texte": "En 774, il devient roi des Lombards, en Italie. De 772 à 804, il mène une longue guerre contre les Saxons, qu'il soumet et convertit de force. Il combat aussi en Espagne et contre les Avars.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Empereur à Rome",
+     "texte": "Le 25 décembre 800, à Rome, le pape Léon III le couronne empereur. Pour la première fois depuis 476, l'Occident a de nouveau un empereur.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Gouverner l'empire",
+     "texte": "Depuis Aix-la-Chapelle, sa résidence favorite, il gouverne par des ordonnances, les capitulaires, et contrôle les comtes grâce aux missi dominici, des envoyés qui vont par deux. Il attire des savants comme Alcuin et développe les écoles : on parle de « renaissance carolingienne ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un modèle pour l'Europe",
+     "texte": "Il meurt à Aix-la-Chapelle le 28 janvier 814. Son fils Louis le Pieux lui succède. En 843, le traité de Verdun partage l'empire entre ses petits-fils. Charlemagne reste une figure fondatrice pour la France comme pour l'Allemagne.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Sa date de naissance est discutée : 742, 747 ou 748 selon les sources et les interprétations (le 2 avril est souvent retenu pour le jour).",
+    "La légende selon laquelle il aurait « inventé l'école » est une simplification : il a encouragé les écoles monastiques et épiscopales qui existaient déjà.",
+    "Les portraits de Charlemagne sont tous posthumes : aucun ne montre son vrai visage."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Charlemagne », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charlemagne"
+    },
+    "ref1": {
+     "label": "Jean Favier, Charlemagne, Fayard, 1999."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "accueil-fra-3",
+     "label": "Accueil : Charlemagne empereur"
+    },
+    {
+     "lien": "regions-d08-1",
+     "label": "Widukind à Attigny (Ardennes, Grand Est)"
+    }
+   ],
+   "ordre": 3
+  },
+  {
+   "id": "alienor",
+   "nom": "Aliénor d'Aquitaine",
+   "nomComplet": "Aliénor d'Aquitaine, duchesse d'Aquitaine, reine de France puis d'Angleterre",
+   "dates": "Vers 1122-1124 – 1204",
+   "role": "Reine de France (1137-1152), puis reine d'Angleterre (1154-1189)",
+   "epoque": "moyen-age",
+   "types": [
+    "reine"
+   ],
+   "resume": "Héritière du duché d'Aquitaine, Aliénor épouse le roi de France Louis VII, puis Henri Plantagenêt, futur roi d'Angleterre. Elle est la mère de Richard Cœur de Lion et de Jean sans Terre.",
+   "frise": {
+    "date": "1152",
+    "affichage": "1152"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Aliénor d'Aquitaine",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "L'héritière de l'Aquitaine",
+     "texte": "Aliénor naît vers 1122-1124, fille du duc d'Aquitaine Guillaume X. À la mort de son père en 1137, elle hérite d'un immense duché, du Poitou aux Pyrénées.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Reine de France",
+     "texte": "En 1137, elle épouse le futur Louis VII, qui devient roi la même année. Elle l'accompagne à la deuxième croisade (1147-1149). Le couple n'a que deux filles et s'éloigne.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le grand renversement de 1152",
+     "texte": "En mars 1152, un concile réuni à Beaugency annule le mariage. Deux mois plus tard, Aliénor épouse Henri Plantagenêt, comte d'Anjou et duc de Normandie, qui devient roi d'Angleterre en 1154. L'Aquitaine passe ainsi dans l'orbite anglaise.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Mère de rois",
+     "texte": "Elle a huit enfants avec Henri II, dont Richard Cœur de Lion et Jean sans Terre. En 1173, elle soutient la révolte de ses fils contre leur père, qui la tient captive pendant une quinzaine d'années.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Fontevraud",
+     "texte": "Libérée à la mort d'Henri II en 1189, elle gouverne pendant la croisade de Richard. Elle meurt le 1er avril 1204 et repose à l'abbaye de Fontevraud, où son gisant est toujours visible.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son année et son lieu de naissance sont incertains (1122 ou 1124 ; Poitiers, Bordeaux ou Nieul-sur-l'Autise sont proposés).",
+    "Son rôle de protectrice des troubadours et des « cours d'amour » a été largement amplifié par la légende.",
+    "Elle meurt soit à Fontevraud, soit à Poitiers : les sources divergent."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Aliénor d'Aquitaine », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
+    },
+    "ref1": {
+     "label": "Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-naq-3",
+     "label": "Aliénor d'Aquitaine (Nouvelle-Aquitaine)"
+    },
+    {
+     "lien": "regions-pdl-1",
+     "label": "L'abbaye de Fontevraud (Pays de la Loire)"
+    },
+    {
+     "lien": "regions-d45-4",
+     "label": "Le concile de Beaugency (Loiret)"
+    }
+   ],
+   "ordre": 4
+  },
+  {
+   "id": "philippe-auguste",
+   "nom": "Philippe Auguste",
+   "nomComplet": "Philippe II, dit Philippe Auguste",
+   "dates": "1165 – 1223",
+   "role": "Roi de France de 1180 à 1223",
+   "epoque": "moyen-age",
+   "types": [
+    "roi",
+    "militaire"
+   ],
+   "resume": "Philippe Auguste reprend aux Plantagenêts la Normandie, l'Anjou et le Maine, puis l'emporte à Bouvines en 1214. Il agrandit considérablement le domaine royal et en renforce l'administration.",
+   "frise": {
+    "date": "1180",
+    "affichage": "1180"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-philippe-auguste.webp",
+    "largeur": 300,
+    "hauteur": 301,
+    "statut": "local",
+    "fichier": "Sceau de Philippe Auguste. - Archives Nationales - SC-D157.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+    "auteur": "This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France .",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1180 date QS:P571,+1180-00-00T00:00:00Z/9",
+    "alt": "Portrait de Philippe Auguste",
+    "legende": "This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France ., 1180 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "L'enfant attendu",
+     "texte": "Philippe naît le 21 août 1165 à Gonesse, fils de Louis VII et d'Adèle de Champagne, après des années d'attente d'un héritier. Sacré du vivant de son père en 1179, il règne seul à partir de 1180.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Croisé et rival des Plantagenêts",
+     "texte": "Il part pour la troisième croisade en 1190 avec Richard Cœur de Lion, puis rentre dès 1191. Il mène ensuite une longue lutte contre les rois d'Angleterre, maîtres de l'ouest de la France.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La conquête de la Normandie",
+     "texte": "En 1204, il prend Château-Gaillard puis Rouen, et soumet la Normandie. L'Anjou, le Maine et la Touraine passent aussi au domaine royal.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Bouvines",
+     "texte": "Le 27 juillet 1214, à Bouvines, près de Lille, il bat l'empereur Otton IV et ses alliés, soutenus par Jean sans Terre. La victoire assoit l'autorité du roi capétien.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un royaume mieux tenu",
+     "texte": "Il crée les baillis, agents royaux payés par le roi, entoure Paris d'une enceinte et fait bâtir la forteresse du Louvre. Il meurt à Mantes le 14 juillet 1223. Le chroniqueur Rigord l'a surnommé « Auguste ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Le surnom « Auguste » est expliqué de plusieurs façons par Rigord : naissance au mois d'août, ou agrandissement (augere) du royaume.",
+    "Le nombre de combattants à Bouvines reste discuté."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Philippe II Auguste », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_II_Auguste"
+    },
+    "ref1": {
+     "label": "John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991."
+    }
+   },
+   "batailles": [
+    {
+     "id": "bouvines",
+     "nom": "Bataille de Bouvines",
+     "date": "27 juillet 1214",
+     "role": "Roi, vainqueur"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "accueil-cap-2",
+     "label": "Accueil : Bouvines"
+    },
+    {
+     "lien": "regions-nor-4",
+     "label": "La prise de Rouen (Normandie)"
+    },
+    {
+     "lien": "regions-d27-2",
+     "label": "Château-Gaillard (Eure)"
+    }
+   ],
+   "ordre": 5
+  },
+  {
+   "id": "saint-louis",
+   "nom": "Saint Louis",
+   "nomComplet": "Louis IX, dit Saint Louis",
+   "dates": "1214 – 1270",
+   "role": "Roi de France de 1226 à 1270",
+   "epoque": "moyen-age",
+   "types": [
+    "roi"
+   ],
+   "resume": "Roi à douze ans, Louis IX mène deux croisades et fait bâtir la Sainte-Chapelle. Réputé pour sa justice et sa piété, il meurt devant Tunis en 1270 et est canonisé en 1297.",
+   "frise": {
+    "date": "1226",
+    "affichage": "1226"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-saint-louis.webp",
+    "largeur": 275,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Saintlouis (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
+    "auteur": "Anonymous Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "13 th century date QS:P,+1250-00-00T00:00:00Z/7",
+    "alt": "Portrait de Saint Louis",
+    "legende": "Anonymous Unknown author, 1250 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Un roi enfant",
+     "texte": "Louis naît le 25 avril 1214 à Poissy, fils de Louis VIII et de Blanche de Castille. Roi en 1226, à douze ans, il est d'abord sous la régence de sa mère, qui fait face aux révoltes des grands seigneurs.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Sainte-Chapelle",
+     "texte": "Très pieux, il achète des reliques de la Passion, dont la couronne d'épines, et fait bâtir pour elles la Sainte-Chapelle à Paris, consacrée en 1248.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La croisade d'Égypte",
+     "texte": "Parti en croisade en 1248, il est fait prisonnier en Égypte en 1250, puis libéré contre rançon. Il reste plusieurs années en Terre sainte avant de rentrer en 1254.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le roi justicier",
+     "texte": "Il envoie des enquêteurs contrôler ses agents et interdit le duel judiciaire dans le domaine royal. Par le traité de Paris (1259), il règle le conflit avec le roi d'Angleterre. Son ami Joinville le montre rendant la justice sous un chêne à Vincennes.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Mort devant Tunis, saint en 1297",
+     "texte": "Reparti en croisade, il meurt de maladie devant Tunis le 25 août 1270. Il est canonisé en 1297 par le pape Boniface VIII. Il devient le modèle du roi chrétien.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "La scène du chêne de Vincennes vient de Joinville, son biographe et ami : elle est sincère, mais idéalisée.",
+    "La maladie qui l'emporte devant Tunis (dysenterie ou typhus) n'est pas établie avec certitude."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Louis IX », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Louis_IX"
+    },
+    "ref1": {
+     "label": "Jacques Le Goff, Saint Louis, Gallimard, 1996."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "accueil-cap-3",
+     "label": "Accueil : Saint Louis"
+    },
+    {
+     "lien": "regions-d95-1",
+     "label": "L'abbaye de Royaumont (Val-d'Oise)"
+    }
+   ],
+   "ordre": 6
+  },
+  {
+   "id": "jeanne-darc",
+   "nom": "Jeanne d'Arc",
+   "nomComplet": "Jeanne d'Arc, dite la Pucelle d'Orléans",
+   "dates": "Vers 1412 – 1431",
+   "role": "Chef de guerre de Charles VII pendant la guerre de Cent Ans",
+   "epoque": "moyen-age",
+   "types": [
+    "militaire"
+   ],
+   "resume": "Jeune paysanne de Domrémy, Jeanne d'Arc convainc Charles VII de lui confier une armée. Elle fait lever le siège d'Orléans en 1429 et conduit le roi à son sacre à Reims, avant d'être brûlée à Rouen en 1431.",
+   "frise": {
+    "date": "1429-05-08",
+    "affichage": "8 mai 1429"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-jeanne-darc.webp",
+    "largeur": 266,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Contemporaine afb jeanne d arc.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png",
+    "auteur": "Clément de Fauquembergue",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1429-05-10",
+    "alt": "Portrait de Jeanne d'Arc",
+    "legende": "Clément de Fauquembergue, 1429 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Domrémy",
+     "texte": "Jeanne naît vers 1412 à Domrémy, village des marches de Lorraine, dans une famille de laboureurs. Vers treize ans, elle dit entendre des voix, celles de saint Michel, sainte Catherine et sainte Marguerite, qui lui demandent de secourir le royaume.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Chinon",
+     "texte": "En 1429, elle obtient du capitaine de Vaucouleurs une escorte et rejoint Charles VII à Chinon. Après un examen par des théologiens à Poitiers, le roi lui confie une place dans l'armée envoyée à Orléans.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Orléans et le sacre",
+     "texte": "Le 8 mai 1429, les Anglais lèvent le siège d'Orléans. Le 18 juin, ils sont battus à Patay. Le 17 juillet 1429, Charles VII est sacré à Reims, en présence de Jeanne.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Capture et procès",
+     "texte": "Après l'échec devant Paris, elle est capturée à Compiègne le 23 mai 1430 par les Bourguignons, qui la livrent aux Anglais. Jugée à Rouen par un tribunal d'Église présidé par l'évêque Pierre Cauchon, elle est condamnée et brûlée le 30 mai 1431.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Réhabilitée, puis sainte",
+     "texte": "Un procès en nullité annule la condamnation en 1456. Jeanne est béatifiée en 1909 et canonisée en 1920. Elle devient l'une des grandes figures de l'histoire nationale.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Sa date de naissance n'est pas connue avec précision : le 6 janvier 1412 vient d'une seule lettre de l'époque, sans confirmation.",
+    "La nature de ses « voix » relève de la foi et de l'interprétation : les historiens s'en tiennent à ce qu'elle en a dit lors de ses procès.",
+    "Son rôle militaire exact (chef de guerre ou figure qui galvanise les troupes) est discuté."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Jeanne d'Arc », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc"
+    },
+    "ref1": {
+     "label": "Colette Beaune, Jeanne d'Arc, Perrin, 2004."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-ges-3",
+     "label": "Jeanne d'Arc naît à Domrémy (Vosges, Grand Est)"
+    },
+    {
+     "lien": "regions-cvl-4",
+     "label": "Le siège d'Orléans (Centre-Val de Loire)"
+    },
+    {
+     "lien": "regions-d45-6",
+     "label": "La victoire de Patay (Loiret)"
+    }
+   ],
+   "ordre": 7
+  },
+  {
+   "id": "francois-ier",
+   "nom": "François Ier",
+   "nomComplet": "François Ier, roi de France",
+   "dates": "1494 – 1547",
+   "role": "Roi de France de 1515 à 1547",
+   "epoque": "ancien-regime",
+   "types": [
+    "roi",
+    "militaire"
+   ],
+   "resume": "Vainqueur à Marignan dès 1515, François Ier mène les guerres d'Italie contre Charles Quint. Grand mécène, il accueille Léonard de Vinci et fait bâtir Chambord.",
+   "frise": {
+    "date": "1515-01-01",
+    "affichage": "1er janvier 1515"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de François Ier",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un cousin devenu roi",
+     "texte": "François naît le 12 septembre 1494 à Cognac, fils de Charles d'Angoulême et de Louise de Savoie. Cousin et gendre de Louis XII, mort sans fils, il devient roi le 1er janvier 1515.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Marignan",
+     "texte": "Les 13 et 14 septembre 1515, il remporte la bataille de Marignan contre les Suisses et reprend le Milanais. L'année suivante, le concordat de Bologne règle les relations avec le pape.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le duel avec Charles Quint",
+     "texte": "Candidat malheureux à l'Empire en 1519, il affronte Charles Quint pendant tout son règne. Battu et fait prisonnier à Pavie le 24 février 1525, il est retenu à Madrid jusqu'en 1526.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le roi de la Renaissance",
+     "texte": "Il accueille Léonard de Vinci au Clos Lucé, à Amboise, fait bâtir Chambord à partir de 1519 et fonde en 1530 les lecteurs royaux, ancêtres du Collège de France. En 1539, l'ordonnance de Villers-Cotterêts impose le français dans les actes de justice.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un règne fondateur",
+     "texte": "Il meurt à Rambouillet le 31 mars 1547. Son règne renforce l'État royal et fait entrer la Renaissance italienne en France. Son fils Henri II lui succède.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son adoubement par le chevalier Bayard au soir de Marignan est une tradition dont la réalité est discutée.",
+    "La date exacte du début du chantier de Chambord (1519) est connue, mais le rôle de Léonard de Vinci dans ses plans reste une hypothèse."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« François Ier (roi de France) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)"
+    },
+    "ref1": {
+     "label": "Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998."
+    }
+   },
+   "batailles": [
+    {
+     "id": "marignan",
+     "nom": "Bataille de Marignan",
+     "date": "13 et 14 septembre 1515",
+     "role": "Roi, vainqueur"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "regions-cvl-7",
+     "label": "Chambord, le rêve de François Ier (Centre-Val de Loire)"
+    },
+    {
+     "lien": "regions-d02-3",
+     "label": "L'ordonnance de Villers-Cotterêts (Aisne)"
+    },
+    {
+     "lien": "regions-hdf-6",
+     "label": "Le camp du Drap d'Or (Hauts-de-France)"
+    }
+   ],
+   "ordre": 8
+  },
+  {
+   "id": "jacques-cartier",
+   "nom": "Jacques Cartier",
+   "nomComplet": "Jacques Cartier, navigateur malouin",
+   "dates": "1491 – 1557",
+   "role": "Navigateur, explorateur du Saint-Laurent pour François Ier",
+   "epoque": "ancien-regime",
+   "types": [
+    "explorateur"
+   ],
+   "resume": "Navigateur de Saint-Malo, Jacques Cartier explore pour François Ier le golfe et le fleuve Saint-Laurent lors de trois voyages, de 1534 à 1542. Il remonte jusqu'à Hochelaga, l'actuelle Montréal.",
+   "frise": {
+    "date": "1534",
+    "affichage": "1534"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Jacques Cartier",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un marin de Saint-Malo",
+     "texte": "Jacques Cartier naît en 1491 à Saint-Malo, port breton de marins et de marchands. Il navigue sans doute vers Terre-Neuve et le Brésil avant d'être choisi par François Ier pour chercher une route vers l'Asie et des richesses.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "1534 : le golfe du Saint-Laurent",
+     "texte": "Parti de Saint-Malo en avril 1534, il atteint Terre-Neuve et explore le golfe du Saint-Laurent. Le 24 juillet 1534, il plante une croix à Gaspé et prend possession du territoire au nom du roi.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "1535 : le fleuve et Hochelaga",
+     "texte": "Lors de son deuxième voyage, il remonte le fleuve jusqu'à Stadaconé, l'actuelle Québec, puis Hochelaga, l'actuelle Montréal. Pendant l'hiver, le scorbut décime ses hommes : les Iroquoiens leur font connaître un remède, une infusion d'un conifère, l'annedda.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "1541 : le dernier voyage",
+     "texte": "En 1541-1542, il repart avec le sieur de Roberval pour fonder une colonie. Il rapporte des pierres qu'il croit être de l'or et des diamants : ce n'est que de la pyrite et du quartz. La tentative de colonie échoue.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un nom pour le Canada",
+     "texte": "Il finit sa vie à Saint-Malo, où il meurt le 1er septembre 1557. Ses récits font connaître le nom « Canada », qu'il tient d'un mot iroquoien désignant un village. Il ouvre la voie à la Nouvelle-France, fondée au siècle suivant.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Sa date de naissance précise est inconnue : on la situe entre juin et décembre 1491.",
+    "Ses voyages antérieurs à 1534 (Terre-Neuve, Brésil) sont supposés, mais pas prouvés.",
+    "Aucun portrait n'a été fait de son vivant : celui de la fiche est une œuvre posthume."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Jacques Cartier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier"
+    },
+    "ref1": {
+     "label": "Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-bre-4",
+     "label": "Le départ de Saint-Malo (Bretagne)"
+    }
+   ],
+   "ordre": 9
+  },
+  {
+   "id": "henri-iv",
+   "nom": "Henri IV",
+   "nomComplet": "Henri IV, roi de France et de Navarre",
+   "dates": "1553 – 1610",
+   "role": "Roi de Navarre à partir de 1572, roi de France de 1589 à 1610",
+   "epoque": "ancien-regime",
+   "types": [
+    "roi",
+    "militaire"
+   ],
+   "resume": "Chef protestant devenu roi de France en 1589, Henri IV se convertit au catholicisme et met fin aux guerres de Religion par l'édit de Nantes en 1598. Il est assassiné par Ravaillac en 1610.",
+   "frise": {
+    "date": "1589-08-02",
+    "affichage": "2 août 1589"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Henri IV",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un prince béarnais",
+     "texte": "Henri naît le 13 décembre 1553 à Pau, fils d'Antoine de Bourbon et de Jeanne d'Albret, reine de Navarre. Élevé dans le protestantisme, il devient roi de Navarre en 1572.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Saint-Barthélemy",
+     "texte": "Le 18 août 1572, il épouse Marguerite de Valois, sœur du roi Charles IX. Six jours plus tard, le massacre de la Saint-Barthélemy frappe les protestants venus à Paris. Henri n'a la vie sauve qu'en abjurant.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Roi de France",
+     "texte": "À la mort d'Henri III, poignardé par un moine et mort le 2 août 1589, il devient l'héritier du trône. Mais la Ligue catholique refuse un roi protestant. Le 25 juillet 1593, il abjure à Saint-Denis ; il est sacré à Chartres en 1594 et entre dans Paris.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'édit de Nantes",
+     "texte": "En 1598, l'édit de Nantes accorde aux protestants la liberté de conscience et des places de sûreté. La même année, la paix de Vervins met fin à la guerre avec l'Espagne. Avec Sully, il redresse les finances du royaume.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le « bon roi Henri »",
+     "texte": "Il est assassiné le 14 mai 1610, rue de la Ferronnerie à Paris, par François Ravaillac. Sa mémoire de roi pacificateur et proche du peuple s'impose ensuite.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "La phrase « Paris vaut bien une messe » est apocryphe : on ne trouve pas de trace qu'il l'ait prononcée.",
+    "La « poule au pot » du dimanche relève de la légende : la formule n'est attestée que bien après sa mort."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Henri IV (roi de France) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)"
+    },
+    "ref1": {
+     "label": "Jean-Pierre Babelon, Henri IV, Fayard, 1982."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-pdl-3",
+     "label": "L'édit de Nantes (Pays de la Loire)"
+    },
+    {
+     "lien": "regions-dept-64",
+     "label": "Pyrénées-Atlantiques (Pau, sa ville natale)"
+    }
+   ],
+   "ordre": 10
+  },
+  {
+   "id": "richelieu",
+   "nom": "Richelieu",
+   "nomComplet": "Armand Jean du Plessis, cardinal de Richelieu",
+   "dates": "1585 – 1642",
+   "role": "Principal ministre de Louis XIII de 1624 à 1642",
+   "epoque": "ancien-regime",
+   "types": [
+    "politique"
+   ],
+   "resume": "Cardinal et principal ministre de Louis XIII, Richelieu renforce l'autorité du roi face aux protestants et aux grands, et engage la France contre les Habsbourg. Il fonde l'Académie française en 1635.",
+   "frise": {
+    "date": "1624",
+    "affichage": "1624"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Richelieu",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un évêque ambitieux",
+     "texte": "Armand Jean du Plessis naît le 9 septembre 1585 à Paris. Destiné d'abord aux armes, il devient évêque de Luçon en 1607 pour garder ce bénéfice dans sa famille. Il se fait remarquer aux états généraux de 1614.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Cardinal et ministre",
+     "texte": "Proche de la reine mère Marie de Médicis, il devient cardinal en 1622, puis entre au Conseil du roi en 1624. Il s'impose vite comme le principal ministre de Louis XIII.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Rochelle et la journée des Dupes",
+     "texte": "Il assiège La Rochelle protestante, qui capitule en 1628 ; la paix d'Alès (1629) retire aux protestants leurs places fortes, mais leur laisse la liberté de culte. Le 11 novembre 1630, la « journée des Dupes », le roi lui confirme sa confiance contre la reine mère.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'État avant tout",
+     "texte": "Il développe les intendants, fait raser des châteaux forts et punit durement les complots des grands. En 1635, il fonde l'Académie française et engage la France dans la guerre ouverte contre l'Espagne.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'héritage",
+     "texte": "Il meurt à Paris le 4 décembre 1642 et repose dans la chapelle de la Sorbonne, qu'il a fait reconstruire. Mazarin, qu'il a formé, lui succède. Il reste le symbole de la raison d'État.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "L'image du cardinal cruel et intrigant vient en partie des Trois Mousquetaires d'Alexandre Dumas (1844), roman et non livre d'histoire.",
+    "Le Testament politique qui lui est attribué a été rédigé en partie par ses collaborateurs : son authenticité a longtemps été discutée."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Armand Jean du Plessis de Richelieu », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu"
+    },
+    "ref1": {
+     "label": "Françoise Hildesheimer, Richelieu, Flammarion, 2004."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-naq-6",
+     "label": "Le siège de La Rochelle (Nouvelle-Aquitaine)"
+    }
+   ],
+   "ordre": 11
+  },
+  {
+   "id": "colbert",
+   "nom": "Colbert",
+   "nomComplet": "Jean-Baptiste Colbert",
+   "dates": "1619 – 1683",
+   "role": "Contrôleur général des finances de Louis XIV de 1665 à 1683",
+   "epoque": "ancien-regime",
+   "types": [
+    "politique"
+   ],
+   "resume": "Ministre de Louis XIV, Colbert dirige les finances, la Marine et l'économie. Il crée des manufactures et des compagnies de commerce pour enrichir le royaume : c'est le « colbertisme ».",
+   "frise": {
+    "date": "1665",
+    "affichage": "1665"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Colbert",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un fils de marchand",
+     "texte": "Jean-Baptiste Colbert naît le 29 août 1619 à Reims, dans une famille de marchands drapiers. Il entre au service de Mazarin, dont il gère la fortune.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La chute de Fouquet",
+     "texte": "À la mort de Mazarin, en 1661, il aide Louis XIV à faire arrêter le surintendant des finances Nicolas Fouquet. Il devient en 1665 contrôleur général des finances, puis en 1669 secrétaire d'État à la Marine.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Produire et exporter",
+     "texte": "Pour que la France vende plus qu'elle n'achète, il crée ou soutient des manufactures (les Gobelins, la Manufacture royale de glaces, future Saint-Gobain), fonde en 1664 la Compagnie des Indes orientales et taxe les produits étrangers.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Marine, sciences et arts",
+     "texte": "Il reconstruit la flotte de guerre, crée l'Académie des sciences en 1666 et l'Observatoire de Paris. Il soutient le chantier du canal du Midi. Il prépare aussi l'ordonnance sur l'esclavage aux colonies, le « Code noir », promulguée en 1685 après sa mort.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le colbertisme",
+     "texte": "Il meurt à Paris le 6 septembre 1683. Son nom est resté attaché à une politique où l'État encadre et protège l'économie nationale, le colbertisme.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Sa part personnelle dans le Code noir est discutée : le texte est préparé sous son autorité à partir de 1681 et achevé par son fils, le marquis de Seignelay.",
+    "Le bilan économique du colbertisme est débattu : la dette et les guerres de Louis XIV en limitent les effets."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Jean-Baptiste Colbert », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert"
+    },
+    "ref1": {
+     "label": "Inès Murat, Colbert, Fayard, 1980."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "accueil-lxiv-q5",
+     "label": "Accueil : la chute de Fouquet"
+    },
+    {
+     "lien": "regions-occ-6",
+     "label": "Le canal du Midi (Occitanie)"
+    },
+    {
+     "lien": "regions-dept-51",
+     "label": "Marne (Reims, sa ville natale)"
+    }
+   ],
+   "ordre": 12
+  },
+  {
+   "id": "moliere",
+   "nom": "Molière",
+   "nomComplet": "Jean-Baptiste Poquelin, dit Molière",
+   "dates": "1622 – 1673",
+   "role": "Comédien, auteur et chef de troupe",
+   "epoque": "ancien-regime",
+   "types": [
+    "artiste"
+   ],
+   "resume": "Comédien et auteur, Molière parcourt la province avant de triompher à Paris sous la protection de Louis XIV. Ses comédies, du Tartuffe au Malade imaginaire, font de lui le grand nom du théâtre français.",
+   "frise": {
+    "date": "1658",
+    "affichage": "1658"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Molière",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Le fils du tapissier",
+     "texte": "Jean-Baptiste Poquelin est baptisé le 15 janvier 1622 à Paris. Son père est tapissier du roi. Il fait des études de droit, mais choisit le théâtre.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Illustre-Théâtre et la province",
+     "texte": "En 1643, il fonde l'Illustre-Théâtre avec la famille Béjart et prend le nom de Molière. La troupe fait faillite. Pendant treize ans, il joue en province, notamment à Pézenas sous la protection du prince de Conti.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Paris et le roi",
+     "texte": "En 1658, sa troupe joue devant Louis XIV au Louvre et s'installe à Paris. Les Précieuses ridicules (1659) puis L'École des femmes (1662) font son succès.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le combat du Tartuffe",
+     "texte": "Joué en 1664, Le Tartuffe est interdit sous la pression des dévots ; il n'est autorisé qu'en 1669. Molière écrit aussi Dom Juan, Le Misanthrope, L'Avare et Le Bourgeois gentilhomme, avec la musique de Lully.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La dernière représentation",
+     "texte": "Le 17 février 1673, pris d'un malaise pendant la quatrième représentation du Malade imaginaire, il meurt chez lui quelques heures plus tard. En 1680, sa troupe fusionne avec une autre pour former la Comédie-Française.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Sa date de naissance exacte est inconnue : on ne connaît que celle de son baptême.",
+    "La thèse selon laquelle Corneille aurait écrit ses pièces n'est pas retenue par les historiens de la littérature.",
+    "Il n'est pas mort sur scène, contrairement à une idée reçue, mais chez lui, rue de Richelieu."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Molière », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re"
+    },
+    "ref1": {
+     "label": "Georges Forestier, Molière, Gallimard, 2018."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-d34-4",
+     "label": "Molière à Pézenas (Hérault, Occitanie)"
+    }
+   ],
+   "ordre": 13
+  },
+  {
+   "id": "louis-xiv",
+   "nom": "Louis XIV",
+   "nomComplet": "Louis XIV, dit le Roi-Soleil",
+   "dates": "1638 – 1715",
+   "role": "Roi de France de 1643 à 1715",
+   "epoque": "ancien-regime",
+   "types": [
+    "roi"
+   ],
+   "resume": "Roi à quatre ans, Louis XIV gouverne seul à partir de 1661 et installe la cour à Versailles en 1682. Son règne de 72 ans, marqué par les guerres et l'absolutisme, est le plus long de l'histoire de France.",
+   "frise": {
+    "date": "1661-03-09",
+    "affichage": "9 mars 1661"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Louis XIV",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "L'enfant roi",
+     "texte": "Louis naît le 5 septembre 1638 à Saint-Germain-en-Laye, fils de Louis XIII et d'Anne d'Autriche. Roi le 14 mai 1643, à quatre ans, il grandit sous la régence de sa mère et du cardinal Mazarin.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Fronde",
+     "texte": "De 1648 à 1653, la Fronde, révolte des parlementaires puis des princes, oblige la cour à fuir Paris. Le jeune roi en garde une méfiance durable envers les grands et la capitale.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Gouverner seul",
+     "texte": "À la mort de Mazarin, le 9 mars 1661, Louis XIV décide de gouverner sans principal ministre. Il s'appuie sur des ministres comme Colbert et Louvois et se met en scène en Roi-Soleil.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Versailles et la guerre",
+     "texte": "En 1682, la cour s'installe à Versailles. Le roi mène de nombreuses guerres qui agrandissent le royaume (Franche-Comté, Flandre) mais épuisent les finances. En 1685, l'édit de Fontainebleau révoque l'édit de Nantes : beaucoup de protestants s'exilent.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La fin d'un long règne",
+     "texte": "Il meurt à Versailles le 1er septembre 1715, après 72 ans de règne. Son arrière-petit-fils, Louis XV, lui succède à cinq ans.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "La phrase « L'État, c'est moi » est apocryphe : aucune source de l'époque ne la rapporte.",
+    "Les chiffres de l'émigration protestante après 1685 sont estimés, souvent entre 150 000 et 200 000 personnes."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Louis XIV », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Louis_XIV"
+    },
+    "ref1": {
+     "label": "François Bluche, Louis XIV, Fayard, 1986."
+    }
+   },
+   "batailles": [
+    {
+     "id": "rocroi",
+     "nom": "Bataille de Rocroi",
+     "date": "19 mai 1643",
+     "role": "Victoire du début de son règne, remportée par le duc d'Enghien"
+    },
+    {
+     "id": "denain",
+     "nom": "Bataille de Denain",
+     "date": "24 juillet 1712",
+     "role": "Victoire de la fin de son règne, remportée par Villars"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "regions-idf-6",
+     "label": "La cour à Versailles (Île-de-France)"
+    },
+    {
+     "lien": "regions-bfc-7",
+     "label": "La Franche-Comté devient française"
+    },
+    {
+     "lien": "regions-d59-1",
+     "label": "Louis XIV prend Lille (Nord)"
+    }
+   ],
+   "ordre": 14
+  },
+  {
+   "id": "voltaire",
+   "nom": "Voltaire",
+   "nomComplet": "François-Marie Arouet, dit Voltaire",
+   "dates": "1694 – 1778",
+   "role": "Écrivain et philosophe des Lumières",
+   "epoque": "ancien-regime",
+   "types": [
+    "artiste"
+   ],
+   "resume": "Écrivain le plus célèbre de son siècle, Voltaire combat l'intolérance et l'arbitraire par ses contes, ses lettres et ses pamphlets. Il défend la mémoire de Jean Calas et publie le Traité sur la tolérance en 1763.",
+   "frise": {
+    "date": "1763",
+    "affichage": "1763"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Voltaire",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Le jeune Arouet",
+     "texte": "François-Marie Arouet naît le 21 novembre 1694 à Paris, fils d'un notaire. Ses vers satiriques le mènent à la Bastille en 1717. Il en sort en 1718 et triomphe avec sa tragédie Œdipe, signée du nom de Voltaire.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Angleterre",
+     "texte": "Exilé en Angleterre de 1726 à 1728, il y découvre la liberté d'expression, Newton et Locke. Ses Lettres philosophiques (1734), qui en font l'éloge, sont condamnées en France.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Cirey, Berlin, Ferney",
+     "texte": "Il vit à Cirey, en Champagne, avec la savante Émilie du Châtelet, puis séjourne auprès de Frédéric II de Prusse. À partir de 1759, il s'installe à Ferney, près de la frontière suisse. La même année paraît Candide.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'affaire Calas",
+     "texte": "En 1762, le protestant Jean Calas est exécuté à Toulouse, accusé à tort d'avoir tué son fils. Voltaire mène campagne, publie le Traité sur la tolérance (1763) et obtient la réhabilitation de Calas en 1765.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le triomphe et le Panthéon",
+     "texte": "De retour à Paris en 1778, il y est acclamé et meurt le 30 mai. En 1791, la Révolution transfère ses cendres au Panthéon.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "La phrase « Je ne suis pas d'accord avec ce que vous dites, mais je me battrai jusqu'à la mort pour que vous ayez le droit de le dire » ne vient pas de lui : elle a été écrite en 1906 par sa biographe Evelyn Beatrice Hall pour résumer sa pensée.",
+    "Certains de ses écrits contiennent des propos antisémites et des préjugés de son temps, que les historiens soulignent aujourd'hui."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Voltaire », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Voltaire"
+    },
+    "ref1": {
+     "label": "René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes)."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-d52-2",
+     "label": "Le château de Cirey (Haute-Marne, Grand Est)"
+    },
+    {
+     "lien": "regions-dept-01",
+     "label": "Ain (Ferney, où il vit de 1759 à 1778)"
+    }
+   ],
+   "ordre": 15
+  },
+  {
+   "id": "lafayette",
+   "nom": "La Fayette",
+   "nomComplet": "Gilbert du Motier, marquis de La Fayette",
+   "dates": "1757 – 1834",
+   "role": "Général de la guerre d'indépendance américaine et de la Révolution",
+   "epoque": "revolution-empire",
+   "types": [
+    "militaire",
+    "politique"
+   ],
+   "resume": "Engagé volontaire auprès des insurgés américains, La Fayette devient le « héros des deux mondes ». En 1789, il commande la Garde nationale de Paris et défend une monarchie constitutionnelle.",
+   "frise": {
+    "date": "1789-07-15",
+    "affichage": "15 juillet 1789"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de La Fayette",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Un orphelin d'Auvergne",
+     "texte": "Gilbert du Motier naît le 6 septembre 1757 au château de Chavaniac, en Auvergne. Orphelin jeune, il hérite d'une grande fortune et épouse à seize ans Adrienne de Noailles.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Amérique",
+     "texte": "En 1777, à dix-neuf ans, il part sans l'accord du roi rejoindre les insurgés américains. Nommé major général, ami de George Washington, il est blessé à Brandywine et participe à la victoire de Yorktown en 1781.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "1789",
+     "texte": "Député de la noblesse aux états généraux, il présente le 11 juillet 1789 un projet de déclaration des droits. Le 15 juillet, il prend le commandement de la Garde nationale de Paris et propose la cocarde tricolore.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Du Champ-de-Mars à la prison",
+     "texte": "Le 17 juillet 1791, la Garde nationale tire sur des manifestants au Champ-de-Mars, ce qui ruine sa popularité. En 1792, accusé par les Jacobins, il passe aux Autrichiens, qui l'emprisonnent jusqu'en 1797.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le héros des deux mondes",
+     "texte": "Opposant libéral sous la Restauration, il joue un rôle clé en 1830 dans l'arrivée de Louis-Philippe. Il meurt à Paris le 20 mai 1834 et repose au cimetière de Picpus, sous de la terre rapportée d'Amérique.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son rôle dans la naissance de la cocarde tricolore est rapporté par ses propres Mémoires : il est probable mais discuté.",
+    "Sa responsabilité dans la fusillade du Champ-de-Mars (ordre de tirer ou débordement) est débattue."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Gilbert du Motier de La Fayette », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette"
+    },
+    "ref1": {
+     "label": "Étienne Taillemite, La Fayette, Fayard, 1989."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-43",
+     "label": "Haute-Loire (Chavaniac, sa maison natale)"
+    }
+   ],
+   "ordre": 16
+  },
+  {
+   "id": "robespierre",
+   "nom": "Robespierre",
+   "nomComplet": "Maximilien de Robespierre",
+   "dates": "1758 – 1794",
+   "role": "Député révolutionnaire, membre du Comité de salut public (1793-1794)",
+   "epoque": "revolution-empire",
+   "types": [
+    "politique"
+   ],
+   "resume": "Avocat d'Arras surnommé « l'Incorruptible », Robespierre devient l'une des principales figures de la Révolution. Membre du Comité de salut public pendant la Terreur, il est renversé et guillotiné en juillet 1794.",
+   "frise": {
+    "date": "1793-07-27",
+    "affichage": "27 juillet 1793"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Robespierre",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "L'avocat d'Arras",
+     "texte": "Maximilien de Robespierre naît le 6 mai 1758 à Arras. Orphelin de mère, élevé par ses grands-parents, il fait de brillantes études à Paris, au collège Louis-le-Grand, puis devient avocat dans sa ville.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Incorruptible",
+     "texte": "Élu député du tiers état d'Artois en 1789, il défend le suffrage sans condition de fortune et, en 1791, l'abolition de la peine de mort. Au club des Jacobins, son intransigeance lui vaut le surnom d'« Incorruptible ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Convention",
+     "texte": "Élu député de Paris à la Convention en 1792, il réclame la mort du roi, exécuté en janvier 1793. Il s'oppose aux Girondins, qui sont éliminés en juin 1793.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le Comité de salut public",
+     "texte": "Il entre au Comité de salut public le 27 juillet 1793. Face à la guerre et aux révoltes, le Comité gouverne par la Terreur. Robespierre en devient la figure la plus visible ; il organise la fête de l'Être suprême le 8 juin 1794.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le 9 Thermidor",
+     "texte": "Le 9 thermidor an II (27 juillet 1794), la Convention le met en accusation. Il est guillotiné le lendemain avec Saint-Just et Couthon. Sa mémoire reste l'une des plus disputées de l'histoire de France.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son rôle personnel dans la Terreur est débattu : les historiens soulignent que le Comité de salut public décidait collectivement, alors que les thermidoriens ont fait de lui le seul responsable.",
+    "La blessure à la mâchoire reçue lors de son arrestation est attribuée soit à une tentative de suicide, soit au coup de pistolet d'un gendarme."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Maximilien de Robespierre », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre"
+    },
+    "ref1": {
+     "label": "Hervé Leuwers, Robespierre, Fayard, 2014."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-62",
+     "label": "Pas-de-Calais (Arras, sa ville natale)"
+    }
+   ],
+   "ordre": 17
+  },
+  {
+   "id": "olympe-de-gouges",
+   "nom": "Olympe de Gouges",
+   "nomComplet": "Marie Gouze, dite Olympe de Gouges",
+   "dates": "1748 – 1793",
+   "role": "Femme de lettres, autrice de la Déclaration des droits de la femme et de la citoyenne",
+   "epoque": "revolution-empire",
+   "types": [
+    "artiste",
+    "politique"
+   ],
+   "resume": "Femme de lettres, Olympe de Gouges publie en 1791 la Déclaration des droits de la femme et de la citoyenne. Opposée à la Terreur, elle est guillotinée en 1793.",
+   "frise": {
+    "date": "1791-09",
+    "affichage": "Septembre 1791"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Olympe de Gouges",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Montauban",
+     "texte": "Marie Gouze naît le 7 mai 1748 à Montauban. Mariée à dix-sept ans, vite veuve, elle refuse de se remarier et s'installe à Paris, où elle prend le nom d'Olympe de Gouges.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Une femme de théâtre",
+     "texte": "Elle écrit des pièces et des brochures. Sa pièce contre l'esclavage, Zamore et Mirza, est jouée à la Comédie-Française en 1789 sous le titre L'Esclavage des Noirs, malgré l'hostilité des colons.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Déclaration de 1791",
+     "texte": "En septembre 1791, elle publie la Déclaration des droits de la femme et de la citoyenne : « La femme naît libre et demeure égale à l'homme en droits. » Elle y écrit que la femme, qui a le droit de monter sur l'échafaud, doit avoir celui de monter à la tribune.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Contre la Terreur",
+     "texte": "Proche des Girondins, elle s'oppose à Robespierre et à Marat. En juillet 1793, elle est arrêtée pour une affiche, Les Trois Urnes, qui propose de laisser le peuple choisir son régime. Elle est guillotinée le 3 novembre 1793.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Une redécouverte",
+     "texte": "Longtemps oubliée, elle est redécouverte au XXe siècle et devient une figure du féminisme. Son buste entre en 2016 à l'Assemblée nationale.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Elle se disait fille naturelle du marquis Lefranc de Pompignan : cette filiation est plausible mais non prouvée.",
+    "Son entrée au Panthéon a été proposée à plusieurs reprises, sans aboutir à ce jour."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Olympe de Gouges », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Olympe_de_Gouges"
+    },
+    "ref1": {
+     "label": "Olivier Blanc, Olympe de Gouges, Syros, 1981."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-82",
+     "label": "Tarn-et-Garonne (Montauban, sa ville natale)"
+    }
+   ],
+   "ordre": 18
+  },
+  {
+   "id": "josephine",
+   "nom": "Joséphine de Beauharnais",
+   "nomComplet": "Marie-Josèphe-Rose Tascher de La Pagerie, impératrice Joséphine",
+   "dates": "1763 – 1814",
+   "role": "Impératrice des Français de 1804 à 1809",
+   "epoque": "revolution-empire",
+   "types": [
+    "reine"
+   ],
+   "resume": "Née en Martinique, Joséphine épouse Napoléon Bonaparte en 1796 et devient impératrice en 1804. Faute d'héritier, l'empereur divorce en 1809. Elle se retire à la Malmaison.",
+   "frise": {
+    "date": "1796-03-09",
+    "affichage": "9 mars 1796"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Joséphine de Beauharnais",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Les Trois-Îlets",
+     "texte": "Marie-Josèphe-Rose Tascher de La Pagerie naît le 23 juin 1763 aux Trois-Îlets, en Martinique, dans une famille de planteurs. En 1779, elle épouse en France le vicomte Alexandre de Beauharnais ; ils ont deux enfants, Eugène et Hortense.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Terreur",
+     "texte": "Séparée de son mari, elle est emprisonnée à la prison des Carmes en 1794. Alexandre de Beauharnais est guillotiné ; elle est libérée après la chute de Robespierre.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Madame Bonaparte",
+     "texte": "Le 9 mars 1796, elle épouse civilement le général Napoléon Bonaparte, qui l'appelle Joséphine. Elle tient salon et aide à rallier à lui une partie de l'ancienne société.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Impératrice",
+     "texte": "Le 2 décembre 1804, à Notre-Dame, Napoléon la couronne impératrice. Mais le couple n'a pas d'enfant : l'empereur divorce en décembre 1809 pour épouser Marie-Louise d'Autriche.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Malmaison",
+     "texte": "Elle se retire au château de Malmaison, où elle cultive des plantes rares et une célèbre roseraie. Elle y meurt le 29 mai 1814. Son petit-fils, fils d'Hortense, deviendra Napoléon III.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son rôle politique auprès de Napoléon (influence réelle ou rôle de représentation) est discuté.",
+    "Sa responsabilité dans le rétablissement de l'esclavage en 1802, parfois avancée en raison de ses origines de planteurs, n'est pas établie."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Joséphine de Beauharnais », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais"
+    },
+    "ref1": {
+     "label": "Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "region-mq",
+     "label": "Martinique (Les Trois-Îlets, sa ville natale)"
+    }
+   ],
+   "ordre": 19
+  },
+  {
+   "id": "napoleon",
+   "nom": "Napoléon Bonaparte",
+   "nomComplet": "Napoléon Bonaparte, empereur des Français sous le nom de Napoléon Ier",
+   "dates": "1769 – 1821",
+   "role": "Premier consul (1799-1804), puis empereur des Français (1804-1814 et 1815)",
+   "epoque": "revolution-empire",
+   "types": [
+    "roi",
+    "militaire",
+    "politique"
+   ],
+   "resume": "Général victorieux de la Révolution, Bonaparte prend le pouvoir en 1799 et se fait sacrer empereur en 1804. Ses guerres bouleversent l'Europe jusqu'à Waterloo, et ses institutions marquent durablement la France.",
+   "frise": {
+    "date": "1799-11-09",
+    "affichage": "18 brumaire an VIII (9 novembre 1799)"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Napoléon Bonaparte",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Ajaccio et Brienne",
+     "texte": "Napoléon Bonaparte naît le 15 août 1769 à Ajaccio, en Corse, un an après le rattachement de l'île à la France. Boursier du roi, il étudie à l'école militaire de Brienne puis à Paris, et devient officier d'artillerie.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le général de la Révolution",
+     "texte": "Remarqué au siège de Toulon en 1793, il commande l'armée d'Italie en 1796-1797 et y remporte une série de victoires. Il mène ensuite l'expédition d'Égypte (1798-1799).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Du coup d'État au sacre",
+     "texte": "Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, il se sacre empereur à Notre-Dame.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le maître de l'Europe",
+     "texte": "Vainqueur à Austerlitz (1805) et à Iéna (1806), il domine le continent. Mais la guerre d'Espagne et la campagne de Russie de 1812 épuisent son armée. Il abdique en 1814 et part pour l'île d'Elbe.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Waterloo et Sainte-Hélène",
+     "texte": "Revenu au pouvoir en 1815 pour les Cent-Jours, il est battu à Waterloo le 18 juin. Exilé à Sainte-Hélène, il y meurt le 5 mai 1821. Ses cendres sont ramenées aux Invalides en 1840.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son bilan reste très débattu, notamment le rétablissement de l'esclavage dans les colonies en 1802 et le coût humain de ses guerres.",
+    "La cause de sa mort fait l'objet d'une controverse : la plupart des historiens et médecins retiennent un cancer de l'estomac ; la thèse d'un empoisonnement à l'arsenic n'est pas retenue."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Napoléon Ier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+    },
+    "ref1": {
+     "label": "Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977."
+    }
+   },
+   "batailles": [
+    {
+     "id": "austerlitz",
+     "nom": "Bataille d'Austerlitz",
+     "date": "2 décembre 1805",
+     "role": "Empereur, commandant en chef, vainqueur"
+    },
+    {
+     "id": "iena",
+     "nom": "Bataille d'Iéna",
+     "date": "14 octobre 1806",
+     "role": "Empereur, commandant en chef, vainqueur"
+    },
+    {
+     "id": "waterloo",
+     "nom": "Bataille de Waterloo",
+     "date": "18 juin 1815",
+     "role": "Empereur, commandant en chef, vaincu"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "regions-d2A-1",
+     "label": "La maison natale de Napoléon (Ajaccio, Corse)"
+    },
+    {
+     "lien": "regions-d92-1",
+     "label": "Le coup d'État à Saint-Cloud (Hauts-de-Seine)"
+    },
+    {
+     "lien": "regions-d51-5",
+     "label": "La campagne de France de 1814 (Marne)"
+    }
+   ],
+   "ordre": 20
+  },
+  {
+   "id": "victor-hugo",
+   "nom": "Victor Hugo",
+   "nomComplet": "Victor Hugo",
+   "dates": "1802 – 1885",
+   "role": "Poète, romancier, dramaturge et homme politique",
+   "epoque": "xixe",
+   "types": [
+    "artiste",
+    "politique"
+   ],
+   "resume": "Chef de file du romantisme, Victor Hugo est l'auteur de Notre-Dame de Paris et des Misérables. Opposé au coup d'État de 1851, il passe près de vingt ans en exil et reçoit des funérailles nationales en 1885.",
+   "frise": {
+    "date": "1862",
+    "affichage": "1862"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Victor Hugo",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Besançon",
+     "texte": "Victor Hugo naît le 26 février 1802 à Besançon, fils d'un officier de l'armée napoléonienne. Très jeune, il veut être « Chateaubriand ou rien ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le chef des romantiques",
+     "texte": "En 1830, la première d'Hernani tourne à la bataille entre classiques et romantiques. Notre-Dame de Paris paraît en 1831. Il entre à l'Académie française en 1841. En 1843, la noyade de sa fille Léopoldine le bouleverse.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'entrée en politique",
+     "texte": "Pair de France sous Louis-Philippe, puis député en 1848, il combat la misère et la peine de mort, contre laquelle il avait écrit Le Dernier Jour d'un condamné (1829).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'exil",
+     "texte": "Opposé au coup d'État de Louis-Napoléon Bonaparte, le 2 décembre 1851, il s'exile à Bruxelles, à Jersey puis à Guernesey. Il y écrit Les Châtiments, Les Contemplations et Les Misérables (1862).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le retour et le Panthéon",
+     "texte": "Il rentre en France à la chute de l'Empire, en septembre 1870, et devient sénateur en 1876. Il meurt le 22 mai 1885 ; ses funérailles nationales rassemblent une foule immense, et il est inhumé au Panthéon.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Le chiffre de deux millions de personnes à ses funérailles, souvent cité, est une estimation de l'époque, invérifiable."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Victor Hugo », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+    },
+    "ref1": {
+     "label": "Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus)."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-25",
+     "label": "Doubs (Besançon, sa ville natale)"
+    }
+   ],
+   "ordre": 21
+  },
+  {
+   "id": "napoleon-iii",
+   "nom": "Napoléon III",
+   "nomComplet": "Charles-Louis-Napoléon Bonaparte, empereur des Français sous le nom de Napoléon III",
+   "dates": "1808 – 1873",
+   "role": "Président de la République (1848-1852), puis empereur des Français (1852-1870)",
+   "epoque": "xixe",
+   "types": [
+    "roi",
+    "politique"
+   ],
+   "resume": "Neveu de Napoléon Ier, Louis-Napoléon Bonaparte est élu président en 1848, puis rétablit l'Empire en 1852. Son règne modernise la France, mais s'achève par la défaite de Sedan en 1870.",
+   "frise": {
+    "date": "1848-12-10",
+    "affichage": "10 décembre 1848"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Napoléon III",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Le neveu de l'empereur",
+     "texte": "Charles-Louis-Napoléon Bonaparte naît le 20 avril 1808 à Paris, fils de Louis Bonaparte, roi de Hollande, et d'Hortense de Beauharnais. Après 1815, il grandit en exil.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le conspirateur",
+     "texte": "Il tente deux coups de force, à Strasbourg en 1836 et à Boulogne en 1840. Condamné, il est enfermé au fort de Ham, d'où il s'évade en 1846.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Premier président élu",
+     "texte": "Le 10 décembre 1848, il est élu président de la République au suffrage universel masculin, avec environ trois quarts des voix. Le 2 décembre 1851, il fait un coup d'État, puis rétablit l'Empire le 2 décembre 1852.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Moderniser la France",
+     "texte": "Sous son règne, les chemins de fer s'étendent, le préfet Haussmann transforme Paris et un traité de libre-échange est signé avec l'Angleterre (1860). La France gagne Nice et la Savoie après la victoire de Solférino (1859).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Sedan et l'exil",
+     "texte": "La guerre contre la Prusse tourne au désastre : il capitule à Sedan le 2 septembre 1870, et la République est proclamée le 4 septembre. Il meurt en exil en Angleterre le 9 janvier 1873.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Le jugement porté sur lui a beaucoup varié : « Napoléon le Petit » pour Victor Hugo, modernisateur pour une partie des historiens actuels."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Napoléon III », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III"
+    },
+    "ref1": {
+     "label": "Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008."
+    }
+   },
+   "batailles": [
+    {
+     "id": "solferino",
+     "nom": "Bataille de Solférino",
+     "date": "24 juin 1859",
+     "role": "Empereur, commandant en chef, vainqueur"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "regions-idf-8",
+     "label": "Haussmann transforme Paris (Île-de-France)"
+    },
+    {
+     "lien": "regions-d03-12",
+     "label": "Napoléon III à Vichy (Allier)"
+    },
+    {
+     "lien": "regions-d64-3",
+     "label": "Le couple impérial à Biarritz (Pyrénées-Atlantiques)"
+    }
+   ],
+   "ordre": 22
+  },
+  {
+   "id": "pasteur",
+   "nom": "Louis Pasteur",
+   "nomComplet": "Louis Pasteur",
+   "dates": "1822 – 1895",
+   "role": "Chimiste et biologiste, pionnier de la microbiologie",
+   "epoque": "xixe",
+   "types": [
+    "scientifique"
+   ],
+   "resume": "Chimiste devenu biologiste, Louis Pasteur montre le rôle des micro-organismes dans les fermentations et les maladies. Il met au point la pasteurisation et le vaccin contre la rage, essayé en 1885.",
+   "frise": {
+    "date": "1885-07-06",
+    "affichage": "6 juillet 1885"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Louis Pasteur",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Dole et Arbois",
+     "texte": "Louis Pasteur naît le 27 décembre 1822 à Dole, dans le Jura, fils d'un tanneur. Il grandit à Arbois et entre à l'École normale supérieure en 1843.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le chimiste des cristaux",
+     "texte": "En 1848, il découvre que certaines molécules existent sous deux formes symétriques, comme une main droite et une main gauche. Professeur à Strasbourg, puis doyen à Lille en 1854, il étudie les fermentations.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Les microbes",
+     "texte": "Il montre que les fermentations sont dues à des micro-organismes et, par des expériences avec des flacons à col de cygne, réfute la génération spontanée. Il invente la pasteurisation, un chauffage qui conserve le vin, puis le lait.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Les vaccins",
+     "texte": "Après le choléra des poules, il présente en 1881 à Pouilly-le-Fort un vaccin contre le charbon des moutons. Le 6 juillet 1885, il fait vacciner contre la rage le jeune Joseph Meister, mordu par un chien enragé, qui survit.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Institut Pasteur",
+     "texte": "En 1888, l'Institut Pasteur est inauguré à Paris grâce à une souscription internationale. Pasteur meurt le 28 septembre 1895 à Marnes-la-Coquette ; il repose dans une crypte de l'Institut.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Ses carnets de laboratoire, accessibles aux chercheurs à partir des années 1970 et étudiés par l'historien Gerald Geison (1995), montrent qu'il a parfois présenté ses méthodes de façon simplifiée, notamment pour le vaccin contre le charbon, préparé selon une méthode proche de celle de Toussaint.",
+    "Le rôle de ses collaborateurs, comme Émile Roux, dans le vaccin contre la rage a longtemps été minoré."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Louis Pasteur », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+    },
+    "ref1": {
+     "label": "Patrice Debré, Louis Pasteur, Flammarion, 1994."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-bfc-10",
+     "label": "Dole, sa ville natale (Jura, Bourgogne-Franche-Comté)"
+    }
+   ],
+   "ordre": 23
+  },
+  {
+   "id": "jules-ferry",
+   "nom": "Jules Ferry",
+   "nomComplet": "Jules Ferry",
+   "dates": "1832 – 1893",
+   "role": "Ministre de l'Instruction publique et président du Conseil sous la IIIe République",
+   "epoque": "xixe",
+   "types": [
+    "politique"
+   ],
+   "resume": "Républicain des Vosges, Jules Ferry fait voter en 1881 et 1882 les lois qui rendent l'école primaire gratuite, obligatoire et laïque. Il est aussi l'un des artisans de l'expansion coloniale.",
+   "frise": {
+    "date": "1879-02",
+    "affichage": "Février 1879"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-jules-ferry.webp",
+    "largeur": 277,
+    "hauteur": 373,
+    "statut": "local",
+    "fichier": "Julesferry.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Julesferry.jpg",
+    "auteur": "Auteur inconnu",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": null,
+    "alt": "Portrait de Jules Ferry",
+    "legende": "Auteur inconnu (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Saint-Dié",
+     "texte": "Jules Ferry naît le 5 avril 1832 à Saint-Dié, dans les Vosges. Avocat à Paris, il s'oppose au Second Empire et dénonce les dépenses du préfet Haussmann dans Les Comptes fantastiques d'Haussmann (1868).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le maire du siège",
+     "texte": "Député en 1869, il est maire de Paris pendant le siège de 1870-1871. Les privations lui valent le surnom de « Ferry-famine ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'école de la République",
+     "texte": "Ministre de l'Instruction publique à partir de 1879, il fait voter la gratuité de l'école primaire (loi du 16 juin 1881), puis l'obligation scolaire de 6 à 13 ans et la laïcité de l'enseignement public (loi du 28 mars 1882).",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La politique coloniale",
+     "texte": "Président du Conseil (1880-1881, puis 1883-1885), il engage la France en Tunisie et au Tonkin. Le 28 juillet 1885, il défend devant les députés le « devoir de civiliser les races inférieures ». Un revers au Tonkin le fait tomber : on le surnomme « Ferry-Tonkin ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Un héritage double",
+     "texte": "Élu président du Sénat en février 1893, il meurt le 17 mars 1893. Il reste le symbole de l'école publique, et aussi une figure de la colonisation, ce que ses biographes soulignent tous deux.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Les lois de 1881-1882 prolongent un mouvement plus ancien (loi Guizot de 1833) : la scolarisation était déjà très étendue avant elles.",
+    "Son discours colonial de 1885 est aujourd'hui au cœur des débats sur sa mémoire."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Jules Ferry », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Ferry"
+    },
+    "ref1": {
+     "label": "Jean-Michel Gaillard, Jules Ferry, Fayard, 1989."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "accueil-xix-3",
+     "label": "Accueil : l'école de Jules Ferry"
+    },
+    {
+     "lien": "regions-dept-88",
+     "label": "Vosges (Saint-Dié, sa ville natale)"
+    }
+   ],
+   "ordre": 24
+  },
+  {
+   "id": "marie-curie",
+   "nom": "Marie Curie",
+   "nomComplet": "Marie Skłodowska-Curie",
+   "dates": "1867 – 1934",
+   "role": "Physicienne et chimiste, deux fois prix Nobel",
+   "epoque": "xixe",
+   "types": [
+    "scientifique"
+   ],
+   "resume": "Née à Varsovie, Marie Curie découvre avec Pierre Curie le polonium et le radium en 1898. Première femme prix Nobel, elle est aussi la seule personne récompensée dans deux sciences différentes.",
+   "frise": {
+    "date": "1898",
+    "affichage": "1898"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Marie Curie",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Varsovie",
+     "texte": "Maria Skłodowska naît le 7 novembre 1867 à Varsovie, alors sous domination russe. Les femmes n'y ont pas accès à l'université : elle part en 1891 étudier à la Sorbonne, à Paris.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Pierre et Marie",
+     "texte": "Licenciée en physique (1893) puis en mathématiques (1894), elle épouse le physicien Pierre Curie en 1895. Elle étudie les rayons découverts par Henri Becquerel et invente le mot « radioactivité ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Polonium et radium",
+     "texte": "En 1898, le couple découvre deux nouveaux éléments, le polonium, nommé d'après la Pologne, et le radium. En 1903, Marie, Pierre et Becquerel reçoivent le prix Nobel de physique : elle est la première femme lauréate.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Seule face à la science",
+     "texte": "Pierre meurt accidentellement en 1906. Marie lui succède : elle devient la première femme professeur à la Sorbonne. En 1911, elle reçoit le prix Nobel de chimie. Pendant la Grande Guerre, elle équipe des voitures radiologiques, les « petites Curies ».",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le Panthéon",
+     "texte": "Elle meurt le 4 juillet 1934 en Haute-Savoie, d'une maladie du sang liée aux radiations. En 1995, ses cendres et celles de Pierre sont transférées au Panthéon : elle est la première femme à y entrer pour ses propres mérites.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "La maladie qui l'emporte est décrite à l'époque comme une « anémie pernicieuse aplasique » : on l'attribue à son exposition prolongée aux radiations."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Marie Curie », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Curie"
+    },
+    "ref1": {
+     "label": "Susan Quinn, Marie Curie, Odile Jacob, 1996."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-75",
+     "label": "Paris (la Sorbonne et le Panthéon)"
+    }
+   ],
+   "ordre": 25
+  },
+  {
+   "id": "de-gaulle",
+   "nom": "Charles de Gaulle",
+   "nomComplet": "Charles de Gaulle",
+   "dates": "1890 – 1970",
+   "role": "Chef de la France libre, puis président de la République de 1959 à 1969",
+   "epoque": "xxe",
+   "types": [
+    "militaire",
+    "politique",
+    "resistant"
+   ],
+   "resume": "Par l'appel du 18 juin 1940, le général de Gaulle refuse la défaite et fonde la France libre. Revenu au pouvoir en 1958, il fonde la Ve République et la préside jusqu'en 1969.",
+   "frise": {
+    "date": "1959-01-08",
+    "affichage": "8 janvier 1959"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Charles de Gaulle",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Lille et Saint-Cyr",
+     "texte": "Charles de Gaulle naît le 22 novembre 1890 à Lille. Officier sorti de Saint-Cyr, il est blessé trois fois pendant la Première Guerre mondiale ; à Verdun, le 2 mars 1916, il est fait prisonnier à Douaumont.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'appel du 18 juin",
+     "texte": "Théoricien de l'arme blindée, nommé général de brigade à titre temporaire en 1940, il refuse l'armistice. Le 18 juin 1940, depuis Londres, il appelle à la BBC à poursuivre le combat. Il devient le chef de la France libre.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Libération",
+     "texte": "Il unifie la Résistance avec Jean Moulin, puis dirige le Gouvernement provisoire de la République française. Le 25 août 1944, il entre dans Paris libéré. Il démissionne en janvier 1946.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Ve République",
+     "texte": "Rappelé en mai 1958 pendant la crise algérienne, il fait adopter la Constitution de la Ve République. Président à partir du 8 janvier 1959, il mène l'Algérie à l'indépendance (1962) et fait élire le président au suffrage universel direct.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Colombey",
+     "texte": "Après Mai 68 et l'échec du référendum du 27 avril 1969, il démissionne. Il meurt le 9 novembre 1970 à Colombey-les-Deux-Églises, où il est enterré.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Le texte de l'appel du 18 juin n'a pas été enregistré : la version connue est celle publiée ensuite ; l'affiche « À tous les Français », souvent confondue avec lui, date de l'été 1940.",
+    "Sa politique algérienne reste très discutée, notamment le sort des harkis et des Européens d'Algérie après 1962."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Charles de Gaulle », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+    },
+    "ref1": {
+     "label": "Éric Roussel, Charles de Gaulle, Gallimard, 2002."
+    }
+   },
+   "batailles": [
+    {
+     "id": "verdun",
+     "nom": "Bataille de Verdun",
+     "date": "21 février – décembre 1916",
+     "role": "Capitaine, blessé et fait prisonnier à Douaumont le 2 mars 1916"
+    },
+    {
+     "id": "birhakeim",
+     "nom": "Bataille de Bir Hakeim",
+     "date": "27 mai – 11 juin 1942",
+     "role": "Chef de la France libre, dont les troupes défendent Bir Hakeim"
+    }
+   ],
+   "liens": [
+    {
+     "lien": "accueil-sgm-1",
+     "label": "Accueil : l'appel du 18 Juin"
+    },
+    {
+     "lien": "regions-idf-10",
+     "label": "La libération de Paris (Île-de-France)"
+    },
+    {
+     "lien": "regions-dept-59",
+     "label": "Nord (Lille, sa ville natale)"
+    },
+    {
+     "lien": "regions-dept-52",
+     "label": "Haute-Marne (Colombey-les-Deux-Églises)"
+    }
+   ],
+   "ordre": 26
+  },
+  {
+   "id": "jean-moulin",
+   "nom": "Jean Moulin",
+   "nomComplet": "Jean Moulin",
+   "dates": "1899 – 1943",
+   "role": "Préfet, résistant, délégué du général de Gaulle en France",
+   "epoque": "xxe",
+   "types": [
+    "resistant"
+   ],
+   "resume": "Préfet révoqué par Vichy, Jean Moulin devient le délégué du général de Gaulle et unifie la Résistance intérieure. Il crée le Conseil national de la Résistance en 1943, avant d'être arrêté à Caluire.",
+   "frise": {
+    "date": "1942-01-02",
+    "affichage": "Nuit du 1er au 2 janvier 1942"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-jean-moulin.webp",
+    "largeur": 287,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Moulin Harcourt 1937.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moulin_Harcourt_1937.jpg",
+    "auteur": "Studio Harcourt",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1937",
+    "alt": "Portrait de Jean Moulin",
+    "legende": "Studio Harcourt, 1937 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Béziers et la préfectorale",
+     "texte": "Jean Moulin naît le 20 juin 1899 à Béziers. Il entre dans l'administration préfectorale et devient en 1937 le plus jeune préfet de France, dans l'Aveyron. Il est aussi dessinateur, sous le nom de Romanin.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Chartres, juin 1940",
+     "texte": "Préfet d'Eure-et-Loir, il refuse le 17 juin 1940 de signer un texte des Allemands accusant faussement des tirailleurs sénégalais d'un massacre. Maltraité, il tente de se trancher la gorge. Vichy le révoque en novembre 1940.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le délégué de Londres",
+     "texte": "Il gagne Londres en 1941, où le général de Gaulle le charge d'unifier la Résistance. Parachuté en Provence dans la nuit du 1er au 2 janvier 1942, il rassemble les mouvements de la zone sud.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le Conseil national de la Résistance",
+     "texte": "Le 27 mai 1943, à Paris, il préside la première réunion du Conseil national de la Résistance, qui regroupe mouvements, partis et syndicats derrière de Gaulle.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Caluire et le Panthéon",
+     "texte": "Arrêté à Caluire, près de Lyon, le 21 juin 1943, il est torturé par Klaus Barbie et meurt lors de son transfert vers l'Allemagne, début juillet 1943. Ses cendres présumées entrent au Panthéon le 19 décembre 1964.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Les circonstances de l'arrestation de Caluire restent discutées : René Hardy, soupçonné de trahison, a été acquitté deux fois.",
+    "Le lieu et la date exacts de sa mort (vers le 8 juillet 1943, près de Metz, dans un train) ne sont pas établis avec certitude, et l'identification des cendres transférées au Panthéon n'est pas absolue."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Jean Moulin », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Moulin"
+    },
+    "ref1": {
+     "label": "Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-ara-10",
+     "label": "L'arrestation de Caluire (Auvergne-Rhône-Alpes)"
+    },
+    {
+     "lien": "accueil-sgm-q4",
+     "label": "Accueil : le Conseil national de la Résistance"
+    },
+    {
+     "lien": "regions-dept-34",
+     "label": "Hérault (Béziers, sa ville natale)"
+    },
+    {
+     "lien": "regions-dept-28",
+     "label": "Eure-et-Loir (préfet en 1940)"
+    }
+   ],
+   "ordre": 27
+  },
+  {
+   "id": "josephine-baker",
+   "nom": "Joséphine Baker",
+   "nomComplet": "Freda Josephine McDonald, dite Joséphine Baker",
+   "dates": "1906 – 1975",
+   "role": "Artiste de music-hall, résistante et militante antiraciste",
+   "epoque": "xxe",
+   "types": [
+    "artiste",
+    "resistant"
+   ],
+   "resume": "Venue des États-Unis, Joséphine Baker devient une star du music-hall parisien dans les années 1920. Résistante pendant la Seconde Guerre mondiale, militante contre le racisme, elle entre au Panthéon en 2021.",
+   "frise": {
+    "date": "1925-10",
+    "affichage": "Octobre 1925"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-josephine-baker.webp",
+    "largeur": 286,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Baker Harcourt 1940 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baker_Harcourt_1940_2.jpg",
+    "auteur": "Studio Harcourt",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1940",
+    "alt": "Portrait de Joséphine Baker",
+    "legende": "Studio Harcourt, 1940 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Saint-Louis, Missouri",
+     "texte": "Freda Josephine McDonald naît le 3 juin 1906 à Saint-Louis, aux États-Unis, dans une famille pauvre. Elle grandit dans un pays de ségrégation raciale et commence très jeune à danser.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La Revue nègre",
+     "texte": "En octobre 1925, elle arrive à Paris avec La Revue nègre, au théâtre des Champs-Élysées, et fait sensation. Aux Folies Bergère, elle devient une vedette ; en 1930, elle chante J'ai deux amours.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Française et résistante",
+     "texte": "Devenue française par mariage en 1937, elle s'engage dès 1939 dans le contre-espionnage, puis dans la France libre. Elle sert comme sous-lieutenant dans les formations féminines de l'armée de l'air.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Contre le racisme",
+     "texte": "Aux Milandes, en Dordogne, elle adopte douze enfants d'origines diverses, sa « tribu arc-en-ciel ». Le 28 août 1963, elle prend la parole lors de la marche sur Washington, aux côtés de Martin Luther King.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le Panthéon",
+     "texte": "Elle meurt à Paris le 12 avril 1975, quelques jours après la première de son dernier spectacle. Le 30 novembre 2021, elle entre au Panthéon : elle est la première femme noire à y être honorée.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Le détail de ses missions de renseignement pendant la guerre est surtout connu par les souvenirs de son officier traitant, Jacques Abtey.",
+    "Son corps reste inhumé à Monaco : au Panthéon, un cénotaphe lui est consacré."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Joséphine Baker », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker"
+    },
+    "ref1": {
+     "label": "Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs)."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-24",
+     "label": "Dordogne (le château des Milandes)"
+    }
+   ],
+   "ordre": 28
+  },
+  {
+   "id": "mitterrand",
+   "nom": "François Mitterrand",
+   "nomComplet": "François Mitterrand",
+   "dates": "1916 – 1996",
+   "role": "Président de la République de 1981 à 1995",
+   "epoque": "xxe",
+   "types": [
+    "politique",
+    "resistant"
+   ],
+   "resume": "Ancien résistant et ministre de la IVe République, François Mitterrand unit la gauche et est élu président en 1981. Ses deux septennats sont les plus longs de la Ve République.",
+   "frise": {
+    "date": "1981-05-10",
+    "affichage": "10 mai 1981"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de François Mitterrand",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Jarnac",
+     "texte": "François Mitterrand naît le 26 octobre 1916 à Jarnac, en Charente, dans une famille catholique. Il fait ses études à Paris.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La guerre",
+     "texte": "Fait prisonnier en 1940, il s'évade en décembre 1941. Il travaille d'abord pour le régime de Vichy, qui le décore de la francisque, puis entre dans la Résistance sous le nom de Morland.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Ministre, puis opposant",
+     "texte": "Onze fois ministre sous la IVe République, il s'oppose à de Gaulle en 1958. Candidat de la gauche en 1965, il met le général en ballottage. En 1971, il prend la tête du nouveau Parti socialiste au congrès d'Épinay.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Le 10 mai 1981",
+     "texte": "Élu président le 10 mai 1981, il fait abolir la peine de mort (loi du 9 octobre 1981, portée par Robert Badinter), voter la décentralisation et la retraite à 60 ans. Réélu en 1988, il cohabite deux fois avec un gouvernement de droite.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Europe et les grands travaux",
+     "texte": "Il soutient le traité de Maastricht (1992) et lance de grands travaux, comme la pyramide du Louvre et la Bibliothèque nationale de France. Il meurt le 8 janvier 1996, quelques mois après la fin de son second septennat.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Son parcours sous Vichy et son amitié avec René Bousquet, révélés en détail en 1994, restent débattus.",
+    "Il a caché pendant ses mandats le cancer diagnostiqué dès 1981, malgré des bulletins de santé officiels."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« François Mitterrand », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand"
+    },
+    "ref1": {
+     "label": "Michel Winock, François Mitterrand, Gallimard, 2015."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "accueil-ve-q2",
+     "label": "Accueil : l'abolition de la peine de mort"
+    },
+    {
+     "lien": "regions-dept-16",
+     "label": "Charente (Jarnac, sa ville natale)"
+    }
+   ],
+   "ordre": 29
+  },
+  {
+   "id": "simone-veil",
+   "nom": "Simone Veil",
+   "nomComplet": "Simone Veil, née Jacob",
+   "dates": "1927 – 2017",
+   "role": "Ministre de la Santé, présidente du Parlement européen",
+   "epoque": "xxe",
+   "types": [
+    "politique"
+   ],
+   "resume": "Rescapée d'Auschwitz, Simone Veil fait adopter comme ministre de la Santé la loi de 1975 sur l'interruption volontaire de grossesse. Elle est la première présidente du Parlement européen élu au suffrage universel.",
+   "frise": {
+    "date": "1974-11-26",
+    "affichage": "26 novembre 1974"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Simone Veil",
+    "legende": "Médaillon : aucune image libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Nice",
+     "texte": "Simone Jacob naît le 13 juillet 1927 à Nice, dans une famille juive laïque. Le 30 mars 1944, le lendemain de son baccalauréat, elle est arrêtée par la Gestapo.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "Auschwitz",
+     "texte": "Déportée à Auschwitz-Birkenau avec sa mère et sa sœur, puis à Bergen-Belsen, elle survit. Sa mère meurt du typhus ; son père et son frère, déportés dans un autre convoi, ne reviennent pas.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "La loi de 1975",
+     "texte": "Magistrate, puis ministre de la Santé en 1974, elle défend le 26 novembre 1974 devant les députés le projet de loi sur l'interruption volontaire de grossesse, sous les attaques. La loi est promulguée le 17 janvier 1975.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Europe",
+     "texte": "En 1979, elle devient la première présidente du Parlement européen élu au suffrage universel. Elle siège ensuite au Conseil constitutionnel et préside la Fondation pour la mémoire de la Shoah.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    },
+    {
+     "titre": "L'Académie et le Panthéon",
+     "texte": "Élue à l'Académie française en 2008, elle meurt le 30 juin 2017. Le 1er juillet 2018, elle entre au Panthéon avec son mari, Antoine Veil.",
+     "sources": [
+      "wp",
+      "ref1"
+     ]
+    }
+   ],
+   "incertitudes": [],
+   "sources": {
+    "wp": {
+     "label": "« Simone Veil », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Simone_Veil"
+    },
+    "ref1": {
+     "label": "Simone Veil, Une vie, Stock, 2007 (autobiographie)."
+    }
+   },
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-06",
+     "label": "Alpes-Maritimes (Nice, sa ville natale)"
+    }
+   ],
+   "ordre": 30
+  }
+ ]
+}

@@ -14,7 +14,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | **Régions, total** | **865** | **447** | **323** |
 | **Total des cartes** | **993** | **531** | |
 | Batailles (lots 1 à 3) : 20 batailles, 100 étapes | — | — | 51 |
-| Frise : 147 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
+| Frise : 178 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
 
 ### Accueil, par période
 
@@ -1491,20 +1491,21 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 2. **Critère** : un événement est retenu s'il structure l'histoire de France à l'échelle nationale (changement de régime ou de souverain, traité ou rattachement qui modifie le territoire, bataille majeure, révolution, réforme fondatrice, invention ou fondation marquante), ou s'il est le repère principal d'une région ou d'un territoire d'outre-mer, pour que chaque région ait au moins un point sur la frise.
 3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.
 4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.
-5. **Plafond** : 150 au plus, 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.
+5. **Plafond** : 200 au plus (relevé de 150 à 200 au lot 3 pour les personnages), 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.
+6. **Personnages** (lot 3) : chacune des 31 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche.
 
 ### Volume
 
 | Époque | Événements |
 |---|---:|
-| Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 7 |
-| Antiquité (800 av. J.-C. – 475) | 14 |
-| Moyen Âge (476 – 1491) | 28 |
-| Ancien Régime (1492 – 1788) | 27 |
-| Révolution-Empire (1789 – 1815) | 22 |
-| XIXe (1816 – 1913) | 21 |
-| XXe-XXIe (1914 – 2026) | 28 |
-| **Total** | **147** |
+| Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 8 |
+| Antiquité (800 av. J.-C. – 475) | 15 |
+| Moyen Âge (476 – 1491) | 34 |
+| Ancien Régime (1492 – 1788) | 35 |
+| Révolution-Empire (1789 – 1815) | 27 |
+| XIXe (1816 – 1913) | 26 |
+| XXe-XXIe (1914 – 2026) | 33 |
+| **Total** | **178** |
 
 | Onglet source | Événements qui y renvoient |
 |---|---:|
@@ -1512,14 +1513,16 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 | Carte | 28 |
 | Régions | 96 |
 | Batailles | 20 |
+| Personnages | 31 |
 
-36 événements renvoient à plusieurs onglets ; 96 sont liés à une région (filtre Région).
+36 événements renvoient à plusieurs onglets ; 127 sont liés à une région (filtre Région).
 
 ### Événements et fiches liées
 
 **Préhistoire**
 
 - Il y a environ 36 000 ans : Les fresques de la grotte Chauvet → Régions › ara-1 ; Accueil › pre-1
+- Il y a environ 28 000 ans : L'homme de Cro-Magnon (Il y a environ 28 000 ans) → Personnages › L'homme de Cro-Magnon
 - Il y a 27 000 puis 19 000 ans : La grotte Cosquer → Régions › pac-1
 - Il y a environ 17 000 ans : La grotte de Lascaux → Régions › naq-1 ; Accueil › pre-2
 - Vers 12 000 av. J.-C. : Les Magdaléniens de Saint-Mihiel → Régions › d55-1
@@ -1534,6 +1537,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 52 av. J.-C. : Le siège d'Avaricum → Régions › cvl-1
 - Printemps 52 av. J.-C. : Siège de Gergovie → Batailles › Siège de Gergovie ; Régions › Puy-de-Dôme (63)
 - 52 av. J.-C. : Siège d'Alésia → Batailles › Siège d'Alésia ; Accueil › gau-1 ; Régions › bfc-1
+- 52 av. J.-C. : Vercingétorix (Vers 82 – 46 av. J.-C.) → Personnages › Vercingétorix
 - 51 av. J.-C. : Le siège d'Uxellodunum → Régions › d46-2
 - 51 av. J.-C. : Gaule conquise par César → Carte › tracé de 51 av. J.-C.
 - 43 av. J.-C. : Lugdunum, capitale des Gaules → Accueil › gau-2 ; Régions › ara-3
@@ -1547,11 +1551,13 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 **Moyen Âge**
 
 - 476 : Fin de l'Empire romain d'Occident → Carte › tracé de 476
+- Vers 481 : Clovis Ier (Vers 466 – 511) → Personnages › Clovis Ier
 - 486 : Clovis victorieux à Soissons → Régions › hdf-1
 - Fin du Ve siècle : Le baptême de Clovis → Accueil › fra-1 ; Régions › ges-1
 - 511 : Mort de Clovis : le royaume des Francs → Carte › tracé de 511
 - 708 : Le Mont-Saint-Michel → Régions › nor-1
 - 732 : La bataille de Poitiers → Accueil › fra-2
+- 768 : Charlemagne (742-748 (débattu) – 814) → Personnages › Charlemagne
 - 800 : Charlemagne empereur → Accueil › fra-3
 - 843 : Traité de Verdun : l'Empire partagé → Carte › tracé de 843
 - 909 ou 910 : La fondation de Cluny → Régions › bfc-3
@@ -1559,9 +1565,12 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1066 : Guillaume conquiert l'Angleterre → Régions › nor-3
 - 1095 : La croisade prêchée à Limoges → Régions › d87-1
 - 1140 : Saint-Denis, naissance du gothique → Régions › d93-3
+- 1152 : Aliénor d'Aquitaine (Vers 1122-1124 – 1204) → Personnages › Aliénor d'Aquitaine
+- 1180 : Philippe Auguste (1165 – 1223) → Personnages › Philippe Auguste
 - 1196-1198 : Château-Gaillard → Régions › d27-1
 - 1209 : La croisade des Albigeois → Régions › d31-9
 - 27 juillet 1214 : Bataille de Bouvines → Batailles › Bataille de Bouvines ; Accueil › cap-2 ; Régions › Nord (59)
+- 1226 : Saint Louis (1214 – 1270) → Personnages › Saint Louis
 - 1229 : Le domaine royal s'agrandit → Carte › tracé de 1229
 - 1244 : La chute de Montségur → Régions › occ-5
 - 1270 : Saint Louis → Accueil › cap-3
@@ -1570,6 +1579,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1360 : Traité de Brétigny → Carte › tracé de 1360
 - 25 octobre 1415 : Bataille d'Azincourt → Batailles › Bataille d'Azincourt ; Régions › hdf-5
 - 1429 : Jeanne d'Arc à Orléans → Accueil › cen-3 ; Carte › tracé de 1429
+- 8 mai 1429 : Jeanne d'Arc (Vers 1412 – 1431) → Personnages › Jeanne d'Arc
 - 30 mai 1431 : Jeanne d'Arc brûlée à Rouen → Régions › nor-5
 - 17 juillet 1453 : Bataille de Castillon → Batailles › Bataille de Castillon ; Régions › Gironde (33)
 - 1477 : Louis XI saisit la Bourgogne → Carte › tracé de 1477
@@ -1577,20 +1587,27 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 **Ancien Régime**
 
+- 1er janvier 1515 : François Ier (1494 – 1547) → Personnages › François Ier
 - 13 et 14 septembre 1515 : Bataille de Marignan → Batailles › Bataille de Marignan ; Accueil › ren-1
 - 1519 : Léonard de Vinci en France → Accueil › ren-2
 - 1532 : L'union de la Bretagne à la France → Régions › bre-3 ; Carte › tracé de 1532
+- 1534 : Jacques Cartier (1491 – 1557) → Personnages › Jacques Cartier
 - Août 1539 : L'ordonnance de Villers-Cotterêts → Accueil › ren-3 ; Régions › d02-3
 - 24 août 1572 : La Saint-Barthélemy → Accueil › rel-1 ; Régions › idf-5
+- 2 août 1589 : Henri IV (1553 – 1610) → Personnages › Henri IV
 - 1598 : L'édit de Nantes → Accueil › rel-2 ; Régions › pdl-3
 - 1601 : Traité de Lyon : la Bresse et le Bugey → Carte › tracé de 1601
 - 1610 : La mort d'Henri IV → Accueil › rel-3
 - 1620 : Le Béarn rattaché → Régions › d64-1
+- 1624 : Richelieu (1585 – 1642) → Personnages › Richelieu
 - Septembre 1635 : La colonie de Martinique → Régions › mq-1
 - 1643 – 1715 : Louis XIV, le plus long règne → Accueil › lxiv-1
 - 19 mai 1643 : Bataille de Rocroi → Batailles › Bataille de Rocroi ; Régions › Ardennes (08)
 - 1649 : L'Isle Bourbon (La Réunion) → Régions › re-1
+- 1658 : Molière (1622 – 1673) → Personnages › Molière
 - 1659 : Traité des Pyrénées → Carte › tracé de 1659 ; Régions › d62-5
+- 9 mars 1661 : Louis XIV (1638 – 1715) → Personnages › Louis XIV
+- 1665 : Colbert (1619 – 1683) → Personnages › Colbert
 - 1675 : La révolte des Bonnets rouges → Régions › bre-5
 - 1678 : Traités de Nimègue → Carte › tracé de 1678 ; Régions › bfc-7
 - 1682 : La cour à Versailles → Accueil › lxiv-2 ; Régions › d78-3
@@ -1601,6 +1618,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1720 : La peste de Marseille → Régions › d13-1
 - 11 mai 1745 : Bataille de Fontenoy → Batailles › Bataille de Fontenoy
 - 1751 – 1772 : L'Encyclopédie → Accueil › lum-2
+- 1763 : Voltaire (1694 – 1778) → Personnages › Voltaire
 - 30 juin 1764 : La Bête du Gévaudan → Régions › d48-1
 - 1766 : Réunion de la Lorraine → Carte › tracé de 1766 ; Régions › d88-1
 - 1769 : La Corse devient française → Carte › tracé de 1769 ; Régions › cor-5
@@ -1609,16 +1627,21 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 - 5 mai 1789 : Les États généraux → Accueil › lum-3
 - 14 juillet 1789 : La prise de la Bastille → Accueil › rev-1 ; Régions › idf-7
+- 15 juillet 1789 : La Fayette (1757 – 1834) → Personnages › La Fayette
 - 4 août 1789 : La fin des privilèges → Accueil › rev-2
 - 22 décembre 1789 : Naissance des départements → Régions › d08-5
 - 1790 : Création des 83 départements → Carte › tracé de 1790
 - 1791 : Avignon et le Comtat deviennent français → Carte › tracé de 1791 ; Régions › d84-12
+- Septembre 1791 : Olympe de Gouges (1748 – 1793) → Personnages › Olympe de Gouges
 - Avril 1792 : La Marseillaise naît à Strasbourg → Régions › ges-5
 - 20 septembre 1792 : Bataille de Valmy → Batailles › Bataille de Valmy ; Régions › Marne (51)
 - 1793 : L'exécution du roi → Accueil › rev-3
 - 2 juin 1793 : La chute des Girondins → Régions › d33-3
+- 27 juillet 1793 : Robespierre (1758 – 1794) → Personnages › Robespierre
+- 9 mars 1796 : Joséphine de Beauharnais (1763 – 1814) → Personnages › Joséphine de Beauharnais
 - 23 mars 1796 : Charette capturé → Régions › d85-3
 - 1799 : Le coup d'État du 18 Brumaire → Régions › d92-1
+- 18 brumaire an VIII (9 novembre 1799) : Napoléon Bonaparte (1769 – 1821) → Personnages › Napoléon Bonaparte
 - 10 mai 1802 : La déclaration de Delgrès → Régions › gp-1
 - 16 juin 1802 : L'esclavage rétabli en Guadeloupe → Régions › gp-5
 - 1804 : Le Code civil → Accueil › emp-1
@@ -1639,16 +1662,21 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Avril 1841 : La vente de Mayotte → Régions › yt-1
 - 27 avril 1848 : L'abolition de l'esclavage → Accueil › xix-2 ; Régions › gf-1
 - 22 mai 1848 : Abolition en Martinique : le 22 mai → Régions › mq-3
+- 10 décembre 1848 : Napoléon III (1808 – 1873) → Personnages › Napoléon III
 - 2 décembre 1851 : Le soulèvement de 1851 → Régions › d83-3
 - 1858 : Les apparitions de Lourdes → Régions › occ-7
 - 24 juin 1859 : Bataille de Solférino → Batailles › Bataille de Solférino
 - 1860 : Nice et la Savoie deviennent françaises → Carte › tracé de 1860 ; Régions › pac-7
+- 1862 : Victor Hugo (1802 – 1885) → Personnages › Victor Hugo
 - 1870-1871 : Denfert-Rochereau tient Belfort → Régions › d90-3
 - 18 janvier 1871 : L'Empire allemand proclamé à Versailles → Régions › d78-8
 - 1871 : Traité de Francfort : l'Alsace-Moselle annexée → Carte › tracé de 1871 ; Régions › ges-7
 - 1872 : Impression, soleil levant → Régions › nor-7
+- Février 1879 : Jules Ferry (1832 – 1893) → Personnages › Jules Ferry
 - 1881 – 1882 : L'école de Jules Ferry → Accueil › xix-3
+- 6 juillet 1885 : Louis Pasteur (1822 – 1895) → Personnages › Louis Pasteur
 - 1889 : La tour Eiffel → Régions › idf-9
+- 1898 : Marie Curie (1867 – 1934) → Personnages › Marie Curie
 - 8 mai 1902 : L'éruption de la montagne Pelée → Régions › mq-8
 - 10 mars 1906 : La catastrophe de Courrières → Régions › hdf-7
 - 1907 : La révolte des vignerons → Régions › occ-9
@@ -1661,11 +1689,13 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 16 avril 1917 : Le Chemin des Dames → Régions › d02-5
 - 11 novembre 1918 : L'armistice → Accueil › gg-2 ; Régions › hdf-9
 - 1919 : Retour de l'Alsace-Moselle → Carte › tracé de 1919 ; Régions › d57-3
+- Octobre 1925 : Joséphine Baker (1906 – 1975) → Personnages › Joséphine Baker
 - 1935 : Le paquebot Normandie → Régions › pdl-7
 - 1940 : Armistice : zone occupée et zone libre → Carte › tracé de 1940
 - 18 juin 1940 : L'appel du 18 Juin → Accueil › sgm-1
 - 1940-1944 : Vichy, capitale de l'État français → Régions › ara-9
 - 1941 : Le camp du Struthof → Régions › ges-9
+- Nuit du 1er au 2 janvier 1942 : Jean Moulin (1899 – 1943) → Personnages › Jean Moulin
 - 27 mai – 11 juin 1942 : Bataille de Bir Hakeim → Batailles › Bataille de Bir Hakeim
 - Novembre 1942 : Invasion de la zone libre → Carte › tracé de 1942
 - 21 avril 1944 : Le vote des femmes → Accueil › sgm-3
@@ -1676,10 +1706,13 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 19 mars 1946 : Guyane, Antilles, Réunion : départements → Régions › gf-7
 - 13 mars – 7 mai 1954 : Bataille de Diên Biên Phu → Batailles › Bataille de Diên Biên Phu
 - 1958 : La Constitution de la Ve République → Accueil › ve-1
+- 8 janvier 1959 : Charles de Gaulle (1890 – 1970) → Personnages › Charles de Gaulle
 - 1960 : 21 circonscriptions d'action régionale → Carte › tracé de 1960
 - 1966 : L'usine marémotrice de la Rance → Régions › bre-7
+- 26 novembre 1974 : Simone Veil (1927 – 2017) → Personnages › Simone Veil
 - Février 1976 : Mayotte confirme son choix → Régions › yt-3
 - 1981 : L'abolition de la peine de mort → Accueil › ve-2
+- 10 mai 1981 : François Mitterrand (1916 – 1996) → Personnages › François Mitterrand
 - 2002 : Le passage à l'euro → Accueil › ve-3
 - Décembre 2015 : Guyane : une collectivité unique → Régions › gf-6
 - 2016 : 13 régions métropolitaines → Carte › tracé de 2016
@@ -1746,3 +1779,81 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Tracé de 1970 (la Corse devient une région) (`carte:1970`)
 
 <!-- frise:end -->
+
+<!-- personnages:start -->
+## Personnages
+
+Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage et un ouvrage de référence. Les points incertains ou débattus sont signalés sur la fiche.
+
+**Portraits** : 6 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 25 médaillons SVG. Aucune image générée par IA.
+
+### Crédits photographiques / Personnages
+
+| Personnage | Œuvre (fichier Commons) | Auteur | Date | Licence | Fichier |
+|---|---|---|---|---|---|
+| L'homme de Cro-Magnon | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Vercingétorix | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Clovis Ier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Charlemagne | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Aliénor d'Aquitaine | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Philippe Auguste | [Sceau de Philippe Auguste. - Archives Nationales - SC-D157.jpg](https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg) | This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France . | 1180 date QS:P571,+1180-00-00T00:00:00Z/9 | Public domain | `assets/images/personnages/personnage-philippe-auguste.webp` |
+| Saint Louis | [Saintlouis (cropped).jpg](https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg) | Anonymous Unknown author | 13 th century date QS:P,+1250-00-00T00:00:00Z/7 | Public domain | `assets/images/personnages/personnage-saint-louis.webp` |
+| Jeanne d'Arc | [Contemporaine afb jeanne d arc.png](https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png) | Clément de Fauquembergue | 1429-05-10 | Public domain | `assets/images/personnages/personnage-jeanne-darc.webp` |
+| François Ier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Jacques Cartier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Henri IV | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Richelieu | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Colbert | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Molière | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Louis XIV | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Voltaire | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| La Fayette | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Robespierre | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Olympe de Gouges | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Joséphine de Beauharnais | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Napoléon Bonaparte | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Victor Hugo | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Napoléon III | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Louis Pasteur | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Jules Ferry | [Julesferry.jpg](https://commons.wikimedia.org/wiki/File:Julesferry.jpg) | Auteur inconnu | — | Public domain | `assets/images/personnages/personnage-jules-ferry.webp` |
+| Marie Curie | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Charles de Gaulle | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Jean Moulin | [Moulin Harcourt 1937.jpg](https://commons.wikimedia.org/wiki/File:Moulin_Harcourt_1937.jpg) | Studio Harcourt | 1937 | Public domain | `assets/images/personnages/personnage-jean-moulin.webp` |
+| Joséphine Baker | [Baker Harcourt 1940 2.jpg](https://commons.wikimedia.org/wiki/File:Baker_Harcourt_1940_2.jpg) | Studio Harcourt | 1940 | Public domain | `assets/images/personnages/personnage-josephine-baker.webp` |
+| François Mitterrand | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Simone Veil | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+
+### Sources des fiches
+
+- **L'homme de Cro-Magnon** : [« Homme de Cro-Magnon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon)
+- **Vercingétorix** : [« Vercingétorix », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vercing%C3%A9torix) ; Christian Goudineau, Le Dossier Vercingétorix, Actes Sud / Errance, 2001.
+- **Clovis Ier** : [« Clovis Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Clovis_Ier) ; Michel Rouche, Clovis, Fayard, 1996.
+- **Charlemagne** : [« Charlemagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charlemagne) ; Jean Favier, Charlemagne, Fayard, 1999.
+- **Aliénor d'Aquitaine** : [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) ; Jean Flori, Aliénor d'Aquitaine. La reine insoumise, Payot, 2004.
+- **Philippe Auguste** : [« Philippe II Auguste », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Philippe_II_Auguste) ; John W. Baldwin, Philippe Auguste et son gouvernement, Fayard, 1991.
+- **Saint Louis** : [« Louis IX », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_IX) ; Jacques Le Goff, Saint Louis, Gallimard, 1996.
+- **Jeanne d'Arc** : [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d%27Arc) ; Colette Beaune, Jeanne d'Arc, Perrin, 2004.
+- **François Ier** : [« François Ier (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)) ; Robert J. Knecht, Un prince de la Renaissance. François Ier et son royaume, Fayard, 1998.
+- **Jacques Cartier** : [« Jacques Cartier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_Cartier) ; Marcel Trudel, « Cartier, Jacques », Dictionnaire biographique du Canada, vol. 1, Université Laval / Université de Toronto, 1966.
+- **Henri IV** : [« Henri IV (roi de France) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)) ; Jean-Pierre Babelon, Henri IV, Fayard, 1982.
+- **Richelieu** : [« Armand Jean du Plessis de Richelieu », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu) ; Françoise Hildesheimer, Richelieu, Flammarion, 2004.
+- **Colbert** : [« Jean-Baptiste Colbert », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert) ; Inès Murat, Colbert, Fayard, 1980.
+- **Molière** : [« Molière », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Moli%C3%A8re) ; Georges Forestier, Molière, Gallimard, 2018.
+- **Louis XIV** : [« Louis XIV », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_XIV) ; François Bluche, Louis XIV, Fayard, 1986.
+- **Voltaire** : [« Voltaire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Voltaire) ; René Pomeau (dir.), Voltaire en son temps, Voltaire Foundation, 1985-1994 (5 volumes).
+- **La Fayette** : [« Gilbert du Motier de La Fayette », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette) ; Étienne Taillemite, La Fayette, Fayard, 1989.
+- **Robespierre** : [« Maximilien de Robespierre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre) ; Hervé Leuwers, Robespierre, Fayard, 2014.
+- **Olympe de Gouges** : [« Olympe de Gouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Olympe_de_Gouges) ; Olivier Blanc, Olympe de Gouges, Syros, 1981.
+- **Joséphine de Beauharnais** : [« Joséphine de Beauharnais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais) ; Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016.
+- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) ; Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977.
+- **Victor Hugo** : [« Victor Hugo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Victor_Hugo) ; Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus).
+- **Napoléon III** : [« Napoléon III », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_III) ; Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008.
+- **Louis Pasteur** : [« Louis Pasteur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Pasteur) ; Patrice Debré, Louis Pasteur, Flammarion, 1994.
+- **Jules Ferry** : [« Jules Ferry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jules_Ferry) ; Jean-Michel Gaillard, Jules Ferry, Fayard, 1989.
+- **Marie Curie** : [« Marie Curie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marie_Curie) ; Susan Quinn, Marie Curie, Odile Jacob, 1996.
+- **Charles de Gaulle** : [« Charles de Gaulle », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_de_Gaulle) ; Éric Roussel, Charles de Gaulle, Gallimard, 2002.
+- **Jean Moulin** : [« Jean Moulin », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jean_Moulin) ; Daniel Cordier, Jean Moulin. La République des catacombes, Gallimard, 1999.
+- **Joséphine Baker** : [« Joséphine Baker », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker) ; Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs).
+- **François Mitterrand** : [« François Mitterrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) ; Michel Winock, François Mitterrand, Gallimard, 2015.
+- **Simone Veil** : [« Simone Veil », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Simone_Veil) ; Simone Veil, Une vie, Stock, 2007 (autobiographie).
+<!-- personnages:end -->

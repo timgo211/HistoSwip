@@ -61,6 +61,10 @@
   {
    "id": "batailles",
    "label": "Batailles"
+  },
+  {
+   "id": "personnages",
+   "label": "Personnages"
   }
  ],
  "regions": [
@@ -183,6 +187,32 @@
     "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet"
    },
    "icone": "bison"
+  },
+  {
+   "id": "pe-cro-magnon",
+   "date": {
+    "annee": -26000,
+    "precision": "environ"
+   },
+   "date_affichage": "Il y a environ 28 000 ans",
+   "titre": "L'homme de Cro-Magnon (Il y a environ 28 000 ans)",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-cro-magnon"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "En 1868, aux Eyzies, en Dordogne, des ouvriers mettent au jour plusieurs squelettes d'Homo sapiens. Le crâne d'un homme âgé, « Cro-Magnon 1 », devient le symbole des premiers hommes modernes d'Europe.",
+   "source": {
+    "fiche": "personnages:cro-magnon",
+    "cle": "wp",
+    "label": "« Homme de Cro-Magnon », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon"
+   },
+   "icone": "person"
   },
   {
    "id": "cosquer",
@@ -484,6 +514,32 @@
    "resultat": "défaite gauloise"
   },
   {
+   "id": "pe-vercingetorix",
+   "date": {
+    "annee": -52,
+    "precision": "annee"
+   },
+   "date_affichage": "52 av. J.-C.",
+   "titre": "Vercingétorix (Vers 82 – 46 av. J.-C.)",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-vercingetorix"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Noble arverne, Vercingétorix prend en 52 av. J.-C. la tête d'une coalition de peuples gaulois contre Jules César. Vainqueur à Gergovie, il est assiégé à Alésia et se rend aux Romains.",
+   "source": {
+    "fiche": "personnages:vercingetorix",
+    "cle": "wp",
+    "label": "« Vercingétorix », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
+   },
+   "icone": "person"
+  },
+  {
    "id": "uxellodunum",
    "date": {
     "annee": -51,
@@ -748,6 +804,32 @@
    "icone": "carte"
   },
   {
+   "id": "pe-clovis",
+   "date": {
+    "annee": 481,
+    "precision": "environ"
+   },
+   "date_affichage": "Vers 481",
+   "titre": "Clovis Ier (Vers 466 – 511)",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-clovis"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Roi des Francs saliens, Clovis unit la plus grande partie de la Gaule par ses conquêtes. Son baptême catholique à Reims lui assure l'appui des évêques et des Gallo-Romains.",
+   "source": {
+    "fiche": "personnages:clovis",
+    "cle": "wp",
+    "label": "« Clovis Ier », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Clovis_Ier"
+   },
+   "icone": "person"
+  },
+  {
    "id": "soissons",
    "date": {
     "annee": 486,
@@ -878,6 +960,32 @@
     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)"
    },
    "icone": "sword"
+  },
+  {
+   "id": "pe-charlemagne",
+   "date": {
+    "annee": 768,
+    "precision": "annee"
+   },
+   "date_affichage": "768",
+   "titre": "Charlemagne (742-748 (débattu) – 814)",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-charlemagne"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Roi des Francs, Charlemagne conquiert la Lombardie et la Saxe et est couronné empereur à Rome en 800. Il gouverne un vaste empire et encourage le renouveau des écoles et des lettres.",
+   "source": {
+    "fiche": "personnages:charlemagne",
+    "cle": "wp",
+    "label": "« Charlemagne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Charlemagne"
+   },
+   "icone": "person"
   },
   {
    "id": "charlemagne",
@@ -1064,6 +1172,58 @@
    "icone": "bell"
   },
   {
+   "id": "pe-alienor",
+   "date": {
+    "annee": 1152,
+    "precision": "annee"
+   },
+   "date_affichage": "1152",
+   "titre": "Aliénor d'Aquitaine (Vers 1122-1124 – 1204)",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-alienor"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Héritière du duché d'Aquitaine, Aliénor épouse le roi de France Louis VII, puis Henri Plantagenêt, futur roi d'Angleterre. Elle est la mère de Richard Cœur de Lion et de Jean sans Terre.",
+   "source": {
+    "fiche": "personnages:alienor",
+    "cle": "wp",
+    "label": "« Aliénor d'Aquitaine », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
+   },
+   "icone": "person"
+  },
+  {
+   "id": "pe-philippe-auguste",
+   "date": {
+    "annee": 1180,
+    "precision": "annee"
+   },
+   "date_affichage": "1180",
+   "titre": "Philippe Auguste (1165 – 1223)",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-philippe-auguste"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Philippe Auguste reprend aux Plantagenêts la Normandie, l'Anjou et le Maine, puis l'emporte à Bouvines en 1214. Il agrandit considérablement le domaine royal et en renforce l'administration.",
+   "source": {
+    "fiche": "personnages:philippe-auguste",
+    "cle": "wp",
+    "label": "« Philippe II Auguste », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Philippe_II_Auguste"
+   },
+   "icone": "person"
+  },
+  {
    "id": "chateau-gaillard",
    "date": {
     "annee": 1196,
@@ -1148,6 +1308,32 @@
    "icone": "sword",
    "departement": "Nord (59)",
    "resultat": "victoire française"
+  },
+  {
+   "id": "pe-saint-louis",
+   "date": {
+    "annee": 1226,
+    "precision": "annee"
+   },
+   "date_affichage": "1226",
+   "titre": "Saint Louis (1214 – 1270)",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-saint-louis"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Roi à douze ans, Louis IX mène deux croisades et fait bâtir la Sainte-Chapelle. Réputé pour sa justice et sa piété, il meurt devant Tunis en 1270 et est canonisé en 1297.",
+   "source": {
+    "fiche": "personnages:saint-louis",
+    "cle": "wp",
+    "label": "« Louis IX », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Louis_IX"
+   },
+   "icone": "person"
   },
   {
    "id": "traite-paris",
@@ -1365,6 +1551,34 @@
    "icone": "banner"
   },
   {
+   "id": "pe-jeanne-darc",
+   "date": {
+    "annee": 1429,
+    "mois": 5,
+    "jour": 8,
+    "precision": "jour"
+   },
+   "date_affichage": "8 mai 1429",
+   "titre": "Jeanne d'Arc (Vers 1412 – 1431)",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-jeanne-darc"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Jeune paysanne de Domrémy, Jeanne d'Arc convainc Charles VII de lui confier une armée. Elle fait lever le siège d'Orléans en 1429 et conduit le roi à son sacre à Reims, avant d'être brûlée à Rouen en 1431.",
+   "source": {
+    "fiche": "personnages:jeanne-darc",
+    "cle": "wp",
+    "label": "« Jeanne d'Arc », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc"
+   },
+   "icone": "person"
+  },
+  {
    "id": "jeanne-rouen",
    "date": {
     "annee": 1431,
@@ -1477,6 +1691,34 @@
    "icone": "crown"
   },
   {
+   "id": "pe-francois-ier",
+   "date": {
+    "annee": 1515,
+    "mois": 1,
+    "jour": 1,
+    "precision": "jour"
+   },
+   "date_affichage": "1er janvier 1515",
+   "titre": "François Ier (1494 – 1547)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-francois-ier"
+   ],
+   "region": "cvl",
+   "region_nom": "Centre-Val de Loire",
+   "contexte": "Vainqueur à Marignan dès 1515, François Ier mène les guerres d'Italie contre Charles Quint. Grand mécène, il accueille Léonard de Vinci et fait bâtir Chambord.",
+   "source": {
+    "fiche": "personnages:francois-ier",
+    "cle": "wp",
+    "label": "« François Ier (roi de France) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_(roi_de_France)"
+   },
+   "icone": "person"
+  },
+  {
    "id": "marignan",
    "date": {
     "annee": 1515,
@@ -1562,6 +1804,32 @@
    "icone": "scroll"
   },
   {
+   "id": "pe-jacques-cartier",
+   "date": {
+    "annee": 1534,
+    "precision": "annee"
+   },
+   "date_affichage": "1534",
+   "titre": "Jacques Cartier (1491 – 1557)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-jacques-cartier"
+   ],
+   "region": "bre",
+   "region_nom": "Bretagne",
+   "contexte": "Navigateur de Saint-Malo, Jacques Cartier explore pour François Ier le golfe et le fleuve Saint-Laurent lors de trois voyages, de 1534 à 1542. Il remonte jusqu'à Hochelaga, l'actuelle Montréal.",
+   "source": {
+    "fiche": "personnages:jacques-cartier",
+    "cle": "wp",
+    "label": "« Jacques Cartier », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier"
+   },
+   "icone": "person"
+  },
+  {
    "id": "villers-cotterets",
    "date": {
     "annee": 1539,
@@ -1619,6 +1887,34 @@
     "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
    },
    "icone": "bell"
+  },
+  {
+   "id": "pe-henri-iv",
+   "date": {
+    "annee": 1589,
+    "mois": 8,
+    "jour": 2,
+    "precision": "jour"
+   },
+   "date_affichage": "2 août 1589",
+   "titre": "Henri IV (1553 – 1610)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-henri-iv"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "Chef protestant devenu roi de France en 1589, Henri IV se convertit au catholicisme et met fin aux guerres de Religion par l'édit de Nantes en 1598. Il est assassiné par Ravaillac en 1610.",
+   "source": {
+    "fiche": "personnages:henri-iv",
+    "cle": "wp",
+    "label": "« Henri IV (roi de France) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)"
+   },
+   "icone": "person"
   },
   {
    "id": "edit-nantes",
@@ -1725,6 +2021,32 @@
     "url": "https://fr.wikipedia.org/wiki/Histoire_des_Pyr%C3%A9n%C3%A9es-Atlantiques"
    },
    "icone": "crown"
+  },
+  {
+   "id": "pe-richelieu",
+   "date": {
+    "annee": 1624,
+    "precision": "annee"
+   },
+   "date_affichage": "1624",
+   "titre": "Richelieu (1585 – 1642)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-richelieu"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Cardinal et principal ministre de Louis XIII, Richelieu renforce l'autorité du roi face aux protestants et aux grands, et engage la France contre les Habsbourg. Il fonde l'Académie française en 1635.",
+   "source": {
+    "fiche": "personnages:richelieu",
+    "cle": "wp",
+    "label": "« Armand Jean du Plessis de Richelieu », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu"
+   },
+   "icone": "person"
   },
   {
    "id": "martinique",
@@ -1838,6 +2160,32 @@
    "icone": "boat"
   },
   {
+   "id": "pe-moliere",
+   "date": {
+    "annee": 1658,
+    "precision": "annee"
+   },
+   "date_affichage": "1658",
+   "titre": "Molière (1622 – 1673)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-moliere"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Comédien et auteur, Molière parcourt la province avant de triompher à Paris sous la protection de Louis XIV. Ses comédies, du Tartuffe au Malade imaginaire, font de lui le grand nom du théâtre français.",
+   "source": {
+    "fiche": "personnages:moliere",
+    "cle": "wp",
+    "label": "« Molière », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re"
+   },
+   "icone": "person"
+  },
+  {
    "id": "pyrenees",
    "date": {
     "annee": 1659,
@@ -1864,6 +2212,60 @@
     "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France_m%C3%A9tropolitaine"
    },
    "icone": "carte"
+  },
+  {
+   "id": "pe-louis-xiv",
+   "date": {
+    "annee": 1661,
+    "mois": 3,
+    "jour": 9,
+    "precision": "jour"
+   },
+   "date_affichage": "9 mars 1661",
+   "titre": "Louis XIV (1638 – 1715)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-louis-xiv"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Roi à quatre ans, Louis XIV gouverne seul à partir de 1661 et installe la cour à Versailles en 1682. Son règne de 72 ans, marqué par les guerres et l'absolutisme, est le plus long de l'histoire de France.",
+   "source": {
+    "fiche": "personnages:louis-xiv",
+    "cle": "wp",
+    "label": "« Louis XIV », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Louis_XIV"
+   },
+   "icone": "person"
+  },
+  {
+   "id": "pe-colbert",
+   "date": {
+    "annee": 1665,
+    "precision": "annee"
+   },
+   "date_affichage": "1665",
+   "titre": "Colbert (1619 – 1683)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-colbert"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Ministre de Louis XIV, Colbert dirige les finances, la Marine et l'économie. Il crée des manufactures et des compagnies de commerce pour enrichir le royaume : c'est le « colbertisme ».",
+   "source": {
+    "fiche": "personnages:colbert",
+    "cle": "wp",
+    "label": "« Jean-Baptiste Colbert », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert"
+   },
+   "icone": "person"
   },
   {
    "id": "bonnets-rouges",
@@ -2139,6 +2541,32 @@
    "icone": "book"
   },
   {
+   "id": "pe-voltaire",
+   "date": {
+    "annee": 1763,
+    "precision": "annee"
+   },
+   "date_affichage": "1763",
+   "titre": "Voltaire (1694 – 1778)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-voltaire"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Écrivain le plus célèbre de son siècle, Voltaire combat l'intolérance et l'arbitraire par ses contes, ses lettres et ses pamphlets. Il défend la mémoire de Jean Calas et publie le Traité sur la tolérance en 1763.",
+   "source": {
+    "fiche": "personnages:voltaire",
+    "cle": "wp",
+    "label": "« Voltaire », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Voltaire"
+   },
+   "icone": "person"
+  },
+  {
    "id": "gevaudan",
    "date": {
     "annee": 1764,
@@ -2281,6 +2709,34 @@
    "icone": "tower"
   },
   {
+   "id": "pe-lafayette",
+   "date": {
+    "annee": 1789,
+    "mois": 7,
+    "jour": 15,
+    "precision": "jour"
+   },
+   "date_affichage": "15 juillet 1789",
+   "titre": "La Fayette (1757 – 1834)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-lafayette"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Engagé volontaire auprès des insurgés américains, La Fayette devient le « héros des deux mondes ». En 1789, il commande la Garde nationale de Paris et défend une monarchie constitutionnelle.",
+   "source": {
+    "fiche": "personnages:lafayette",
+    "cle": "wp",
+    "label": "« Gilbert du Motier de La Fayette », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette"
+   },
+   "icone": "person"
+  },
+  {
    "id": "nuit-4-aout",
    "date": {
     "annee": 1789,
@@ -2389,6 +2845,33 @@
     "url": "https://fr.wikipedia.org/wiki/Histoire_d'Avignon"
    },
    "icone": "carte"
+  },
+  {
+   "id": "pe-olympe-de-gouges",
+   "date": {
+    "annee": 1791,
+    "mois": 9,
+    "precision": "mois"
+   },
+   "date_affichage": "Septembre 1791",
+   "titre": "Olympe de Gouges (1748 – 1793)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-olympe-de-gouges"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Femme de lettres, Olympe de Gouges publie en 1791 la Déclaration des droits de la femme et de la citoyenne. Opposée à la Terreur, elle est guillotinée en 1793.",
+   "source": {
+    "fiche": "personnages:olympe-de-gouges",
+    "cle": "wp",
+    "label": "« Olympe de Gouges », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Olympe_de_Gouges"
+   },
+   "icone": "person"
   },
   {
    "id": "marseillaise",
@@ -2504,6 +2987,62 @@
    "icone": "cockade"
   },
   {
+   "id": "pe-robespierre",
+   "date": {
+    "annee": 1793,
+    "mois": 7,
+    "jour": 27,
+    "precision": "jour"
+   },
+   "date_affichage": "27 juillet 1793",
+   "titre": "Robespierre (1758 – 1794)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-robespierre"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Avocat d'Arras surnommé « l'Incorruptible », Robespierre devient l'une des principales figures de la Révolution. Membre du Comité de salut public pendant la Terreur, il est renversé et guillotiné en juillet 1794.",
+   "source": {
+    "fiche": "personnages:robespierre",
+    "cle": "wp",
+    "label": "« Maximilien de Robespierre », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre"
+   },
+   "icone": "person"
+  },
+  {
+   "id": "pe-josephine",
+   "date": {
+    "annee": 1796,
+    "mois": 3,
+    "jour": 9,
+    "precision": "jour"
+   },
+   "date_affichage": "9 mars 1796",
+   "titre": "Joséphine de Beauharnais (1763 – 1814)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-josephine"
+   ],
+   "region": "mq",
+   "region_nom": "Martinique",
+   "contexte": "Née en Martinique, Joséphine épouse Napoléon Bonaparte en 1796 et devient impératrice en 1804. Faute d'héritier, l'empereur divorce en 1809. Elle se retire à la Malmaison.",
+   "source": {
+    "fiche": "personnages:josephine",
+    "cle": "wp",
+    "label": "« Joséphine de Beauharnais », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais"
+   },
+   "icone": "person"
+  },
+  {
    "id": "charette",
    "date": {
     "annee": 1796,
@@ -2556,6 +3095,34 @@
     "url": "https://fr.wikipedia.org/wiki/Histoire_des_Hauts-de-Seine"
    },
    "icone": "bicorne"
+  },
+  {
+   "id": "pe-napoleon",
+   "date": {
+    "annee": 1799,
+    "mois": 11,
+    "jour": 9,
+    "precision": "jour"
+   },
+   "date_affichage": "18 brumaire an VIII (9 novembre 1799)",
+   "titre": "Napoléon Bonaparte (1769 – 1821)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-napoleon"
+   ],
+   "region": "cor",
+   "region_nom": "Corse",
+   "contexte": "Général victorieux de la Révolution, Bonaparte prend le pouvoir en 1799 et se fait sacrer empereur en 1804. Ses guerres bouleversent l'Europe jusqu'à Waterloo, et ses institutions marquent durablement la France.",
+   "source": {
+    "fiche": "personnages:napoleon",
+    "cle": "wp",
+    "label": "« Napoléon Ier », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+   },
+   "icone": "person"
   },
   {
    "id": "delgres",
@@ -3027,6 +3594,34 @@
    "icone": "chain"
   },
   {
+   "id": "pe-napoleon-iii",
+   "date": {
+    "annee": 1848,
+    "mois": 12,
+    "jour": 10,
+    "precision": "jour"
+   },
+   "date_affichage": "10 décembre 1848",
+   "titre": "Napoléon III (1808 – 1873)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-napoleon-iii"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Neveu de Napoléon Ier, Louis-Napoléon Bonaparte est élu président en 1848, puis rétablit l'Empire en 1852. Son règne modernise la France, mais s'achève par la défaite de Sedan en 1870.",
+   "source": {
+    "fiche": "personnages:napoleon-iii",
+    "cle": "wp",
+    "label": "« Napoléon III », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III"
+   },
+   "icone": "person"
+  },
+  {
    "id": "coup-1851",
    "date": {
     "annee": 1851,
@@ -3138,6 +3733,32 @@
    "icone": "carte"
   },
   {
+   "id": "pe-victor-hugo",
+   "date": {
+    "annee": 1862,
+    "precision": "annee"
+   },
+   "date_affichage": "1862",
+   "titre": "Victor Hugo (1802 – 1885)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-victor-hugo"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Chef de file du romantisme, Victor Hugo est l'auteur de Notre-Dame de Paris et des Misérables. Opposé au coup d'État de 1851, il passe près de vingt ans en exil et reçoit des funérailles nationales en 1885.",
+   "source": {
+    "fiche": "personnages:victor-hugo",
+    "cle": "wp",
+    "label": "« Victor Hugo », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+   },
+   "icone": "person"
+  },
+  {
    "id": "belfort",
    "date": {
     "annee": 1870,
@@ -3246,6 +3867,33 @@
    "icone": "sun"
   },
   {
+   "id": "pe-jules-ferry",
+   "date": {
+    "annee": 1879,
+    "mois": 2,
+    "precision": "mois"
+   },
+   "date_affichage": "Février 1879",
+   "titre": "Jules Ferry (1832 – 1893)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-jules-ferry"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Républicain des Vosges, Jules Ferry fait voter en 1881 et 1882 les lois qui rendent l'école primaire gratuite, obligatoire et laïque. Il est aussi l'un des artisans de l'expansion coloniale.",
+   "source": {
+    "fiche": "personnages:jules-ferry",
+    "cle": "wp",
+    "label": "« Jules Ferry », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jules_Ferry"
+   },
+   "icone": "person"
+  },
+  {
    "id": "ferry",
    "date": {
     "annee": 1881,
@@ -3272,6 +3920,34 @@
    "icone": "school"
   },
   {
+   "id": "pe-pasteur",
+   "date": {
+    "annee": 1885,
+    "mois": 7,
+    "jour": 6,
+    "precision": "jour"
+   },
+   "date_affichage": "6 juillet 1885",
+   "titre": "Louis Pasteur (1822 – 1895)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-pasteur"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Chimiste devenu biologiste, Louis Pasteur montre le rôle des micro-organismes dans les fermentations et les maladies. Il met au point la pasteurisation et le vaccin contre la rage, essayé en 1885.",
+   "source": {
+    "fiche": "personnages:pasteur",
+    "cle": "wp",
+    "label": "« Louis Pasteur », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+   },
+   "icone": "person"
+  },
+  {
    "id": "tour-eiffel",
    "date": {
     "annee": 1889,
@@ -3296,6 +3972,32 @@
     "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889"
    },
    "icone": "tower"
+  },
+  {
+   "id": "pe-marie-curie",
+   "date": {
+    "annee": 1898,
+    "precision": "annee"
+   },
+   "date_affichage": "1898",
+   "titre": "Marie Curie (1867 – 1934)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-marie-curie"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Née à Varsovie, Marie Curie découvre avec Pierre Curie le polonium et le radium en 1898. Première femme prix Nobel, elle est aussi la seule personne récompensée dans deux sciences différentes.",
+   "source": {
+    "fiche": "personnages:marie-curie",
+    "cle": "wp",
+    "label": "« Marie Curie », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Marie_Curie"
+   },
+   "icone": "person"
   },
   {
    "id": "pelee",
@@ -3558,6 +4260,33 @@
    "icone": "carte"
   },
   {
+   "id": "pe-josephine-baker",
+   "date": {
+    "annee": 1925,
+    "mois": 10,
+    "precision": "mois"
+   },
+   "date_affichage": "Octobre 1925",
+   "titre": "Joséphine Baker (1906 – 1975)",
+   "epoque": "xxe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-josephine-baker"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Venue des États-Unis, Joséphine Baker devient une star du music-hall parisien dans les années 1920. Résistante pendant la Seconde Guerre mondiale, militante contre le racisme, elle entre au Panthéon en 2021.",
+   "source": {
+    "fiche": "personnages:josephine-baker",
+    "cle": "wp",
+    "label": "« Joséphine Baker », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker"
+   },
+   "icone": "person"
+  },
+  {
    "id": "normandie-paquebot",
    "date": {
     "annee": 1935,
@@ -3688,6 +4417,34 @@
     "url": "https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof"
    },
    "icone": "skull"
+  },
+  {
+   "id": "pe-jean-moulin",
+   "date": {
+    "annee": 1942,
+    "mois": 1,
+    "jour": 2,
+    "precision": "jour"
+   },
+   "date_affichage": "Nuit du 1er au 2 janvier 1942",
+   "titre": "Jean Moulin (1899 – 1943)",
+   "epoque": "xxe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-jean-moulin"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Préfet révoqué par Vichy, Jean Moulin devient le délégué du général de Gaulle et unifie la Résistance intérieure. Il crée le Conseil national de la Résistance en 1943, avant d'être arrêté à Caluire.",
+   "source": {
+    "fiche": "personnages:jean-moulin",
+    "cle": "wp",
+    "label": "« Jean Moulin », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jean_Moulin"
+   },
+   "icone": "person"
   },
   {
    "id": "bir-hakeim",
@@ -3973,6 +4730,34 @@
    "icone": "scroll"
   },
   {
+   "id": "pe-de-gaulle",
+   "date": {
+    "annee": 1959,
+    "mois": 1,
+    "jour": 8,
+    "precision": "jour"
+   },
+   "date_affichage": "8 janvier 1959",
+   "titre": "Charles de Gaulle (1890 – 1970)",
+   "epoque": "xxe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-de-gaulle"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Par l'appel du 18 juin 1940, le général de Gaulle refuse la défaite et fonde la France libre. Revenu au pouvoir en 1958, il fonde la Ve République et la préside jusqu'en 1969.",
+   "source": {
+    "fiche": "personnages:de-gaulle",
+    "cle": "wp",
+    "label": "« Charles de Gaulle », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+   },
+   "icone": "person"
+  },
+  {
    "id": "regions-1960",
    "date": {
     "annee": 1960,
@@ -4023,6 +4808,34 @@
     "url": "https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance"
    },
    "icone": "radio"
+  },
+  {
+   "id": "pe-simone-veil",
+   "date": {
+    "annee": 1974,
+    "mois": 11,
+    "jour": 26,
+    "precision": "jour"
+   },
+   "date_affichage": "26 novembre 1974",
+   "titre": "Simone Veil (1927 – 2017)",
+   "epoque": "xxe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-simone-veil"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Rescapée d'Auschwitz, Simone Veil fait adopter comme ministre de la Santé la loi de 1975 sur l'interruption volontaire de grossesse. Elle est la première présidente du Parlement européen élu au suffrage universel.",
+   "source": {
+    "fiche": "personnages:simone-veil",
+    "cle": "wp",
+    "label": "« Simone Veil », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Simone_Veil"
+   },
+   "icone": "person"
   },
   {
    "id": "mayotte-1976",
@@ -4076,6 +4889,34 @@
     "url": "https://fr.wikipedia.org/wiki/Abolition_de_la_peine_de_mort_en_France"
    },
    "icone": "scale"
+  },
+  {
+   "id": "pe-mitterrand",
+   "date": {
+    "annee": 1981,
+    "mois": 5,
+    "jour": 10,
+    "precision": "jour"
+   },
+   "date_affichage": "10 mai 1981",
+   "titre": "François Mitterrand (1916 – 1996)",
+   "epoque": "xxe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-mitterrand"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Ancien résistant et ministre de la IVe République, François Mitterrand unit la gauche et est élu président en 1981. Ses deux septennats sont les plus longs de la Ve République.",
+   "source": {
+    "fiche": "personnages:mitterrand",
+    "cle": "wp",
+    "label": "« François Mitterrand », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand"
+   },
+   "icone": "person"
   },
   {
    "id": "euro",
