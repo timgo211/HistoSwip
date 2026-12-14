@@ -1903,6 +1903,15 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 | MuCEM | [Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg](https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_des_Civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e_-_MuCEM_(Marseille)_(14178627994).jpg) | Jean-Pierre Dalbéra | 2014-05-09 10:12 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | `assets/images/lieux/lieu-mucem.webp` |
 | Mémorial ACTe | [Mémorial ACTe 3.jpg](https://commons.wikimedia.org/wiki/File:M%C3%A9morial_ACTe_3.jpg) | Gregor Julien Straube | 2019-01-23 21:04:34 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/lieux/lieu-memorial-acte.webp` |
 
+#### Photos alternatives (autre image que celle de l'article Wikipédia)
+
+- **Grotte de Lascaux** : La grotte est fermée au public depuis 1963 et l'image de l'article avait un auteur et une licence ambigus (« X » ; domaine public, mais citation exigée). Retenue : photo du fac-similé Lascaux II, signalé dans la légende.
+- **Site d'Alésia** : L'article Wikipédia n'a pas d'image principale. Retenue : photo actuelle de la statue de Vercingétorix (Aimé Millet, 1865), élevée sur le site.
+- **Mémorial de la Shoah** : L'image de l'article est le logo de l'institution. Retenue : photo actuelle du mur des Noms.
+- **Plages du Débarquement** : L'image de l'article est une photo d'archive de juin 1944, alors qu'une photo actuelle existe (priorité 1) : vue actuelle d'Omaha Beach (secteurs Charlie et Dog Green). Retenue : photo de l'article est une photo d'archive de juin 1944, alors qu'une photo actuelle existe (priorité 1) : vue actuelle d'Omaha Beach (secteurs Charlie et Dog Green).
+- **Centre Pompidou** : L'image de l'article est le logo du Centre. Retenue : photo actuelle du bâtiment dans Paris.
+- **MuCEM** : Le fichier de l'image de l'article n'existe plus sur Wikimedia Commons. Retenue : photo actuelle du fort Saint-Jean, qui fait partie du musée.
+
 ### Sources des fiches
 
 - **Grotte de Lascaux** : [« Grotte de Lascaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_de_Lascaux) ; Norbert Aujoulat, Lascaux. Le geste, l'espace et le temps, Seuil, 2004. ; UNESCO, « Sites préhistoriques et grottes ornées de la vallée de la Vézère », patrimoine mondial, inscription en 1979.

@@ -1,7 +1,7 @@
 // Légendes des photos des lieux : titre court, texte alternatif descriptif, et auteur ou date
 // quand les métadonnées de Wikimedia Commons sont absentes ou mal formées (credits.json).
 export default {
-  "lascaux": { titre: "La salle des Taureaux, fac-similé de Lascaux II", auteur: "Elke Wetzig (Elya)", alt: "Fac-similé de la salle des Taureaux de Lascaux : grands aurochs noirs, chevaux et cerfs peints sur une paroi calcaire claire." },
+  "lascaux": { titre: "Lascaux II (fac-similé) : la salle des Taureaux reproduite", auteur: "Elke Wetzig (Elya)", alt: "Lascaux II, fac-similé de la salle des Taureaux de Lascaux : grands aurochs noirs, chevaux et cerfs peints sur une paroi calcaire claire." },
   "carnac": { titre: "L'alignement de Kermario", auteur: "Pinpin", alt: "Rangées de menhirs de l'alignement de Kermario, à Carnac, dans une lande herbeuse." },
   "pont-du-gard": { titre: "Le pont du Gard sur le Gardon", auteur: "Benh Lieu Song", alt: "Le pont du Gard, pont-aqueduc romain à trois rangs d'arches, au-dessus de la rivière et de la végétation." },
   "arenes-nimes": { titre: "L'amphithéâtre de Nîmes", auteur: "Wolfgang Staudt", alt: "Façade elliptique des arènes de Nîmes, deux étages d'arcades en pierre blonde, au coucher du soleil." },
