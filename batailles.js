@@ -49,7 +49,7 @@ window.HistoBatailles = (() => {
   }
   const PRESETS = { // [lonMin, latMin, lonMax, latMax]
     france: [-5.5, 41.2, 10, 51.4],
-    europe: [-12, 30, 33, 60],
+    europe: [-12, 28, 35, 60], // lot V5 : jusqu'à 28° N et 35° E pour Héliopolis (Égypte)
     monde: [-180, -56, 180, 78],
   };
   let vb = null; // viewBox courant {x, y, w, h}
