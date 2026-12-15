@@ -47,7 +47,7 @@ const ids = items.map((c) => c[1]);
 if (new Set(ids).size !== ids.length) { console.error("MANQUES.md : identifiant en double"); process.exit(1); }
 const count = (re) => items.filter((c) => c.some((x) => re.test(x))).length;
 const pr = { haute: count(/^haute$/), moyenne: count(/^moyenne$/), basse: count(/^basse$/) };
-const st = { afaire: count(/^à faire$/), encours: count(/^en cours$/), accepte: count(/^accepté tel quel( \(pas de consensus\))?$/), resolu: count(/^résolu \((fiche confirmée|correction appliquée)\)$/) };
+const st = { afaire: count(/^à faire$/), encours: count(/^en cours$/), accepte: count(/^accepté tel quel( \(pas de consensus\))?$/), resolu: count(/^résolu \((fiche confirmée|correction appliquée|livré en V[0-9.]+)\)$/) };
 if (pr.haute + pr.moyenne + pr.basse !== items.length || st.afaire + st.encours + st.accepte + st.resolu !== items.length) {
   console.error("MANQUES.md : priorité ou statut manquant sur une ligne"); process.exit(1);
 }

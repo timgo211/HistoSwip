@@ -1,7 +1,7 @@
 // Tests d'accessibilité du lot V2.2 (WCAG niveau A).
 // Usage : python3 -m http.server 8000, puis node tests/a11y.js
 // Prérequis : axe-core installé (npm i -g axe-core, ou AXE_PATH=/chemin/axe.min.js).
-// Couvre : axe-core sur 35 écrans (5 par section) + 5 états du Défi (V3.2) en clair et en sombre ; nom accessible
+// Couvre : axe-core sur 35 écrans (5 par section) + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) en clair et en sombre ; nom accessible
 // qui commence par le texte visible ; un seul <main> et un seul <h1> par écran, titres
 // sans saut de niveau ; Échap (fiches, infobulle, filtres) avec retour du focus ; carte
 // des batailles sans contrôle imbriqué ; mineurs n° 2 à 6 de l'audit.
@@ -65,6 +65,14 @@ const ALL_SCREENS = [
   ['Défi · retour', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 200); await click(p, '[data-defi-choice="0"]'); await W(p, 300); }],
   ['Défi · quitter ?', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 200); await p.keyboard.press('Escape'); await W(p, 200); }],
   ['Défi · score', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); for (let i = 0; i < 10; i++) { await click(p, `[data-defi-choice="${i % 4}"]`); await click(p, '[data-defi=next]'); } await p.waitForSelector('#defi-score'); }],
+  // Mode « Au hasard » (V4.1) : carte du flux, quiz répondu (graine fixe pour un ordre reproductible)
+  ['Au hasard · carte', async (p) => { await click(p, '#open-hasard'); await p.waitForSelector('.hasard-card'); await W(p, 300); }],
+  ['Au hasard · quiz répondu', async (p) => {
+    await p.evaluate(() => window.HistoHasard.seed(((a) => () => { a = (a * 16807) % 2147483647; return (a - 1) / 2147483646; })(42)));
+    await click(p, '#open-hasard'); await p.waitForSelector('.hasard-card'); await W(p, 300);
+    await p.evaluate(() => { const f = document.querySelector('#hasard-feed'); const q = f.querySelector('.hz-quiz').parentElement; f.style.scrollBehavior = 'auto'; f.scrollTop = q.offsetTop; });
+    await W(p, 400); await click(p, '.hz-quiz [data-hz-choice="0"]'); await W(p, 300);
+  }],
 ];
 
 // A11Y_SCREENS=Défi : ne passe que les écrans dont le nom contient ce texte (mise au point).

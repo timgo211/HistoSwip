@@ -1,14 +1,15 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 15/12/2026, lot V3.2, cache v29)**
+**Résumé (mis à jour le 15/12/2026, lot V4.1, cache v30)**
 
-- **76 éléments suivis** : 5 priorité haute, 27 moyenne, 44 basse.
-- Statuts : 51 à faire, 0 en cours, 4 résolus, 21 acceptés tels quels.
+- **79 éléments suivis** : 5 priorité haute, 27 moyenne, 47 basse.
+- Statuts : 50 à faire, 0 en cours, 5 résolus, 24 acceptés tels quels.
 - Plus gros poste : les cartes et fiches encore sourcées par Wikipédia seule (section 4), dont 770 cartes Régions jamais analysées.
 - Les textes ne changent qu'avec 2 sources indépendantes : les autres divergences (section 2) restent à trancher.
 - V3.3 : 6 divergences traitées (2 corrigées, 2 fiches confirmées, 2 sans consensus).
 - V3.2 : mode Défi ajouté ; 3 limites notées (A13 à A15).
+- V4.1 : mode Au hasard ajouté ; 3 limites notées (A16 à A18) ; A7 résolu.
 - **Prochaine étape recommandée** : V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
 <!-- resume:end -->
 
@@ -118,7 +119,7 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A4 | Relecture complète par un historien (l'audit n'a relu que 28 contenus tirés au hasard). | tous | haute | à faire |
 | A5 | V3.1d : sources académiques des 770 cartes Régions non analysées (40 cartes de région, 690 cartes de département, 40 cartes d’outre-mer souvent déjà institutionnelles). | Régions | moyenne | à faire |
 | A6 | Bascule étape par étape des fiches partiellement couvertes (9 étapes Personnages, 8 étapes Lieux couvertes par une source académique) : à décider par Tim. | Personnages, Lieux | basse | à faire |
-| A7 | V3.2 : mode Défi, en attente du feu vert de Tim. | Accueil | moyenne | à faire |
+| A7 | V3.2 : mode Défi, en attente du feu vert de Tim. | Accueil | moyenne | résolu (livré en V3.2) |
 | A8 | Notifications de série (rappel quotidien) : non commencé. | Accueil | basse | à faire |
 | A9 | Départements à couverture mince : 78 départements sur 96 n'ont que 6 ou 7 cartes ; à étoffer avec des sources accessibles. | Régions | basse | à faire |
 | A10 | Logo « Swip » ambre sur crème (contraste 1,83:1, exempté par le WCAG) : mineur 1 de l'audit. | tous | basse | accepté tel quel |
@@ -126,4 +127,7 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A12 | Écran de démarrage iOS (`apple-touch-startup-image`) non fourni. | tous | basse | à faire |
 | A13 | Défi : les batailles ne sont pas tirées, car elles n'ont pas de quiz (récits par étapes). Les ajouter demanderait d'écrire et de sourcer des questions. | Défi, Batailles | basse | à faire |
 | A14 | Défi : avec « Lecture automatique » activée, la lecture de la question prend sur les 15 s du chronomètre (pas de pause pendant la lecture). Réglable dans `data/defi-config.json` (`chrono.secondes`). | Défi | basse | accepté tel quel |
+| A16 | Au hasard : 865 des 1 075 éléments sont des cartes Régions, qui dominent donc le flux (environ 80 %). Les fiches sont réparties sur tout le tour (une sur 13 environ), mais Accueil et Régions restent tirés au hasard pur : une série de 20 cartes peut ne compter que 2 onglets (moins d'une fois sur 10 au test). | Au hasard | basse | accepté tel quel |
+| A17 | Au hasard : les batailles s'affichent en résumé avec une icône, sans leur schéma animé (visible dans la fiche via « Voir la fiche »). | Au hasard, Batailles | basse | accepté tel quel |
+| A18 | Au hasard : l'état du flux reste en mémoire (retour depuis une fiche) ; fermer l'app ou rouvrir le mode relance un nouveau mélange. L'XP n'a pas de plafond (+1 par carte, +5 par bonne réponse, même pour un quiz déjà répondu ailleurs). | Au hasard | basse | accepté tel quel |
 | A15 | Défi : révision, historique et record sont gardés dans le navigateur (localStorage), sans synchronisation entre appareils ; vider les données du site les efface. | Défi | basse | accepté tel quel |

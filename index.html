@@ -28,6 +28,7 @@
   <link rel="stylesheet" href="personnages.css">
   <link rel="stylesheet" href="lieux.css">
   <link rel="stylesheet" href="defi.css">
+  <link rel="stylesheet" href="hasard.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -63,6 +64,13 @@
     <button id="open-defi" class="defi-cta" type="button">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5 L12 9.5 M10 2.5 L14 2.5 M12 2.5 L12 6 M18.2 6.8 L19.6 5.4"/></svg>
       <span><b>Défi</b><small id="defi-cta-sub">10 questions chronométrées</small></span>
+      <svg class="defi-cta-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg>
+    </button>
+
+    <!-- Mode « Au hasard » (V4.1) : flux sans fin tiré dans tous les contenus. Sous le Défi, au-dessus d'« Explorer ». -->
+    <button id="open-hasard" class="defi-cta hasard-cta" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.5" cy="8.5" r="1.1"/><circle cx="15.5" cy="8.5" r="1.1"/><circle cx="12" cy="12" r="1.1"/><circle cx="8.5" cy="15.5" r="1.1"/><circle cx="15.5" cy="15.5" r="1.1"/></svg>
+      <span><b>Au hasard</b><small>Tous les contenus, dans le désordre</small></span>
       <svg class="defi-cta-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg>
     </button>
 
@@ -417,6 +425,18 @@
   </section>
 
 
+  <!-- Mode « Au hasard » (V4.1) : flux vertical sans fin, tiré dans tous les contenus (hasard.js) -->
+  <section id="hasard-screen" class="screen" hidden aria-labelledby="hasard-h">
+    <div class="hasard-top">
+      <h1 id="hasard-h" class="hasard-h">Au hasard</h1>
+      <span id="hasard-count" class="hasard-count mono"></span>
+      <button id="close-hasard" class="icon-btn" type="button" aria-label="Quitter Au hasard">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+      </button>
+    </div>
+    <div id="hasard-feed" class="feed hasard-feed" tabindex="0" role="region" aria-label="Cartes tirées au hasard"></div>
+  </section>
+
   <!-- Mode Défi (V3.2) : introduction, questions chronométrées, score (defi.js) -->
   <section id="defi-screen" class="screen defi-screen" hidden aria-labelledby="defi-h">
     <div class="defi-top">
@@ -473,6 +493,7 @@
   <script src="personnages.js" defer></script>
   <script src="lieux.js" defer></script>
   <script src="defi.js" defer></script>
+  <script src="hasard.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

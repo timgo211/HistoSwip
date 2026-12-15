@@ -11,6 +11,7 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Batailles** (lots 1 à 3) : carte du monde des grandes batailles, avec 20 batailles, de Gergovie à Diên Biên Phu, racontées en 5 étapes et animées sur un schéma tactique.
 - **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
 - **Lieux de mémoire** : 31 lieux, de Lascaux au MuCEM, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
+- **Défi** et **Au hasard** (depuis l'Accueil) : 10 questions chronométrées, ou un flux sans fin tiré dans les 1 075 cartes et fiches de l'app (voir plus bas).
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : encyclopédie Larousse, sites institutionnels (Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle, info.gouv.fr), textes antiques (Wikisource) et articles de Wikipédia en français. Depuis la V3.1, 55 des 128 cartes de l'Accueil citent une source académique ou institutionnelle ; les autres restent sur Wikipédia, faute de source accessible qui couvre toute la carte. Depuis la V3.1b, la même règle s'applique aux fiches Personnages (décisions dans `tools/sources/personnages-lieux-v31b.mjs`). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période, avec le bilan carte par carte.
 
@@ -332,6 +333,54 @@ Chaque question manquée (fausse ou temps écoulé) est gardée dans le navigate
 
 `tirage` donne la proportion Accueil / Régions ; `chrono.alerte` le moment où la barre rougit et où l'annonce est faite. Une clé absente prend la valeur par défaut de `defi.js`. Après une modification, augmentez `CACHE` dans `sw.js`.
 
+## Au hasard
+
+Un flux de cartes sans fin, tirées au hasard dans **tous** les contenus de l'app : cartes de l'Accueil et des Régions (récits et quiz), fiches Personnages, Lieux de mémoire et Batailles. Pas d'ordre, pas de score, pas d'écran de fin : on swipe tant qu'on veut et on quitte quand on veut.
+
+### Accès
+
+Un seul point d'entrée : le bouton vert sauge « Au hasard » (icône de dé) de l'Accueil, sous le bouton « Défi » et au-dessus d'« Explorer ». Pas de 6e onglet : la barre du bas est masquée pendant le flux.
+
+### Mécanique
+
+1. Au lancement, tout le pool (1 075 éléments) est mélangé, sans ordre chronologique ni regroupement par onglet. Chaque élément sort une fois et une seule par tour. Les 82 fiches (Personnages, Lieux, Batailles) sont réparties sur tout le tour, une par tranche d'environ 13 cartes à une place tirée au hasard : sans cela, le hasard pur laisse souvent passer 30 ou 40 cartes Régions d'affilée (865 éléments sur 1 075).
+2. Le flux se parcourt comme celui de l'Accueil : glisser vers le haut ou le bas, ou flèches ↑ ↓, Page suivante / précédente et Espace au clavier. On peut revenir en arrière aussi loin qu'on veut.
+3. Session illimitée : une fois les 1 075 éléments vus, le pool est remélangé et le flux continue, sans montrer deux fois de suite le même élément.
+4. Un compteur discret en haut (« 12 cartes parcourues · +17 XP ») ; le bouton × en haut à droite (ou Échap) ramène à l'Accueil.
+5. Un quiz se répond dans le flux : retour immédiat (juste ou faux, bonne réponse, explication, source), puis « Suivant ». Un quiz peut aussi être passé sans répondre.
+6. « Voir la fiche » ouvre l'élément dans son onglet d'origine (carte de l'Accueil ou des Régions dans son flux, fiche Personnage, Lieu ou Bataille). Le bouton retour de la fiche (× ou ‹, ou Échap) ramène au flux, sur la même carte, avec le même compteur.
+
+### Format des cartes
+
+Toutes les sources partagent le même gabarit :
+
+- **Badge** : icône et onglet d'origine (Accueil, Régions, Personnages, Lieux, Batailles), puis l'époque quand elle est connue (chapitre de l'Accueil, fiche, ou date de la carte Régions).
+- **Contexte** : chapitre, région et département, ou commune du lieu, ou lieu de la bataille.
+- **Image** : portrait (Personnages) ou photo (Lieux) en petit ; sinon l'icône de la carte. Les batailles gardent leur schéma animé dans leur fiche.
+- **Date**, **titre**, rôle (Personnages) ou issue (Batailles), puis le **texte** : le texte de la carte, ou le résumé de la fiche. Les textes sont repris tels quels, sans réécriture.
+- **Source** et **Voir la fiche**. Bouton **Écouter** sur chaque carte : il lit le titre et le texte, ou la question et ses choix (jamais la réponse).
+
+Le pool est construit à l'ouverture depuis `data/main.json`, `data/regions.json`, `data/personnages.json`, `data/lieux.json` et `data/batailles.json` : aucun contenu n'est copié. Seule une fenêtre d'au plus 30 cartes est dans la page ; les autres sont créées et retirées au fil du défilement.
+
+### XP et série
+
+- +1 XP par carte affichée, +5 XP par bonne réponse à un quiz. Une carte ne rapporte qu'une fois par passage dans le flux (revenir en arrière ne rapporte rien).
+- L'XP et la série sont ceux de toute l'app ; la première carte affichée compte la journée dans la série.
+- La progression des onglets (pourcentages, cartes terminées) n'est pas modifiée par ce mode. L'état du flux reste en mémoire : rouvrir « Au hasard » lance un nouveau mélange.
+
+### Réglages (`data/hasard-config.json`)
+
+```json
+{
+  "xp": { "carte": 1, "bonneReponse": 5 },
+  "rendu": { "lot": 10, "avance": 4, "max": 30 },
+  "sources": ["accueil", "regions", "personnages", "lieux", "batailles"],
+  "etalerFiches": true
+}
+```
+
+`etalerFiches` : répartition des fiches sur le tour (`false` = mélange simple). `rendu.lot` : cartes ajoutées d'un coup ; `rendu.avance` : un lot est ajouté quand il reste moins de 4 cartes devant ; `rendu.max` : cartes au plus dans la page. `sources` permet de retirer une source du tirage. Une clé absente prend la valeur par défaut de `hasard.js`. Après une modification, augmentez `CACHE` dans `sw.js`.
+
 ## Thèmes clair et sombre
 
 - **Bouton** : l'icône en haut à droite de l'accueil passe de **clair** (soleil) à **sombre** (lune) puis **auto** (demi-cercle), et ainsi de suite. L'écran **Paramètres** (roue dentée) propose les trois choix côte à côte.
@@ -360,6 +409,8 @@ Toutes les couleurs de l'app sont dans `theme.css` : le thème clair sur `:root`
 | `--color-error` (`-soft`) | mauvaise réponse | `#e08080` | `#e08080` |
 | `--shadow-card` | ombre des cartes (pas une couleur seule) | | |
 | `--color-scrim` | voile derrière une boîte de confirmation (Défi) | encre à 45 % | noir à 60 % |
+| `--color-hasard` | bordure du bouton « Au hasard » | `#6F9E89` | `#79B39A` |
+| `--color-hasard-soft` | fond du bouton « Au hasard » et des badges de source | `#DCEBE3` | `#233a31` |
 | `--color-map-*` | carte de France : `strong`, `mid`, `light`, `soft`, `region`, `region-2`, `neutral`, `annexe`, `hatch`, `hatch-edge`, `line` | dégradés d'ambre | bruns ambrés |
 | `--color-sea`, `--color-land`, `--color-land-edge`, `--color-land-border` | carte du monde (Batailles) | | |
 | `--color-camp-blue` / `-red` (`-soft`) | camps : France / adversaire | `#3F5F8F` / `#B04A3E` | `#7FA6E0` / `#E8806F` |
@@ -588,9 +639,10 @@ node tests/frise.js        # frise : données, ouverture de chaque fiche, filtre
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
 node tests/parcours.js     # audit : focus des fiches au clavier, injection HTML, 320-1920 px, mémoire sur 2 tours
-node tests/a11y.js         # V2.2 : axe-core sur 35 écrans + 5 états du Défi × 2 thèmes, nom accessible = texte visible, main + h1, Échap, carte des batailles (axe-core : npm i -g axe-core)
+node tests/a11y.js         # V2.2 : axe-core sur 35 écrans + 5 états du Défi + 2 du mode Au hasard × 2 thèmes, nom accessible = texte visible, main + h1, Échap, carte des batailles (axe-core : npm i -g axe-core)
 node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées), CLS de l'Accueil, scripts différés, cache des polices
 node tests/defi.js         # V3.2 : Défi : tirage, score, XP, série, retours, chronomètre (horloge simulée), révision, localStorage, clavier, Échap, sombre, audio
+node tests/hasard.js       # V4.1 : Au hasard : pool (5 sources), mélange, navigation, fenêtre du DOM, XP, série, quiz, Voir la fiche et retour, audio, sombre, axe-core
 ```
 
 Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` (deux sources indépendantes au moins).
@@ -646,6 +698,9 @@ lieux.css             styles des Lieux de mémoire
 defi.js               mode Défi : tirage, chronomètre, score, XP, révision espacée, historique
 defi.css              styles du Défi et de son bouton sur l'Accueil
 data/defi-config.json réglages du Défi (nombre de questions, répartition, chrono, XP, révision)
+hasard.js             mode Au hasard : pool unifié, mélange, flux sans fin, fenêtre du DOM, XP
+hasard.css            styles du mode Au hasard et de son bouton sur l'Accueil
+data/hasard-config.json réglages du mode Au hasard (XP, taille de la fenêtre, sources)
 assets/images/lieux/  photos WEBP des lieux (Wikimedia Commons, crédits dans SOURCES.md)
 data/lieux.json       lieux : fiches, photos, sources (généré par tools/build-lieux.mjs)
 data/main.json        contenu historique et sources
