@@ -43,6 +43,10 @@ export const sources = {
   // Tautavel (D21)
   "v43-tautavel-prefecture": S("« Tautavel : la Caune de l'Arago, poursuite des recherches », préfecture de la région Occitanie, 20 mai 2022 (PDF)", "https://www.prefectures-regions.gouv.fr/occitanie/content/download/95391/609529/file/20220520_Tautavel_-_La_Caune_de_l_Arago_poursuite_des_recherches.pdf"),
   "v43-tautavel-musees": S("« Musée de Préhistoire de Tautavel », Musées d'Occitanie (en anglais)", "https://musees-occitanie.fr/en/musee/musee-de-prehistoire-de-tautavel/"),
+  // La Rochelle (D26, suite du 15/12 demandée par Tim)
+  "v43-gallica-digue": S("« La digue de Richelieu », blog Gallica, Bibliothèque nationale de France, 3 janvier 2023", "https://gallica.bnf.fr/blog/03012023/la-digue-de-richelieu"),
+  // Struthof (D20, suite du 15/12 demandée par Tim)
+  "v43-cdm-struthof": S("« Site de l'ancien camp de concentration de Natzweiler-Struthof », Chemins de mémoire, ministère des Armées (page en anglais)", "https://www.cheminsdememoire.gouv.fr/fr/node/6701"),
 };
 
 // verdict : "corrigée" | "maintenue". signal : correction ou maintien appuyé sur une seule source
@@ -159,6 +163,36 @@ export const decisions = [
     raison: "Deux sources indépendantes (préfecture de la région Occitanie ; Musées d'Occitanie) donnent 450 000 ans et 1971. « Plus de 300 000 ans » (Larousse) est une borne basse compatible. Carte maintenue (choix déjà validé par Tim le 14/12).",
     statut: "résolu (fiche confirmée)",
   },
+  {
+    id: "D20", sujet: "Struthof : nombre de morts", ou: ["regions:ges-9"], verdict: "corrigée",
+    fiche: "« Environ 17 000 déportés y meurent. »", divergente: "Plus de 22 000 (Chemins de mémoire, Archives d'Alsace, Larousse) ; 19 000 à 20 000 (USHMM).",
+    preuves: [
+      ["v33-cerd-struthof", "« Around 17,000 prisoners died in the nebulous Natzweiler system, including 3,000 at the main camp. » (Mémorial, ensemble du système, camps annexes compris)"],
+      ["v43-cdm-struthof", "« 52,000 deportees went through this camp and its \"Kommandos\" between 1941 and 1945. Nearly 22,000 died » (camp et camps annexes)"],
+    ],
+    raison: "Sur décision de Tim (15/12/2026) : les deux chiffres portent sur le même périmètre (camp et camps annexes) et viennent de deux sources officielles lues ; la carte donne la fourchette et nomme les deux sources plutôt que d'en retenir une. Les Archives d'Alsace et Larousse (plus de 22 000, lus en V3.3) vont dans le sens de la borne haute.",
+    statut: "résolu (correction appliquée)",
+  },
+  {
+    id: "D26", sujet: "Siège de La Rochelle : rôle de la digue", ou: ["regions:naq-6"], verdict: "corrigée", signal: true,
+    fiche: "« une digue qui ferme le port aux navires anglais » (V3.3-suite)", divergente: "Rôle double : interdire les sorties des bateaux rochelais et empêcher le ravitaillement par les navires anglais.",
+    preuves: [
+      ["v43-gallica-digue", "« Son rôle était double: interdire toute sortie vers le large aux bateaux rochelais », et empêcher le ravitaillement de la ville par les navires anglais"],
+      ["v33s-larousse-richelieu", "« ouvrage formidable qui interdit l'entrée du port aux vaisseaux anglais » (second rôle seulement)"],
+    ],
+    raison: "Sur décision de Tim (15/12/2026), qui a vérifié le double rôle. Le blog Gallica de la BnF, lu le 15/12/2026, donne les deux rôles ; le rôle contre les navires anglais est aussi confirmé par Larousse et Hérodote (V3.3-suite). Le rôle contre les sorties des Rochelais ne repose que sur Gallica parmi les pages lues ici (la thèse HAL citée par Tim n'a pas été retrouvée, elle n'est donc pas citée) : règle de repli, signalée.",
+    statut: "résolu (correction appliquée)",
+  },
+  {
+    id: "D24", sujet: "Paix de Nimègue : date de la cession de la Franche-Comté", ou: ["regions:bfc-7"], verdict: "maintenue",
+    fiche: "« cédée à la France par les traités de Nimègue en 1678 »", divergente: "Larousse : « 1678-1679 » (ensemble des traités).",
+    preuves: [
+      ["v33s-herodote-nimegue", "traités du « 10 août 1678 » (Provinces-Unies), du « 17 septembre 1678 » (Espagne) et du « 5 février 1679 » (empereur) ; le traité avec l'Espagne : « Elle cède à la France la Franche-Comté »"],
+      ["v33s-mjp-nimegue", "« Date : 17 septembre 1678 » ; article XI : le roi de France « retiendra » « tout le Comté de Bourgogne, vulgairement appellé la Franche-Comté »"],
+    ],
+    raison: "1678 reste juste pour la Franche-Comté (traité franco-espagnol du 17 septembre 1678). Sur demande de Tim (15/12/2026), la source de la carte précise désormais « (traités de 1678-1679) » pour couvrir l'ensemble des traités, dont le traité France–Empire du 5 février 1679. Texte de la carte inchangé.",
+    statut: "résolu (fiche confirmée)",
+  },
 ];
 
 // Textes corrigés (contrôlés par tools/build-lieux.mjs et tools/verif-textes.mjs).
@@ -175,4 +209,13 @@ export const corrections = [
     avant: "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé et restauré à partir de 1933.",
     apres: "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé à partir de 1933, puis restauré entre 1953 et 1965.",
     sourcesAjoutees: ["v43-lugdunum"] },
+  { ou: "regions:naq-6", champ: "explanation", decision: "D26",
+    avant: "Le cardinal de Richelieu fait bâtir une digue qui ferme le port aux navires anglais ; à bout de ressources, la ville capitule en 1628.",
+    apres: "Le cardinal de Richelieu fait bâtir une digue pour interdire les sorties des navires rochelais et empêcher le ravitaillement par les navires anglais ; à bout de ressources, la ville capitule en 1628." },
+  { ou: "regions:ges-9", champ: "text", decision: "D20",
+    avant: "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.",
+    apres: "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire).",
+    // Contexte de la Frise, tiré de la carte par tools/build-frise.mjs (deux phrases au plus, 230 caractères) :
+    // la phrase corrigée, trop longue, n'y entre plus.
+    frise: "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français." },
 ];

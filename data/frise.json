@@ -4409,7 +4409,7 @@
    ],
    "region": "ges",
    "region_nom": "Grand Est",
-   "contexte": "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.",
+   "contexte": "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français.",
    "source": {
     "fiche": "regions:ges-9",
     "cle": "struthof",

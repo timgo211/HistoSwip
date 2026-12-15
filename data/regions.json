@@ -913,7 +913,7 @@
    "url": "https://fr.wikipedia.org/wiki/Annexion_du_comt%C3%A9_de_Nice_%C3%A0_la_France"
   },
   "nimegue": {
-   "label": "« Traités de Nimègue », Wikipédia (fr)",
+   "label": "« Traités de Nimègue (traités de 1678-1679) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue"
   },
   "normandieReg": {
@@ -5124,7 +5124,7 @@
      "icon": "skull",
      "date": "1941-1944",
      "title": "Le camp du Struthof",
-     "text": "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.",
+     "text": "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire).",
      "source": "struthof"
     },
     {
@@ -8093,7 +8093,7 @@
       "Sully"
      ],
      "answer": 1,
-     "explanation": "Le cardinal de Richelieu fait bâtir une digue qui ferme le port aux navires anglais ; à bout de ressources, la ville capitule en 1628.",
+     "explanation": "Le cardinal de Richelieu fait bâtir une digue pour interdire les sorties des navires rochelais et empêcher le ravitaillement par les navires anglais ; à bout de ressources, la ville capitule en 1628.",
      "source": "laRochelle"
     },
     {

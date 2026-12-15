@@ -185,6 +185,30 @@ Généré par `node tools/build-manques.mjs` à partir de `tools/sources/diverge
 - [« Musée de Préhistoire de Tautavel », Musées d'Occitanie (en anglais)](https://musees-occitanie.fr/en/musee/musee-de-prehistoire-de-tautavel/) : l'Homme de Tautavel a 450 000 ans ; découverte en 1971 par le professeur de Lumley
 - Décision : Deux sources indépendantes (préfecture de la région Occitanie ; Musées d'Occitanie) donnent 450 000 ans et 1971. « Plus de 300 000 ans » (Larousse) est une borne basse compatible. Carte maintenue (choix déjà validé par Tim le 14/12).
 
+### D20 — Struthof : nombre de morts : corrigée (résolu (correction appliquée))
+
+- Concerne : `regions:ges-9`. Fiche : « Environ 17 000 déportés y meurent. » Divergence : Plus de 22 000 (Chemins de mémoire, Archives d'Alsace, Larousse) ; 19 000 à 20 000 (USHMM).
+- [« Le KL-Natzweiler », Centre européen du résistant déporté (struthof.fr)](https://www.struthof.fr/en/le-site/le-kl-natzweiler) : « Around 17,000 prisoners died in the nebulous Natzweiler system, including 3,000 at the main camp. » (Mémorial, ensemble du système, camps annexes compris)
+- [« Site de l'ancien camp de concentration de Natzweiler-Struthof », Chemins de mémoire, ministère des Armées (page en anglais)](https://www.cheminsdememoire.gouv.fr/fr/node/6701) : « 52,000 deportees went through this camp and its "Kommandos" between 1941 and 1945. Nearly 22,000 died » (camp et camps annexes)
+- Décision : Sur décision de Tim (15/12/2026) : les deux chiffres portent sur le même périmètre (camp et camps annexes) et viennent de deux sources officielles lues ; la carte donne la fourchette et nomme les deux sources plutôt que d'en retenir une. Les Archives d'Alsace et Larousse (plus de 22 000, lus en V3.3) vont dans le sens de la borne haute.
+- Texte corrigé (`regions:ges-9`, text) : « Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent. » devient « Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire). »
+
+### D26 — Siège de La Rochelle : rôle de la digue : corrigée (résolu (correction appliquée)) ⚠️
+
+- Concerne : `regions:naq-6`. Fiche : « une digue qui ferme le port aux navires anglais » (V3.3-suite) Divergence : Rôle double : interdire les sorties des bateaux rochelais et empêcher le ravitaillement par les navires anglais.
+- [« La digue de Richelieu », blog Gallica, Bibliothèque nationale de France, 3 janvier 2023](https://gallica.bnf.fr/blog/03012023/la-digue-de-richelieu) : « Son rôle était double: interdire toute sortie vers le large aux bateaux rochelais », et empêcher le ravitaillement de la ville par les navires anglais
+- [« Armand Jean du Plessis, cardinal de Richelieu », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Armand_Jean_du_Plessis_cardinal_de_Richelieu/140941) : « ouvrage formidable qui interdit l'entrée du port aux vaisseaux anglais » (second rôle seulement)
+- Décision : Sur décision de Tim (15/12/2026), qui a vérifié le double rôle. Le blog Gallica de la BnF, lu le 15/12/2026, donne les deux rôles ; le rôle contre les navires anglais est aussi confirmé par Larousse et Hérodote (V3.3-suite). Le rôle contre les sorties des Rochelais ne repose que sur Gallica parmi les pages lues ici (la thèse HAL citée par Tim n'a pas été retrouvée, elle n'est donc pas citée) : règle de repli, signalée.
+- ⚠️ Correction appuyée sur la règle de repli : une seule source fiable et récente tranche (pas deux sources concordantes).
+- Texte corrigé (`regions:naq-6`, explanation) : « Le cardinal de Richelieu fait bâtir une digue qui ferme le port aux navires anglais ; à bout de ressources, la ville capitule en 1628. » devient « Le cardinal de Richelieu fait bâtir une digue pour interdire les sorties des navires rochelais et empêcher le ravitaillement par les navires anglais ; à bout de ressources, la ville capitule en 1628. »
+
+### D24 — Paix de Nimègue : date de la cession de la Franche-Comté : maintenue (fiche confirmée) (résolu (fiche confirmée))
+
+- Concerne : `regions:bfc-7`. Fiche : « cédée à la France par les traités de Nimègue en 1678 » Divergence : Larousse : « 1678-1679 » (ensemble des traités).
+- [« 5 février 1679 : traités de Nimègue », Hérodote (herodote.net)](https://www.herodote.net/5_fevrier_1679-evenement-16790205.php) : traités du « 10 août 1678 » (Provinces-Unies), du « 17 septembre 1678 » (Espagne) et du « 5 février 1679 » (empereur) ; le traité avec l'Espagne : « Elle cède à la France la Franche-Comté »
+- [Traité de Nimègue entre la France et l'Espagne (17 septembre 1678), texte, Digithèque MJP (Jean-Pierre Maury, université de Perpignan)](https://mjp.univ-perp.fr/traites/1678nimegue.htm) : « Date : 17 septembre 1678 » ; article XI : le roi de France « retiendra » « tout le Comté de Bourgogne, vulgairement appellé la Franche-Comté »
+- Décision : 1678 reste juste pour la Franche-Comté (traité franco-espagnol du 17 septembre 1678). Sur demande de Tim (15/12/2026), la source de la carte précise désormais « (traités de 1678-1679) » pour couvrir l'ensemble des traités, dont le traité France–Empire du 5 février 1679. Texte de la carte inchangé.
+
 <!-- v43:end -->
 
 <!-- v33s:start -->
@@ -953,7 +977,7 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 - [« Abbaye de Cîteaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux) — Quiz : Quel ordre monastique naît à Cîteaux, en Côte-d'Or, en 1098 ?
 - [« Vente des hospices de Beaune », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Vente_des_hospices_de_Beaune) — Les Hospices de Beaune
 - [« Bataille de Nancy (1477) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Nancy_(1477)) — Quiz : Où meurt Charles le Téméraire, dernier grand duc de Bourgogne, en 1477 ?
-- [« Traités de Nimègue », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue) — La Franche-Comté devient française
+- [« Traités de Nimègue (traités de 1678-1679) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue) — La Franche-Comté devient française
 - [« Saline royale d'Arc-et-Senans », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Saline_royale_d'Arc-et-Senans) — Quiz : Quel architecte conçoit la saline royale d'Arc-et-Senans, dans le Doubs ?
 - [« Point de vue du Gras », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras) — Niépce invente la photographie
 - [« Maison de Louis Pasteur à Dole », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_de_Louis_Pasteur_%C3%A0_Dole) — Quiz : Dans quelle ville du Jura naît Louis Pasteur en 1822 ?
