@@ -37,4 +37,5 @@ export default [
   { id: "centre-pompidou", wiki: "Centre Pompidou", fichier: "Centre Georges Pompidou en 2016.jpg", raison: "L'image de l'article est le logo du Centre. Retenue : photo actuelle du bâtiment dans Paris." },
   { id: "mucem", wiki: "Musée des Civilisations de l'Europe et de la Méditerranée", fichier: "Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg", raison: "Le fichier de l'image de l'article n'existe plus sur Wikimedia Commons. Retenue : photo actuelle du fort Saint-Jean, qui fait partie du musée." },
   { id: "memorial-acte", wiki: "Mémorial ACTe" },
+  { id: "montluc", wiki: "Prison Montluc" },
 ];

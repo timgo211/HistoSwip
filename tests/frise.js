@@ -24,7 +24,7 @@ const root = path.join(__dirname, '..');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
 
 /* ===== 1. Données ===== */
-const F = read('data/frise.json'), M = read('data/main.json'), R = read('data/regions.json'), B = read('data/batailles.json'), C = read('data/map.json'), PE = read('data/personnages.json');
+const F = read('data/frise.json'), M = read('data/main.json'), R = read('data/regions.json'), B = read('data/batailles.json'), C = read('data/map.json'), PE = read('data/personnages.json'), LI = read('data/lieux.json');
 const EV = F.evenements;
 ok(EV.length >= 100 && EV.length <= 200, `${EV.length} événements (100 à 200)`);
 ok(EV.every((e) => e.date.annee >= -50000 && e.date.annee <= 2026), 'toutes les dates entre -50 000 et 2026');
@@ -49,6 +49,7 @@ EV.forEach((e) => e.lien_fiche.forEach((l, i) => {
   else if (kind === 'bataille') found = tab === 'batailles' && B.battles.some((b) => b.id === k);
   else if (kind === 'carte') found = tab === 'carte' && C.snapshots.some((s) => String(s.from) === k);
   else if (kind === 'personnage') found = tab === 'personnages' && PE.personnages.some((x) => x.id === k);
+  else if (kind === 'lieu') found = tab === 'lieux' && LI.lieux.some((x) => x.id === k && x.frise); // lot V5 : seuls les lieux à champ `frise`
   if (!found) bad.push(`${e.id} → ${l}`);
 }));
 ok(bad.length === 0, `chaque lien_fiche pointe vers une fiche existante${bad.length ? ' : ' + bad.join(', ') : ''}`);
@@ -58,6 +59,7 @@ const ctxBad = EV.filter((e) => {
   if (kind === 'accueil' || kind === 'regions') { const x = cards.get(k); return !x.c.text.replace(/\s+/g, ' ').startsWith(e.contexte.split(' ').slice(0, 6).join(' ')) || x.src.url !== e.source.url; }
   if (kind === 'bataille') { const b = B.battles.find((y) => y.id === k); return !b.summary.startsWith(e.contexte.split(' ').slice(0, 6).join(' ')); }
   if (kind === 'personnage') { const x = PE.personnages.find((y) => y.id === k); return x.resume !== e.contexte || x.sources[x.principale || 'wp'].url !== e.source.url; }
+  if (kind === 'lieu') { const x = LI.lieux.find((y) => y.id === k); return x.resume !== e.contexte || x.sources[x.principale || 'wp'].url !== e.source.url; }
   const s = C.snapshots.find((y) => String(y.from) === k); return !e.contexte.includes(s.label) || C.sources[s.src].url !== e.source.url;
 }).map((e) => e.id);
 ok(ctxBad.length === 0, `contexte et source repris de la fiche liée${ctxBad.length ? ' : ' + ctxBad.join(', ') : ''}`);
@@ -165,7 +167,7 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
           if (btn) btn.click(); else { if (document.getElementById(`fr-ch-${id}`).hidden) document.querySelector(`[data-fr-open="${id}"]`).click(); document.querySelector(`#fr-ch-${id} [data-i="${i}"]`).click(); }
           setTimeout(() => res([...document.querySelectorAll('.screen')].find((s) => !s.hidden).id), 450);
         }), [e.id, i]);
-        const want = { accueil: 'feed-screen', regions: 'feed-screen', batailles: 'battle-screen', carte: 'map-screen', personnages: 'personnage-screen' }[e.onglet_source[i]];
+        const want = { accueil: 'feed-screen', regions: 'feed-screen', batailles: 'battle-screen', carte: 'map-screen', personnages: 'personnage-screen', lieux: 'lieu-screen' }[e.onglet_source[i]];
         if (r !== want) misses.push(`${e.id}[${i}] → ${r}`);
         await p.evaluate(() => { const v = [...document.querySelectorAll('.screen')].find((s) => !s.hidden); v.querySelector('[data-frise-back]').click(); });
         await p.waitForTimeout(150);

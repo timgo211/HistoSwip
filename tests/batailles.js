@@ -48,8 +48,9 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   }
 
   // 3. Carte globale : un marqueur par bataille, préréglages, zoom
-  ok(D.battles.length === 20, '20 batailles dans les données (lots 1 à 3)');
-  ok((await p.$$('#bat-markers .bat-mk')).length === 20, '20 marqueurs sur la carte globale');
+  const NB = 24; // lots 1 à 3 (20) + lot V5 (4)
+  ok(D.battles.length === NB, `${NB} batailles dans les données (lots 1 à 3 et V5)`);
+  ok((await p.$$('#bat-markers .bat-mk')).length === NB, `${NB} marqueurs sur la carte globale`);
   ok(await p.evaluate(() => getComputedStyle(document.querySelector('.bat-pulse')).animationName === 'bat-pulse'), 'niveau A : le marqueur pulse');
   const vb0 = await p.getAttribute('#bat-map', 'viewBox');
   await p.click('[data-zoom=monde]'); await p.waitForTimeout(700);
@@ -107,8 +108,8 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok(await p.$eval('#region-battles', (x) => x.hidden), 'région sans bataille : pas de lien');
   // Lot 2 : liens Régions des nouvelles batailles
   const regBattles = async (reg) => { await p.click('#close-region'); await p.waitForTimeout(300); await p.click(`[data-region=${reg}]`); await p.waitForTimeout(600); return p.$$eval('#region-battles [data-battle-open]', (x) => x.map((n) => n.dataset.battleOpen)); };
-  ok((await regBattles('hdf')).sort().join() === 'azincourt,bouvines,denain,somme', 'Hauts-de-France : Bouvines, Azincourt, Denain, Somme');
-  ok((await regBattles('ara')).join() === 'gergovie', 'Auvergne-Rhône-Alpes : Gergovie');
+  ok((await regBattles('hdf')).sort().join() === 'azincourt,bouvines,crecy,denain,somme', 'Hauts-de-France : Bouvines, Crécy, Azincourt, Denain, Somme');
+  ok((await regBattles('ara')).sort().join() === 'anthon,gergovie', 'Auvergne-Rhône-Alpes : Gergovie, Anthon');
   ok((await p.textContent('#region-battles')).includes('Puy-de-Dôme'), 'Gergovie : département Puy-de-Dôme affiché');
   ok((await regBattles('naq')).join() === 'castillon', 'Nouvelle-Aquitaine : Castillon');
   await p.click('[data-battle-open=castillon]'); await p.waitForTimeout(700);
@@ -147,12 +148,12 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.click('[data-fkey=epoque][data-fval=antiquite]'); await p.waitForTimeout(200);
   ok((await count()) === 2, 'filtre Antiquité : 2 marqueurs (Gergovie, Alésia)');
   await p.click('[data-fkey=epoque][data-fval=revolution-empire]'); await p.waitForTimeout(200);
-  ok((await count()) === 7, 'Antiquité + Révolution-Empire : 7 marqueurs');
+  ok((await count()) === 8, 'Antiquité + Révolution-Empire : 8 marqueurs');
   await p.click('[data-fkey=result][data-fval=victoire]'); await p.waitForTimeout(200);
-  ok((await count()) === 4, '… combiné avec Victoire : 4 (Gergovie, Valmy, Austerlitz, Iéna)');
+  ok((await count()) === 5, '… combiné avec Victoire : 5 (Gergovie, Valmy, Héliopolis, Austerlitz, Iéna)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=type][data-fval=hors-europe]'); await p.waitForTimeout(200);
-  ok((await count()) === 2, 'Hors Europe : 2 (Bir Hakeim, Diên Biên Phu)');
+  ok((await count()) === 3, 'Hors Europe : 3 (Héliopolis, Bir Hakeim, Diên Biên Phu)');
   await p.click('[data-fkey=epoque][data-fval=antiquite]'); await p.waitForTimeout(200);
   ok((await count()) === 0 && await p.isVisible('#bat-empty'), 'Hors Europe + Antiquité : aucun résultat, message affiché');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
@@ -163,7 +164,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await count()) === 1, 'XIXe : 1 (Solférino)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=result][data-fval=defaite]'); await p.waitForTimeout(200);
-  ok((await count()) === 5, 'Défaite : 5 (Alésia, Azincourt, Trafalgar, Waterloo, Diên Biên Phu)');
+  ok((await count()) === 6, 'Défaite : 6 (Alésia, Crécy, Azincourt, Trafalgar, Waterloo, Diên Biên Phu)');
   await p.click('#bat-filter-reset');
   await p.click('[data-fkey=type][data-fval=navale]'); await p.waitForTimeout(200);
   ok((await count()) === 1, 'Navale : 1 (Trafalgar)');
@@ -176,9 +177,9 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.click('#bat-filter-reset');
   await p.click('#bat-views [data-view=liste]'); await p.waitForTimeout(300);
   const names = await p.$$eval('#bat-list .chapter-name', (x) => x.map((n) => n.textContent));
-  const expected = ['Siège de Gergovie', "Siège d'Alésia", 'Bataille de Bouvines', "Bataille d'Azincourt", 'Bataille de Castillon', 'Bataille de Marignan', 'Bataille de Rocroi', 'Bataille de Denain', 'Bataille de Fontenoy', 'Bataille de Valmy', 'Bataille de Trafalgar', "Bataille d'Austerlitz", "Bataille d'Iéna", 'Bataille de Waterloo', 'Bataille de Solférino', 'Bataille de Verdun', 'Bataille de la Somme', 'Bataille de Bir Hakeim', 'Débarquement de Normandie', 'Bataille de Diên Biên Phu'];
+  const expected = ['Siège de Gergovie', "Siège d'Alésia", 'Bataille de Bouvines', 'Bataille de Crécy', "Bataille d'Azincourt", "Bataille d'Anthon", 'Bataille de Castillon', "Bataille d'Agnadel", 'Bataille de Marignan', 'Bataille de Rocroi', 'Bataille de Denain', 'Bataille de Fontenoy', 'Bataille de Valmy', "Bataille d'Héliopolis", 'Bataille de Trafalgar', "Bataille d'Austerlitz", "Bataille d'Iéna", 'Bataille de Waterloo', 'Bataille de Solférino', 'Bataille de Verdun', 'Bataille de la Somme', 'Bataille de Bir Hakeim', 'Débarquement de Normandie', 'Bataille de Diên Biên Phu'];
   ok(names.join('|') === expected.join('|'), 'liste chronologique (Gergovie avant Alésia, Trafalgar avant Austerlitz) : ' + names.join(', '));
-  ok((await p.$$('#bat-list .bat-thumb svg')).length === 20, '20 vignettes');
+  ok((await p.$$('#bat-list .bat-thumb svg')).length === NB, `${NB} vignettes`);
   ok((await p.textContent('[data-open=bouvines] .chapter-pct')).trim() === '100 %', 'progression Bouvines : 100 %');
 
   // 8. XP commun : l'accueil affiche le même total
@@ -191,7 +192,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.reload(); await p.waitForTimeout(1500);
   await p.click('#tabbar [data-tab=batailles]'); await p.waitForTimeout(800);
   await p.click('#bat-views [data-view=carte]'); await p.waitForTimeout(500);
-  ok((await count()) === 20, 'hors ligne : carte et 20 marqueurs');
+  ok((await count()) === NB, `hors ligne : carte et ${NB} marqueurs`);
   await p.evaluate(() => HistoBatailles.openBattle('austerlitz')); await p.waitForTimeout(600);
   ok((await p.$$('#bat-tac .tac-u')).length === 10, 'hors ligne : schéma tactique d\'Austerlitz');
   await ctx.setOffline(false);

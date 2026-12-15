@@ -37,10 +37,13 @@ window.HistoPersonnages = (() => {
   const initials = (nom) => nom.replace(/^L'homme de /, "").split(/[\s-]+/).filter((w) => /^[A-ZÀ-Ý]/.test(w)).slice(0, 2).map((w) => w[0]).join("");
 
   // Portrait : image (locale ou Wikimedia) ou médaillon SVG aux initiales.
-  function portraitHtml(p, { lazy = true, cls = "" } = {}) {
+  // initiales:false (vignette de la grille) : le bouton porte déjà le nom ; des lettres visibles
+  // absentes de son nom accessible feraient échouer la règle axe label-content-name-mismatch.
+  function portraitHtml(p, { lazy = true, cls = "", initiales = true } = {}) {
     const c = p.portrait;
     if (c.statut === "svg" || !c.src) {
-      return `<svg class="pe-medal ${cls}" viewBox="0 0 60 75" role="img" aria-label="${esc(c.alt)}"><rect width="60" height="75" rx="6"/><circle cx="30" cy="30" r="17"/><text x="30" y="36" text-anchor="middle">${esc(initials(p.nom))}</text><path d="M8 75 C10 56 50 56 52 75Z"/></svg>`;
+      const txt = initiales ? `<text x="30" y="36" text-anchor="middle">${esc(initials(p.nom))}</text>` : "";
+      return `<svg class="pe-medal ${cls}" viewBox="0 0 60 75" role="img" aria-label="${esc(c.alt)}"><rect width="60" height="75" rx="6"/><circle cx="30" cy="30" r="17"/>${txt}<path d="M8 75 C10 56 50 56 52 75Z"/></svg>`;
     }
     const size = c.largeur && c.hauteur ? ` width="${c.largeur}" height="${c.hauteur}"` : "";
     return `<img class="${cls}" src="${esc(c.src)}" alt="${esc(c.alt)}"${size} ${lazy ? 'loading="lazy"' : 'loading="eager"'} decoding="async"${c.statut === "externe" ? ' referrerpolicy="no-referrer"' : ""}>`;
@@ -75,7 +78,7 @@ window.HistoPersonnages = (() => {
     $("#pe-empty").hidden = list.length > 0;
     $("#pe-grid").innerHTML = list.map((p) => `<li>
       <button type="button" class="pe-card era-${p.epoque}" data-pe="${p.id}" aria-label="${esc(`${p.nom}, ${p.dates}, ${E().label(p.epoque)}, ${p.role}`)}">
-        <span class="pe-thumb" aria-hidden="true">${portraitHtml(p)}</span>
+        <span class="pe-thumb" aria-hidden="true">${portraitHtml(p, { initiales: false })}</span>
         <span class="pe-name">${esc(p.nom)}</span>
         <span class="pe-dates">${esc(p.dates)}</span>
         <span class="pe-era">${esc(E().label(p.epoque))}</span>

@@ -22,6 +22,7 @@ const regions = read("data/regions.json");
 const bat = read("data/batailles.json");
 const map = read("data/map.json");
 const pers = read("data/personnages.json");
+const lieux = read("data/lieux.json");
 
 const EPOQUES = [
   { id: "prehistoire", label: "Préhistoire", from: -50000, to: -801 },
@@ -38,6 +39,7 @@ const ONGLETS = [
   { id: "regions", label: "Régions" },
   { id: "batailles", label: "Batailles" },
   { id: "personnages", label: "Personnages" },
+  { id: "lieux", label: "Lieux" },
 ];
 const RESULTAT = { victoire: "victoire", defaite: "défaite", indecise: "issue indécise" };
 
@@ -112,6 +114,19 @@ function resolve(id, ref) {
       source: { fiche: ref, cle, label: ps.label, url: ps.url }, icone: "person", region,
     };
   }
+  if (tab === "lieux") {
+    // Lots V5 : un lieu de mémoire qui a un champ frise (les 31 lieux du lot 4 n'en ont pas).
+    const l = lieux.lieux.find((x) => x.id === key);
+    if (!l) return fail(id, `lieu introuvable ${ref}`);
+    const cle = l.sources.wp ? "wp" : Object.keys(l.sources)[0];
+    const ls = l.sources[cle];
+    if (!ls || !ls.url) return fail(id, `source absente pour ${ref}`);
+    return {
+      tab, lien: `lieu-${key}`, titre: l.nom, contexte: l.resume,
+      source: { fiche: ref, cle, label: ls.label, url: ls.url }, icone: "tower", region: l.region.id,
+      dept: l.dept ? `${l.dept.nom} (${l.dept.code})` : undefined,
+    };
+  }
   if (tab === "carte") {
     const snap = map.snapshots.find((s) => String(s.from) === key);
     if (!snap) return fail(id, `tracé introuvable ${ref}`);
@@ -140,7 +155,9 @@ function parseDate(id, s) {
 }
 
 // Les personnages s'ajoutent à la sélection éditoriale.
-const allSel = selection.concat(pers.personnages.map((p) => [`pe-${p.id}`, p.frise.date, p.frise.affichage, [`personnages:${p.id}`]]));
+const allSel = selection.concat(pers.personnages.map((p) => [`pe-${p.id}`, p.frise.date, p.frise.affichage, [`personnages:${p.id}`]]))
+  // Lots V5 : les lieux de mémoire qui ont un champ frise ajoutent un événement « li-<id> ».
+  .concat(lieux.lieux.filter((l) => l.frise).map((l) => [`li-${l.id}`, l.frise.date, l.frise.affichage, [`lieux:${l.id}`]]));
 const seen = new Set();
 const events = [];
 allSel.forEach(([id, when, affichage, refs, titreCourt], order) => {
@@ -220,6 +237,7 @@ const fiche = (l) => {
   if (l.startsWith("carte-")) return `Carte › tracé de ${Number(k) < 0 ? -k + " av. J.-C." : k}`;
   if (l.startsWith("regions-dept-")) return `Régions › ${deptRegion.get(k.slice(5)).d.name} (${k.slice(5)})`;
   if (l.startsWith("personnage-")) return `Personnages › ${pers.personnages.find((p) => p.id === k).nom}`;
+  if (l.startsWith("lieu-")) return `Lieux de mémoire › ${lieux.lieux.find((x) => x.id === k).nom}`;
   return `${l.startsWith("accueil-") ? "Accueil" : "Régions"} › ${k}`;
 };
 const md = ["<!-- frise:start -->", "## Onglet Frise", "",
@@ -230,7 +248,8 @@ const md = ["<!-- frise:start -->", "## Onglet Frise", "",
   "3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.",
   "4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.",
   `5. **Plafond** : 200 au plus (relevé de 150 à 200 au lot 3 pour les personnages), 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.`,
-  "6. **Personnages** (lot 3) : chacune des 31 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche.", "",
+  `6. **Personnages** (lot 3, complété aux lots V5) : chacune des ${pers.personnages.length} fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : la source principale de la fiche (l'article de Wikipédia, ou à défaut la première source consultée).`,
+  "7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche ; les 31 lieux du lot 4 restent hors de la frise (option a).", "",
   "### Volume", "",
   "| Époque | Événements |", "|---|---:|",
   ...EPOQUES.map((e) => `| ${e.label} (${e.from < 0 ? -e.from + " av. J.-C." : e.from} – ${e.to < 0 ? -e.to + " av. J.-C." : e.to}) | ${nEp[e.id] || 0} |`),

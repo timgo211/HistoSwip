@@ -32,4 +32,5 @@ export default {
   "centre-pompidou": { titre: "Le Centre Pompidou dans Paris", alt: "Vue de Paris depuis la tour Montparnasse : au milieu des toits, le Centre Pompidou et ses tuyaux colorés." },
   "mucem": { titre: "Le fort Saint-Jean et la tour du roi René", auteur: "Jean-Pierre Dalbéra", alt: "Le fort Saint-Jean à l'entrée du Vieux-Port de Marseille, avec sa haute tour carrée, relié au MuCEM." },
   "memorial-acte": { titre: "Le Mémorial ACTe la nuit", alt: "Le Mémorial ACTe à Pointe-à-Pitre, bâtiment sombre couvert d'une résille argentée éclairée de bleu la nuit." },
+  montluc: { titre: "Entrée de la prison militaire de Montluc, Lyon", auteur: "Xavier Caré", date: "2011", alt: "Porche en pierre portant l'inscription « Prison militaire », grande porte blanche encadrée de deux drapeaux tricolores, plaque commémorative sur le mur" },
 };

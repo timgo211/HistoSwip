@@ -18,4 +18,7 @@ export const etapesConservees = {
   iena: "Larousse (Iéna) : Landgrafenberg et victoire sur Hohenlohe, sans Closewitz, Vierzehnheiligen, Lannes, Augereau ni Ney",
   dienbienphu: "Larousse : « deux CR du Nord enlevés » les 13 et 14 mars, le troisième le 16 ; ni Gabrielle, ni le dernier avion ; Chemins de mémoire injoignable",
   birhakeim: "Larousse : encerclement de 16 jours, sans l'Ariete, les Stukas, les obus ni le convoi d'eau ; Chemins de mémoire injoignable",
+  // Lot V5 (15/12/2026) : batailles ajoutées ; étapes de déroulement sourcées par Wikipédia seule.
+  heliopolis: "Lot V5. Michèle Battesti (Fondation Napoléon) : date, effectif français et armée « six fois plus puissante », sans les quatre carrés, El-Matarieh, El-Merg ni les charges de cavalerie",
+  agnadel: "Lot V5. Larousse (Agnadel, ligue de Cambrai, Dictionnaire de l'Histoire de France) : victoire du 14 mai 1509, sans le passage de l'Adda, le coteau, le fossé ni Pitigliano",
 };

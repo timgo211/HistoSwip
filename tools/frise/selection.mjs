@@ -54,15 +54,18 @@ export default [
   ["montsegur", "1244", "1244", ["regions:occ-5"]],
   ["saint-louis", "1270", "1270", ["accueil:cap-3"]],
   ["cent-ans", "1337", "1337 – 1453", ["accueil:cen-1"], "La guerre de Cent Ans"],
+  ["crecy", "1346-08-26", "26 août 1346", ["batailles:crecy", "regions:dept-80"]], // lot V5
   ["peste-noire", "1347", "1347", ["accueil:cen-2"]],
   ["bretigny", "1360", "1360", ["carte:1360"], "Traité de Brétigny"],
   ["azincourt", "1415-10-25", "25 octobre 1415", ["batailles:azincourt", "regions:hdf-5"]],
   ["orleans", "1429", "1429", ["accueil:cen-3", "carte:1429"]],
+  ["anthon", "1430-06-11", "11 juin 1430", ["batailles:anthon", "regions:dept-38"]], // lot V5
   ["jeanne-rouen", "1431-05-30", "30 mai 1431", ["regions:nor-5"]],
   ["castillon", "1453-07-17", "17 juillet 1453", ["batailles:castillon", "regions:dept-33"]],
   ["temeraire", "1477", "1477", ["carte:1477"], "Louis XI saisit la Bourgogne"],
   ["provence", "1481", "1481", ["regions:pac-5"]],
   // Ancien Régime
+  ["agnadel", "1509-05-14", "14 mai 1509", ["batailles:agnadel"]], // lot V5
   ["marignan", "1515-09-13", "13 et 14 septembre 1515", ["batailles:marignan", "accueil:ren-1"]],
   ["leonard", "1519", "1519", ["accueil:ren-2"]],
   ["union-bretagne", "1532", "1532", ["regions:bre-3", "carte:1532"]],
@@ -103,6 +106,7 @@ export default [
   ["girondins", "1793-06-02", "2 juin 1793", ["regions:d33-3"]],
   ["charette", "1796-03-23", "23 mars 1796", ["regions:d85-3"]],
   ["brumaire", "1799", "1799", ["regions:d92-1"], "Le coup d'État du 18 Brumaire"],
+  ["heliopolis", "1800-03-20", "20 mars 1800", ["batailles:heliopolis"]], // lot V5
   ["delgres", "1802-05-10", "10 mai 1802", ["regions:gp-1"]],
   ["esclavage-1802", "1802-06-16", "16 juin 1802", ["regions:gp-5"], "L'esclavage rétabli en Guadeloupe"],
   ["code-civil", "1804", "1804", ["accueil:emp-1"]],

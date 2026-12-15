@@ -21,6 +21,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import f1 from "./lieux/fiches-1.mjs";
 import f2 from "./lieux/fiches-2.mjs";
+import f3 from "./lieux/fiches-3.mjs";
 import photos from "./lieux/photos.mjs";
 import legendes from "./lieux/legendes.mjs";
 import * as v31bs from "./sources/lieux-v31b-suite.mjs";
@@ -48,9 +49,9 @@ const TYPES = [
   { id: "memoire", label: "Lieu de mémoire" },
   { id: "moderne", label: "Musée ou monument moderne" },
 ];
-const VOLUME = 31; // 30 lieux demandés + la citadelle de Bonifacio (décision de Tim, lot 4)
+const VOLUME = 32; // 30 lieux demandés + la citadelle de Bonifacio (décision de Tim, lot 4) + Montluc (V5)
 
-const fiches = [...f1, ...f2];
+const fiches = [...f1, ...f2, ...f3];
 const errors = [];
 const fail = (id, msg) => errors.push(`${id} : ${msg}`);
 
@@ -111,6 +112,10 @@ const out = fiches.map((l, order) => {
   const sources = {};
   if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
   else fail(l.id, "URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --lieux --wiki)");
+  // Lots V5 : autres sources consultées, citées par clé dans les étapes.
+  Object.entries(l.consultees || {}).forEach(([k, s]) => { if (!s.url) fail(l.id, `source consultée sans URL ${k}`); sources[k] = { label: s.label, url: s.url }; });
+  if ((l.consultees || l.frise) && !l.lot) fail(l.id, "champs consultees et frise réservés aux fiches des lots V5 (champ lot)");
+  if (l.frise && !/^~?-?\d+(?:-\d\d)?(?:-\d\d)?$/.test(l.frise[0])) fail(l.id, `date de frise illisible ${l.frise[0]}`);
   l.refs.forEach((label, i) => { sources[`ref${i + 1}`] = { label }; });
   const etapes = l.etapes.map(([titre, texte, src], i) => {
     if (!titre || !texte) fail(l.id, `étape ${i + 1} incomplète`);
@@ -141,8 +146,8 @@ const out = fiches.map((l, order) => {
   // Lot V3.1b-suite : une décision par fiche. Une fiche remplacée (couverte à 100 %)
   // quitte Wikipédia ; ses étapes citent la nouvelle source.
   const rep = v31bs.remplacees[l.id];
-  if (!rep && !v31bs.conservees[l.id]) fail(l.id, "aucune décision V3.1b-suite (tools/sources/lieux-v31b-suite.mjs)");
-  if (!v31bs.consultees[l.id]) fail(l.id, "aucune page consultée notée (tools/sources/lieux-v31b-suite.mjs)");
+  if (!rep && !v31bs.conservees[l.id] && !l.lot) fail(l.id, "aucune décision V3.1b-suite (tools/sources/lieux-v31b-suite.mjs)");
+  if (!v31bs.consultees[l.id] && !l.lot) fail(l.id, "aucune page consultée notée (tools/sources/lieux-v31b-suite.mjs)");
   if (rep) {
     delete sources.wp;
     rep.forEach((s, i) => { sources[`src${i + 1}`] = { label: s.label, url: s.url }; });
@@ -186,6 +191,7 @@ const out = fiches.map((l, order) => {
     epoque: l.epoque, type: l.type, dates: l.dates, resume: l.resume,
     photo, etapes, incertitudes: l.incertitudes, sources, bibliographie,
     regionsLien, batailles, personnages, liens, ordre: order,
+    ...(l.lot ? { lot: l.lot } : {}), ...(l.frise ? { frise: { date: l.frise[0], affichage: l.frise[1] } } : {}),
   };
 }).filter(Boolean);
 
@@ -224,7 +230,7 @@ const st = out.reduce((m, l) => { m[l.photo.statut] = (m[l.photo.statut] || 0) +
 const esc = (s) => String(s || "").replace(/\|/g, "\\|");
 const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   "Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu, ou depuis le lot V3.1b-suite la source institutionnelle qui couvre toute la fiche. Les références de fin de fiche (ouvrages, mentions UNESCO sans lien) sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.", "",
-  "**Frise** : les lieux n'entrent pas dans la frise (décision du lot 4, option a) ; elle reste à ses événements datés.", "",
+  "**Frise** : les 31 lieux du lot 4 n'entrent pas dans la frise (décision du lot 4, option a). Depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`).", "",
   `**Photos** : ${st.local || 0} téléchargées (WEBP dans \`assets/images/lieux/\`), ${st.externe || 0} servies depuis Wikimedia Commons (⚠️ à vérifier), ${st.svg || 0} schémas SVG. Aucune image générée par IA.`, "",
   "### Crédits photographiques / Lieux", "",
   "| Lieu | Photo (fichier Commons) | Auteur | Date | Licence | Fichier |",
@@ -237,18 +243,26 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   "", "#### Photos alternatives (autre image que celle de l'article Wikipédia)", "",
   ...photos.filter((x) => x.raison).map((x) => `- **${out.find((l) => l.id === x.id).nom}** : ${x.raison}`),
   "", "### Sources des fiches", "",
-  ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${l.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${l.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${l.bibliographie.join(" ; ")}` : ""}`),
+  ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${l.sources.wp && !l.lot ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${l.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${l.bibliographie.join(" ; ")}` : ""}`),
   ...bilanV31bs(),
+  ...bilanV5(),
   "<!-- lieux:end -->"];
+function bilanV5() {
+  const v5 = out.filter((l) => l.lot);
+  if (!v5.length) return [];
+  return ["", "### Lots V5 (fiches ajoutées le 15/12/2026)", "",
+    "Ces fiches n'ont pas de décision V3.1b-suite : elles sont sourcées dès leur création. Chaque étape cite les pages lues (Wikipédia par l'API MediaWiki, les autres par WebFetch, le 15/12/2026). Les divergences sont signalées sur la fiche (« Points incertains ») et dans AUDIT.md.", "",
+    ...v5.map((l) => `- **${l.nom}** (${l.lot}) : ${Object.values(l.sources).map((s) => `[${s.label}](${s.url})`).join(" ; ")}`)];
+}
 function bilanV31bs() {
   const lien = (s) => (s.url ? `[${s.label}](${s.url})` : s.label);
-  const rem = out.filter((l) => !l.sources.wp);
-  const cons = out.filter((l) => l.sources.wp);
+  const rem = out.filter((l) => v31bs.remplacees[l.id]);
+  const cons = out.filter((l) => l.sources.wp && v31bs.conservees[l.id]);
   const nbEt = Object.values(v31bs.conservees).reduce((n, c) => n + Object.keys(c.couvertes || {}).length, 0);
   return ["", "### Bilan du lot V3.1b-suite (Lieux de mémoire)", "",
     "Règle : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). Aucun texte n'a été modifié. Pages consultées : sites des gestionnaires (CMN, musées, châteaux), UNESCO, ministère de la Culture (POP), Larousse, Universalis. Décisions et passages cités : `tools/sources/lieux-v31b-suite.mjs` ; écarts relevés : AUDIT.md (V3.3). Liens lus par WebFetch le 14/12/2026 ; ceux que le proxy de test bloque sont « non testables ».", "",
     "| Lieux | Fiches | Remplacées | Restées sur Wikipédia | Étapes couvertes dans les fiches restées |", "|---|---|---|---|---|",
-    `| Lieux de mémoire | ${out.length} | ${rem.length} | ${cons.length} | ${nbEt} |`, "",
+    `| Lieux de mémoire | ${out.filter((l) => !l.lot).length} | ${rem.length} | ${cons.length} | ${nbEt} |`, "",
     ...(rem.length ? ["**Fiches remplacées**", "", ...rem.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map(lien).join(" ; ")}`), ""] : ["**Fiches remplacées** : aucune (aucune page consultée ne couvre une fiche entière).", ""]),
     "**Fiches restées sur Wikipédia** (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la fiche)", "",
     ...cons.map((l) => {

@@ -124,8 +124,8 @@ async function compress(buf, dest) {
 // --wiki : URL canonique et résumé de l'article de chaque personnage (tools/personnages/wiki.json),
 // sans télécharger d'image. Sert aux sources des fiches et à la relecture des dates.
 async function wikiAll() {
-  const w = await wikiBatch(portraits.map((p) => p.wiki));
-  const out = Object.fromEntries(portraits.map((p) => [p.id, w[p.wiki]]));
+  const w = await wikiBatch(portraits.filter((p) => p.wiki).map((p) => p.wiki));
+  const out = Object.fromEntries(portraits.filter((p) => p.wiki).map((p) => [p.id, w[p.wiki]]));
   fs.writeFileSync(path.join(root, "tools", DIR, "wiki.json"), JSON.stringify(out, null, 1) + "\n");
   console.log(Object.entries(out).map(([k, v]) => `${k} : ${v.error || v.url} · image ${v.image}`).join("\n"));
 }
@@ -135,7 +135,7 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const credits = fs.existsSync(CREDITS) ? JSON.parse(fs.readFileSync(CREDITS, "utf8")) : {};
   const report = [];
-  const todo = portraits.filter((p) => (only.length ? only.includes(p.id) : !(credits[p.id] && fs.existsSync(path.join(OUT, `${PREFIX}-${p.id}.webp`)))));
+  const todo = portraits.filter((p) => p.wiki || p.fichier).filter((p) => (only.length ? only.includes(p.id) : !(credits[p.id] && fs.existsSync(path.join(OUT, `${PREFIX}-${p.id}.webp`)))));
   // Articles : wiki.json s'il existe (évite de redemander à Wikipédia), sinon une requête groupée.
   const wjPath = path.join(root, "tools", DIR, "wiki.json");
   const wj = fs.existsSync(wjPath) ? JSON.parse(fs.readFileSync(wjPath, "utf8")) : {};

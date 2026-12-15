@@ -16,7 +16,9 @@ const D = readJson('data/lieux.json');
 const L = D.lieux;
 const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'Révolution-Empire', 'XIXe', 'XXe-XXIe'];
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
-ok(L.length === 31, `31 lieux (30 + citadelle de Bonifacio) : ${L.length}`);
+// Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc). Frise : 178 + 8 (lot V5).
+const NB_LIEUX = 32, NB_FRISE = 186, NB_PERS = 34, NB_BAT = 24;
+ok(L.length === NB_LIEUX, `${NB_LIEUX} lieux (30 + citadelle de Bonifacio + lots V5) : ${L.length}`);
 ok(EP.every((e) => L.some((l) => l.epoque === e)), 'les 7 époques sont couvertes');
 ok(D.types.length === 9 && D.types.every((t) => L.some((l) => l.type === t.id)), 'les 9 types sont utilisés');
 const R = readJson('data/regions.json');
@@ -49,12 +51,12 @@ ok(['lascaux', 'alesia', 'memorial-shoah', 'debarquement', 'centre-pompidou', 'm
 ok(sources.includes('### Crédits photographiques / Lieux') && L.every((l) => l.photo.statut === 'svg' || sources.includes(l.photo.page)), 'SOURCES.md : crédit de chaque photo (auteur, licence, URL)');
 // Frise : option (a), aucun lieu ; volumes inchangés
 const F = readJson('data/frise.json');
-ok(F.evenements.length === 178, `frise : 178 événements (${F.evenements.length})`);
-ok(!F.evenements.some((e) => e.lien_fiche.some((x) => /^lieu-/.test(x))), 'frise : aucun lieu (option a)');
+ok(F.evenements.length === NB_FRISE, `frise : ${NB_FRISE} événements (${F.evenements.length})`);
+ok(F.evenements.filter((e) => e.lien_fiche.some((x) => /^lieu-/.test(x))).every((e) => L.find((l) => 'lieu-' + l.id === e.lien_fiche[0] && l.lot && l.frise)) && L.filter((l) => l.lot && l.frise).every((l) => F.evenements.some((e) => e.id === 'li-' + l.id)), 'frise : seuls les lieux des lots V5 y figurent (option a pour les 31 du lot 4)');
 const P = readJson('data/personnages.json');
-ok(P.personnages.length === 31, '31 personnages inchangés');
+ok(P.personnages.length === NB_PERS, `${NB_PERS} personnages`);
 const B = readJson('data/batailles.json');
-ok(B.battles.length === 20, '20 batailles inchangées');
+ok(B.battles.length === NB_BAT, `${NB_BAT} batailles`);
 const M = readJson('data/main.json');
 const nCards = M.chapters.reduce((n, c) => n + c.cards.length, 0) + R.regions.reduce((n, r) => n + r.cards.length + r.depts.reduce((m, d) => m + d.cards.length, 0), 0);
 ok(nCards === 993, `cartes de l'Accueil et des Régions inchangées : 993 (128 + 865) (${nCards})`);
@@ -91,7 +93,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#tabbar [data-tab=home]'); await p.waitForTimeout(300);
   await p.click('#open-lieux'); await p.waitForTimeout(800);
   ok((await visible(p)) === 'lieux-screen', 'Accueil → tuile Lieux de mémoire : 2 taps depuis un autre onglet');
-  ok((await count(p)) === 31, 'grille : 31 vignettes');
+  ok((await count(p)) === NB_LIEUX, `grille : ${NB_LIEUX} vignettes`);
   const labels = await p.$$eval('#li-grid .li-card', (x) => x.map((n) => n.getAttribute('aria-label')));
   // V2.2 : le nom accessible commence par le texte visible (nom, commune · département, époque).
   ok(labels.includes('Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41)'), 'aria-label « Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41) »');
@@ -115,7 +117,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('[data-li-f=epoques][data-val=xixe]'); await p.waitForTimeout(150);
   ok((await count(p)) === n((l) => l.region.id === 'idf' && l.epoque === 'xixe'), `région + époque combinées : ${await count(p)}`);
   await p.click('#li-reset'); await p.waitForTimeout(150);
-  ok((await count(p)) === 31 && (await p.inputValue('#li-region')) === '', 'effacer les filtres : 31');
+  ok((await count(p)) === NB_LIEUX && (await p.inputValue('#li-region')) === '', `effacer les filtres : ${NB_LIEUX}`);
   await p.fill('#li-q', 'nimes'); await p.waitForTimeout(150);
   ok((await count(p)) === 1, 'recherche « nimes » (sans accent) : les Arènes');
   await p.fill('#li-q', ''); await p.waitForTimeout(150);
@@ -167,9 +169,9 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('[data-li-lien="region-gp"]'); await p.waitForTimeout(700);
   ok((await visible(p)) === 'region-screen', 'Mémorial ACTe → Régions/Guadeloupe');
 
-  // Frise : 178 événements à l'écran
+  // Frise : NB_FRISE événements à l'écran
   await p.click('#tabbar [data-tab=frise]'); await p.waitForTimeout(900);
-  ok(/178/.test(await p.textContent('#fr-count')), `frise : 178 événements (${(await p.textContent('#fr-count')).trim()})`);
+  ok(new RegExp(String(NB_FRISE)).test(await p.textContent('#fr-count')), `frise : ${NB_FRISE} événements (${(await p.textContent('#fr-count')).trim()})`);
   ok(errs.length === 0, `aucune erreur JS ${errs.join(' ')}`);
 
   // Mode avion : photos, fiches et audio hors ligne
@@ -178,7 +180,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#open-lieux'); await p.waitForTimeout(800);
   await scrollAll(p); await p.waitForTimeout(1000);
   const off = await p.$$eval('#li-grid img', (x) => x.filter((n) => !(n.complete && n.naturalWidth > 0)).length);
-  ok((await count(p)) === 31 && off === 0, `hors ligne : 31 vignettes, photos affichées (${off} manquante(s))`);
+  ok((await count(p)) === NB_LIEUX && off === 0, `hors ligne : ${NB_LIEUX} vignettes, photos affichées (${off} manquante(s))`);
   await p.click('[data-li=mont-saint-michel]'); await p.waitForTimeout(600);
   await p.evaluate(() => { window.__tts.spoken = []; });
   await p.click('#li-story .audio-btn'); await p.waitForTimeout(200);

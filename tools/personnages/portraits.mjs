@@ -35,4 +35,10 @@ export default [
   { id: "mitterrand", wiki: "François Mitterrand" },
   // Image principale de l'article sous licence du Parlement européen (non libre au sens CC) : photo CC.
   { id: "simone-veil", wiki: "Simone Veil", fichier: "Simone Veil par Claude Truong-Ngoc 1979.jpeg" },
+  // Lot V5
+  { id: "renee-bordereau", wiki: "Renée Bordereau" },
+  // Aucun article de Wikipédia et aucune image sur Wikimedia Commons (recherche du 15/12/2026) :
+  // médaillon SVG, comme le prévoit la règle des portraits.
+  { id: "sophie-de-sapinaud", wiki: null, aucune: "Aucun portrait ni gravure de Sophie de Sapinaud trouvé sur Wikimedia Commons." },
+  { id: "charles-janet", wiki: "Charles Janet" },
 ];

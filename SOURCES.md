@@ -13,8 +13,8 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Régions : outre-mer (5 territoires) | 40 | — | — |
 | **Régions, total** | **865** | **447** | **323** |
 | **Total des cartes** | **993** | **531** | |
-| Batailles (lots 1 à 3) : 20 batailles, 100 étapes | — | — | 51 |
-| Frise : 178 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
+| Batailles (lots 1 à 3) : 24 batailles, 120 étapes | — | — | 63 |
+| Frise : 186 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
 
 ### Accueil, par période
 
@@ -482,7 +482,7 @@ Méthode : pour chaque carte, la notice Larousse, Universalis ou le site institu
 | Onglet | Analysées | Source remplacée | Restées sur Wikipédia | Déjà hors Wikipédia |
 |---|---:|---:|---:|---:|
 | Accueil (cartes) | 128 | 55 | 72 | 1 |
-| Batailles (étapes) | 30 sur 100 | 0 | 30 | 70 |
+| Batailles (étapes) | 34 sur 120 | 0 | 34 | 86 |
 | Frise (événements issus de l'Accueil, suivent leur fiche) | 35 | 16 | 19 | — |
 | Personnages (V3.1b, voir section Personnages) | 31 fiches | 1 | 30 | 0 |
 | Lieux, Régions | non traités (V3.1b-suite, V3.1c) | — | — | — |
@@ -605,7 +605,7 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 
 #### Étapes de bataille restées sur Wikipédia seule
 
-30 étapes sur 100. Les sources académiques déjà citées par chaque bataille ont été relues pour ces étapes : aucune ne les couvre en entier (horaires, noms d'unités, manœuvres).
+34 étapes sur 120. Les sources académiques déjà citées par chaque bataille ont été relues pour ces étapes : aucune ne les couvre en entier (horaires, noms d'unités, manœuvres).
 
 - **Bataille d'Azincourt** (« La marche vers Calais », « La charge brisée ») : Dictionnaire de l'Histoire de France (Larousse) : récit sans la dysenterie, le siège d'Harfleur ni les pieux (Universalis refuse la lecture automatique).
 - **Bataille de Marignan** (« La reconquête du Milanais », « Le 13 septembre », « Le 14 au matin », « L'arrivée des Vénitiens ») : Larousse (Marignan) et Dictionnaire de l'Histoire de France : ni le col de l'Argentière, ni Schiner, ni les horaires, ni d'Alviano (« renforts vénitiens » sans détail).
@@ -622,6 +622,8 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 - **Bataille d'Iéna** (« Six heures, dans le brouillard », « Vierzehnheiligen ») : Larousse (Iéna) : Landgrafenberg et victoire sur Hohenlohe, sans Closewitz, Vierzehnheiligen, Lannes, Augereau ni Ney.
 - **Bataille de Diên Biên Phu** (« Gabrielle, puis la piste ») : Larousse : « deux CR du Nord enlevés » les 13 et 14 mars, le troisième le 16 ; ni Gabrielle, ni le dernier avion ; Chemins de mémoire injoignable.
 - **Bataille de Bir Hakeim** (« 27 mai : l'Ariete repoussée », « Encerclés et bombardés ») : Larousse : encerclement de 16 jours, sans l'Ariete, les Stukas, les obus ni le convoi d'eau ; Chemins de mémoire injoignable.
+- **Bataille d'Héliopolis** (« Quatre carrés dans la nuit », « Les charges brisées ») : Lot V5. Michèle Battesti (Fondation Napoléon) : date, effectif français et armée « six fois plus puissante », sans les quatre carrés, El-Matarieh, El-Merg ni les charges de cavalerie.
+- **Bataille d'Agnadel** (« Le passage de l'Adda », « Le choc d'Agnadel ») : Lot V5. Larousse (Agnadel, ligue de Cambrai, Dictionnaire de l'Histoire de France) : victoire du 14 mai 1509, sans le passage de l'Adda, le coteau, le fossé ni Pitigliano.
 <!-- accueil:end -->
 
 ## Carte interactive
@@ -1612,7 +1614,7 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 <!-- batailles:start -->
 ## Onglet Batailles (lots 1 à 3)
 
-20 batailles, 100 étapes, 51 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
+24 batailles, 120 étapes, 63 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
 
 Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatique. Les ouvrages universitaires cités par les articles ont donc été listés comme « non consultés directement ». Certaines notices de l'Encyclopædia Universalis (Azincourt, Rocroi) refusent aussi la lecture automatique ; elles sont signalées dans la fiche concernée. Les autres articles Universalis signés par des universitaires ont été lus dans leur partie en accès libre.
 
@@ -1675,6 +1677,24 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Épisodes individuels (désarçonnements, bannières prises) : non cartographiés.
 - **Ouvrages de référence non consultés directement** : Georges Duby, Le Dimanche de Bouvines, Gallimard, 1973 (cité par Wikipédia ; seul l'article Universalis de Duby a été lu) ; Dominique Barthélemy, La Bataille de Bouvines. Histoire et légendes, Perrin, 2018 (cité par Wikipédia ; page Cairn non lisible) ; Guillaume le Breton, La Philippide (source médiévale citée par Wikipédia)
 
+### Bataille de Crécy (26 août 1346)
+
+- **Lieu** : Crécy-en-Ponthieu, au nord d'Abbeville (Somme) — [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102), [« Crécy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/crecy-bataille-de)
+- **Camps** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102), [« Crécy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/crecy-bataille-de)
+- **Résumé** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102), [« Crécy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/crecy-bataille-de)
+- **Étape 1, La chevauchée d'Édouard III** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« Crécy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/crecy-bataille-de)
+- **Étape 2, Les hauteurs de Crécy** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« Crécy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/crecy-bataille-de)
+- **Étape 3, Les arbalétriers génois** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« Crécy, bataille de », Encyclopædia Universalis Junior](https://junior.universalis.fr/encyclopedie/crecy-bataille-de)
+- **Étape 4, Les charges brisées** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102)
+- **Étape 5, Le siège de Calais** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy), [« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102)
+- **Effectifs** : [« Bataille de Crécy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy)
+- **Tracé tactique** : D'après l'article Wikipédia (Anglais sur le plateau entre Crécy et Wadicourt, deux « batailles » en première ligne et Édouard III en seconde ligne, pieux, Français arrivant d'Abbeville par la route basse, Génois en tête, charges de chevalerie) et le Larousse (archers contre charges désordonnées). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs et pertes : estimations très divergentes selon les sources (voir ci-dessus).
+  - Canons : le Larousse écrit que les Anglais en disposaient, « une première en Occident » ; Wikipédia juge leur emploi incertain (seule mention chez le chroniqueur Villani, et dans la seconde rédaction de Froissart). Le schéma n'en montre pas.
+  - Durée : Wikipédia parle de charges « jusque tard dans la nuit », puis d'un dernier assaut après le lever du jour ; non tranché.
+- **Ouvrages de référence non consultés directement** : David Fiasson, Crécy 1346. La bataille des cinq rois, indiqué dans la demande (Cairn) : non consulté, Cairn refusant la lecture automatique ; Jean Froissart, Chroniques ; Giovanni Villani, Nuova Cronica (cités par Wikipédia)
+
 ### Bataille d'Azincourt (25 octobre 1415)
 
 - **Lieu** : Azincourt, Pas-de-Calais — [« Bataille d'Azincourt », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt)
@@ -1693,6 +1713,25 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Attaque des bagages anglais par Ysembart d'Azincourt et des paysans : emplacement inconnu, non cartographiée.
   - Rôle de l'absence de Jean sans Peur et lecture d'Azincourt comme « fin de la chevalerie » : débattus, non retenus.
 - **Ouvrages de référence non consultés directement** : Anne Curry, travaux sur Azincourt (cités par Wikipédia) ; Article « Bataille d'Azincourt » de l'Encyclopædia Universalis : refuse la lecture automatique (seule la date du titre a été vue)
+
+### Bataille d'Anthon (11 juin 1430)
+
+- **Lieu** : Bois des Franchises, entre Anthon, Janneyrias et Chavanoz (Isère) — [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Camps** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Résumé** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/), [René Verdier, La bataille d'Anthon (1430). Lyon et le Dauphiné restent français, Presses universitaires de Grenoble, 2018 (extrait en ligne : introduction, chronologie, sommaire)](https://pug.fr/extract/3669)
+- **Étape 1, Le Dauphiné convoité** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Étape 2, Les châteaux repris** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Étape 3, L'embuscade** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Étape 4, La déroute** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Étape 5, Le Dauphiné reste au roi** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/), [René Verdier, La bataille d'Anthon (1430). Lyon et le Dauphiné restent français, Presses universitaires de Grenoble, 2018 (extrait en ligne : introduction, chronologie, sommaire)](https://pug.fr/extract/3669)
+- **Effectifs** : [« Bataille d'Anthon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Anthon), [« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)](https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/)
+- **Tracé tactique** : D'après l'article Wikipédia et la page du musée d'histoire militaire de Lyon (colonne orangiste étirée dans le bois des Franchises sur le chemin d'Anthon à Colombier, attaque de flanc, troupes de Gaucourt barrant la route de Lyon, Lombards au nord vers Anthon, marais de la Léchère, fuite du prince par le Rhône). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs : 1 600 contre 4 000 selon Wikipédia seule ; le musée d'histoire militaire de Lyon ne donne pas de chiffre.
+  - Pertes : plus de 200 noyés (Wikipédia) ; environ 300 morts et 600 prisonniers (musée). Le passage de Wikipédia sur le massacre des fuyards est marqué « référence souhaitée ».
+  - Prise de Pusignan : Wikipédia donne le 7 juin à un endroit et le 9 juin à un autre ; la fiche dit « entre le 7 et le 10 juin ».
+  - Rôle de la Savoie : soutien « en sous-main » selon le musée ; Amédée VIII figure parmi les commandants dans l'encadré de Wikipédia.
+- **Ouvrages de référence non consultés directement** : « La bataille d'Anthon (1430) » (Cairn), indiqué dans la demande : Cairn refuse la lecture automatique ; René Verdier, La bataille d'Anthon (1430), PUG, 2018 : seul l'extrait en ligne a été lu ; Philippe Gaillard, La bataille d'Anthon : 11 juin 1430, Historic'one, 1998 (cité par Wikipédia et le musée) ; Kathleen Daly, « Two Accounts of the Battle of Anthon (1430) », The Fifteenth Century, VIII, 2008 (cité par Wikipédia)
 
 ### Bataille de Castillon (17 juillet 1453)
 
@@ -1713,6 +1752,24 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Morts anglais : 500 à 600, ou 2 000 et plus selon une chronique ; l'encadré de Wikipédia donne 7 000 pertes.
   - Date de la reddition de Bordeaux : absente des passages lus.
 - **Ouvrages de référence non consultés directement** : Alfred H. Burne, La bataille de Castillon, 1453 (trad. A. Bardon), cité par Wikipédia ; Philippe Contamine, « La place de la bataille de Castillon dans l'art de la guerre » (cité par Wikipédia) ; Léo Drouyn, Bataille de Castillon en Périgord, 1876 (cité par Wikipédia)
+
+### Bataille d'Agnadel (14 mai 1509)
+
+- **Lieu** : Agnadel (Agnadello), entre Milan et Bergame, Lombardie, Italie — [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel), [« Agnadel », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Agnadel/104240)
+- **Camps** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel)
+- **Résumé** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel), [« Agnadel », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Agnadel/104240), [« ligue de Cambrai, 10 décembre 1508 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/ligue_de_Cambrai/110968), [« Italie (guerres d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/637)
+- **Étape 1, La ligue de Cambrai** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel), [« ligue de Cambrai, 10 décembre 1508 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/ligue_de_Cambrai/110968)
+- **Étape 2, Le passage de l'Adda** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel)
+- **Étape 3, Le choc d'Agnadel** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel)
+- **Étape 4, L'armée vénitienne détruite** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel), [« Agnadel », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Agnadel/104240), [« Italie (guerres d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/637)
+- **Étape 5, Une victoire sans lendemain** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel), [« ligue de Cambrai, 10 décembre 1508 », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/ligue_de_Cambrai/110968), [« Italie (guerres d') », Dictionnaire de l'Histoire de France, Larousse (archives)](https://www.larousse.fr/archives/histoire_de_france/page/637)
+- **Effectifs** : [« Bataille d'Agnadel », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel)
+- **Tracé tactique** : D'après l'article Wikipédia (passage de l'Adda à Cassano, repli vénitien vers le Pô, Alviano rangé sur un coteau près d'Agnadel, fossé de drainage, artillerie française cachée dans les broussailles, encerclement, Pitigliano qui poursuit sa route). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs vénitiens : 15 000 (encadré de Wikipédia), armée « de force égale » (texte), environ 8 000 hommes engagés à Agnadel.
+  - Le Dictionnaire de l'Histoire de France (Larousse) attribue la victoire aux « armées françaises et impériales » ; Wikipédia et l'encyclopédie Larousse à Louis XII.
+  - Rôle de Bayard : cité par Wikipédia sans détail ; non retenu.
+- **Ouvrages de référence non consultés directement** : Florence Alazard, La bataille oubliée. Agnadel, 1509 : Louis XII contre les Vénitiens, Presses universitaires de Rennes, 2017, indiquée dans la demande (Cairn) : non consultée, Cairn et OpenEdition refusant la lecture automatique ; Florence Alazard, « Une défaite qui concurrence une victoire. Agnadel 1509 », dans J.-M. Le Gall (dir.), La défaite à la Renaissance, Droz, 2016 (cité par Wikipédia)
 
 ### Bataille de Marignan (13 et 14 septembre 1515)
 
@@ -1807,6 +1864,25 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Phrase de Goethe (« De ce jour et de ce lieu date une ère nouvelle… ») : peut-être apocryphe, non retenue.
   - Le moulin et la butte de Valmy, la position de Dumouriez et le contingent autrichien de Clairfayt : non situés par les sources lues, schématisés ou absents.
 - **Ouvrages de référence non consultés directement** : Article « Guerres de la Révolution française » de l'Encyclopædia Universalis (non lu) ; Suite de la notice Universalis Junior réservée aux abonnés
+
+### Bataille d'Héliopolis (20 mars 1800)
+
+- **Lieu** : Héliopolis, au nord-est du Caire (Égypte) — [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Camps** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Résumé** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Étape 1, L'armée d'Orient sans Bonaparte** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Étape 2, La convention rompue** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Étape 3, Quatre carrés dans la nuit** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800))
+- **Étape 4, Les charges brisées** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800))
+- **Étape 5, Le Caire révolté** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Effectifs** : [« Bataille d'Héliopolis (1800) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)), [Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/)
+- **Tracé tactique** : D'après l'article Wikipédia (sortie de nuit du Caire, quatre carrés, division Friant à droite, division Reynier à gauche, cavalerie de Leclerc au centre, prise d'El-Matarieh, cavalerie ottomane brisée près d'El-Merg). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs ottomans : 40 000 à 45 000 selon Wikipédia ; Michèle Battesti parle seulement d'une armée « six fois plus puissante ».
+  - Fin de la révolte du Caire : le 18 avril selon Wikipédia ; capitulation des Turcs le 21 avril selon Michèle Battesti. La fiche dit « en avril ».
+  - Commandement ottoman : l'encadré de Wikipédia nomme Nassif Pacha ; le texte et Michèle Battesti parlent de l'armée du grand vizir. Le schéma montre les deux.
+  - Date de la convention d'El-Arich : signée le 24 janvier 1800, ratifiée quatre jours plus tard (Battesti) ; l'introduction de Wikipédia parle aussi d'un accord du 23 janvier.
+- **Ouvrages de référence non consultés directement** : Alexandre Tchoudinov, « La bataille d'Héliopolis, ou la victoire oubliée », Napoleonica. La Revue, n° 3, 2015 (Cairn), indiqué dans la demande : Cairn refuse la lecture automatique ; Jean-Joël Brégeon, Kléber. Le dieu Mars en personne, Perrin, 2002 (cité par Wikipédia)
 
 ### Bataille de Trafalgar (21 octobre 1805)
 
@@ -1999,7 +2075,7 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
 
 ### Cases sans source (lots 1 à 3)
 
-- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 20 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
+- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 24 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
 - **Lignes de front de Verdun et de la Somme** : approximatives, aucune carte de référence consultée.
 - **Emplacements discutés** : camps romains de Gergovie par rapport au plateau, camp français de Castillon (deux hypothèses), direction de la sortie de Bir Hakeim : non donnés ou non tranchés par les sources lues, schémas libres.
 - **Diên Biên Phu** : seuls les points d'appui orientés par Wikipédia sont dessinés (Gabrielle, Béatrice, Dominique, Éliane, Isabelle) ; Anne-Marie, Huguette et Claudine sont omis pour la lisibilité.
@@ -2021,7 +2097,8 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.
 4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.
 5. **Plafond** : 200 au plus (relevé de 150 à 200 au lot 3 pour les personnages), 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.
-6. **Personnages** (lot 3) : chacune des 31 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche.
+6. **Personnages** (lot 3, complété aux lots V5) : chacune des 34 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : la source principale de la fiche (l'article de Wikipédia, ou à défaut la première source consultée).
+7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche ; les 31 lieux du lot 4 restent hors de la frise (option a).
 
 ### Volume
 
@@ -2029,22 +2106,23 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 |---|---:|
 | Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 8 |
 | Antiquité (800 av. J.-C. – 475) | 15 |
-| Moyen Âge (476 – 1491) | 34 |
-| Ancien Régime (1492 – 1788) | 35 |
-| Révolution-Empire (1789 – 1815) | 27 |
-| XIXe (1816 – 1913) | 26 |
-| XXe-XXIe (1914 – 2026) | 33 |
-| **Total** | **178** |
+| Moyen Âge (476 – 1491) | 36 |
+| Ancien Régime (1492 – 1788) | 36 |
+| Révolution-Empire (1789 – 1815) | 30 |
+| XIXe (1816 – 1913) | 27 |
+| XXe-XXIe (1914 – 2026) | 34 |
+| **Total** | **186** |
 
 | Onglet source | Événements qui y renvoient |
 |---|---:|
 | Accueil | 43 |
 | Carte | 28 |
-| Régions | 96 |
-| Batailles | 20 |
-| Personnages | 31 |
+| Régions | 98 |
+| Batailles | 24 |
+| Personnages | 34 |
+| Lieux | 1 |
 
-36 événements renvoient à plusieurs onglets ; 127 sont liés à une région (filtre Région).
+38 événements renvoient à plusieurs onglets ; 133 sont liés à une région (filtre Région).
 
 ### Événements et fiches liées
 
@@ -2104,11 +2182,13 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1244 : La chute de Montségur → Régions › occ-5
 - 1270 : Saint Louis → Accueil › cap-3
 - 1337 – 1453 : La guerre de Cent Ans → Accueil › cen-1
+- 26 août 1346 : Bataille de Crécy → Batailles › Bataille de Crécy ; Régions › Somme (80)
 - 1347 : La peste noire → Accueil › cen-2
 - 1360 : Traité de Brétigny → Carte › tracé de 1360
 - 25 octobre 1415 : Bataille d'Azincourt → Batailles › Bataille d'Azincourt ; Régions › hdf-5
 - 1429 : Jeanne d'Arc à Orléans → Accueil › cen-3 ; Carte › tracé de 1429
 - 8 mai 1429 : Jeanne d'Arc (Vers 1412 – 1431) → Personnages › Jeanne d'Arc
+- 11 juin 1430 : Bataille d'Anthon → Batailles › Bataille d'Anthon ; Régions › Isère (38)
 - 30 mai 1431 : Jeanne d'Arc brûlée à Rouen → Régions › nor-5
 - 17 juillet 1453 : Bataille de Castillon → Batailles › Bataille de Castillon ; Régions › Gironde (33)
 - 1477 : Louis XI saisit la Bourgogne → Carte › tracé de 1477
@@ -2116,6 +2196,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 **Ancien Régime**
 
+- 14 mai 1509 : Bataille d'Agnadel → Batailles › Bataille d'Agnadel
 - 1er janvier 1515 : François Ier (1494 – 1547) → Personnages › François Ier
 - 13 et 14 septembre 1515 : Bataille de Marignan → Batailles › Bataille de Marignan ; Accueil › ren-1
 - 1519 : Léonard de Vinci en France → Accueil › ren-2
@@ -2165,12 +2246,15 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Avril 1792 : La Marseillaise naît à Strasbourg → Régions › ges-5
 - 20 septembre 1792 : Bataille de Valmy → Batailles › Bataille de Valmy ; Régions › Marne (51)
 - 1793 : L'exécution du roi → Accueil › rev-3
+- 1793 : Renée Bordereau (1770 – 1822 ou 1828) → Personnages › Renée Bordereau
+- 1793 : Sophie de Sapinaud (1770 – 1854) → Personnages › Sophie de Sapinaud
 - 2 juin 1793 : La chute des Girondins → Régions › d33-3
 - 27 juillet 1793 : Robespierre (1758 – 1794) → Personnages › Robespierre
 - 9 mars 1796 : Joséphine de Beauharnais (1763 – 1814) → Personnages › Joséphine de Beauharnais
 - 23 mars 1796 : Charette capturé → Régions › d85-3
 - 1799 : Le coup d'État du 18 Brumaire → Régions › d92-1
 - 18 brumaire an VIII (9 novembre 1799) : Napoléon Bonaparte (1769 – 1821) → Personnages › Napoléon Bonaparte
+- 20 mars 1800 : Bataille d'Héliopolis → Batailles › Bataille d'Héliopolis
 - 10 mai 1802 : La déclaration de Delgrès → Régions › gp-1
 - 16 juin 1802 : L'esclavage rétabli en Guadeloupe → Régions › gp-5
 - 1804 : Le Code civil → Accueil › emp-1
@@ -2206,6 +2290,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 6 juillet 1885 : Louis Pasteur (1822 – 1895) → Personnages › Louis Pasteur
 - 1889 : La tour Eiffel → Régions › idf-9
 - 1898 : Marie Curie (1867 – 1934) → Personnages › Marie Curie
+- 1900 : Charles Janet (1849 – 1932) → Personnages › Charles Janet
 - 8 mai 1902 : L'éruption de la montagne Pelée → Régions › mq-8
 - 10 mars 1906 : La catastrophe de Courrières → Régions › hdf-7
 - 1907 : La révolte des vignerons → Régions › occ-9
@@ -2227,6 +2312,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Nuit du 1er au 2 janvier 1942 : Jean Moulin (1899 – 1943) → Personnages › Jean Moulin
 - 27 mai – 11 juin 1942 : Bataille de Bir Hakeim → Batailles › Bataille de Bir Hakeim
 - Novembre 1942 : Invasion de la zone libre → Carte › tracé de 1942
+- 17 février 1943 - 24 août 1944 : Mémorial national de la prison de Montluc → Lieux de mémoire › Mémorial national de la prison de Montluc
 - 21 avril 1944 : Le vote des femmes → Accueil › sgm-3
 - 6 juin 1944 : Débarquement de Normandie → Batailles › Débarquement de Normandie ; Accueil › sgm-2 ; Régions › Calvados (14)
 - 10 juin 1944 : Le massacre d'Oradour-sur-Glane → Régions › naq-9
@@ -2314,7 +2400,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, Les ouvrages cités en fin de fiche sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.
 
-**Portraits** : 31 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 0 médaillons SVG. Aucune image générée par IA.
+**Portraits** : 33 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 1 médaillons SVG. Aucune image générée par IA.
 
 ### Crédits photographiques / Personnages
 
@@ -2351,6 +2437,9 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 | Joséphine Baker | [Baker Harcourt 1940 2.jpg](https://commons.wikimedia.org/wiki/File:Baker_Harcourt_1940_2.jpg) | Studio Harcourt | 1940 | Public domain | `assets/images/personnages/personnage-josephine-baker.webp` |
 | François Mitterrand | [President Mitterand bij slotzitting Europa Congres Mitterand, kop, Bestanddeelnr 934-2444 (portrait crop).jpg](https://commons.wikimedia.org/wiki/File:President_Mitterand_bij_slotzitting_Europa_Congres_Mitterand,_kop,_Bestanddeelnr_934-2444_(portrait_crop).jpg) | Rob Croes (Anefo) | 1988 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | `assets/images/personnages/personnage-mitterrand.webp` |
 | Simone Veil | [Simone Veil par Claude Truong-Ngoc 1979.jpeg](https://commons.wikimedia.org/wiki/File:Simone_Veil_par_Claude_Truong-Ngoc_1979.jpeg) | Claude Truong-Ngoc | 1979 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | `assets/images/personnages/personnage-simone-veil.webp` |
+| Renée Bordereau | [Renée Bordereau Langevin.png](https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Bordereau_Langevin.png) | Graveur non identifié | 1814 | Public domain | `assets/images/personnages/personnage-renee-bordereau.webp` |
+| Sophie de Sapinaud | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
+| Charles Janet | [Portrait de Charles Janet vers 1925.jpg](https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_Janet_vers_1925.jpg) | Studio Bernerat (Beauvais), photo versée par Cardiocerascordatum | vers 1925 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/personnages/personnage-charles-janet.webp` |
 
 ### Sources des fiches
 
@@ -2385,6 +2474,9 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 - **Joséphine Baker** : [« Joséphine Baker », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Joséphine Baker et Jo Bouillon, Joséphine, Robert Laffont, 1976 (souvenirs).
 - **François Mitterrand** : [« François Mitterrand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Michel Winock, François Mitterrand, Gallimard, 2015.
 - **Simone Veil** : [« 1927-2017 : c'était Simone Veil », info.gouv.fr (Service d'information du Gouvernement), 2024](https://www.info.gouv.fr/actualite/1927-2017-cetait-simone-veil) ; [« Simone Veil (1927-2017), un parcours d'engagement », Assemblée nationale](https://www2.assemblee-nationale.fr/17/evenements/2024/cinquantenaire-de-la-loi-veil-relative-a-l-ivg/simone-veil-1927-2017-un-parcours-d-engagement)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Simone Veil, Une vie, Stock, 2007 (autobiographie).
+- **Renée Bordereau** : [« Renée Bordereau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau) ; [Notice « Mémoires de Renée Bordereau, dite Langevin », catalogue général de la BnF (fac-similé de l'édition de 1814)](https://catalogue.bnf.fr/ark:/12148/cb34721024s)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Renée Bordereau, Mémoires de Renée Bordereau, dite Langevin, touchant sa vie militaire dans la Vendée, Paris, L.-G. Michaud, 1814 (numérisés sur Gallica). ; « Vendéennes » (OpenEdition), indiqué dans la demande : OpenEdition refuse la lecture automatique.
+- **Sophie de Sapinaud** : [Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)](https://www.idref.fr/030342449) ; [« Famille de Sapinaud », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Famille_de_Sapinaud) ; [« Charles Sapinaud de La Rairie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Sapinaud_de_La_Rairie) ; [« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)](https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Sophie de Sapinaud de La Rairie, Mémoires de la belle Vendéenne, 1925 (d'abord publiés dans la Revue du Bas-Poitou, 1923-1925).
+- **Charles Janet** : [« Charles Janet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Janet) ; [Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf) ; [Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf) ; [Philip J. Stewart, « Charles Janet: unrecognized genius of the periodic system », Foundations of Chemistry, 12, 2010 (résumé)](https://link.springer.com/doi/10.1007/s10698-008-9062-5)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Loïc Casson, De la fourmi à l'atome : Charles Janet (1849-1932), thèse, 2018 (HAL), indiquée dans la demande : HAL bloque la lecture automatique.
 
 ### Bilan du lot V3.1b (Personnages)
 
@@ -2433,6 +2525,14 @@ Règle : une fiche ne change de source que si la nouvelle page contient tous ses
 
 **Lieux de mémoire** : Analysés au lot V3.1b-suite : voir la section Lieux de mémoire, « Bilan du lot V3.1b-suite », et `tools/sources/lieux-v31b-suite.mjs`.
 
+
+### Lots V5 (fiches ajoutées le 15/12/2026)
+
+Ces fiches n'ont pas de décision V3.1b : elles sont sourcées dès leur création. Chaque étape cite les pages lues (Wikipédia par l'API MediaWiki, les autres par WebFetch, le 15/12/2026). Les divergences entre sources sont signalées sur la fiche (« Points incertains ») et dans AUDIT.md.
+
+- **Renée Bordereau** (V5) : [« Renée Bordereau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau) ; [Notice « Mémoires de Renée Bordereau, dite Langevin », catalogue général de la BnF (fac-similé de l'édition de 1814)](https://catalogue.bnf.fr/ark:/12148/cb34721024s)
+- **Sophie de Sapinaud** (V5) : [Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)](https://www.idref.fr/030342449) ; [« Famille de Sapinaud », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Famille_de_Sapinaud) ; [« Charles Sapinaud de La Rairie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Sapinaud_de_La_Rairie) ; [« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)](https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html)
+- **Charles Janet** (V5) : [« Charles Janet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Janet) ; [Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf) ; [Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf) ; [Philip J. Stewart, « Charles Janet: unrecognized genius of the periodic system », Foundations of Chemistry, 12, 2010 (résumé)](https://link.springer.com/doi/10.1007/s10698-008-9062-5)
 <!-- personnages:end -->
 
 <!-- lieux:start -->
@@ -2440,9 +2540,9 @@ Règle : une fiche ne change de source que si la nouvelle page contient tous ses
 
 Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu, ou depuis le lot V3.1b-suite la source institutionnelle qui couvre toute la fiche. Les références de fin de fiche (ouvrages, mentions UNESCO sans lien) sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.
 
-**Frise** : les lieux n'entrent pas dans la frise (décision du lot 4, option a) ; elle reste à ses événements datés.
+**Frise** : les 31 lieux du lot 4 n'entrent pas dans la frise (décision du lot 4, option a). Depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`).
 
-**Photos** : 31 téléchargées (WEBP dans `assets/images/lieux/`), 0 servies depuis Wikimedia Commons (⚠️ à vérifier), 0 schémas SVG. Aucune image générée par IA.
+**Photos** : 32 téléchargées (WEBP dans `assets/images/lieux/`), 0 servies depuis Wikimedia Commons (⚠️ à vérifier), 0 schémas SVG. Aucune image générée par IA.
 
 ### Crédits photographiques / Lieux
 
@@ -2479,6 +2579,7 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 | Centre Pompidou | [Centre Georges Pompidou en 2016.jpg](https://commons.wikimedia.org/wiki/File:Centre_Georges_Pompidou_en_2016.jpg) | JMARIEG67 | 2016-05-15 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/lieux/lieu-centre-pompidou.webp` |
 | MuCEM | [Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg](https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_des_Civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e_-_MuCEM_(Marseille)_(14178627994).jpg) | Jean-Pierre Dalbéra | 2014-05-09 10:12 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | `assets/images/lieux/lieu-mucem.webp` |
 | Mémorial ACTe | [Mémorial ACTe 3.jpg](https://commons.wikimedia.org/wiki/File:M%C3%A9morial_ACTe_3.jpg) | Gregor Julien Straube | 2019-01-23 21:04:34 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/lieux/lieu-memorial-acte.webp` |
+| Mémorial national de la prison de Montluc | [Prison Militaire Montluc Lyon.jpg](https://commons.wikimedia.org/wiki/File:Prison_Militaire_Montluc_Lyon.jpg) | Xavier Caré | 2011 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | `assets/images/lieux/lieu-montluc.webp` |
 
 #### Photos alternatives (autre image que celle de l'article Wikipédia)
 
@@ -2522,6 +2623,7 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 - **Centre Pompidou** : [« Centre national d'art et de culture Georges-Pompidou », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Centre_national_d%27art_et_de_culture_Georges-Pompidou) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Bernadette Dufrêne (dir.), Centre Pompidou. Trente ans d'histoire, Éditions du Centre Pompidou, 2007.
 - **MuCEM** : [« Musée des civilisations de l'Europe et de la Méditerranée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Ministère de la Culture, présentation du MuCEM, musée national (service à compétence nationale).
 - **Mémorial ACTe** : [« Mémorial ACTe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/M%C3%A9morial_ACTe) ; [« Mémorial ACTe : formes et mémoires », service éducatif du Mémorial ACTe, académie de Guadeloupe (PDF)](https://pedagogie.ac-guadeloupe.fr/sites/default/files/File/obroutin/macte_-formes_et_memoires.pdf) ; [« Mémorial ACTe », fiche de l'immeuble FR-97120-49691, PSS-archi](https://www.pss-archi.eu/immeubles/FR-97120-49691.html) ; [« In memory: Guadeloupe's new Mémorial ACTe remembers the slave trade », Wallpaper* (en anglais)](https://wallpaper.com/architecture/in-memory-guadeloupes-new-mmorial-acte-remembers-the-slave-trade) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Loi n° 2001-434 du 21 mai 2001 tendant à la reconnaissance de la traite et de l'esclavage en tant que crime contre l'humanité (loi Taubira).
+- **Mémorial national de la prison de Montluc** : [« Prison Montluc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prison_Montluc) ; [« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées](https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc) ; [« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)](https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf)
 
 ### Bilan du lot V3.1b-suite (Lieux de mémoire)
 
@@ -2567,6 +2669,12 @@ Règle : une fiche ne change de source que si la nouvelle page contient tous ses
 - **MuCEM** : Juin 2013, J4 de Ricciotti et Carta, fort Saint-Jean, ATP et Rivière, premier transfert d'un musée national en région, Marseille-Provence 2013 et prix de 2015 présents ; 7 juin, François Hollande, moucharabieh, date de la tour du roi René absents ; la page parle de « cube minéral », non de verre. Étape couverte : étape 5. Pages lues : [Plaquette institutionnelle du Mucem (PDF)](https://admin.mucem.org/wp-content/uploads/2025/06/mucem_plaquette_institutionnelle_fr.pdf).
 - **Mémorial ACTe** : Aucun paragraphe couvert ; la page cite d'autres équipes d'architectes et des « boîtes de granit noir ». Pages lues : [« Mémorial ACTe : formes et mémoires », service éducatif du Mémorial ACTe, académie de Guadeloupe (PDF)](https://pedagogie.ac-guadeloupe.fr/sites/default/files/File/obroutin/macte_-formes_et_memoires.pdf).
 
+
+### Lots V5 (fiches ajoutées le 15/12/2026)
+
+Ces fiches n'ont pas de décision V3.1b-suite : elles sont sourcées dès leur création. Chaque étape cite les pages lues (Wikipédia par l'API MediaWiki, les autres par WebFetch, le 15/12/2026). Les divergences sont signalées sur la fiche (« Points incertains ») et dans AUDIT.md.
+
+- **Mémorial national de la prison de Montluc** (V5) : [« Prison Montluc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prison_Montluc) ; [« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées](https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc) ; [« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)](https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf)
 <!-- lieux:end -->
 
 ## Polices (auto-hébergées depuis la V2.1)

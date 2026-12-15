@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import f1 from "./personnages/fiches-1.mjs";
 import f2 from "./personnages/fiches-2.mjs";
 import f3 from "./personnages/fiches-3.mjs";
+import f4 from "./personnages/fiches-4.mjs";
 import portraits from "./personnages/portraits.mjs";
 import legendes from "./personnages/legendes.mjs";
 import * as v31b from "./sources/personnages-lieux-v31b.mjs";
@@ -45,7 +46,9 @@ const TYPES = [
   { id: "explorateur", label: "Explorateur" },
 ];
 
-const fiches = [...f1, ...f2, ...f3];
+const fiches = [...f1, ...f2, ...f3, ...f4];
+// Volume attendu : 30 personnages + 1 figure de la Préhistoire (lot 3), + 3 au lot V5.
+const VOLUME = 34;
 const errors = [];
 const fail = (id, msg) => errors.push(`${id} : ${msg}`);
 
@@ -88,7 +91,10 @@ const out = fiches.map((p, order) => {
   const w = wiki[p.id] && wiki[p.id].url ? wiki[p.id] : credits[p.id] && credits[p.id].wiki;
   const sources = {};
   if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
-  else fail(p.id, "URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --wiki)");
+  else if (!p.sansWikipedia) fail(p.id, "URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --wiki)");
+  // Lots V5 : autres sources consultées, citées par clé dans les étapes.
+  Object.entries(p.consultees || {}).forEach(([k, s]) => { if (!s.url) fail(p.id, `source consultée sans URL ${k}`); sources[k] = { label: s.label, url: s.url }; });
+  if (p.consultees && !p.lot) fail(p.id, "champ consultees réservé aux fiches des lots V5 (champ lot)");
   p.refs.forEach((label, i) => { sources[`ref${i + 1}`] = { label }; });
   // Lot V3.3 : sources ajoutées aux étapes corrigées (tools/sources/divergences-v33.mjs) ;
   // le texte de l'étape doit être exactement le texte corrigé.
@@ -100,8 +106,9 @@ const out = fiches.map((p, order) => {
   // Lot V3.1b : chaque fiche a une décision ; une fiche remplacée perd Wikipédia,
   // chaque étape cite la source académique qui la couvre (les ouvrages restent).
   const rep = v31b.remplacees[p.id];
-  if (!rep && !v31b.conservees[p.id]) fail(p.id, "aucune décision V3.1b (tools/sources/personnages-lieux-v31b.mjs)");
-  let principale = "wp";
+  if (!rep && !v31b.conservees[p.id] && !p.lot) fail(p.id, "aucune décision V3.1b (tools/sources/personnages-lieux-v31b.mjs)");
+  // Source principale (frise) : Wikipédia, ou la première source consultée s'il n'y a pas d'article.
+  let principale = sources.wp ? "wp" : Object.keys(p.consultees || {})[0];
   if (rep) {
     if (rep.etapes.length !== p.etapes.length) fail(p.id, "V3.1b : nombre d'étapes différent de la fiche");
     const cles = [rep.resume[0], ...rep.etapes.map((e) => e[0])];
@@ -162,7 +169,7 @@ const out = fiches.map((p, order) => {
     ...(p.representant ? { representant: p.representant } : {}),
     epoque: p.epoque, types: p.types, resume: p.resume,
     frise: { date: p.frise[0], affichage: p.frise[1] },
-    portrait, etapes, incertitudes: p.incertitudes, sources, bibliographie, principale, batailles, liens, ordre: order,
+    portrait, etapes, incertitudes: p.incertitudes, sources, bibliographie, principale, batailles, liens, ordre: order, ...(p.lot ? { lot: p.lot } : {}),
   };
 });
 
@@ -175,7 +182,7 @@ out.forEach((p) => {
   delete c.titre;
 });
 
-if (out.length !== 31) errors.push(`volume : ${out.length} fiches (30 personnages + 1 figure de la Préhistoire attendus)`);
+if (out.length !== VOLUME) errors.push(`volume : ${out.length} fiches (${VOLUME} attendues)`);
 if (errors.length) {
   console.error("Erreurs :\n - " + errors.join("\n - "));
   process.exit(1);
@@ -205,18 +212,26 @@ const md = ["<!-- personnages:start -->", "## Personnages", "",
     return `| ${esc(p.nom)} | [${esc(c.fichier)}](${c.page}) | ${esc(c.auteur)} | ${esc(c.date || "—")} | ${c.licenceUrl ? `[${esc(c.licence)}](${c.licenceUrl})` : esc(c.licence)} | ${c.statut === "local" ? "`" + c.src + "`" : "⚠️ À VÉRIFIER : URL externe"} |`;
   }),
   "", "### Sources des fiches", "",
-  ...out.map((p) => `- **${p.nom}** : ${Object.values(p.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${p.sources.wp ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${p.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${p.bibliographie.join(" ; ")}` : ""}`),
+  ...out.map((p) => `- **${p.nom}** : ${Object.values(p.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${p.sources.wp && !p.lot ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${p.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${p.bibliographie.join(" ; ")}` : ""}`),
   ...bilanV31b(),
+  ...bilanV5(),
   "<!-- personnages:end -->"];
+function bilanV5() {
+  const v5 = out.filter((p) => p.lot);
+  if (!v5.length) return [];
+  return ["", "### Lots V5 (fiches ajoutées le 15/12/2026)", "",
+    "Ces fiches n'ont pas de décision V3.1b : elles sont sourcées dès leur création. Chaque étape cite les pages lues (Wikipédia par l'API MediaWiki, les autres par WebFetch, le 15/12/2026). Les divergences entre sources sont signalées sur la fiche (« Points incertains ») et dans AUDIT.md.", "",
+    ...v5.map((p) => `- **${p.nom}** (${p.lot}) : ${Object.values(p.sources).map((s) => `[${s.label}](${s.url})`).join(" ; ")}`)];
+}
 function bilanV31b() {
-  const rem = out.filter((p) => !p.sources.wp);
-  const cons = out.filter((p) => p.sources.wp);
+  const rem = out.filter((p) => v31b.remplacees[p.id]);
+  const cons = out.filter((p) => p.sources.wp && v31b.conservees[p.id]);
   const nbEt = Object.values(v31b.conservees).reduce((n, c) => n + Object.keys(c.couvertes || {}).length, 0);
   const lien = (s) => (s.url ? `[${s.label}](${s.url})` : s.label);
   return ["", "### Bilan du lot V3.1b (Personnages)", "",
     "Règle : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). Aucun texte n'a été modifié. Décisions et passages cités : `tools/sources/personnages-lieux-v31b.mjs`. Les liens institutionnels et Larousse sont « non testables » depuis l'environnement de test (proxy), mais lus en entier par WebFetch le 14/12/2026.", "",
     "| Personnages | Fiches | Remplacées | Restées sur Wikipédia | Étapes couvertes dans les fiches restées |", "|---|---|---|---|---|",
-    `| Personnages | ${out.length} | ${rem.length} | ${cons.length} | ${nbEt} |`, "",
+    `| Personnages | ${out.filter((p) => !p.lot).length} | ${rem.length} | ${cons.length} | ${nbEt} |`, "",
     "**Fiches remplacées**", "",
     ...rem.map((p) => `- **${p.nom}** : ${Object.entries(p.sources).filter(([k]) => !/^ref\d/.test(k)).map(([, s]) => lien(s)).join(" ; ")}`), "",
     "**Fiches restées sur Wikipédia** (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la fiche)", "",

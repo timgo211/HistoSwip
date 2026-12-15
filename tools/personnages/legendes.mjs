@@ -32,4 +32,8 @@ export default {
   "josephine-baker": { titre: "Portrait de Joséphine Baker", date: "1940", alt: "Photographie en noir et blanc de Joséphine Baker souriante, cheveux courts gominés" },
   mitterrand: { titre: "François Mitterrand au congrès de l'Europe, La Haye (Nationaal Archief)", auteur: "Rob Croes (Anefo)", date: "1988", alt: "Photographie en couleurs de François Mitterrand en costume sombre, de face" },
   "simone-veil": { titre: "Simone Veil, présidente du Parlement européen", auteur: "Claude Truong-Ngoc", date: "1979", alt: "Photographie de Simone Veil, cheveux relevés en chignon, regard vers le photographe" },
+  // Lot V5
+  "renee-bordereau": { titre: "Renée Bordereau, dite Langevin, gravure de ses Mémoires", auteur: "Graveur non identifié", date: "1814", alt: "Gravure en noir et blanc d'une femme coiffée d'un bonnet, en tablier rayé, portant à la poitrine une décoration à nœud" },
+  "sophie-de-sapinaud": { alt: "Médaillon aux initiales de Sophie de Sapinaud : aucun portrait libre trouvé" },
+  "charles-janet": { titre: "Portrait de Charles Janet, studio Bernerat, Beauvais", auteur: "Studio Bernerat (Beauvais), photo versée par Cardiocerascordatum", date: "vers 1925", alt: "Photographie sépia d'un homme âgé à barbe blanche et lorgnon, en veste sombre et nœud papillon" },
 };

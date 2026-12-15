@@ -1,7 +1,7 @@
 // Tests d'accessibilité du lot V2.2 (WCAG niveau A).
 // Usage : python3 -m http.server 8000, puis node tests/a11y.js
 // Prérequis : axe-core installé (npm i -g axe-core, ou AXE_PATH=/chemin/axe.min.js).
-// Couvre : axe-core sur 35 écrans (5 par section) + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) en clair et en sombre ; nom accessible
+// Couvre : axe-core sur 35 écrans (5 par section) + 8 fiches du lot V5 + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) en clair et en sombre ; nom accessible
 // qui commence par le texte visible ; un seul <main> et un seul <h1> par écran, titres
 // sans saut de niveau ; Échap (fiches, infobulle, filtres) avec retour du focus ; carte
 // des batailles sans contrôle imbriqué ; mineurs n° 2 à 6 de l'audit.
@@ -59,6 +59,15 @@ const ALL_SCREENS = [
   ['Lieux · Versailles', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=versailles]'); await W(p, 600); }],
   ['Lieux · Verdun', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=verdun]'); await W(p, 600); }],
   ['Lieux · Alésia', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=alesia]'); await W(p, 600); }],
+  // Lot V5 : les 8 nouvelles fiches (étape 3 pour les batailles : schéma animé en cours).
+  ['V5 · Bataille Crécy étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=crecy]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5 · Bataille Anthon étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=anthon]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5 · Bataille Agnadel étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=agnadel]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5 · Bataille Héliopolis étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=heliopolis]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5 · Personnage Renée Bordereau', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=renee-bordereau]'); await W(p, 600); }],
+  ['V5 · Personnage Sophie de Sapinaud', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=sophie-de-sapinaud]'); await W(p, 600); }],
+  ['V5 · Personnage Charles Janet', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=charles-janet]'); await W(p, 600); }],
+  ['V5 · Lieu Montluc', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=montluc]'); await W(p, 600); }],
   // Mode Défi (V3.2) : introduction, question, retour, confirmation de sortie, score
   ['Défi · introduction', async (p) => { await click(p, '#open-defi'); await p.waitForSelector('[data-defi=start]'); }],
   ['Défi · question', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 300); }],
@@ -284,7 +293,7 @@ const VISIBLE_TEXT = () => {
       return { role: svg.getAttribute('role'), tab: svg.getAttribute('tabindex'), focusable: svg.tabIndex >= 0, n: mk.length, mkFocus: mk.every((g) => g.getAttribute('tabindex') === '0' && g.getAttribute('role') === 'button') };
     });
     ok(m.role === 'group' && m.tab === null && !m.focusable, `#bat-map : role="group", non focalisable (role ${m.role}, tabindex ${m.tab})`);
-    ok(m.n === 20 && m.mkFocus, `les ${m.n} marqueurs restent focalisables (role="button", tabindex="0")`);
+    ok(m.n === JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../data/batailles.json'), 'utf8')).battles.length && m.mkFocus, `les ${m.n} marqueurs restent focalisables (role="button", tabindex="0")`);
     await click(p, '#bat-views [data-view=liste]'); await W(p, 300);
     await click(p, '#bat-list [data-open=austerlitz]'); await W(p, 1500);
     const imgs = await p.$$eval('#bat-people img, #bat-lieux img', (l) => l.map((i) => [i.getAttribute('width'), i.getAttribute('height')]));

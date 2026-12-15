@@ -742,5 +742,53 @@
   "webp": "assets/images/personnages/personnage-simone-veil.webp",
   "bytes": 7066,
   "quality": 70
+ },
+ "renee-bordereau": {
+  "file": "Renée Bordereau Langevin.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Bordereau_Langevin.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ren%C3%A9e_Bordereau_Langevin.png/500px-Ren%C3%A9e_Bordereau_Langevin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ren%C3%A9e_Bordereau_Langevin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Son Altesse Royale Monsieur le Duc de Berry",
+  "credit": "Mémoires de Renée Bordereau, dite Langevin, touchant sa vie militaire dans la Vendée; rédigé par elle-même",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "usageTerms": "Public domain",
+  "date": "2013-03-24 01:54:59",
+  "description": "Renée Bordereau, called Langevin. Born in Soulaine close to Angers, in June 1770. Copper engraving from her memoirs, published in 1814 edited: cropped, removed horizontal background lines and increased contrast. Original subtitle (no longer included in image) see the French description",
+  "objectName": "Renée Bordereau Langevin",
+  "restrictions": "",
+  "width": 300,
+  "height": 340,
+  "wiki": {
+   "title": "Renée Bordereau",
+   "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+  },
+  "webp": "assets/images/personnages/personnage-renee-bordereau.webp",
+  "bytes": 18278,
+  "quality": 70
+ },
+ "charles-janet": {
+  "file": "Portrait de Charles Janet vers 1925.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_Janet_vers_1925.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Portrait_de_Charles_Janet_vers_1925.jpg/500px-Portrait_de_Charles_Janet_vers_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Portrait_de_Charles_Janet_vers_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Cardiocerascordatum",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+  "date": "2018-06-24",
+  "description": "Portrait noir et blanc réalisé à Beauvais chez Bernerat",
+  "objectName": "Portrait de Charles Janet vers 1925",
+  "restrictions": "",
+  "width": 268,
+  "height": 400,
+  "wiki": {
+   "title": "Charles Janet",
+   "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+  },
+  "webp": "assets/images/personnages/personnage-charles-janet.webp",
+  "bytes": 2868,
+  "quality": 70
  }
 }

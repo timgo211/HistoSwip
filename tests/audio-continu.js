@@ -1,7 +1,7 @@
 // Tests de l'écoute continue des fiches (V4.2) : bouton « ▶️ Écouter tout » des Batailles,
 // Personnages et Lieux. Usage : python3 -m http.server 8000, puis node tests/audio-continu.js
 // (axe-core facultatif : npm i -g axe-core et NODE_PATH=$(npm root -g)).
-// Couvre : bouton présent et actif sur les 82 fiches (20 + 31 + 31), nombre d'étapes ;
+// Couvre : bouton présent et actif sur toutes les fiches (82 en V4.2, 90 au lot V5), nombre d'étapes ;
 // lancement (étape 1 lue, annonce « Étape 1 sur N : … », bouton ⏸ Pause) ; enchaînement des
 // étapes jusqu'à la fin ; synchronisation voix / animation (durée = max des deux, dans les deux
 // sens) ; pause / reprise (voix reprise au dernier mot, animations figées puis relancées) ;
@@ -35,7 +35,8 @@ ok(['audio-continu.js', 'audio-continu.css'].every((f) => sw.includes(`"${f}"`))
 ok(['bataille', 'personnage', 'lieu'].every((k) => html.includes(`data-ecoute="${k}"`)), 'index.html : bouton « Écouter tout » dans les 3 fiches (HTML statique, pas de décalage)');
 ok(/<script src="audio\.js" defer><\/script>\s*<script src="audio-continu\.js" defer>/.test(html), 'audio-continu.js chargé juste après audio.js');
 ok(!/speechSynthesis/.test(read('audio-continu.js').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '')), 'audio-continu.js n\'appelle pas speechSynthesis : la voix passe par audio.js');
-ok(BATS.length + PERS.length + LIEUX.length === 82, `82 fiches à étapes (${BATS.length} batailles, ${PERS.length} personnages, ${LIEUX.length} lieux)`);
+const NB_FICHES = 90; // 20 + 31 + 31 (V4.2) + 8 (lot V5)
+ok(BATS.length + PERS.length + LIEUX.length === NB_FICHES, `${NB_FICHES} fiches à étapes (${BATS.length} batailles, ${PERS.length} personnages, ${LIEUX.length} lieux)`);
 
 /* ---------- Synthèse simulée ---------- */
 const FAKE_TTS = (cfg) => {
@@ -110,10 +111,10 @@ const btn = (k) => `[data-ecoute="${k}"] .ecoute-btn`;
       if (r.k !== 'lieu' || r.n !== li.etapes.length || !r.vis) bad.push(`${li.id} ${JSON.stringify(r)}`);
       await p.evaluate(() => document.querySelector('#close-lieu').click()); await W(p, 40);
     }
-    ok(bad.length === 0, `bouton « Écouter tout » visible et actif sur les 82 fiches, nombre d'étapes exact ${bad.slice(0, 3).join(' | ')}`);
+    ok(bad.length === 0, `bouton « Écouter tout » visible et actif sur les ${NB_FICHES} fiches, nombre d'étapes exact ${bad.slice(0, 3).join(' | ')}`);
     const steps = [...PERS, ...LIEUX].map((x) => x.etapes.length);
     ok(Math.min(...steps) >= 4 && Math.max(...steps) <= 6 && BATS.every((x) => x.steps.length === 5), `étapes : batailles 5, personnages et lieux ${Math.min(...steps)} à ${Math.max(...steps)}`);
-    ok(p.errs.length === 0, `aucune erreur JS sur les 82 fiches ${p.errs.slice(0, 2).join(' | ')}`);
+    ok(p.errs.length === 0, `aucune erreur JS sur les ${NB_FICHES} fiches ${p.errs.slice(0, 2).join(' | ')}`);
     await ctx.close();
   }
 
