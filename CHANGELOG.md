@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V4.3-suite — Corrections de Tim (15/12/2026, cache v34)
+
+- Struthof (Régions) : « entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire) ». Le contexte de la Frise ne garde que la première phrase (limite de longueur).
+- Paix de Nimègue (Régions) : 1678 maintenu pour la Franche-Comté ; la source de la carte précise « (traités de 1678-1679) ».
+- Opéra Garnier et théâtre antique de Lyon : recherche d'une deuxième source pour la reprise de 1872 et la restauration de 1953-1965, sans résultat (voir AUDIT.md).
+
 ## V4.3 — Items de MANQUES.md traités (15/12/2026, cache v33)
 
 - MANQUES.md passe de 82 à 36 éléments : 46 sont résolus ou contournés (trace par élément dans AUDIT.md, « V4.3 — Items de MANQUES.md traités ») ; les 36 restants portent une colonne « Traitement tenté ».

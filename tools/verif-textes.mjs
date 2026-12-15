@@ -35,7 +35,7 @@ for (const f of FILES) {
     if (before[k] === after[k]) continue;
     const c = allowed.get(before[k]);
     const d = c && decided.get(c.decision);
-    const ok = c && c.apres === after[k] && d && d.verdict === "corrigée" && d.preuves.length >= 2;
+    const ok = c && (c.apres === after[k] || (f === "data/frise.json" && c.frise === after[k])) && d && d.verdict === "corrigée" && d.preuves.length >= 2;
     (ok ? changes : errors).push(`${f} ${k}\n    avant : ${before[k] ?? "(absent)"}\n    après : ${after[k] ?? "(absent)"}${ok ? `\n    ${c.decision} : ${d.preuves.length} sources` : ""}`);
   }
 }

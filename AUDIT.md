@@ -871,3 +871,9 @@ Ces éléments étaient des incertitudes historiques **déjà signalées à l'ut
 | A20 | Étapes des fiches Personnages et Lieux focalisables (Tab), Entrée ou Espace choisit l'étape de départ de l'écoute, annonce « Départ de l'écoute : étape N sur M » ; tests/audio-continu.js et tests/aria.js | corrigé |
 
 Améliorations sans identifiant : « Écouter tout » lit d'abord l'introduction de la fiche (nom, rôle ou lieu, dates) ; les 178 boutons audio de la Frise sont redessinés par lots (à-coup de 60 à 100 ms supprimé, A11 reste) ; nouvelles suites tests/cross-browser.js, tests/aria.js et tests/relecture.js ; outils de relecture tools/audit-contenu.mjs et tools/relecture.html.
+
+### V4.3-suite (15/12/2026, cache v34)
+
+- D20 Struthof : sur décision de Tim, la carte donne la fourchette « entre 17 000 et 22 000 » et nomme les deux sources (Mémorial, Chemins de mémoire, lue le 15/12/2026 : « Nearly 22,000 died », camp et kommandos).
+- D24 Nimègue : source de la carte précisée « (traités de 1678-1679) », texte inchangé.
+- Deuxième source cherchée le 15/12/2026, sans résultat : Opéra Garnier, reprise du chantier en 1872 (lus : Opéra national de Paris « L'Opéra au XIXe siècle », Hérodote, Universalis ; aucun ne date la reprise) ; théâtre antique de Lyon, restauration de 1953 à 1965 (lus : ville de Lyon, Google Arts & Culture « Historical Cities » qui ne confirme que 1933, Métropole de Lyon ; Mérimée sans historique). Les deux corrections restent appuyées sur une seule source (règle de repli), sans nouvel élément dans MANQUES.md, sur décision de Tim.

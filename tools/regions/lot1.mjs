@@ -71,7 +71,7 @@ ges: { name: "Grand Est", chefLieu: "Strasbourg", icon: "bell", cards: [
   Q("ges-6", "sword", "Dans quel département se déroule la bataille de Valmy, le 20 septembre 1792 ?", ["La Meuse", "La Marne", "Les Ardennes", "La Moselle"], 1, "La victoire de Valmy, dans la Marne, arrête l'invasion prussienne ; la République est proclamée le lendemain.", "valmy"),
   R("ges-7", "chain", "1871", "L'annexion de l'Alsace-Moselle", "Par le traité de Francfort de 1871, l'Alsace et une partie de la Lorraine, dont la Moselle, sont annexées par l'Empire allemand jusqu'en 1918.", "francfort"),
   Q("ges-8", "helmet", "Quelle bataille de 1916, dans la Meuse, dure près de dix mois ?", ["La bataille de la Somme", "La bataille de Verdun", "La bataille de la Marne", "Le Chemin des Dames"], 1, "La bataille de Verdun, de février à décembre 1916, est devenue le symbole de la Grande Guerre en France.", "verdun1916"),
-  R("ges-9", "skull", "1941-1944", "Le camp du Struthof", "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.", "struthof"),
+  R("ges-9", "skull", "1941-1944", "Le camp du Struthof", "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire).", "struthof"),
   Q("ges-10", "ballot", "Quelle institution de l'Union européenne siège officiellement à Strasbourg ?", ["La Commission européenne", "Le Parlement européen", "La Banque centrale européenne", "La Cour de justice"], 1, "Strasbourg est le siège officiel du Parlement européen, qui y tient ses sessions plénières.", "institEurStras"),
 ]},
 hdf: { name: "Hauts-de-France", chefLieu: "Lille", icon: "sword", cards: [
@@ -167,7 +167,7 @@ export const extraUrls = [
   ["provence1944", "Débarquement de Provence", "D%C3%A9barquement_de_Provence"],
   ["cannes1946", "Festival de Cannes 1946", "Festival_de_Cannes_1946"],
   ["turin", "Traité de Turin (1860)", "Trait%C3%A9_de_Turin_(1860)"],
-  ["nimegue", "Traités de Nimègue", "Trait%C3%A9s_de_Nim%C3%A8gue"],
+  ["nimegue", "Traités de Nimègue (traités de 1678-1679)", "Trait%C3%A9s_de_Nim%C3%A8gue"],
   ["paoli", "Pascal Paoli", "Pascal_Paoli"],
   ["corse1768", "Traité de Versailles (1768)", "Trait%C3%A9_de_Versailles_(1768)"],
   ["francfort", "Traité de Francfort", "Trait%C3%A9_de_Francfort"],

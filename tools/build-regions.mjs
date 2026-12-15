@@ -14,6 +14,7 @@ const main = read("data/main.json");
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
 const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 const v33s = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33-suite.mjs")));
+const v43 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v43.mjs")));
 const map = read("data/map.json");
 const geo = read("data/map-geo.json");
 
@@ -79,6 +80,11 @@ for (const c of v33.corrections.filter((x) => x.ou.startsWith("regions:"))) {
 for (const c of v33s.corrections.filter((x) => x.ou.startsWith("regions:"))) {
   const card = allCards.get(c.ou.slice(8));
   if (!card || card[c.champ] !== c.apres) v31cErr.push(`V3.3-suite : carte ${c.ou} différente du texte corrigé`);
+}
+// Lot V4.3 (suite) : idem.
+for (const c of v43.corrections.filter((x) => x.ou.startsWith("regions:"))) {
+  const card = allCards.get(c.ou.slice(8));
+  if (!card || card[c.champ] !== c.apres) v31cErr.push(`V4.3 : carte ${c.ou} différente du texte corrigé`);
 }
 if (v31cErr.length) { console.error(v31cErr.join("\n")); process.exit(1); }
 
