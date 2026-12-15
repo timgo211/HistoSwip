@@ -26,6 +26,7 @@
        go: (i, animate) => affiche l'étape i,
        scope: (i) => élément dont les [data-speak] sont lus pour l'étape i,
        animRoots: () => éléments dont on attend la fin des animations,
+       intro: () => ["Nom. Rôle."]  // facultatif : lu avant l'étape 1,
        onStart: () => {}  // facultatif (ex. couper la « Lecture automatique » des batailles)
      });
      HistoEcoute.stop()     arrête la lecture (changement manuel d'étape, fermeture) ;
@@ -135,8 +136,11 @@ window.HistoEcoute = (() => {
       next(g);
     });
     // Voix : l'étape seule, sans toucher au bouton 🔊 de l'étape.
+    // Étape 1 : la phrase d'introduction de la fiche (« Nom. Rôle. ») est lue d'abord.
+    const before = i === 0 && ad.intro ? ad.intro() : [];
     const started = A() && A().play(ad.scope(i), {
       ctl: false,
+      before,
       onEnd: () => { if (g !== gen) return; audioDone = true; next(g); },
       onError: () => { if (g !== gen) return; failed(); },
       onAbort: () => { if (g !== gen) return; aborted(); },
@@ -244,10 +248,15 @@ window.HistoEcoute = (() => {
 
   /* ---------- Récits en liste (Personnages, Lieux) ---------- */
   // Toutes les étapes sont affichées : l'étape lue est mise en valeur (fondu de .is-reading)
-  // et amenée à l'écran. Toucher une autre étape pendant l'écoute l'arrête et fait de
-  // cette étape l'étape courante (point de départ du prochain « Écouter tout »).
+  // et amenée à l'écran. Toucher une autre étape (ou la choisir au clavier : Tab puis
+  // Entrée ou Espace) l'arrête et fait de cette étape l'étape courante (point de départ
+  // du prochain « Écouter tout »). La phrase cachée « Nom. Rôle. » qui précède la liste
+  // est lue avant l'étape 1.
   function story(kind, storyEl) {
     const items = () => [...storyEl.querySelectorAll(".pe-step")];
+    // Étapes atteignables au clavier (V4.3) : tabindex=0 (le contenu de l'étape reste son
+    // nom lu par les lecteurs d'écran ; pas de rôle bouton, pour garder la liste ordonnée).
+    items().forEach((li) => { li.tabIndex = 0; });
     let sel = 0;
     const mark = (i, animate) => items().forEach((li, k) => {
       li.classList.toggle("no-fade", !animate);
@@ -268,6 +277,8 @@ window.HistoEcoute = (() => {
       },
       scope: (i) => items()[i],
       animRoots: () => [storyEl.querySelector(".pe-steps")],
+      intro: () => [...storyEl.querySelectorAll(":scope > [data-speak]")]
+        .map((el) => el.textContent.replace(/\s+/g, " ").trim()).filter(Boolean),
       onFinish: () => { sel = 0; mark(-1, false); },
       select: (i) => { sel = i; mark(i, false); },
     };
@@ -283,6 +294,21 @@ window.HistoEcoute = (() => {
     if (i < 0 || i === step) return;
     stop();
     ad.select(i);
+  });
+  // Clavier : Entrée ou Espace sur une étape la choisit comme point de départ, pendant
+  // l'écoute (qui s'arrête) comme à l'arrêt.
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    if (!ad || !ad.storyEl || e.defaultPrevented || e.isComposing) return;
+    const li = e.target.closest && e.target.closest(".pe-step");
+    if (!li || li !== e.target || !ad.storyEl.contains(li)) return;
+    e.preventDefault();
+    const i = [...ad.storyEl.querySelectorAll(".pe-step")].indexOf(li);
+    if (i < 0) return;
+    if (state !== "idle") stop();
+    fromStart = false;
+    ad.select(i);
+    announce(`Départ de l'écoute : étape ${i + 1} sur ${ad.count}.`);
   });
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".ecoute-btn");

@@ -137,8 +137,8 @@ const VISIBLE_TEXT = () => {
         // label-content-name-mismatch est une règle « expérimentale » d'axe : activée ici, comme pendant l'audit.
         const res = await p.evaluate(() => window.axe.run(document, { resultTypes: ['violations'], rules: { 'label-content-name-mismatch': { enabled: true } } }));
         for (const v of res.violations) {
-          // Le logo « Swip » (ambre sur crème) est exempté (logotype, voir AUDIT.md).
-          const nodes = v.id === 'color-contrast' ? v.nodes.filter((n) => !/^<span>Swip<\/span>$/.test(n.html)) : v.nodes;
+          // Plus d'exemption : le logo « Swip » est contrasté depuis la V4.3 (--color-logo, 4,89:1).
+          const nodes = v.nodes;
           if (!nodes.length) continue;
           tally[v.id] = tally[v.id] || { impact: v.impact, screens: new Set(), nodes: 0, ex: nodes[0].target.join(' ') };
           tally[v.id].screens.add(`${name} (${theme})`); tally[v.id].nodes += nodes.length;

@@ -17,7 +17,7 @@ window.HistoDefi = (() => {
   const DEFAULTS = {
     questions: 10,
     tirage: { accueil: 5, regions: 5 },
-    chrono: { secondes: 15, alerte: 5 },
+    chrono: { secondes: 15, alerte: 5, apresLecture: true, lectureMax: 30 },
     xp: { bonneReponse: 5, rapide: 2, rapideSecondes: 5, excellent: 10, excellentScore: 8 },
     revision: { parPartie: 3, sortieApres: 2, max: 100 },
     historique: 5,
@@ -193,9 +193,46 @@ window.HistoDefi = (() => {
       </div>`;
     $("#defi-q").focus({ preventScroll: true });
     window.scrollTo(0, 0);
-    if (window.HistoAudio) window.HistoAudio.arrive($(".defi-card"));
     game.shownAt = performance.now();
-    startTimer(cfg.chrono.secondes * 1000);
+    const A = window.HistoAudio;
+    const readFirst = cfg.chrono.apresLecture !== false && A && A.settings && A.settings().autoplay
+      && !["novoice", "unsupported"].includes(A.status());
+    if (!readFirst) {
+      if (A) A.arrive($(".defi-card"));
+      startTimer(cfg.chrono.secondes * 1000);
+      return;
+    }
+    // « Lecture automatique » activée (V4.3, ex-A14) : le chronomètre attend la fin de la
+    // lecture de la question et des réponses (ou son arrêt, ou lectureMax secondes au plus).
+    stopTimer();
+    timer = null;
+    const chrono = $(".defi-chrono");
+    chrono.classList.add("is-waiting");
+    chrono.setAttribute("aria-label", "Temps restant : le chronomètre démarre après la lecture");
+    const g = game, i = game.i;
+    let done = false;
+    const go = () => {
+      if (done || game !== g || game.i !== i || view !== "question") return;
+      done = true;
+      clearTimeout(cap);
+      chrono.classList.remove("is-waiting");
+      chrono.setAttribute("aria-label", "Temps restant");
+      armTimer();
+    };
+    const cap = setTimeout(go, (cfg.chrono.lectureMax || 30) * 1000);
+    if (!A.play($(".defi-card"), { onEnd: go, onError: go, onAbort: go })) go();
+  }
+  // Démarre le chronomètre après la lecture ; s'il ne peut pas tourner (confirmation de sortie
+  // ouverte, application en arrière-plan), il est préparé en pause et reprend avec resumeTimer.
+  function armTimer() {
+    const ms = cfg.chrono.secondes * 1000;
+    game.shownAt = performance.now();
+    if (document.hidden || !$("#defi-confirm").hidden) {
+      stopTimer();
+      timer = { deadline: 0, remaining: ms, warned: false, id: 0 };
+      return;
+    }
+    startTimer(ms);
   }
 
   /* ---------- Chronomètre ---------- */

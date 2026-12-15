@@ -29,6 +29,8 @@ window.HistoAudio = (() => {
   let status = supported ? "loading" : "unsupported";
   let frVoices = [];
   let settings = loadSettings();
+  const BATCH = 10;   // boutons mis à jour par image (updateAllButtons)
+  let batchJob = 0;
   let cur = null; // lecture en cours : { scope, key, ctl, chunks, i, offset, boundary, state }
   let gen = 0;    // invalide les rappels des énoncés annulés
   const statusListeners = [];
@@ -141,12 +143,13 @@ window.HistoAudio = (() => {
        ctl: false  → le bouton 🔊 du conteneur ne change pas d'état ;
        onEnd()     → fin normale de la lecture ;
        onError(e)  → erreur du moteur (la lecture est arrêtée) ;
-       onAbort()   → lecture arrêtée par un autre appel (stop, changement d'écran, autre carte…).
+       onAbort()   → lecture arrêtée par un autre appel (stop, changement d'écran, autre carte…) ;
+       before: []  → textes lus avant ceux du conteneur (ex. « Nom. Rôle. » avant l'étape 1).
      Renvoie true si la lecture a démarré. */
   function play(scope, opts = {}) {
     if (status === "unsupported" || status === "novoice") return false;
     stop();
-    const chunks = chunk(textOf(scope));
+    const chunks = chunk([...(opts.before || []), ...textOf(scope)]);
     if (!chunks.length) return false;
     cur = { scope, key: scope.dataset.audioKey || "", ctl: opts.ctl === false ? null : scope.querySelector("[data-audio-ctl]"), chunks, i: 0, offset: 0, boundary: 0, state: "playing",
       onEnd: opts.onEnd || null, onError: opts.onError || null, onAbort: opts.onAbort || null };
@@ -208,6 +211,10 @@ window.HistoAudio = (() => {
     if (!ctl || !ctl.isConnected) return;
     const off = UNAVAILABLE[status];
     const s = off ? "idle" : state;
+    // Clé de l'état affiché : rien n'est réécrit si le bouton est déjà à jour (V4.3).
+    const key = `${s}|${status}`;
+    if (ctl.dataset.drawn === key) return;
+    ctl.dataset.drawn = key;
     ctl.dataset.state = s;
     const btn = ctl.querySelector(".audio-btn");
     const [ico, txt, label] = LABELS[s];
@@ -221,11 +228,32 @@ window.HistoAudio = (() => {
     msg.hidden = !off;
     msg.textContent = off ? "Voix française indisponible" : "";
   }
+  // Mise à jour de tous les boutons (changement de statut de la voix). Une longue liste (les
+  // 178 événements de la Frise) est traitée par lots de 10 par image, ceux à l'écran d'abord :
+  // une seule mise à jour de 178 boutons faisait une image de 60 à 100 ms avec le CPU bridé ×6
+  // pendant le défilement (V4.3, ex-A11).
   function updateAllButtons() {
-    document.querySelectorAll("[data-audio-ctl]").forEach((ctl) => {
+    const one = (ctl) => {
       const scope = ctl.closest("[data-audio-scope]");
       setCtl(ctl, cur && cur.ctl === ctl && scope && isCurrent(scope) ? cur.state : "idle");
-    });
+    };
+    const all = [...document.querySelectorAll("[data-audio-ctl]")];
+    cancelAnimationFrame(batchJob);
+    if (all.length <= BATCH) { all.forEach(one); return; }
+    const onScreen = (ctl) => {
+      if (ctl.closest("[hidden]")) return false;
+      // Rectangle de l'élément de liste (taille réservée), sans forcer la mise en page de son contenu.
+      const r = (ctl.closest("li") || ctl).getBoundingClientRect();
+      return r.bottom > 0 && r.top < innerHeight;
+    };
+    const first = all.filter(onScreen);
+    const rest = all.filter((c) => !first.includes(c));
+    first.forEach(one);
+    const run = () => {
+      rest.splice(0, BATCH).forEach(one);
+      if (rest.length) batchJob = requestAnimationFrame(run);
+    };
+    if (rest.length) batchJob = requestAnimationFrame(run);
   }
   // Les boutons insérés après le chargement des voix prennent l'état courant.
   const mo = new MutationObserver((records) => {

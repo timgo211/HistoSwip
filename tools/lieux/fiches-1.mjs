@@ -128,7 +128,7 @@ export default [
     etapes: [
       ["Lugdunum, capitale des Gaules", "En 43 av. J.-C., Lucius Munatius Plancus fonde la colonie de Lugdunum sur la colline de Fourvière. Sous Auguste, la ville devient la capitale des Trois Gaules.", ["wp", "ref1"]],
       ["Un théâtre pour la capitale", "Le grand théâtre est construit au début de l'Empire, peut-être sous Auguste. Agrandi à la fin du Ier siècle ou au début du IIe, il peut accueillir jusqu'à 10 000 spectateurs. Un odéon, plus petit, est bâti à côté.", ["wp", "ref1"]],
-      ["Oubli et redécouverte", "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé et restauré à partir de 1933.", ["wp"]],
+      ["Oubli et redécouverte", "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé à partir de 1933, puis restauré entre 1953 et 1965.", ["wp"]],
       ["Le festival des Nuits de Fourvière", "Depuis 1946, le théâtre accueille l'été des spectacles, devenus le festival des Nuits de Fourvière. Le musée Lugdunum, creusé dans la colline voisine, présente les collections antiques de la ville.", ["wp"]],
       ["Au patrimoine mondial", "Le théâtre fait partie du « site historique de Lyon », inscrit au patrimoine mondial de l'UNESCO en 1998.", ["wp", "ref2"]],
     ],

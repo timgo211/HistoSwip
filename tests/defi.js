@@ -287,6 +287,39 @@ async function playAll(p, plan) {
     await ctx.close();
   }
 
+  /* ---------- 6 bis. Lecture automatique : le chronomètre attend la fin de la lecture (V4.3, ex-A14) ---------- */
+  {
+    const init = { fn: () => {
+      localStorage.setItem('histoswip:audio', JSON.stringify({ autoplay: true }));
+      // Voix lente : chaque phrase ne finit que sur window.__tts.release().
+      const s = window.speechSynthesis; window.__tts.queue = [];
+      s.speak = (u) => { window.__tts.spoken.push(u.text); window.__tts.queue.push(u); };
+      s.cancel = () => { const q = window.__tts.queue; window.__tts.queue = []; q.forEach((u) => u.onerror && u.onerror({ error: 'interrupted' })); };
+      window.__tts.release = () => { let n = 0; while (window.__tts.queue.length && n++ < 20) { const u = window.__tts.queue.shift(); u.onend && u.onend({}); } };
+    } };
+    const { ctx, p } = await newPage(b, {}, init);
+    await startDefi(p); await W(p, 2000);
+    let st = await p.evaluate(() => ({ secs: document.querySelector('#defi-secs').textContent, waiting: document.querySelector('.defi-chrono').classList.contains('is-waiting'), label: document.querySelector('.defi-chrono').getAttribute('aria-label'), spoken: window.__tts.spoken.length }));
+    ok(st.waiting && st.secs === '15 s' && st.spoken >= 1 && /après la lecture/.test(st.label), `lecture automatique : pendant la lecture, le chronomètre attend (15 s après 2 s, « ${st.label} »)`);
+    // Fin de la lecture (question puis 4 réponses, phrase par phrase)
+    for (let k = 0; k < 8; k++) { await p.evaluate(() => window.__tts.release()); await W(p, 20); }
+    await W(p, 1200);
+    st = await p.evaluate(() => ({ secs: parseInt(document.querySelector('#defi-secs').textContent, 10), waiting: document.querySelector('.defi-chrono').classList.contains('is-waiting') }));
+    ok(!st.waiting && st.secs <= 14 && st.secs >= 13, `lecture terminée : le chronomètre démarre (${st.secs} s après 1,2 s)`);
+    await reply(p, true); await nextQ(p); await W(p, 300);
+    // Question suivante : arrêter la lecture (🔊) démarre aussi le chronomètre
+    ok(await p.evaluate(() => document.querySelector('.defi-chrono').classList.contains('is-waiting')), 'question 2 : le chronomètre attend de nouveau la lecture');
+    await p.evaluate(() => window.HistoAudio.stop()); await W(p, 1200);
+    st = await p.evaluate(() => ({ secs: parseInt(document.querySelector('#defi-secs').textContent, 10), waiting: document.querySelector('.defi-chrono').classList.contains('is-waiting') }));
+    ok(!st.waiting && st.secs <= 14, `lecture arrêtée : le chronomètre démarre (${st.secs} s)`);
+    // Répondre pendant la lecture reste possible
+    await reply(p, false); await nextQ(p); await W(p, 200);
+    await reply(p, true);
+    ok((await dbg(p)).game.right === 2, 'réponse donnée pendant la lecture : comptée normalement');
+    ok(p.errs.length === 0, `lecture automatique : aucune erreur JS ${p.errs.join(' | ')}`);
+    await ctx.close();
+  }
+
   /* ---------- 7. Accueil : contenu inchangé ---------- */
   {
     const { ctx, p } = await newPage(b);

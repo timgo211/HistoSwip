@@ -85,8 +85,8 @@ const audit = (p) => p.evaluate(() => {
     if (!r.width || !r.height || r.bottom < 0 || r.top > innerHeight * 3) continue;
     let hidden = false, faded = false;
     for (let e = el; e; e = e.parentElement) { const cs = getComputedStyle(e); if (cs.visibility === 'hidden' || cs.display === 'none') hidden = true; if (Number(cs.opacity) < 1) faded = true; }
-    // Exemptés par WCAG : logotype (« HistoSwip »), contrôles désactivés ou estompés (choix écartés, boutons inactifs), éléments masqués.
-    if (hidden || faded || el.closest(':disabled, .is-hidden, [aria-hidden="true"], .logo')) continue;
+    // Exemptés par WCAG : contrôles (le logo n'est plus exempté depuis la V4.3), désactivés ou estompés (choix écartés, boutons inactifs), éléments masqués.
+    if (hidden || faded || el.closest(':disabled, .is-hidden, [aria-hidden="true"]')) continue;
     const cs = getComputedStyle(el);
     const fg = parse(cs.color); const bg = bgOf(el);
     const col = fg.a < 1 ? mix(fg, bg) : fg;

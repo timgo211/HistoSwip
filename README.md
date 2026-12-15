@@ -298,7 +298,7 @@ Un seul point d'entrée : le bouton « Défi » de l'Accueil, sous « Commencer 
 ### Déroulement
 
 1. **Introduction** : « 10 questions, chronomètre, prêt ? », série actuelle, meilleur score, 5 dernières parties (date, score, temps) et nombre total de parties. Bouton « Lancer le défi ».
-2. **Questions** : « Question 3/10 », onglet et chapitre ou département d'origine, 4 choix, bouton « Écouter » (question et choix lus, jamais la réponse). La barre du chronomètre (15 s) se vide et passe au rouge les 5 dernières secondes ; « Plus que 5 secondes » est annoncé aux lecteurs d'écran (`aria-live`). Avec « réduire les animations », la barre avance par secondes entières, sans transition.
+2. **Questions** : « Question 3/10 », onglet et chapitre ou département d'origine, 4 choix, bouton « Écouter » (question et choix lus, jamais la réponse). La barre du chronomètre (15 s) se vide et passe au rouge les 5 dernières secondes ; avec la « Lecture automatique » des réglages audio, le chronomètre attend la fin de la lecture de la question et des choix (barre pâlie, au plus 30 s ; arrêter la lecture le lance aussitôt, V4.3) ; « Plus que 5 secondes » est annoncé aux lecteurs d'écran (`aria-live`). Avec « réduire les animations », la barre avance par secondes entières, sans transition.
 3. **Retour** : juste (ambre), faux (rouge, bonne réponse mise en évidence) ou temps écoulé (compté manqué). Toujours l'explication et la source de la carte. « Voir la fiche » ouvre la carte d'origine dans son onglet ; le bouton × du flux ramène au Défi, au même endroit. « Suivant ».
 4. **Score** : score sur 10, temps total (temps de réponse cumulé), XP gagnés et leur détail, série, nombre de questions en révision, questions manquées avec la bonne réponse et « Revoir la fiche », « Recommencer », « Retour à l'accueil ». « Excellent ! » à partir de 8/10.
 
@@ -324,14 +324,14 @@ Chaque question manquée (fausse ou temps écoulé) est gardée dans le navigate
 {
   "questions": 10,
   "tirage": { "accueil": 5, "regions": 5 },
-  "chrono": { "secondes": 15, "alerte": 5 },
+  "chrono": { "secondes": 15, "alerte": 5, "apresLecture": true, "lectureMax": 30 },
   "xp": { "bonneReponse": 5, "rapide": 2, "rapideSecondes": 5, "excellent": 10, "excellentScore": 8 },
   "revision": { "parPartie": 3, "sortieApres": 2, "max": 100 },
   "historique": 5
 }
 ```
 
-`tirage` donne la proportion Accueil / Régions ; `chrono.alerte` le moment où la barre rougit et où l'annonce est faite. Une clé absente prend la valeur par défaut de `defi.js`. Après une modification, augmentez `CACHE` dans `sw.js`.
+`tirage` donne la proportion Accueil / Régions ; `chrono.alerte` le moment où la barre rougit et où l'annonce est faite ; `chrono.apresLecture` (vrai par défaut) fait attendre le chronomètre pendant la lecture automatique, au plus `chrono.lectureMax` secondes. Une clé absente prend la valeur par défaut de `defi.js`. Après une modification, augmentez `CACHE` dans `sw.js`.
 
 ## Au hasard
 
@@ -459,14 +459,14 @@ Depuis la V4.2, les 82 fiches à étapes (20 batailles, 31 personnages, 31 lieux
 
 ### Fonctionnement
 
-- **Lancement** : « Écouter tout » lit l'étape courante (l'étape 1 à l'ouverture de la fiche) : titre puis texte. Bataille : le schéma tactique joue l'animation de l'étape en même temps. Personnage ou lieu : l'étape lue est mise en valeur (fond ambre clair, fondu de 0,45 s) et amenée à l'écran ; la barre du haut reste visible pour garder « Pause » à portée.
+- **Lancement** : « Écouter tout » lit l'étape courante (l'étape 1 à l'ouverture de la fiche) : titre puis texte. Personnage ou lieu : partant de l'étape 1, il lit d'abord la phrase d'introduction de la fiche (« Nom. Rôle. », ou « Nom, commune. Dates. » pour un lieu), comme le 🔊 (V4.3). Bataille : le schéma tactique joue l'animation de l'étape en même temps. Personnage ou lieu : l'étape lue est mise en valeur (fond ambre clair, fondu de 0,45 s) et amenée à l'écran ; la barre du haut reste visible pour garder « Pause » à portée.
 - **Enchaînement** : une étape dure **max(durée de la voix, durée de l'animation)**. Si la voix finit avant l'animation, on attend la fin de l'animation en silence ; si l'animation finit avant la voix, le schéma reste sur son état final. Puis une respiration de **300 ms**, et l'étape suivante.
 - **Bouton** : « ▶️ Écouter tout » → « ⏸ Pause » pendant la lecture → « ▶️ Reprendre » en pause. À la fin de la dernière étape, il revient à « ▶️ Écouter tout » ; la fiche reste affichée sur la dernière étape, et un nouvel appui repart de l'étape 1.
 - **Pause** : la voix et l'animation s'arrêtent au même moment ; « Reprendre » repart **au mot près** (au début de la phrase si le moteur ne signale pas les mots) et relance l'animation là où elle était.
 - **Arrêt** : changer d'étape à la main (points, flèches ‹ ›, glissement sur une bataille ; toucher une autre étape d'un personnage ou d'un lieu), appuyer sur **Échap**, lancer le 🔊 d'une étape ou la « Lecture automatique » d'une bataille, revenir en arrière, ouvrir un lien ou changer d'onglet. L'étape choisie à la main devient l'étape courante : « Écouter tout » repart de là.
 - **Bouton 🔊 inchangé** : il lit l'étape courante d'une bataille (ou le récit entier d'un personnage ou d'un lieu, comme avant) puis s'arrête.
 - **prefers-reduced-motion** : aucune animation ni fondu ; la voix enchaîne quand même les étapes (300 ms après la fin de chaque étape).
-- **Accessibilité** : `aria-label` « Écouter tout le récit de la bataille / du personnage / du lieu », « Pause de l'écoute continue », « Reprendre l'écoute continue » (le texte visible d'abord) ; région `aria-live="polite"` qui annonce « Étape 2 sur 5 : <titre> », puis « Fin de l'écoute. » ; étape lue marquée `aria-current="step"` (personnages, lieux) ; Tab, Entrée, Échap.
+- **Accessibilité** : `aria-label` « Écouter tout le récit de la bataille / du personnage / du lieu », « Pause de l'écoute continue », « Reprendre l'écoute continue » (le texte visible d'abord) ; région `aria-live="polite"` qui annonce « Étape 2 sur 5 : <titre> », puis « Fin de l'écoute. » ; étape lue marquée `aria-current="step"` (personnages, lieux) ; Tab, Entrée, Échap. Personnages et lieux (V4.3) : chaque étape est dans l'ordre de tabulation (`tabindex="0"`, contour de focus) ; Entrée ou Espace sur une étape en fait le point de départ (« Départ de l'écoute : étape 3 sur 5. » est annoncé), et arrête l'écoute en cours.
 - **Sans voix** : sans voix française ou sans Web Speech API, le bouton est désactivé (🔇) avec la raison dans son `aria-label`. Si la voix tombe en erreur pendant la lecture, l'écoute s'arrête et un petit texte « Lecture interrompue : voix indisponible. » s'affiche 6 s à côté du bouton.
 
 ### Choix techniques
@@ -486,19 +486,19 @@ HistoEcoute.attach({
   go: (i, animate) => {},              // affiche l'étape i
   scope: (i) => element,               // conteneur dont les [data-speak] sont lus
   animRoots: () => [element],          // éléments dont on attend les animations
+  intro: () => ["Nom. Rôle."],         // facultatif : textes lus avant l'étape 1
   onStart: () => {}, onFinish: () => {} // facultatifs
 });
 HistoEcoute.story("personnage", storyElement); // adaptateur prêt à l'emploi pour un récit en liste (.pe-step)
 HistoEcoute.start(); .pause(); .resume(); .stop(); .state(); .step(); .kind(); .count();
 ```
 
-Le bouton est dans le HTML statique de chaque fiche (`<span class="ecoute-ctl" data-ecoute="…">`), pour ne provoquer aucun décalage de mise en page. `audio.js` accepte pour cela des options dans `HistoAudio.play(scope, { ctl: false, onEnd, onError, onAbort })`.
+Le bouton est dans le HTML statique de chaque fiche (`<span class="ecoute-ctl" data-ecoute="…">`), pour ne provoquer aucun décalage de mise en page. `audio.js` accepte pour cela des options dans `HistoAudio.play(scope, { ctl: false, onEnd, onError, onAbort, before })` (`before` : textes lus avant ceux du conteneur).
 
 ### Limites
 
 - L'écoute réelle (durée des voix, événements de fin et de mot sur Chrome Android) n'est pas testable ici : le Chromium des tests n'a aucune voix et les tests utilisent une synthèse simulée. À vérifier sur un téléphone (MANQUES.md, A21).
-- Personnages et Lieux : choisir l'étape de départ se fait en touchant l'étape ; au clavier, on peut arrêter (Échap) mais pas choisir une étape (MANQUES.md, A20).
-- La phrase d'introduction lue par le 🔊 d'un personnage ou d'un lieu (« Nom. Rôle. ») n'est pas lue par « Écouter tout », qui commence à l'étape 1.
+- Corrigé en V4.3 : le choix de l'étape au clavier (ex-A20) et la lecture de la phrase d'introduction par « Écouter tout ».
 
 ## Contribuer : ajouter du contenu
 
@@ -690,36 +690,78 @@ node tests/a11y.js         # V2.2 : axe-core sur 35 écrans + 5 états du Défi 
 node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées), CLS de l'Accueil, scripts différés, cache des polices
 node tests/defi.js         # V3.2 : Défi : tirage, score, XP, série, retours, chronomètre (horloge simulée), révision, localStorage, clavier, Échap, sombre, audio
 node tests/hasard.js       # V4.1 : Au hasard : pool (5 sources), mélange, navigation, fenêtre du DOM, XP, série, quiz, Voir la fiche et retour, audio, sombre, axe-core
-node tests/audio-continu.js  # V4.2 : écoute continue : 82 fiches, lancement, enchaînement, synchro voix/animation, pause/reprise, arrêts, fin, 🔊, sans voix, mouvement réduit, axe-core
+node tests/audio-continu.js  # V4.2 : écoute continue : 82 fiches, lancement, enchaînement, synchro voix/animation, pause/reprise, arrêts, fin, 🔊, sans voix, mouvement réduit, axe-core ; V4.3 : introduction lue, étapes au clavier
+node tests/cross-browser.js  # V4.3 : 5 parcours critiques sur Chromium, WebKit et Firefox (moteurs absents ignorés, STRICT=1 pour exiger les trois)
+node tests/aria.js           # V4.3 : arbre d'accessibilité (getByRole, ariaSnapshot) : repères, h1, noms, onglet actif, live, dialogue, étapes
+node tests/relecture.js      # V4.3 : export des contenus (tools/audit-contenu.mjs) et page de relecture (tools/relecture.html)
 ```
+
+**Autres navigateurs.** `tests/cross-browser.js` lance les mêmes 5 parcours (Accueil → carte → retour ; Frise → Austerlitz → fiche → retour ; Bataille → « Écouter tout » ; Personnages → fiche → retour ; Défi → partie complète) sur chaque moteur installé. Pour installer WebKit et Firefox (réseau ouvert, une fois) : `npx playwright install webkit firefox` (sous Linux : `npx playwright install --with-deps webkit firefox`), puis `STRICT=1 node tests/cross-browser.js`. ⚠️ Le WebKit de Playwright n'est pas Safari iOS : même moteur de rendu, mais ni l'interface de Safari, ni la PWA lancée depuis l'écran d'accueil, ni la voix d'iOS, ni le vrai tactile. Le protocole manuel ci-dessous reste nécessaire.
 
 Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` ou `divergences-v33-suite.mjs` (deux sources indépendantes au moins).
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
 
+## Tests sur appareil réel
+
+Protocole manuel, à refaire avant chaque version publiée (environ 45 minutes). Notez pour chaque ligne ✓, ✗ (avec une capture) ou « non testé », l'appareil, la version du système et du navigateur, et reportez les ✗ dans MANQUES.md.
+
+**1. Android (Chrome), installation et hors ligne**
+1. Ouvrir l'adresse de l'app dans Chrome, menu ⋮ → « Installer l'application ». L'icône HistoSwip apparaît sur l'écran d'accueil (icône adaptative ronde, sans bord blanc).
+2. Lancer depuis l'icône : plein écran, sans barre d'adresse, fond crème au démarrage.
+3. Parcourir les 5 onglets, ouvrir une fiche Personnage et une fiche Lieu (photos affichées).
+4. Mode avion, fermer l'app, la rouvrir : les 5 onglets, une fiche bataille et une photo de lieu s'affichent.
+5. Thème : passer le téléphone en mode sombre ; l'app suit en « Auto ».
+
+**2. Voix (Android et iOS)**
+1. Paramètres de l'app : une voix française est proposée (sinon installer « Synthèse vocale Google », langue française).
+2. Une carte de l'Accueil : 🔊 lit le titre et le texte ; pause et reprise.
+3. Une bataille : « ▶️ Écouter tout » enchaîne les 5 étapes, le schéma bouge pendant la voix ; pause au milieu d'une phrase, reprise au mot près (ou au début de la phrase).
+4. Un personnage : « Écouter tout » lit « Nom. Rôle. » puis l'étape 1 ; toucher l'étape 4 arrête et la prend comme départ.
+5. Défi avec « Lecture automatique » : le chronomètre attend la fin de la lecture.
+
+**3. iPhone / iPad (Safari)**
+1. Ouvrir dans Safari, Partager → « Sur l'écran d'accueil ». Lancer depuis l'icône : plein écran, écran de démarrage crème avec le logo.
+2. Mêmes parcours qu'Android (onglets, fiches, Défi, Au hasard) ; vérifier le glissement vertical des cartes et le pincement sur la carte des batailles.
+3. Hors ligne : mode avion, relancer depuis l'icône.
+
+**4. Lecteurs d'écran**
+- *VoiceOver (iOS)* : Réglages → Accessibilité → VoiceOver. Balayer de gauche à droite sur l'Accueil : « HistoSwip, titre de niveau 1 », puis les boutons Commencer, Défi, Au hasard. Ouvrir l'onglet Frise : l'onglet actif est annoncé « sélectionné » ou « page actuelle ». Dans une fiche Personnage, « Écouter tout » puis double-toucher une étape : « Départ de l'écoute : étape N sur 5 ». Défi : le chronomètre et « Plus que 5 secondes » sont annoncés ; la confirmation de sortie garde le focus.
+- *TalkBack (Android)* : Paramètres → Accessibilité → TalkBack. Mêmes vérifications ; en plus, le rotor « Titres » saute d'un titre à l'autre, et Retour (geste) ferme la fiche ouverte en rendant le focus à sa vignette.
+- *Clavier physique (ordinateur ou tablette)* : Tab parcourt tout sans piège, contour de focus visible, Échap ferme les fiches et le Défi.
+
+**5. Ordinateur** : Safari (macOS) et Firefox : les 5 parcours de `tests/cross-browser.js` à la main, à 1280 px et à 375 px.
+
+## Relecture humaine
+
+Pour une relecture par un historien (V4.3) :
+
+1. `node tools/audit-contenu.mjs` exporte les 1 403 contenus affichés (128 cartes de l'Accueil, 865 cartes des Régions, 100 étapes de bataille, 155 étapes de personnage, 155 étapes de lieu) dans `tools/relecture/contenus.csv` (tableur, séparateur « ; ») et `tools/relecture/contenus.json`. Chaque ligne donne le texte exact, la ou les sources (libellé et URL), le statut de la source et, quand un lot de sourcing l'a relevé, le passage de la source qui couvre le contenu (79 contenus) ou la raison pour laquelle il est resté sur Wikipédia. Rien n'est inventé : sans passage relevé, la colonne est vide.
+2. `python3 -m http.server 8000` à la racine, puis http://localhost:8000/tools/relecture.html : le contenu à gauche, la source et le passage à droite (bouton pour afficher la page de la source, sinon lien dans un nouvel onglet), boutons ✓ juste, ✗ erreur, ? à vérifier et un commentaire. Filtres par onglet, statut et verdict ; raccourcis 1, 2, 3, j, k. Les verdicts restent dans le navigateur (`localStorage`, clé `histoswip:relecture`) et s'exportent en JSON.
+3. Un ✗ ne change pas le texte de l'app : la correction suit la règle des 2 sources indépendantes et passe par `tools/sources/divergences-*.mjs` (contrôlé par `node tools/verif-textes.mjs origin/main`).
+
 ## Suivi des manques
 
 [MANQUES.md](MANQUES.md) liste tout ce qui manque, reste incertain ou a été reporté : cases vides, divergences non tranchées entre sources, sources inaccessibles, cartes et fiches encore sourcées par Wikipédia seule, points incertains, améliorations reportées. Un résumé en tête donne le total, le nombre d'éléments par priorité et la prochaine étape recommandée.
 
-- Chaque élément a un identifiant (C1, D1, S1…), une description, le ou les onglets concernés, une priorité (haute, moyenne, basse) et un statut (à faire, en cours, accepté tel quel).
-- **Le fichier est mis à jour à chaque pull request** : un élément traité passe en « accepté tel quel » ou disparaît avec une mention dans le CHANGELOG ; un manque découvert y est ajouté.
-- La section 4 (« Fiches restées sur Wikipédia ») et les compteurs du résumé sont recalculés par `node tools/build-manques.mjs` à partir de `data/*.json` et de `MANQUES.md`. Les autres sections sont écrites à la main.
+- Depuis le lot V4.3, le fichier ne garde que **ce qui n'a pas pu être traité**. Chaque élément a un identifiant (C1, D1, S1…), une description, le ou les onglets concernés, une priorité (haute, moyenne, basse), un statut (« à faire par Tim », « hors de portée », « accepté tel quel (pas de consensus) ») et une colonne « Traitement tenté » qui dit ce qui a été essayé.
+- **Un élément traité sort du fichier** avec une trace dans [AUDIT.md](AUDIT.md) (« V4.3 — Items de MANQUES.md traités » pour ce lot) et une mention dans le CHANGELOG ; un manque découvert y est ajouté. `node tools/build-manques.mjs` échoue si un identifiant disparaît sans trace dans AUDIT.md, ou si une divergence tranchée reste dans MANQUES.md.
+- La section 4 (« Fiches restées sur Wikipédia ») et les compteurs du résumé sont recalculés par `node tools/build-manques.mjs` à partir de `data/*.json` et de `MANQUES.md`, qui écrit aussi les bilans de divergences de SOURCES.md. Les autres sections sont écrites à la main.
 
 ## Limites connues
 
 Limites assumées de l'app ; le détail et les mesures sont dans [AUDIT.md](AUDIT.md).
 
-- **Cases vides** : quand aucune source fiable n'a été trouvée, la case reste vide plutôt que d'être devinée. C'est le cas de plusieurs préfets (préfets de 1800 et préfets de région non identifiés, préfets actuels seulement pour les régions sourcées). La liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Cases vides** : quand aucune source fiable n'a été trouvée, la case reste vide plutôt que d'être devinée. Depuis le lot V4.3, toutes les cases de préfets sont remplies, mais certaines restent marquées « partiel » ou « déduit » (Nord et Liamone en 1800, sept premiers préfets de région déduits d'une liste) : voir MANQUES.md, C5 à C7. La liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - **Sources** : beaucoup de cartes reposent sur un article de Wikipédia en français. Les ouvrages, l'Encyclopædia Universalis ou des sites officiels complètent certaines fiches (batailles, personnages, lieux, préfets).
-- **Relecture** : pas de relecture humaine complète. L'audit a relu 28 contenus tirés au hasard ; une relecture par un historien est prévue en V3.
+- **Relecture** : pas de relecture humaine complète. L'audit a relu 28 contenus tirés au hasard ; les outils de relecture par un historien sont prêts (voir « Relecture humaine »).
 - **Liens non testables** : 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être vérifiés depuis l'environnement de test, dont le réseau les bloque. Ils fonctionnent depuis l'app.
-- **Navigateurs et appareils** : testé dans Chromium (Pixel 7 émulé) et sur un téléphone Android. **iOS / Safari et Firefox ne sont pas testés.** L'écran de démarrage iOS n'est pas fourni.
+- **Navigateurs et appareils** : testé dans Chromium (Pixel 7 émulé) et sur un téléphone Android. `tests/cross-browser.js` est prêt pour WebKit et Firefox, mais ces moteurs n'ont pas pu être téléchargés dans l'environnement de test : **iOS / Safari et Firefox restent à tester** (protocole « Tests sur appareil réel »).
 - **Lecteurs d'écran** : pas testé avec VoiceOver ni TalkBack. L'accessibilité est vérifiée par axe-core, au clavier et par l'arbre d'accessibilité de Chromium.
 - **Audio** : la voix dépend de la synthèse vocale installée sur l'appareil ; l'écoute réelle n'est vérifiée que sur Android. L'écoute continue (V4.2) n'est testée qu'avec une synthèse simulée.
 - **Carte** : les tracés sont faits à la maille des départements actuels, donc approximatifs ; les infobulles se calculent à la date exacte.
 - **Schémas de bataille** : reconstitutions pédagogiques, pas à l'échelle.
-- **Logo** : « Swip » en ambre sur crème a un contraste de 1,83:1 ; un logotype est exempté par le WCAG.
-- **Frise** : environ 54 images/s en vue liste avec le processeur bridé ×6, contre 60 ailleurs (mesure sans interface, indicative).
+- **Frise** : 56 à 59 images/s en vue liste avec le processeur bridé ×6 (moyenne d'environ 57,5 sur 10 passages, mesure sans interface, indicative) ; l'à-coup de 60 à 100 ms dû à la mise à jour des 178 boutons audio est supprimé en V4.3.
 
 ## Structure
 
@@ -770,6 +812,12 @@ tests/personnages.js  tests des Personnages et des 7 époques (Playwright)
 tests/lieux.js        tests des Lieux de mémoire (Playwright)
 tests/parcours.js     tests des parcours critiques de l'audit (Playwright)
 tests/a11y.js         tests d'accessibilité WCAG A : axe-core, noms accessibles, titres, Échap (Playwright + axe-core)
+tests/aria.js         arbre d'accessibilité : rôles, noms, états (Playwright getByRole, ariaSnapshot)
+tests/cross-browser.js  5 parcours critiques sur Chromium, WebKit et Firefox
+tests/relecture.js    export des contenus et page de relecture
+tools/audit-contenu.mjs  export des 1 403 contenus pour la relecture (CSV, JSON)
+tools/relecture.html  page de relecture humaine (✓ ✗ ?, localStorage, export JSON)
+tools/relecture/      contenus exportés (générés)
 CHANGELOG.md          journal des grandes versions
 AUDIT.md              audit (accessibilité, performance, liens, sécurité…) et suivi V2
 tests/perf.js         tests de performance et RGPD : polices locales, 0 requête externe, CLS (Playwright)

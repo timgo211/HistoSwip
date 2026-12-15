@@ -3,7 +3,7 @@
   "version": 1,
   "questions": 10,
   "tirage": { "accueil": 5, "regions": 5 },
-  "chrono": { "secondes": 15, "alerte": 5 },
+  "chrono": { "secondes": 15, "alerte": 5, "apresLecture": true, "lectureMax": 30 },
   "xp": { "bonneReponse": 5, "rapide": 2, "rapideSecondes": 5, "excellent": 10, "excellentScore": 8 },
   "revision": { "parPartie": 3, "sortieApres": 2, "max": 100 },
   "historique": 5

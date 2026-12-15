@@ -95,7 +95,7 @@ button { font: inherit; color: inherit; }
   font: 700 44px/1.05 var(--font-title);
   letter-spacing: -0.03em;
 }
-.logo span { color: var(--color-accent); }
+.logo span { color: var(--color-logo); }
 .tagline { margin: 6px 0 0; color: var(--color-text-2); }
 
 .stats, .end-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
