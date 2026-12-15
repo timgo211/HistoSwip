@@ -284,7 +284,7 @@ const VISIBLE_TEXT = () => {
       return { role: svg.getAttribute('role'), tab: svg.getAttribute('tabindex'), focusable: svg.tabIndex >= 0, n: mk.length, mkFocus: mk.every((g) => g.getAttribute('tabindex') === '0' && g.getAttribute('role') === 'button') };
     });
     ok(m.role === 'group' && m.tab === null && !m.focusable, `#bat-map : role="group", non focalisable (role ${m.role}, tabindex ${m.tab})`);
-    ok(m.n === 20 && m.mkFocus, `les ${m.n} marqueurs restent focalisables (role="button", tabindex="0")`);
+    ok(m.n === JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../data/batailles.json'), 'utf8')).battles.length && m.mkFocus, `les ${m.n} marqueurs restent focalisables (role="button", tabindex="0")`);
     await click(p, '#bat-views [data-view=liste]'); await W(p, 300);
     await click(p, '#bat-list [data-open=austerlitz]'); await W(p, 1500);
     const imgs = await p.$$eval('#bat-people img, #bat-lieux img', (l) => l.map((i) => [i.getAttribute('width'), i.getAttribute('height')]));

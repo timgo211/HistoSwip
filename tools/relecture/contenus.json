@@ -1,13 +1,13 @@
 {
  "_comment": "Généré par tools/audit-contenu.mjs : ne pas modifier à la main.",
  "genere": "2026-12-15",
- "total": 1403,
+ "total": 1443,
  "parOnglet": {
   "Accueil": 128,
   "Régions": 865,
-  "Batailles": 100,
-  "Personnages": 155,
-  "Lieux": 155
+  "Batailles": 120,
+  "Personnages": 170,
+  "Lieux": 160
  },
  "avecPassage": 79,
  "contenus": [
@@ -20091,6 +20091,461 @@
    "note": "Étapes restées sur Wikipédia : Larousse : encerclement de 16 jours, sans l'Ariete, les Stukas, les obus ni le convoi d'eau ; Chemins de mémoire injoignable"
   },
   {
+   "id": "bataille:anthon:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Anthon",
+   "titre": "Le Dauphiné convoité",
+   "date": "11 juin 1430",
+   "texte": "En pleine guerre de Cent Ans, Louis de Chalon, prince d'Orange, allié des Bourguignons et soutenu en sous-main par le duc Amédée VIII de Savoie, menace le Dauphiné. Ses troupes tiennent plusieurs châteaux de la région, dont celui d'Anthon, au bord du Rhône.",
+   "sources": [
+    {
+     "cle": "wp-anthon",
+     "label": "« Bataille d'Anthon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Anthon"
+    },
+    {
+     "cle": "musee-lyon-anthon",
+     "label": "« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)",
+     "url": "https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:anthon:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Anthon",
+   "titre": "Les châteaux repris",
+   "date": "11 juin 1430",
+   "texte": "Les Dauphinois prennent l'initiative. Humbert de Grolée engage en secret Rodrigue de Villandrando et ses routiers, qui le rejoignent le 27 mai : le château d'Auberive est pris et rasé le jour même, puis Pusignan, Azieu et Colombier tombent entre le 7 et le 10 juin. Seul Anthon reste aux orangistes.",
+   "sources": [
+    {
+     "cle": "wp-anthon",
+     "label": "« Bataille d'Anthon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Anthon"
+    },
+    {
+     "cle": "musee-lyon-anthon",
+     "label": "« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)",
+     "url": "https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:anthon:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Anthon",
+   "titre": "L'embuscade",
+   "date": "11 juin 1430",
+   "texte": "Le 11 juin, la colonne orangiste s'étire sur un chemin étroit à travers le bois des Franchises, vers Colombier. Cachés tout autour, les Dauphinois l'attaquent par surprise, de flanc. Dans la forêt, la puissante cavalerie orangiste ne peut pas se déployer.",
+   "sources": [
+    {
+     "cle": "wp-anthon",
+     "label": "« Bataille d'Anthon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Anthon"
+    },
+    {
+     "cle": "musee-lyon-anthon",
+     "label": "« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)",
+     "url": "https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:anthon:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Anthon",
+   "titre": "La déroute",
+   "date": "11 juin 1430",
+   "texte": "Les cris des Dauphinois et les bombardes venues de Crémieu sèment la panique. Coupés de la route de Lyon par les troupes de Raoul de Gaucourt, les fuyards se jettent dans les bois vers Anthon, où les attendent des mercenaires lombards. Plus de 200 se noient dans le marais de la Léchère.",
+   "sources": [
+    {
+     "cle": "wp-anthon",
+     "label": "« Bataille d'Anthon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Anthon"
+    },
+    {
+     "cle": "musee-lyon-anthon",
+     "label": "« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)",
+     "url": "https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:anthon:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Anthon",
+   "titre": "Le Dauphiné reste au roi",
+   "date": "11 juin 1430",
+   "texte": "Le prince d'Orange s'échappe en traversant le Rhône à cheval. Beaucoup de chevaliers prisonniers sont libérés contre rançon. La victoire conserve le Dauphiné à la couronne de France ; l'étendard d'Orange est exposé à la cathédrale Saint-Jean de Lyon.",
+   "sources": [
+    {
+     "cle": "wp-anthon",
+     "label": "« Bataille d'Anthon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Anthon"
+    },
+    {
+     "cle": "musee-lyon-anthon",
+     "label": "« 1430, la bataille d'Anthon », Musée d'histoire militaire de Lyon et de la région Rhône-Alpes (article de 2010, modifié en 2019)",
+     "url": "https://museemilitairelyon.com/2021/08/25/1430-la-bataille-danthon/"
+    },
+    {
+     "cle": "pug-anthon",
+     "label": "René Verdier, La bataille d'Anthon (1430). Lyon et le Dauphiné restent français, Presses universitaires de Grenoble, 2018 (extrait en ligne : introduction, chronologie, sommaire)",
+     "url": "https://pug.fr/extract/3669"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:heliopolis:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Héliopolis",
+   "titre": "L'armée d'Orient sans Bonaparte",
+   "date": "20 mars 1800",
+   "texte": "En août 1799, Bonaparte quitte l'Égypte et confie l'armée d'Orient au général Kléber, qui souhaite rentrer en France. Le 24 janvier 1800, la convention d'El-Arich, négociée avec les Ottomans et les Britanniques, prévoit l'évacuation des Français dans les trois mois.",
+   "sources": [
+    {
+     "cle": "wp-heliopolis",
+     "label": "« Bataille d'Héliopolis (1800) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)"
+    },
+    {
+     "cle": "fn-egypte-kleber",
+     "label": "Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon",
+     "url": "https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:heliopolis:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Héliopolis",
+   "titre": "La convention rompue",
+   "date": "20 mars 1800",
+   "texte": "L'amiral britannique Keith refuse l'accord et exige une reddition pure et simple. Kléber refuse de capituler et reprend les hostilités, tandis que l'armée du grand vizir marche sur Le Caire.",
+   "sources": [
+    {
+     "cle": "wp-heliopolis",
+     "label": "« Bataille d'Héliopolis (1800) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)"
+    },
+    {
+     "cle": "fn-egypte-kleber",
+     "label": "Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon",
+     "url": "https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:heliopolis:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Héliopolis",
+   "titre": "Quatre carrés dans la nuit",
+   "date": "20 mars 1800",
+   "texte": "Dans la nuit du 19 au 20 mars, Kléber sort du Caire ; son armée avance en quatre carrés, un par brigade. Le mouvement commence à trois heures du matin : la division Reynier enlève le village d'El-Matarieh, tenu par l'avant-garde de Nassif Pacha, et la division Friant tourne l'ennemi pour lui couper la retraite.",
+   "sources": [
+    {
+     "cle": "wp-heliopolis",
+     "label": "« Bataille d'Héliopolis (1800) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:heliopolis:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Héliopolis",
+   "titre": "Les charges brisées",
+   "date": "20 mars 1800",
+   "texte": "Les janissaires de l'avant-garde se débandent. Plus loin, près d'El-Merg, le gros de l'armée ottomane apparaît : sa cavalerie entoure les carrés français, mais ses charges sont brisées par le feu de l'infanterie.",
+   "sources": [
+    {
+     "cle": "wp-heliopolis",
+     "label": "« Bataille d'Héliopolis (1800) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:heliopolis:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Héliopolis",
+   "titre": "Le Caire révolté",
+   "date": "20 mars 1800",
+   "texte": "Les Ottomans perdent 8 000 à 9 000 hommes et le grand vizir évacue l'Égypte. Mais Le Caire s'est soulevé : Kléber n'en reprend le contrôle qu'en avril, après de durs combats. Il est assassiné au Caire le 14 juin 1800, et l'armée d'Orient quitte l'Égypte en 1801.",
+   "sources": [
+    {
+     "cle": "wp-heliopolis",
+     "label": "« Bataille d'Héliopolis (1800) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)"
+    },
+    {
+     "cle": "fn-egypte-kleber",
+     "label": "Michèle Battesti, « L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (23 août 1799 - 14 juin 1800) », Revue du Souvenir napoléonien n° 428, 2000, Fondation Napoléon",
+     "url": "https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:agnadel:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Agnadel",
+   "titre": "La ligue de Cambrai",
+   "date": "14 mai 1509",
+   "texte": "Le 10 décembre 1508, le pape Jules II, le roi de France Louis XII, l'empereur Maximilien Ier et Ferdinand d'Aragon s'allient à Cambrai contre Venise, qui veut étendre ses possessions de terre ferme, jusqu'en Romagne.",
+   "sources": [
+    {
+     "cle": "wp-agnadel",
+     "label": "« Bataille d'Agnadel », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel"
+    },
+    {
+     "cle": "larousse-cambrai",
+     "label": "« ligue de Cambrai, 10 décembre 1508 », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/ligue_de_Cambrai/110968"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:agnadel:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Agnadel",
+   "titre": "Le passage de l'Adda",
+   "date": "14 mai 1509",
+   "texte": "Le 15 avril 1509, l'armée française quitte Milan. Le 9 mai, Louis XII fait traverser l'Adda à ses 30 000 hommes, à Cassano. Les chefs vénitiens, les cousins Alviano et Pitigliano, ont ordre d'éviter la bataille : ils décident de se replier vers le Pô.",
+   "sources": [
+    {
+     "cle": "wp-agnadel",
+     "label": "« Bataille d'Agnadel », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:agnadel:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Agnadel",
+   "titre": "Le choc d'Agnadel",
+   "date": "14 mai 1509",
+   "texte": "Le 14 mai, Alviano se heurte aux troupes de Charles d'Amboise près d'Agnadel. Il range environ 8 000 hommes sur un coteau. Ralentis par un fossé et par la pluie, les cavaliers et les piquiers suisses ne percent pas au premier choc. Pitigliano, appelé à l'aide, poursuit sa marche vers le sud.",
+   "sources": [
+    {
+     "cle": "wp-agnadel",
+     "label": "« Bataille d'Agnadel », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:agnadel:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Agnadel",
+   "titre": "L'armée vénitienne détruite",
+   "date": "14 mai 1509",
+   "texte": "Le gros de l'armée de Louis XII arrive et encercle Alviano. L'artillerie, cachée dans les broussailles, puis les gens d'armes mettent les Vénitiens en fuite. En trois heures, leur armée est détruite : 4 000 morts. Alviano, blessé, est fait prisonnier.",
+   "sources": [
+    {
+     "cle": "wp-agnadel",
+     "label": "« Bataille d'Agnadel », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel"
+    },
+    {
+     "cle": "larousse-agnadel",
+     "label": "« Agnadel », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/ville/Agnadel/104240"
+    },
+    {
+     "cle": "larousse-guerres-italie",
+     "label": "« Italie (guerres d') », Dictionnaire de l'Histoire de France, Larousse (archives)",
+     "url": "https://www.larousse.fr/archives/histoire_de_france/page/637"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:agnadel:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Agnadel",
+   "titre": "Une victoire sans lendemain",
+   "date": "14 mai 1509",
+   "texte": "Venise perd ses territoires de terre ferme et la France tient la Lombardie. Mais en 1511, Jules II se retourne contre Louis XII : la Lombardie est perdue en 1513, avant d'être reconquise par François Ier à Marignan, en 1515.",
+   "sources": [
+    {
+     "cle": "wp-agnadel",
+     "label": "« Bataille d'Agnadel », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel"
+    },
+    {
+     "cle": "larousse-cambrai",
+     "label": "« ligue de Cambrai, 10 décembre 1508 », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/ligue_de_Cambrai/110968"
+    },
+    {
+     "cle": "larousse-guerres-italie",
+     "label": "« Italie (guerres d') », Dictionnaire de l'Histoire de France, Larousse (archives)",
+     "url": "https://www.larousse.fr/archives/histoire_de_france/page/637"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:crecy:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Crécy",
+   "titre": "La chevauchée d'Édouard III",
+   "date": "26 août 1346",
+   "texte": "Le 12 juillet 1346, Édouard III, roi d'Angleterre, qui revendique la couronne de France, débarque dans le Cotentin. Ses troupes pillent la Normandie et prennent Caen, puis remontent vers le nord pour rejoindre leurs alliés flamands.",
+   "sources": [
+    {
+     "cle": "wp-crecy",
+     "label": "« Bataille de Crécy », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy"
+    },
+    {
+     "cle": "univj-crecy",
+     "label": "« Crécy, bataille de », Encyclopædia Universalis Junior",
+     "url": "https://junior.universalis.fr/encyclopedie/crecy-bataille-de"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:crecy:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Crécy",
+   "titre": "Les hauteurs de Crécy",
+   "date": "26 août 1346",
+   "texte": "Poursuivi par l'armée de Philippe VI, Édouard III franchit la Somme au gué de Blanquetaque le 24 août, à marée basse. Le 26 août, il choisit d'attendre les Français sur les hauteurs de Crécy, ses archers protégés par des rangées de pieux.",
+   "sources": [
+    {
+     "cle": "wp-crecy",
+     "label": "« Bataille de Crécy », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy"
+    },
+    {
+     "cle": "univj-crecy",
+     "label": "« Crécy, bataille de », Encyclopædia Universalis Junior",
+     "url": "https://junior.universalis.fr/encyclopedie/crecy-bataille-de"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:crecy:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Crécy",
+   "titre": "Les arbalétriers génois",
+   "date": "26 août 1346",
+   "texte": "L'après-midi, sous un orage, l'armée française arrive en désordre ; Philippe VI ne parvient pas à reporter le combat au lendemain. Les arbalétriers génois, épuisés et sans leurs pavois, reculent sous les flèches des archers anglais. Des chevaliers français les chargent, croyant à une trahison.",
+   "sources": [
+    {
+     "cle": "wp-crecy",
+     "label": "« Bataille de Crécy », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy"
+    },
+    {
+     "cle": "univj-crecy",
+     "label": "« Crécy, bataille de », Encyclopædia Universalis Junior",
+     "url": "https://junior.universalis.fr/encyclopedie/crecy-bataille-de"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:crecy:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Crécy",
+   "titre": "Les charges brisées",
+   "date": "26 août 1346",
+   "texte": "Jusque tard, la chevalerie française charge une quinzaine de fois, sans commandement d'ensemble. Les archers anglais la déciment. Le duc d'Alençon, frère du roi, et le roi aveugle Jean de Bohême sont tués ; Philippe VI, blessé, doit fuir le champ de bataille.",
+   "sources": [
+    {
+     "cle": "wp-crecy",
+     "label": "« Bataille de Crécy », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy"
+    },
+    {
+     "cle": "larousse-crecy",
+     "label": "« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:crecy:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Crécy",
+   "titre": "Le siège de Calais",
+   "date": "26 août 1346",
+   "texte": "Édouard III a désormais les mains libres : il remonte vers le nord et assiège Calais. Crécy, première grande bataille de la guerre de Cent Ans, révèle la force des archers anglais face à la chevalerie.",
+   "sources": [
+    {
+     "cle": "wp-crecy",
+     "label": "« Bataille de Crécy », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy"
+    },
+    {
+     "cle": "larousse-crecy",
+     "label": "« bataille de Crécy, 26 août 1346 », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Cr%C3%A9cy/115102"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
    "id": "personnage:cro-magnon:1",
    "onglet": "Personnages",
    "fiche": "L'homme de Cro-Magnon",
@@ -22888,6 +23343,356 @@
    ],
    "statut": "couvert par une source académique (passage relevé)",
    "passage": "« 2008 : élue à l'Académie française. » ; « 30 juin 2017 : décès de Simone Veil. » ; « 1er juillet 2018 : entre au Panthéon avec son époux, Antoine. »",
+   "note": ""
+  },
+  {
+   "id": "personnage:renee-bordereau:1",
+   "onglet": "Personnages",
+   "fiche": "Renée Bordereau",
+   "titre": "Soulaines-sur-Aubance",
+   "date": "",
+   "texte": "Renée Bordereau naît le 4 juin 1770 à Soulaines-sur-Aubance, en Anjou, dans un milieu modeste. Sous la Terreur, sa famille est décimée : selon elle, elle perd jusqu'à 42 de ses proches, et voit son père massacré sous ses yeux.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Renée Bordereau », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:renee-bordereau:2",
+   "onglet": "Personnages",
+   "fiche": "Renée Bordereau",
+   "titre": "Langevin",
+   "date": "",
+   "texte": "Avec deux de ses frères et 500 hommes de sa paroisse, elle s'engage dans l'Armée catholique et royale, vêtue en homme. Ses compagnons la surnomment Langevin. Son premier fait d'armes est la prise de Cholet, sous les ordres de Lescure.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Renée Bordereau », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:renee-bordereau:3",
+   "onglet": "Personnages",
+   "fiche": "Renée Bordereau",
+   "titre": "De Saumur à Savenay",
+   "date": "",
+   "texte": "Elle combat à cheval comme à pied, à Saint-Florent-le-Vieil, Fontenay, Saumur, Angers et Nantes. Blessée à la jambe à Martigné-Briand, elle reprend le combat quelques jours plus tard. Après la déroute de Savenay, elle mène une guerre de partisans avec une quinzaine de cavaliers.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Renée Bordereau », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:renee-bordereau:4",
+   "onglet": "Personnages",
+   "fiche": "Renée Bordereau",
+   "titre": "Traquée, puis emprisonnée",
+   "date": "",
+   "texte": "Après la paix de 1795, sa tête est mise à prix. Arrêtée à Beaupréau en 1809, elle est enfermée trois ans au château d'Angers, puis au Mont-Saint-Michel, jusqu'au retour de Louis XVIII, en 1814.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Renée Bordereau », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:renee-bordereau:5",
+   "onglet": "Personnages",
+   "fiche": "Renée Bordereau",
+   "titre": "Mémoires et ordre du Lys",
+   "date": "",
+   "texte": "En 1814, à la demande de Mme de La Rochejaquelein et de Mme de Chastellux, elle écrit ses Mémoires, publiés la même année à Paris. En 1815, le duc de Berry lui remet l'ordre du Lys.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Renée Bordereau », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+    },
+    {
+     "cle": "bnf-bordereau",
+     "label": "Notice « Mémoires de Renée Bordereau, dite Langevin », catalogue général de la BnF (fac-similé de l'édition de 1814)",
+     "url": "https://catalogue.bnf.fr/ark:/12148/cb34721024s"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-de-sapinaud:1",
+   "onglet": "Personnages",
+   "fiche": "Sophie de Sapinaud",
+   "titre": "Le Sourdis",
+   "date": "",
+   "texte": "Sophie-Céleste-Éléonore de Sapinaud de La Rairie naît le 18 juin 1770. D'après ses Mémoires, elle voit le jour au château du Sourdis, à La Gaubretière, en Vendée, demeure de sa famille, de la noblesse poitevine.",
+   "sources": [
+    {
+     "cle": "idref",
+     "label": "Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)",
+     "url": "https://www.idref.fr/030342449"
+    },
+    {
+     "cle": "memoires",
+     "label": "« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)",
+     "url": "https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html"
+    },
+    {
+     "cle": "wp-famille",
+     "label": "« Famille de Sapinaud », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Famille_de_Sapinaud"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-de-sapinaud:2",
+   "onglet": "Personnages",
+   "fiche": "Sophie de Sapinaud",
+   "titre": "1793",
+   "date": "",
+   "texte": "Sœur de Charles de Sapinaud, l'un des chefs de l'armée vendéenne du Centre, elle suit les armées vendéennes en 1793. Avec son père et des blessés, elle passe la Loire à Saint-Florent, puis fuit par Ancenis, La Flèche et Le Mans.",
+   "sources": [
+    {
+     "cle": "idref",
+     "label": "Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)",
+     "url": "https://www.idref.fr/030342449"
+    },
+    {
+     "cle": "wp-charles",
+     "label": "« Charles Sapinaud de La Rairie », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Sapinaud_de_La_Rairie"
+    },
+    {
+     "cle": "memoires",
+     "label": "« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)",
+     "url": "https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-de-sapinaud:3",
+   "onglet": "Personnages",
+   "fiche": "Sophie de Sapinaud",
+   "titre": "Prisonnière, puis cachée",
+   "date": "",
+   "texte": "Arrêtée à Brûlon, dans la Sarthe, elle est emprisonnée au Mans. Déguisée, elle vit ensuite cachée jusqu'à la pacification de 1795.",
+   "sources": [
+    {
+     "cle": "memoires",
+     "label": "« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)",
+     "url": "https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-de-sapinaud:4",
+   "onglet": "Personnages",
+   "fiche": "Sophie de Sapinaud",
+   "titre": "La Belle Vendéenne",
+   "date": "",
+   "texte": "Elle épouse M. de Joannis et devient comtesse de Joannis. Elle meurt le 23 mai 1854. Ses souvenirs paraissent en 1925 sous le titre Mémoires de la belle Vendéenne.",
+   "sources": [
+    {
+     "cle": "idref",
+     "label": "Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)",
+     "url": "https://www.idref.fr/030342449"
+    },
+    {
+     "cle": "wp-famille",
+     "label": "« Famille de Sapinaud », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Famille_de_Sapinaud"
+    },
+    {
+     "cle": "memoires",
+     "label": "« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)",
+     "url": "https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:charles-janet:1",
+   "onglet": "Personnages",
+   "fiche": "Charles Janet",
+   "titre": "Paris, puis Centrale",
+   "date": "",
+   "texte": "Charles Janet naît à Paris le 28 juin 1849, fils d'un officier de l'intendance militaire. Élève du lycée Stanislas, il sort de l'École centrale ingénieur des arts et manufactures en 1872.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Charles Janet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+    },
+    {
+     "cle": "casevitz",
+     "label": "Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf"
+    },
+    {
+     "cle": "billen",
+     "label": "Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:charles-janet:2",
+   "onglet": "Personnages",
+   "fiche": "Charles Janet",
+   "titre": "La brosserie de Beauvais",
+   "date": "",
+   "texte": "En 1877, il entre à la brosserie Dupont, la plus grosse industrie de Beauvais, et épouse la fille du propriétaire. Il y fait toute sa carrière, comme ingénieur, puis au conseil d'administration à partir de 1895.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Charles Janet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+    },
+    {
+     "cle": "casevitz",
+     "label": "Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf"
+    },
+    {
+     "cle": "billen",
+     "label": "Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:charles-janet:3",
+   "onglet": "Personnages",
+   "fiche": "Charles Janet",
+   "titre": "Le savant des fourmis",
+   "date": "",
+   "texte": "En parallèle, il étudie à la Sorbonne et devient docteur ès sciences en 1900. Il observe un nid de frelons pendant cinq mois et invente des nids artificiels pour observer les fourmis, remarqués à l'Exposition universelle de 1900.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Charles Janet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+    },
+    {
+     "cle": "billen",
+     "label": "Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:charles-janet:4",
+   "onglet": "Personnages",
+   "fiche": "Charles Janet",
+   "titre": "Lauréat de l'Institut",
+   "date": "",
+   "texte": "L'Académie des sciences lui décerne le prix Thore en 1896, puis le prix Cuvier en 1909. Géologue et paléontologue, il réunit aussi une collection d'environ 50 000 fossiles et objets préhistoriques.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Charles Janet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+    },
+    {
+     "cle": "casevitz",
+     "label": "Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:charles-janet:5",
+   "onglet": "Personnages",
+   "fiche": "Charles Janet",
+   "titre": "Un tableau des éléments",
+   "date": "",
+   "texte": "À 78 ans, il se lance dans l'étude des atomes. En 1928, il publie une classification « hélicoïdale » des éléments chimiques. Restée confidentielle, elle est redécouverte depuis les années 2010 sous le nom anglais de « Left Step Table ».",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Charles Janet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+    },
+    {
+     "cle": "stewart",
+     "label": "Philip J. Stewart, « Charles Janet: unrecognized genius of the periodic system », Foundations of Chemistry, 12, 2010 (résumé)",
+     "url": "https://link.springer.com/doi/10.1007/s10698-008-9062-5"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:charles-janet:6",
+   "onglet": "Personnages",
+   "fiche": "Charles Janet",
+   "titre": "Voisinlieu",
+   "date": "",
+   "texte": "Charles Janet meurt le 7 janvier 1932 à Voisinlieu, aujourd'hui quartier de Beauvais. Ses travaux sur les fourmis restent cités par les entomologistes.",
+   "sources": [
+    {
+     "cle": "casevitz",
+     "label": "Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf"
+    },
+    {
+     "cle": "billen",
+     "label": "Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008",
+     "url": "https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf"
+    },
+    {
+     "cle": "wp",
+     "label": "« Charles Janet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
    "note": ""
   },
   {
@@ -25729,6 +26534,131 @@
    "statut": "Wikipédia seule",
    "passage": "",
    "note": "Fiche restée sur Wikipédia : Aucun paragraphe couvert ; la page cite d'autres équipes d'architectes et des « boîtes de granit noir »."
+  },
+  {
+   "id": "lieu:montluc:1",
+   "onglet": "Lieux",
+   "fiche": "Mémorial national de la prison de Montluc",
+   "titre": "Une prison militaire",
+   "date": "",
+   "texte": "Décidée dès 1914, la prison militaire de Montluc est construite en 1921 sur les terrains du fort Montluc, dans le 3e arrondissement de Lyon. Elle compte 122 cellules individuelles pour soldats et sous-officiers. Peu utilisée, elle ferme en 1932 et rouvre en 1939.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Prison Montluc », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Prison_Montluc"
+    },
+    {
+     "cle": "cdm",
+     "label": "« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées",
+     "url": "https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:montluc:2",
+   "onglet": "Lieux",
+   "fiche": "Mémorial national de la prison de Montluc",
+   "titre": "La prison de Vichy",
+   "date": "",
+   "texte": "Après 1940, Lyon est en zone libre. Le tribunal militaire y enferme des communistes, les premiers résistants et des militaires, comme le général de Lattre de Tassigny. Dès 1941, près de 400 personnes s'y entassent, pour 127 places.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Prison Montluc », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Prison_Montluc"
+    },
+    {
+     "cle": "dpma",
+     "label": "« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:montluc:3",
+   "onglet": "Lieux",
+   "fiche": "Mémorial national de la prison de Montluc",
+   "titre": "La prison allemande",
+   "date": "",
+   "texte": "Le 17 février 1943, l'armée allemande réquisitionne toute la prison. Jusqu'au 24 août 1944, près de 10 000 résistants, Juifs et otages y sont internés par la Gestapo de Klaus Barbie, jusqu'à huit par cellule, avant d'être déportés, exécutés ou exterminés.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Prison Montluc », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Prison_Montluc"
+    },
+    {
+     "cle": "cdm",
+     "label": "« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées",
+     "url": "https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc"
+    },
+    {
+     "cle": "dpma",
+     "label": "« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:montluc:4",
+   "onglet": "Lieux",
+   "fiche": "Mémorial national de la prison de Montluc",
+   "titre": "Jean Moulin et les enfants d'Izieu",
+   "date": "",
+   "texte": "Arrêté à Caluire le 21 juin 1943, Jean Moulin est interné à Montluc, dans la cellule 130. Le 6 avril 1944, les enfants d'Izieu y sont conduits avant d'être déportés. Le 24 août 1944, les Allemands quittent la prison.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Prison Montluc », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Prison_Montluc"
+    },
+    {
+     "cle": "cdm",
+     "label": "« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées",
+     "url": "https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:montluc:5",
+   "onglet": "Lieux",
+   "fiche": "Mémorial national de la prison de Montluc",
+   "titre": "Le mémorial",
+   "date": "",
+   "texte": "Fermée en 2009 et inscrite aux monuments historiques, la prison devient un mémorial, inauguré le 14 septembre 2010. Haut lieu de la mémoire nationale, il appartient au ministère des Armées, qui en confie l'entretien à l'Office national des combattants et des victimes de guerre (ONACVG).",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Prison Montluc », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Prison_Montluc"
+    },
+    {
+     "cle": "cdm",
+     "label": "« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées",
+     "url": "https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc"
+    },
+    {
+     "cle": "dpma",
+     "label": "« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
   }
  ]
 }

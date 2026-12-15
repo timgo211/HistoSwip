@@ -545,5 +545,22 @@
   "restrictions": "",
   "width": 6720,
   "height": 4480
+ },
+ "Prison_Militaire_Montluc_Lyon.jpg": {
+  "file": "Prison Militaire Montluc Lyon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Prison_Militaire_Montluc_Lyon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Prison_Militaire_Montluc_Lyon.jpg/500px-Prison_Militaire_Montluc_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Prison_Militaire_Montluc_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "This picture belongs to Xavier Caré . Please credit : Xavier Caré / Wikimedia Commons / CC-BY-SA . If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. I'd appreciate if you could let me know about it or mail me ( xavier.care pm.me ) if you want to use this picture out of the Wikimedia project scope.",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+  "date": "2011-05-12",
+  "description": "Prison Militaire de Montluc à Lyon",
+  "objectName": "Prison Militaire Montluc Lyon",
+  "restrictions": "",
+  "width": 3000,
+  "height": 4000
  }
 }

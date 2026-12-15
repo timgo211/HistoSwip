@@ -22,7 +22,11 @@ const steps = bat.battles.flatMap((b) => b.steps);
 const stepsWp = steps.filter((s) => s.sources.every((k) => isWp(bat.sources[k].url))).length;
 const ev = frise.evenements, evWp = ev.filter((e) => isWp(e.source?.url)).length;
 const P = pers.personnages || pers, L = lieux.lieux || lieux;
-const pWp = P.filter((p) => p.sources.wp).length, lWp = L.filter((l) => l.sources.wp).length;
+// Les fiches des lots V5 citent d'autres sources consultées en plus de Wikipédia (ou pas de Wikipédia) : comptées à part.
+const P0 = P.filter((p) => !p.lot), L0 = L.filter((l) => !l.lot);
+const pWp = P0.filter((p) => p.sources.wp).length, lWp = L0.filter((l) => l.sources.wp).length;
+const pLot = P.length - P0.length, lLot = L.length - L0.length;
+const lotNote = (n) => !n ? "" : n === 1 ? " La fiche ajoutée par le lot V5 n'est pas comptée : elle cite au moins une source consultée autre que Wikipédia." : ` Les ${n} fiches ajoutées par les lots V5 ne sont pas comptées : elles citent au moins une source consultée autre que Wikipédia.`;
 const rc = reg.regions.flatMap((r) => [...r.cards, ...r.depts.flatMap((d) => d.cards)]);
 const rcWp = rc.filter((c) => isWp(reg.sources[c.source]?.url));
 const cibles = new Set(Object.values(v31c.cibles).flat());
@@ -34,8 +38,8 @@ const rows = [
   ["W1", `Accueil : ${accWp} cartes sur ${acc.length} sourcées par Wikipédia seule (raison pour chacune : SOURCES.md, bilan V3.1).`, "Accueil", "moyenne", "hors de portée", T],
   ["W2", `Batailles : ${stepsWp} étapes sur ${steps.length} (${bat.battles.length} batailles) sourcées par Wikipédia seule (SOURCES.md, bilan V3.1).`, "Batailles", "moyenne", "hors de portée", T],
   ["W3", `Frise : ${evWp} événements sur ${ev.length} reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche.`, "Frise", "basse", "hors de portée", "Suit W1, W2, W4 à W7 : aucun traitement propre à la Frise."],
-  ["W4", `Personnages : ${pWp} fiches sur ${P.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b).`, "Personnages", "moyenne", "hors de portée", T],
-  ["W5", `Lieux de mémoire : ${lWp} fiches sur ${L.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite).`, "Lieux", "moyenne", "hors de portée", T + " V4.3 : 11 fiches comparées de nouveau pour les divergences, Lascaux comparée à la page de la DRAC (S5)."],
+  ["W4", `Personnages : ${pWp} fiches sur ${P0.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b).${lotNote(pLot)}`, "Personnages", "moyenne", "hors de portée", T],
+  ["W5", `Lieux de mémoire : ${lWp} fiches sur ${L0.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite).${lotNote(lLot)}`, "Lieux", "moyenne", "hors de portée", T + " V4.3 : 11 fiches comparées de nouveau pour les divergences, Lascaux comparée à la page de la DRAC (S5)."],
   ["W6", `Régions, cartes ciblées par la V3.1c : ${rcCibWp} sur ${cibles.size} restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »).`, "Régions", "moyenne", "hors de portée", T],
   ["W7", `Régions, cartes non analysées : ${rcWp.length - rcCibWp} sur ${rc.length} restées sur Wikipédia (voir A5).`, "Régions", "moyenne", "hors de portée", "Jamais analysées : voir A5 (V3.1d)."],
 ];

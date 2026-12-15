@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V5 — Enrichissement ciblé (15/12/2026, cache v35)
+
+- Batailles (20 → 24) : Crécy (26 août 1346), Anthon (11 juin 1430), Agnadel (14 mai 1509), Héliopolis (20 mars 1800), chacune en 5 étapes sourcées avec schéma animé « Reconstitution schématique à but pédagogique », placée sur la carte du monde ; Crécy et Anthon renvoient à leur département dans Régions.
+- Personnages (31 → 34) : Renée Bordereau, Sophie de Sapinaud (médaillon SVG, aucune image libre), Charles Janet.
+- Lieux de mémoire (31 → 32) : mémorial national de la prison de Montluc (Lyon), liens vers Régions (Rhône) et Jean Moulin ; c'est le seul lieu présent dans la Frise.
+- Frise (178 → 186) : les 4 batailles, les 3 personnages et Montluc ; bouton « ← Frise » sur la fiche d'un lieu.
+- Dates et effectifs comparés sur deux sources quand elles existent ; écarts affichés dans les fiches et listés dans AUDIT.md (« V5 »).
+
 ## V4.3-suite — Corrections de Tim (15/12/2026, cache v34)
 
 - Struthof (Régions) : « entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire) ». Le contexte de la Frise ne garde que la première phrase (limite de longueur).

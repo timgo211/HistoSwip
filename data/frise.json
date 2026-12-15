@@ -65,6 +65,10 @@
   {
    "id": "personnages",
    "label": "Personnages"
+  },
+  {
+   "id": "lieux",
+   "label": "Lieux"
   }
  ],
  "regions": [
@@ -1440,6 +1444,38 @@
    "icone": "sword"
   },
   {
+   "id": "crecy",
+   "date": {
+    "annee": 1346,
+    "mois": 8,
+    "jour": 26,
+    "precision": "jour"
+   },
+   "date_affichage": "26 août 1346",
+   "titre": "Bataille de Crécy",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-crecy",
+    "regions-dept-80"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Le 26 août 1346, près de Crécy-en-Ponthieu, l'armée d'Édouard III, moins nombreuse, écrase celle de Philippe VI : ses archers déciment les charges désordonnées de la chevalerie française.",
+   "source": {
+    "fiche": "batailles:crecy",
+    "cle": "wp-crecy",
+    "label": "« Bataille de Crécy », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy"
+   },
+   "icone": "sword",
+   "departement": "Somme (80)",
+   "resultat": "défaite française"
+  },
+  {
    "id": "peste-noire",
    "date": {
     "annee": 1347,
@@ -1579,6 +1615,38 @@
    "icone": "person"
   },
   {
+   "id": "anthon",
+   "date": {
+    "annee": 1430,
+    "mois": 6,
+    "jour": 11,
+    "precision": "jour"
+   },
+   "date_affichage": "11 juin 1430",
+   "titre": "Bataille d'Anthon",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-anthon",
+    "regions-dept-38"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Le 11 juin 1430, près d'Anthon, les Dauphinois et leurs alliés lyonnais, moins nombreux, tendent une embuscade à l'armée du prince d'Orange, soutenu par les Bourguignons et la Savoie.",
+   "source": {
+    "fiche": "batailles:anthon",
+    "cle": "wp-anthon",
+    "label": "« Bataille d'Anthon », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Anthon"
+   },
+   "icone": "sword",
+   "departement": "Isère (38)",
+   "resultat": "victoire française"
+  },
+  {
    "id": "jeanne-rouen",
    "date": {
     "annee": 1431,
@@ -1689,6 +1757,35 @@
     "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Provence"
    },
    "icone": "crown"
+  },
+  {
+   "id": "agnadel",
+   "date": {
+    "annee": 1509,
+    "mois": 5,
+    "jour": 14,
+    "precision": "jour"
+   },
+   "date_affichage": "14 mai 1509",
+   "titre": "Bataille d'Agnadel",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-agnadel"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 14 mai 1509, à Agnadel, en Lombardie, l'armée de Louis XII écrase les Vénitiens, visés par la ligue de Cambrai. Venise perd ses territoires de terre ferme ; la France domine la Lombardie, jusqu'au retournement du pape Jules II.",
+   "source": {
+    "fiche": "batailles:agnadel",
+    "cle": "wp-agnadel",
+    "label": "« Bataille d'Agnadel », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Agnadel"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
   },
   {
    "id": "pe-francois-ier",
@@ -2959,6 +3056,58 @@
    "icone": "crown"
   },
   {
+   "id": "pe-renee-bordereau",
+   "date": {
+    "annee": 1793,
+    "precision": "annee"
+   },
+   "date_affichage": "1793",
+   "titre": "Renée Bordereau (1770 – 1822 ou 1828)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-renee-bordereau"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "Née en Anjou en 1770, Renée Bordereau combat habillée en homme, sous le nom de Langevin, dans l'Armée catholique et royale pendant les guerres de Vendée. Emprisonnée sous Napoléon, elle publie ses Mémoires en 1814.",
+   "source": {
+    "fiche": "personnages:renee-bordereau",
+    "cle": "wp",
+    "label": "« Renée Bordereau », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau"
+   },
+   "icone": "person"
+  },
+  {
+   "id": "pe-sophie-de-sapinaud",
+   "date": {
+    "annee": 1793,
+    "precision": "annee"
+   },
+   "date_affichage": "1793",
+   "titre": "Sophie de Sapinaud (1770 – 1854)",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-sophie-de-sapinaud"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "Sœur du général vendéen Charles de Sapinaud, Sophie de Sapinaud suit les armées vendéennes en 1793. Surnommée « la Belle Vendéenne », elle raconte cette guerre dans des Mémoires publiés en 1925.",
+   "source": {
+    "fiche": "personnages:sophie-de-sapinaud",
+    "cle": "idref",
+    "label": "Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)",
+    "url": "https://www.idref.fr/030342449"
+   },
+   "icone": "person"
+  },
+  {
    "id": "girondins",
    "date": {
     "annee": 1793,
@@ -3123,6 +3272,35 @@
     "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
    },
    "icone": "person"
+  },
+  {
+   "id": "heliopolis",
+   "date": {
+    "annee": 1800,
+    "mois": 3,
+    "jour": 20,
+    "precision": "jour"
+   },
+   "date_affichage": "20 mars 1800",
+   "titre": "Bataille d'Héliopolis",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-heliopolis"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 20 mars 1800, près du Caire, l'armée d'Orient du général Kléber, laissée en Égypte par Bonaparte, bat une armée ottomane bien plus nombreuse. La victoire renforce pour un temps la présence française en Égypte.",
+   "source": {
+    "fiche": "batailles:heliopolis",
+    "cle": "wp-heliopolis",
+    "label": "« Bataille d'Héliopolis (1800) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9liopolis_(1800)"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
   },
   {
    "id": "delgres",
@@ -4000,6 +4178,32 @@
    "icone": "person"
   },
   {
+   "id": "pe-charles-janet",
+   "date": {
+    "annee": 1900,
+    "precision": "annee"
+   },
+   "date_affichage": "1900",
+   "titre": "Charles Janet (1849 – 1932)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-charles-janet"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "Ingénieur centralien devenu industriel à Beauvais, Charles Janet étudie les fourmis, les fossiles et les cellules. À près de 80 ans, il propose une classification des éléments chimiques redécouverte au XXIe siècle.",
+   "source": {
+    "fiche": "personnages:charles-janet",
+    "cle": "wp",
+    "label": "« Charles Janet », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Charles_Janet"
+   },
+   "icone": "person"
+  },
+  {
    "id": "pelee",
    "date": {
     "annee": 1902,
@@ -4501,6 +4705,35 @@
     "url": "https://fr.wikipedia.org/wiki/Zone_d'occupation_italienne_en_France"
    },
    "icone": "carte"
+  },
+  {
+   "id": "li-montluc",
+   "date": {
+    "annee": 1943,
+    "mois": 2,
+    "jour": 17,
+    "precision": "jour"
+   },
+   "date_affichage": "17 février 1943 - 24 août 1944",
+   "titre": "Mémorial national de la prison de Montluc",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-montluc"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "À Lyon, la prison militaire de Montluc, ouverte en 1921, devient en 1943 une prison allemande : près de 10 000 résistants, Juifs et otages y sont internés jusqu'en août 1944, dont Jean Moulin. C'est un mémorial national depuis 2010.",
+   "source": {
+    "fiche": "lieux:montluc",
+    "cle": "wp",
+    "label": "« Prison Montluc », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Prison_Montluc"
+   },
+   "icone": "tower",
+   "departement": "Rhône (69)"
   },
   {
    "id": "vote-femmes",

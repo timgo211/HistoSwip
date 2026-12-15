@@ -878,3 +878,37 @@ Améliorations sans identifiant : « Écouter tout » lit d'abord l'introduction
 - D24 Nimègue : source de la carte précisée « (traités de 1678-1679) », texte inchangé.
 - Deuxième source cherchée le 15/12/2026, sans résultat : Opéra Garnier, reprise du chantier en 1872 (lus : Opéra national de Paris « L'Opéra au XIXe siècle », Hérodote, Universalis ; aucun ne date la reprise) ; théâtre antique de Lyon, restauration de 1953 à 1965 (lus : ville de Lyon, Google Arts & Culture « Historical Cities » qui ne confirme que 1933, Métropole de Lyon ; Mérimée sans historique). Les deux corrections restent appuyées sur une seule source (règle de repli), sans nouvel élément dans MANQUES.md, sur décision de Tim.
 - D26 La Rochelle : sur décision de Tim, la digue a un double rôle (« interdire les sorties des navires rochelais et empêcher le ravitaillement par les navires anglais ») d'après le blog Gallica de la BnF, lu le 15/12/2026. Le rôle contre les sorties est confirmé par une seconde source lue, la thèse de J.-R. Huguet (La Rochelle Université, 2019, HAL tel-03048354, p. 8 : « une digue empêchant toute sortie du port »). La thèse de T. Gouriou (2012), inaccessible (HAL refuse l'accès aux robots), n'est pas citée. D26 reste « résolu (correction appliquée) ».
+
+## V5 — Enrichissement ciblé (15/12/2026, cache v35)
+
+Lot V5 : 4 batailles (Crécy, Anthon, Agnadel, Héliopolis), 3 personnages (Renée Bordereau, Sophie de Sapinaud, Charles Janet), 1 lieu (mémorial national de la prison de Montluc). Sources et décisions : `tools/v5/batailles-v5.mjs`, `tools/personnages/fiches-4.mjs`, `tools/lieux/fiches-3.mjs` (champ `consultees` = pages lues). Aucun texte existant n'a changé (`node tools/verif-textes.mjs` : 0 contenu modifié, 17 ajoutés).
+
+### Dates et effectifs vérifiés sur deux sources
+
+| Contenu | Point | Sources lues | Résultat |
+|---|---|---|---|
+| Anthon | 11 juin 1430 | Wikipédia, musée d'histoire militaire de Lyon | concordant |
+| Anthon | effectifs | Wikipédia (1 600 contre 4 000) ; musée : « inférieure en nombre », sans chiffre | une seule source chiffrée, les deux formulations affichées |
+| Anthon | pertes | Wikipédia (plus de 200 noyés) ; musée (environ 300 morts, 600 prisonniers) | divergent, les deux affichés |
+| Anthon | prise de Pusignan | Wikipédia donne le 7 juin et le 9 juin | fiche : « entre le 7 et le 10 juin » |
+| Héliopolis | 20 mars 1800, commandement de Kléber | Wikipédia, M. Battesti (Fondation Napoléon) | concordant (Bonaparte avait quitté l'Égypte en août 1799) |
+| Héliopolis | effectifs | Wikipédia (11 000-12 000 contre 40 000-45 000) ; Battesti (environ 11 000, armée « six fois plus puissante ») | les deux affichés |
+| Agnadel | 14 mai 1509 | Wikipédia, Larousse | concordant |
+| Agnadel | effectifs | Wikipédia seule (les pages Larousse lues n'ont pas de chiffre) | une seule source, signalé |
+| Agnadel | vainqueur | Dictionnaire de l'Histoire de France (Larousse) : « armées françaises et impériales » ; Wikipédia et encyclopédie Larousse : Louis XII | documenté dans la fiche |
+| Crécy | 26 août 1346 | Wikipédia, Larousse, Universalis Junior | concordant |
+| Crécy | effectifs | Wikipédia seule, trois fourchettes (texte, encadré, estimations récentes) | les trois affichées ; Larousse et Universalis Junior sans chiffre |
+| Crécy | canons | Larousse : « une première en Occident » ; Wikipédia : emploi incertain | non montrés sur le schéma, documenté |
+| Renée Bordereau | mort | Wikipédia : 20 juillet 1822 ; notice BnF : 1828 ; la date de 1824 de la consigne n'a été trouvée dans aucune source | fiche : « 1770 – 1822 ou 1828 » |
+| Charles Janet | naissance et mort | Wikipédia : 15 juin 1849, 7 février 1932 ; Casevitz-Weulersse (1988) et Billen & Wilson (2008) : 28 juin 1849, 7 janvier 1932 | dates des deux sources concordantes retenues, écart documenté |
+| Sophie de Sapinaud | dates | notice IdRef (18 juin 1770 - 23 mai 1854) ; pas d'article Wikipédia | une source d'autorité ; récit d'après la transcription de ses Mémoires (blog), signalé dans la fiche |
+| Montluc | période et rôle | Chemins de mémoire, dossier de presse DPMA | concordant |
+
+### Points signalés
+
+- memorial-montluc.fr ne sert plus le site du mémorial (contenu sans rapport, domaine repris) : non cité ; la fiche cite Chemins de mémoire et le dossier de presse du ministère des Armées.
+- Archives du Rhône, Cairn, OpenEdition et HAL : pages non lisibles d'ici (protection anti-robots) ; ouvrages listés en « non consultés » ou « Pour aller plus loin ».
+- Sophie de Sapinaud : aucune image sur Wikimedia Commons, médaillon SVG aux initiales.
+- Charles Janet : photo de studio (vers 1925) versée sur Commons sous CC BY-SA 4.0 par un contributeur ; licence déclarée par celui-ci, crédit complet dans SOURCES.md.
+- Fiches de bataille sans quiz propre : le format existant n'en a pas (récit en 5 étapes, schéma, fiche) ; le Défi ne tire donc pas les batailles.
+- Frise : 178 → 186 événements (4 batailles, 3 personnages ajoutés automatiquement comme les 31 autres, le mémorial de Montluc). La consigne estimait 183 sans compter les personnages.

@@ -27,18 +27,25 @@ function flat(x, p = "", out = {}) {
 
 const allowed = new Map([...v33.corrections, ...v33s.corrections, ...v43.corrections].map((c) => [c.avant, c]));
 const decided = new Map([...v33.decisions, ...v33s.decisions, ...v43.decisions].map((d) => [d.id, d]));
-const changes = [], errors = [];
+const changes = [], errors = [], ajouts = [];
+// Lots V5 : un contenu entièrement nouveau (élément de tableau repéré par un id absent de la
+// révision de référence) n'est pas une modification : il est compté à part, comme ajout.
+const itemOf = (k) => (k.match(/^[^\[]*\[[^\]]+\]/) || [null])[0];
 for (const f of FILES) {
   const before = flat(JSON.parse(execFileSync("git", ["show", `${ref}:${f}`], { cwd: root, encoding: "utf8", maxBuffer: 64 << 20 })));
   const after = flat(JSON.parse(fs.readFileSync(path.join(root, f), "utf8")));
+  const itemsBefore = new Set(Object.keys(before).map(itemOf).filter(Boolean));
   for (const k of new Set([...Object.keys(before), ...Object.keys(after)])) {
     if (before[k] === after[k]) continue;
+    if (before[k] === undefined && itemOf(k) && !itemsBefore.has(itemOf(k))) { ajouts.push(itemOf(k)); continue; }
     const c = allowed.get(before[k]);
     const d = c && decided.get(c.decision);
     const ok = c && (c.apres === after[k] || (f === "data/frise.json" && c.frise === after[k])) && d && d.verdict === "corrigée" && d.preuves.length >= 2;
     (ok ? changes : errors).push(`${f} ${k}\n    avant : ${before[k] ?? "(absent)"}\n    après : ${after[k] ?? "(absent)"}${ok ? `\n    ${c.decision} : ${d.preuves.length} sources` : ""}`);
   }
 }
+const nouveaux = [...new Set(ajouts)];
+console.log(`Contenus ajoutés (${nouveaux.length}) : ${nouveaux.join(", ") || "aucun"}`);
 console.log(`Textes modifiés et tracés (${changes.length}) :\n${changes.map((x) => "  " + x).join("\n") || "  aucun"}`);
 if (errors.length) { console.error(`Textes modifiés SANS correction tracée (${errors.length}) :\n${errors.map((x) => "  " + x).join("\n")}`); process.exit(1); }
 console.log("OK : aucun autre texte modifié.");

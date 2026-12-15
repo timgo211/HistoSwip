@@ -14,7 +14,8 @@ const ok = (cond, msg) => { console.log(`${cond ? 'OK  ' : 'ÉCHEC'} ${msg}`); i
 const D = JSON.parse(fs.readFileSync(path.join(root, 'data/personnages.json'), 'utf8'));
 const P = D.personnages;
 const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'Révolution-Empire', 'XIXe', 'XXe-XXIe'];
-ok(P.length === 31 && P.filter((p) => !p.representant).length === 30, `30 personnages + 1 figure de la Préhistoire (${P.length})`);
+const NB = 34; // lot 3 (30 + 1 figure de la Préhistoire) + lot V5 (3)
+ok(P.length === NB && P.filter((p) => p.representant).length === 1, `${NB - 1} personnages + 1 figure de la Préhistoire (${P.length})`);
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
 ok(EP.every((e) => P.some((p) => p.epoque === e)), 'les 7 époques sont couvertes');
 ok(P.every((p) => p.etapes.length >= 4 && p.etapes.length <= 6), 'chaque fiche a 4 à 6 étapes');
@@ -37,7 +38,7 @@ ok(fs.readFileSync(path.join(root, 'data/personnages.json'), 'utf8') === before,
 const sources = fs.readFileSync(path.join(root, 'SOURCES.md'), 'utf8');
 ok(sources.includes('### Crédits photographiques / Personnages') && P.every((p) => p.portrait.statut === 'svg' || sources.includes(p.portrait.page)), 'SOURCES.md : crédit de chaque portrait (auteur, licence, URL)');
 const F = JSON.parse(fs.readFileSync(path.join(root, 'data/frise.json'), 'utf8'));
-ok(F.evenements.length <= 200 && P.every((p) => F.evenements.some((e) => e.id === 'pe-' + p.id && e.lien_fiche[0] === 'personnage-' + p.id)), `frise : les 31 personnages y figurent (${F.evenements.length} événements, plafond 200)`);
+ok(F.evenements.length <= 200 && P.every((p) => F.evenements.some((e) => e.id === 'pe-' + p.id && e.lien_fiche[0] === 'personnage-' + p.id)), `frise : les ${NB} personnages y figurent (${F.evenements.length} événements, plafond 200)`);
 ok(F.epoques.map((e) => e.label).join('|') === LABELS.join('|'), 'frise : 7 libellés uniformes');
 const BJ = JSON.parse(fs.readFileSync(path.join(root, 'data/batailles.json'), 'utf8'));
 ok(BJ.epoques.map((e) => e.label).join('|') === LABELS.join('|'), 'batailles : 7 libellés uniformes');
@@ -76,7 +77,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   await p.click('#open-personnages'); await p.waitForTimeout(800);
   ok((await visible(p)) === 'personnages-screen', 'depuis n\'importe quel onglet : 2 taps (Accueil, puis Personnages)');
   ok(await p.evaluate(() => document.querySelector('#tabbar [data-tab=home]').classList.contains('active')), 'onglet Accueil actif sur l\'écran Personnages');
-  ok((await count(p)) === 31, 'grille : 31 vignettes');
+  ok((await count(p)) === NB, `grille : ${NB} vignettes`);
   const labels = await p.$$eval('#pe-grid .pe-card', (x) => x.map((n) => n.getAttribute('aria-label')));
   // V2.2 : le nom accessible commence par le texte visible (nom, dates, époque), puis le rôle.
   ok(labels.includes('Napoléon Bonaparte, 1769 – 1821, Révolution-Empire, Premier consul (1799-1804), puis empereur des Français (1804-1814 et 1815)') && labels.every((l) => l.split(', ').length >= 4), 'aria-label de chaque vignette (« nom, dates, époque, rôle »)');
@@ -105,7 +106,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   await p.fill('#pe-q', 'napoleon'); await p.waitForTimeout(150);
   ok((await count(p)) === 2, 'recherche « napoleon » (sans accent) : Napoléon et Napoléon III');
   await p.fill('#pe-q', ''); await p.waitForTimeout(150);
-  ok((await count(p)) === 31, 'recherche effacée : 31');
+  ok((await count(p)) === NB, `recherche effacée : ${NB}`);
 
   // Fiche Napoléon : récit sourcé, audio, liens croisés
   await p.click('[data-pe=napoleon]'); await p.waitForTimeout(700);
@@ -134,7 +135,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   await p.click('#personnage-screen .frise-back'); await p.waitForTimeout(600);
   ok((await visible(p)) === 'frise-screen', '« ← Frise » ramène à la frise');
   const chip = await p.$eval('[data-fr-f=onglets][data-val=personnages]', (n) => n.textContent);
-  ok(/Personnages\s*31/.test(chip), `frise : filtre onglet Personnages (${chip.trim()})`);
+  ok(new RegExp('Personnages\\s*' + NB).test(chip), `frise : filtre onglet Personnages (${chip.trim()})`);
 
   // Jeanne d'Arc → Grand Est / Domrémy
   await p.click('#tabbar [data-tab=home]'); await p.click('#open-personnages'); await p.waitForTimeout(500);
@@ -182,7 +183,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 400) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } });
   await p.waitForTimeout(800);
   const off = await p.$$eval('#pe-grid img', (x) => x.filter((n) => !(n.complete && n.naturalWidth > 0)).length);
-  ok((await count(p)) === 31 && off === 0, `hors ligne : 31 vignettes, photos affichées (${off} manquante(s))`);
+  ok((await count(p)) === NB && off === 0, `hors ligne : ${NB} vignettes, photos affichées (${off} manquante(s))`);
   await p.click('[data-pe=marie-curie]'); await p.waitForTimeout(600);
   await p.click('#pe-story .audio-btn'); await p.waitForTimeout(200);
   ok((await p.evaluate(() => window.__tts.spoken.length)) > 0, 'hors ligne : fiche et lecture audio');
