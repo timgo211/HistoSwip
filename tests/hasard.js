@@ -42,7 +42,7 @@ ok(CFG.rendu.lot === 10 && CFG.rendu.max <= 40, `hasard-config.json : lots de ${
 ok(['accueil', 'regions', 'personnages', 'lieux', 'batailles'].every((s) => CFG.sources.includes(s)), 'hasard-config.json : les 5 sources');
 ok(!/"(text|question|resume|summary)"/.test(read('data/hasard-config.json')), 'hasard-config.json ne contient aucun contenu (pas de doublon)');
 const sw = read('sw.js');
-ok(['hasard.js', 'hasard.css', 'data/hasard-config.json'].every((f) => sw.includes(`"${f}"`)) && sw.includes('"histoswip-v30"'), 'service worker : fichiers du mode en cache, cache v30');
+ok(['hasard.js', 'hasard.css', 'data/hasard-config.json'].every((f) => sw.includes(`"${f}"`)) && Number((sw.match(/"histoswip-v(\d+)"/) || [])[1]) >= 30, 'service worker : fichiers du mode en cache, cache v30 ou plus (v31 depuis V4.2)');
 ok(!/https?:\/\//.test(read('hasard.js')), 'hasard.js : aucune ressource externe (100 % hors ligne)');
 const html = read('index.html');
 ok((html.match(/id="open-hasard"/g) || []).length === 1, 'un seul bouton « Au hasard » dans index.html');

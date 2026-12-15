@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V4.2 — Écoute continue des fiches (15/12/2026, cache v31)
+
+- Nouveau bouton « ▶️ Écouter tout » en haut des 82 fiches à étapes (20 batailles, 31 personnages, 31 lieux) : lecture de toute la fiche d'un seul geste, étape par étape. Il devient « ⏸ Pause » pendant la lecture et « ▶️ Reprendre » en pause, puis revient à « Écouter tout » à la fin (fiche gardée à l'écran).
+- Synchronisation : une étape dure max(voix, animation), sans rien couper, puis 300 ms de respiration. Bataille : le schéma tactique joue l'animation de chaque étape ; personnage et lieu : l'étape lue est mise en valeur et amenée à l'écran.
+- Pause simultanée de la voix (reprise au mot près, méthode d'audio.js) et des animations (Web Animations). Arrêt au changement manuel d'étape (l'étape choisie devient le point de départ), à Échap, au 🔊, à la fermeture et au changement d'écran ; message discret si la voix tombe en erreur.
+- Accessibilité : aria-label commençant par le texte visible, annonce « Étape 2 sur 5 : … » en aria-live, aria-current sur l'étape lue, clavier (Tab, Entrée, Échap) ; avec « réduire les animations », la voix enchaîne sans animation.
+- Nouveaux fichiers `audio-continu.js`, `audio-continu.css` (en cache hors ligne) ; `audio.js` accepte des options dans `play()` (`ctl`, `onEnd`, `onError`, `onAbort`), sans changement pour le bouton 🔊. 12e suite `tests/audio-continu.js` ; tests/a11y.js couvre 4 fiches en lecture. README : section « Écoute continue ». MANQUES.md : A19 à A21. Textes des fiches inchangés.
+
 ## V4.1 — Mode Au hasard (15/12/2026, cache v30)
 
 - Nouveau mode « Au hasard » : un flux vertical sans fin, tiré dans les 1 075 cartes et fiches de l'app (128 Accueil, 865 Régions, 31 Personnages, 31 Lieux, 20 Batailles), récits et quiz compris. Point d'entrée unique : un bouton vert sauge à icône de dé sur l'Accueil, sous « Défi » et au-dessus d'« Explorer » ; pas de 6e onglet.

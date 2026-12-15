@@ -104,6 +104,7 @@
     rememberOpener(id);
     // Changer d'écran arrête la lecture audio en cours.
     if (window.HistoAudio) window.HistoAudio.stop();
+    if (window.HistoEcoute) window.HistoEcoute.stop(); // écoute continue (V4.2)
     screens.forEach((s) => { $("#" + s).hidden = s !== id; });
     if (!FICHE_SCREENS.includes(id)) fromFrise = false;
     document.body.classList.toggle("from-frise", fromFrise);

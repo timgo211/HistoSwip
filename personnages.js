@@ -181,10 +181,13 @@ window.HistoPersonnages = (() => {
       api.show("personnage-screen");
       $("#pe-name").focus({ preventScroll: true });
       if (window.HistoAudio) window.HistoAudio.arrive($("#pe-story"));
+      // Écoute continue (V4.2) : « ▶️ Écouter tout » lit les étapes une à une.
+      if (window.HistoEcoute) window.HistoEcoute.attach(window.HistoEcoute.story("personnage", $("#pe-story")));
     });
   }
   function closeFiche() {
     if (window.HistoAudio) window.HistoAudio.stop();
+    if (window.HistoEcoute) window.HistoEcoute.stop();
     if (cur && cur.back) { const b = cur.back; cur.back = null; b(); return; }
     openList({ restore: true });
   }

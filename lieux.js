@@ -177,10 +177,13 @@ window.HistoLieux = (() => {
       api.show("lieu-screen");
       $("#li-name").focus({ preventScroll: true });
       if (window.HistoAudio) window.HistoAudio.arrive($("#li-story"));
+      // Écoute continue (V4.2) : « ▶️ Écouter tout » lit les étapes une à une.
+      if (window.HistoEcoute) window.HistoEcoute.attach(window.HistoEcoute.story("lieu", $("#li-story")));
     });
   }
   function closeFiche() {
     if (window.HistoAudio) window.HistoAudio.stop();
+    if (window.HistoEcoute) window.HistoEcoute.stop();
     if (cur && cur.back) { const b = cur.back; cur.back = null; b(); return; }
     openList({ restore: true });
   }

@@ -426,7 +426,7 @@ Chaque carte peut être lue à voix haute par la synthèse vocale du navigateur 
 - **Bouton « 🔊 Écouter »** sur les cartes Récit et Quiz (accueil et onglet Régions) et sur l'étape courante d'une bataille. Il porte l'`aria-label` « Écouter cette carte ».
 - **Pendant la lecture**, le bouton devient **⏸** et un bouton **■** permet d'arrêter. Après une pause, **▶ Reprendre** repart au mot où la lecture s'était arrêtée (ou au début de la phrase si le moteur ne signale pas les mots). À la fin, tout revient à l'état initial.
 - **Une seule lecture à la fois** : passer à une autre carte, changer d'étape, d'écran ou d'onglet, répondre au quiz ou lancer une autre carte arrête la lecture en cours.
-- **Contenu lu** : récit = titre puis texte ; quiz = question puis « Réponse A. … » à « Réponse D. … », jamais la bonne réponse ni l'explication ; bataille = titre et texte de l'étape courante, puis arrêt (pas d'enchaînement sur l'étape suivante). Sources et identifiants ne sont jamais lus.
+- **Contenu lu** : récit = titre puis texte ; quiz = question puis « Réponse A. … » à « Réponse D. … », jamais la bonne réponse ni l'explication ; bataille = titre et texte de l'étape courante, puis arrêt (pas d'enchaînement sur l'étape suivante ; pour enchaîner, voir « Écoute continue » ci-dessous). Sources et identifiants ne sont jamais lus.
 - **Débit** : 0,95.
 - **Paramètres** : **Lecture automatique** (désactivée par défaut) lit chaque carte dès qu'elle s'affiche. **Voix** n'apparaît que si plusieurs voix françaises sont installées ; sinon, l'app prend la première voix fr-FR. Ces réglages sont dans `localStorage["histoswip:audio"]`.
 - **Sans voix française** (ou sans Web Speech API) : les boutons sont désactivés, avec la mention discrète « Voix française indisponible » ; les Paramètres expliquent comment installer une voix. Rien ne plante.
@@ -452,6 +452,53 @@ HistoAudio.arrive(el.querySelector("[data-audio-scope]"));
 ```
 
 `arrive()` arrête la lecture d'une autre carte et lit celle-ci si la lecture automatique est activée. Les clics sur les boutons sont gérés par `audio.js`, et changer d'écran avec `show()` arrête la lecture. Autres fonctions : `HistoAudio.stop()`, `.play(scope)`, `.pause()`, `.resume()`, `.status()` (`loading`, `ready`, `novoice`, `unsupported`), `.state()`, `.voices()`, `.settings()`, `.set({ autoplay, voice })`.
+
+## Écoute continue
+
+Depuis la V4.2, les 82 fiches à étapes (20 batailles, 31 personnages, 31 lieux) ont un bouton **« ▶️ Écouter tout »** en haut à droite, à côté de l'époque. Il lit toute la fiche d'un seul geste, étape par étape, et l'affichage suit la lecture. Le module est `audio-continu.js` (styles : `audio-continu.css`) ; la voix reste celle d'`audio.js` (même voix fr-FR, débit 0,95), aucun autre moteur audio.
+
+### Fonctionnement
+
+- **Lancement** : « Écouter tout » lit l'étape courante (l'étape 1 à l'ouverture de la fiche) : titre puis texte. Bataille : le schéma tactique joue l'animation de l'étape en même temps. Personnage ou lieu : l'étape lue est mise en valeur (fond ambre clair, fondu de 0,45 s) et amenée à l'écran ; la barre du haut reste visible pour garder « Pause » à portée.
+- **Enchaînement** : une étape dure **max(durée de la voix, durée de l'animation)**. Si la voix finit avant l'animation, on attend la fin de l'animation en silence ; si l'animation finit avant la voix, le schéma reste sur son état final. Puis une respiration de **300 ms**, et l'étape suivante.
+- **Bouton** : « ▶️ Écouter tout » → « ⏸ Pause » pendant la lecture → « ▶️ Reprendre » en pause. À la fin de la dernière étape, il revient à « ▶️ Écouter tout » ; la fiche reste affichée sur la dernière étape, et un nouvel appui repart de l'étape 1.
+- **Pause** : la voix et l'animation s'arrêtent au même moment ; « Reprendre » repart **au mot près** (au début de la phrase si le moteur ne signale pas les mots) et relance l'animation là où elle était.
+- **Arrêt** : changer d'étape à la main (points, flèches ‹ ›, glissement sur une bataille ; toucher une autre étape d'un personnage ou d'un lieu), appuyer sur **Échap**, lancer le 🔊 d'une étape ou la « Lecture automatique » d'une bataille, revenir en arrière, ouvrir un lien ou changer d'onglet. L'étape choisie à la main devient l'étape courante : « Écouter tout » repart de là.
+- **Bouton 🔊 inchangé** : il lit l'étape courante d'une bataille (ou le récit entier d'un personnage ou d'un lieu, comme avant) puis s'arrête.
+- **prefers-reduced-motion** : aucune animation ni fondu ; la voix enchaîne quand même les étapes (300 ms après la fin de chaque étape).
+- **Accessibilité** : `aria-label` « Écouter tout le récit de la bataille / du personnage / du lieu », « Pause de l'écoute continue », « Reprendre l'écoute continue » (le texte visible d'abord) ; région `aria-live="polite"` qui annonce « Étape 2 sur 5 : <titre> », puis « Fin de l'écoute. » ; étape lue marquée `aria-current="step"` (personnages, lieux) ; Tab, Entrée, Échap.
+- **Sans voix** : sans voix française ou sans Web Speech API, le bouton est désactivé (🔇) avec la raison dans son `aria-label`. Si la voix tombe en erreur pendant la lecture, l'écoute s'arrête et un petit texte « Lecture interrompue : voix indisponible. » s'affiche 6 s à côté du bouton.
+
+### Choix techniques
+
+- **Pause de la voix** : ni `speechSynthesis.pause()` (peu fiable sur Chrome Android), ni « relire l'étape depuis le début ». La pause reprend la méthode d'`audio.js` : on annule l'énoncé et on retient le dernier mot signalé par l'événement `boundary` ; la reprise relit depuis ce mot (sinon depuis le début de la phrase en cours). Comportement identique sur tous les navigateurs, sans perte de plus d'une phrase.
+- **Animation** : pas d'API propre aux schémas ; ce sont des transitions et animations CSS. Le module les récupère avec `element.getAnimations({ subtree: true })` (Web Animations), attend leurs promesses `finished`, et les met en pause avec `Animation.pause()` / `play()`. Les animations infinies (pulsation des marqueurs) sont ignorées. À l'arrêt, une animation en pause est menée à son état final (`finish()`).
+- **Machine à états** : `idle → playing (étape N) → [fin voix ET fin animation] → 300 ms → playing (étape N+1) … → idle`, avec `paused` à tout moment. Un compteur de génération invalide les rappels d'une lecture arrêtée (aucune étape ne repart en arrière-plan).
+
+### API
+
+```js
+HistoEcoute.attach({
+  kind: "bataille",                    // "bataille" | "personnage" | "lieu" : bouton [data-ecoute=kind]
+  count: 5,                            // nombre d'étapes
+  title: (i) => "…",                   // titre de l'étape i (annonce aria-live)
+  current: () => 0,                    // étape courante (point de départ)
+  go: (i, animate) => {},              // affiche l'étape i
+  scope: (i) => element,               // conteneur dont les [data-speak] sont lus
+  animRoots: () => [element],          // éléments dont on attend les animations
+  onStart: () => {}, onFinish: () => {} // facultatifs
+});
+HistoEcoute.story("personnage", storyElement); // adaptateur prêt à l'emploi pour un récit en liste (.pe-step)
+HistoEcoute.start(); .pause(); .resume(); .stop(); .state(); .step(); .kind(); .count();
+```
+
+Le bouton est dans le HTML statique de chaque fiche (`<span class="ecoute-ctl" data-ecoute="…">`), pour ne provoquer aucun décalage de mise en page. `audio.js` accepte pour cela des options dans `HistoAudio.play(scope, { ctl: false, onEnd, onError, onAbort })`.
+
+### Limites
+
+- L'écoute réelle (durée des voix, événements de fin et de mot sur Chrome Android) n'est pas testable ici : le Chromium des tests n'a aucune voix et les tests utilisent une synthèse simulée. À vérifier sur un téléphone (MANQUES.md, A21).
+- Personnages et Lieux : choisir l'étape de départ se fait en touchant l'étape ; au clavier, on peut arrêter (Échap) mais pas choisir une étape (MANQUES.md, A20).
+- La phrase d'introduction lue par le 🔊 d'un personnage ou d'un lieu (« Nom. Rôle. ») n'est pas lue par « Écouter tout », qui commence à l'étape 1.
 
 ## Contribuer : ajouter du contenu
 
@@ -639,10 +686,11 @@ node tests/frise.js        # frise : données, ouverture de chaque fiche, filtre
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
 node tests/parcours.js     # audit : focus des fiches au clavier, injection HTML, 320-1920 px, mémoire sur 2 tours
-node tests/a11y.js         # V2.2 : axe-core sur 35 écrans + 5 états du Défi + 2 du mode Au hasard × 2 thèmes, nom accessible = texte visible, main + h1, Échap, carte des batailles (axe-core : npm i -g axe-core)
+node tests/a11y.js         # V2.2 : axe-core sur 35 écrans + 5 états du Défi + 2 du mode Au hasard + 4 fiches en écoute continue × 2 thèmes, nom accessible = texte visible, main + h1, Échap, carte des batailles (axe-core : npm i -g axe-core)
 node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées), CLS de l'Accueil, scripts différés, cache des polices
 node tests/defi.js         # V3.2 : Défi : tirage, score, XP, série, retours, chronomètre (horloge simulée), révision, localStorage, clavier, Échap, sombre, audio
 node tests/hasard.js       # V4.1 : Au hasard : pool (5 sources), mélange, navigation, fenêtre du DOM, XP, série, quiz, Voir la fiche et retour, audio, sombre, axe-core
+node tests/audio-continu.js  # V4.2 : écoute continue : 82 fiches, lancement, enchaînement, synchro voix/animation, pause/reprise, arrêts, fin, 🔊, sans voix, mouvement réduit, axe-core
 ```
 
 Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` (deux sources indépendantes au moins).
@@ -667,7 +715,7 @@ Limites assumées de l'app ; le détail et les mesures sont dans [AUDIT.md](AUDI
 - **Liens non testables** : 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être vérifiés depuis l'environnement de test, dont le réseau les bloque. Ils fonctionnent depuis l'app.
 - **Navigateurs et appareils** : testé dans Chromium (Pixel 7 émulé) et sur un téléphone Android. **iOS / Safari et Firefox ne sont pas testés.** L'écran de démarrage iOS n'est pas fourni.
 - **Lecteurs d'écran** : pas testé avec VoiceOver ni TalkBack. L'accessibilité est vérifiée par axe-core, au clavier et par l'arbre d'accessibilité de Chromium.
-- **Audio** : la voix dépend de la synthèse vocale installée sur l'appareil ; l'écoute réelle n'est vérifiée que sur Android.
+- **Audio** : la voix dépend de la synthèse vocale installée sur l'appareil ; l'écoute réelle n'est vérifiée que sur Android. L'écoute continue (V4.2) n'est testée qu'avec une synthèse simulée.
 - **Carte** : les tracés sont faits à la maille des départements actuels, donc approximatifs ; les infobulles se calculent à la date exacte.
 - **Schémas de bataille** : reconstitutions pédagogiques, pas à l'échelle.
 - **Logo** : « Swip » en ambre sur crème a un contraste de 1,83:1 ; un logotype est exempté par le WCAG.
@@ -681,6 +729,8 @@ index.html            écrans : accueil, flux, fin de session, sources, paramèt
 theme.css             toutes les couleurs : thème clair (:root) et sombre ([data-theme="dark"])
 theme.js              thème clair / sombre / auto (chargé avant les styles)
 audio.js              mode audio : synthèse vocale, bouton « Écouter », lecture automatique
+audio-continu.js      écoute continue des fiches à étapes (« Écouter tout »), synchronisée avec l'animation
+audio-continu.css     styles du bouton « Écouter tout » et de l'étape lue
 styles.css            styles (palette crème, accent ambre), sans couleur en dur
 app.js                logique : chargement, flux, XP, série, progression, sauvegarde
 map.js                onglet Carte : curseur, tracés, infobulles

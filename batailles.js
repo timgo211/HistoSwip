@@ -356,6 +356,17 @@ window.HistoBatailles = (() => {
       renderDetails(b);
       api.show("battle-screen");
       goStep(0, false);
+      // Écoute continue (V4.2) : « ▶️ Écouter tout » lit les étapes une à une, le schéma suit.
+      if (window.HistoEcoute) window.HistoEcoute.attach({
+        kind: "bataille",
+        count: b.steps.length,
+        title: (i) => b.steps[i].title,
+        current: () => cur.step,
+        go: (i, animate) => goStep(i, animate),
+        scope: () => $("#bat-step"),
+        animRoots: () => [$("#bat-tac"), $("#bat-step")],
+        onStart: stopAuto,
+      });
       // Comme les fiches Personnages et Lieux : le focus va sur le titre de la fiche (V2.2).
       $("#bat-name").focus({ preventScroll: true });
     });
@@ -561,9 +572,16 @@ window.HistoBatailles = (() => {
     clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 900);
   }
 
+  // Changement d'étape par l'utilisateur : arrête la lecture automatique et l'écoute continue.
+  function manual() {
+    stopAuto();
+    if (window.HistoEcoute) window.HistoEcoute.stop();
+  }
+
   // Lecture automatique : optionnelle, s'arrête à la dernière étape ou au premier geste.
   function startAuto() {
     stopAuto();
+    if (window.HistoEcoute) window.HistoEcoute.stop();
     $("#bat-auto").setAttribute("aria-pressed", "true");
     $("#bat-auto").textContent = "❚❚ Arrêter la lecture";
     cur.timer = setInterval(() => {
@@ -597,7 +615,7 @@ window.HistoBatailles = (() => {
   }
 
   function closeBattle() {
-    stopAuto();
+    manual();
     if (cur && cur.back) { cur.back(); return; }
     openBrowse();
   }
@@ -649,7 +667,7 @@ window.HistoBatailles = (() => {
       remember(); renderBrowse(); return;
     }
     const d = e.target.closest("#bat-dots [data-step]");
-    if (d) { stopAuto(); goStep(Number(d.dataset.step)); return; }
+    if (d) { manual(); goStep(Number(d.dataset.step)); return; }
     const pe = e.target.closest("[data-person]");
     if (pe) { stopAuto(); const id = cur.b.id, back = cur.back, from = cur.from; api.openPersonnage(pe.dataset.person, () => openBattle(id, { from, back })); return; }
     const li = e.target.closest("[data-lieu]");
@@ -658,8 +676,8 @@ window.HistoBatailles = (() => {
     if (r) { stopAuto(); api.openRegion(r.dataset.goregion); }
   });
   $("#bat-filter-reset").addEventListener("click", () => { ui.f = { epoque: [], type: [], result: [] }; remember(); renderBrowse(); });
-  $("#bat-prev").addEventListener("click", () => { stopAuto(); goStep(cur.step - 1); });
-  $("#bat-next").addEventListener("click", () => { stopAuto(); goStep(cur.step + 1); });
+  $("#bat-prev").addEventListener("click", () => { manual(); goStep(cur.step - 1); });
+  $("#bat-next").addEventListener("click", () => { manual(); goStep(cur.step + 1); });
   $("#bat-auto").addEventListener("click", () => (cur && cur.timer ? stopAuto() : startAuto()));
   $("#close-battle").addEventListener("click", closeBattle);
 
@@ -673,7 +691,7 @@ window.HistoBatailles = (() => {
         if (sx == null || !cur) return;
         const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
         sx = null;
-        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { stopAuto(); goStep(cur.step + (dx < 0 ? 1 : -1)); }
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { manual(); goStep(cur.step + (dx < 0 ? 1 : -1)); }
       });
     });
   })();

@@ -29,6 +29,7 @@
   <link rel="stylesheet" href="lieux.css">
   <link rel="stylesheet" href="defi.css">
   <link rel="stylesheet" href="hasard.css">
+  <link rel="stylesheet" href="audio-continu.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -297,6 +298,11 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
       <span class="bat-era" id="bat-era"></span>
+      <span class="ecoute-ctl" data-ecoute="bataille" data-state="idle">
+        <span class="ecoute-msg" hidden></span>
+        <button type="button" class="ecoute-btn" aria-label="Écouter tout le récit de la bataille"><span class="ecoute-ico" aria-hidden="true">▶️</span><span class="ecoute-txt">Écouter tout</span></button>
+        <span class="visually-hidden ecoute-live" role="status" aria-live="polite"></span>
+      </span>
     </div>
     <header class="bat-head" id="bat-head"></header>
     <figure class="bat-tac">
@@ -382,6 +388,11 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
       <span class="bat-era" id="pe-era"></span>
+      <span class="ecoute-ctl" data-ecoute="personnage" data-state="idle">
+        <span class="ecoute-msg" hidden></span>
+        <button type="button" class="ecoute-btn" aria-label="Écouter tout le récit du personnage"><span class="ecoute-ico" aria-hidden="true">▶️</span><span class="ecoute-txt">Écouter tout</span></button>
+        <span class="visually-hidden ecoute-live" role="status" aria-live="polite"></span>
+      </span>
     </div>
     <header class="pe-head" id="pe-head"></header>
     <article class="pe-story" id="pe-story" data-audio-scope aria-label="Récit"></article>
@@ -418,6 +429,11 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg>
       </button>
       <span class="bat-era" id="li-era"></span>
+      <span class="ecoute-ctl" data-ecoute="lieu" data-state="idle">
+        <span class="ecoute-msg" hidden></span>
+        <button type="button" class="ecoute-btn" aria-label="Écouter tout le récit du lieu"><span class="ecoute-ico" aria-hidden="true">▶️</span><span class="ecoute-txt">Écouter tout</span></button>
+        <span class="visually-hidden ecoute-live" role="status" aria-live="polite"></span>
+      </span>
     </div>
     <header class="li-head" id="li-head"></header>
     <article class="pe-story" id="li-story" data-audio-scope aria-label="Récit"></article>
@@ -485,6 +501,7 @@
 
   <script src="icons.js" defer></script>
   <script src="audio.js" defer></script>
+  <script src="audio-continu.js" defer></script>
   <script src="epoques.js" defer></script>
   <script src="map.js" defer></script>
   <script src="regions.js" defer></script>

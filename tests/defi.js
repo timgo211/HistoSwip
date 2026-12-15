@@ -28,7 +28,7 @@ ok(CFG.xp.bonneReponse === 5 && CFG.xp.rapide === 2 && CFG.xp.rapideSecondes ===
 ok(CFG.revision.parPartie === 3 && CFG.revision.sortieApres === 2 && CFG.revision.max === 100, 'defi-config.json : 3 révisions par partie, sortie après 2 réussites, 100 au plus');
 ok(!JSON.stringify(CFG).includes('"question"'), 'defi-config.json ne contient aucune question (pas de doublon des quiz)');
 const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-ok(['defi.js', 'defi.css', 'data/defi-config.json'].every((f) => sw.includes(`"${f}"`)) && sw.includes('"histoswip-v30"'), 'service worker : fichiers du Défi en cache, cache v30 (V4.1)');
+ok(['defi.js', 'defi.css', 'data/defi-config.json'].every((f) => sw.includes(`"${f}"`)) && Number((sw.match(/"histoswip-v(\d+)"/) || [])[1]) >= 29, 'service worker : fichiers du Défi en cache, cache v29 ou plus (v31 depuis V4.2)');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 ok(!/https?:\/\//.test(fs.readFileSync(path.join(root, 'defi.js'), 'utf8')), 'defi.js : aucune ressource externe');
 
