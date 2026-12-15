@@ -85,6 +85,20 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
 
+### V3.2 — Mode Défi (cache `histoswip-v29`)
+
+Nouveau mode de jeu, sans contenu nouveau : 10 questions chronométrées tirées des 531 quiz existants (84 Accueil, 447 Régions). Mesures du 15/12/2026 :
+
+| Contrôle | Résultat |
+|---|---|
+| Suites de tests | 10 sur 10 vertes, dont la nouvelle `tests/defi.js` (77 contrôles) |
+| axe-core | 0 violation sur 40 écrans (35 + 5 états du Défi : introduction, question, retour, confirmation de sortie, score) × 2 thèmes ; 755/755 noms accessibles commencent par le texte visible |
+| Lighthouse mobile (3 passages) | Performance 99, Accessibilité 96, Bonnes pratiques 100, SEO 100, CLS 0,0004 à chaque passage |
+| Tirage et rendu | 19 ms au pire sur 20 tirages (objectif < 100 ms) |
+| Textes | `tools/verif-textes.mjs origin/main` : 0 texte modifié ; SOURCES.md inchangé |
+
+Limites notées dans MANQUES.md : A13 (batailles sans quiz, non tirées), A14 (la lecture automatique prend sur le chronomètre), A15 (révision et historique propres au navigateur). Non testé : lecteurs d'écran réels, iOS / Safari, Firefox (limites générales ci-dessous).
+
 ### V3.3 — Divergences prioritaires (cache `histoswip-v28`)
 
 Six divergences traitées, dans l'ordre demandé : les deux de priorité haute (Struthof, sacre de Napoléon) et quatre divergences de dates. Une fiche n'est corrigée que si 2 sources indépendantes confirment la nouvelle valeur. Le détail des sources et des passages est dans `SOURCES.md` (« Lot V3.3 ») et dans `tools/sources/divergences-v33.mjs`.
