@@ -2002,9 +2002,11 @@
     },
     {
      "titre": "Du coup d'État au sacre",
-     "texte": "Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, il se sacre empereur à Notre-Dame.",
+     "texte": "Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, à Notre-Dame, il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête.",
      "sources": [
-      "wp"
+      "wp",
+      "v33-larousse-napoleon",
+      "v33-fn-sacre"
      ]
     },
     {
@@ -2030,6 +2032,14 @@
     "wp": {
      "label": "« Napoléon Ier », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier"
+    },
+    "v33-larousse-napoleon": {
+     "label": "« Napoléon Ier », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747"
+    },
+    "v33-fn-sacre": {
+     "label": "« Déroulement de la journée du Sacre de Napoléon, 11 frimaire an XIII (2 décembre 1804) », Fondation Napoléon (napoleon.org)",
+     "url": "https://www.napoleon.org/histoire-des-2-empires/chronologies/deroulement-de-la-journee-du-sacre-de-napoleon-11-frimaire-an-xiii-2-decembre-1804/"
     }
    },
    "bibliographie": [

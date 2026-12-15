@@ -85,6 +85,26 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
 
+### V3.3 — Divergences prioritaires (cache `histoswip-v28`)
+
+Six divergences traitées, dans l'ordre demandé : les deux de priorité haute (Struthof, sacre de Napoléon) et quatre divergences de dates. Une fiche n'est corrigée que si 2 sources indépendantes confirment la nouvelle valeur. Le détail des sources et des passages est dans `SOURCES.md` (« Lot V3.3 ») et dans `tools/sources/divergences-v33.mjs`.
+
+| Id | Divergence | Verdict | Sources décisives | Changement |
+|---|---|---|---|---|
+| D20 | Struthof : 17 000 morts (carte ges-9) ou 22 000 (Larousse) | acceptée, pas de consensus | 17 000 : CERD (struthof.fr) et ministère des Armées (même ministère) ; 19 000 à 20 000 : USHMM ; plus de 22 000 : Archives d'Alsace, Larousse | aucun |
+| D1 | Napoléon : « il se sacre empereur » | corrigée | sacre par Pie VII : Larousse, Hérodote ; couronne posée par Napoléon : Fondation Napoléon, World History Encyclopedia | étape 3 de la fiche Personnages : « il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête » ; Larousse et Fondation Napoléon ajoutées aux sources de l'étape, Wikipédia gardée |
+| D23 | Rance : 1966 ou 1967 | acceptée, pas de consensus | inauguration du 26 novembre 1966 : Inventaire général, EDF ; mise en service : 1966 (EDF), 1967 (Larousse), progressive de fin 1967 à 1968 (Inventaire) | aucun |
+| D22 | Cosquer : entrée trouvée en 1985 ou « inventée en 1991 » | maintenue (fiche confirmée) | 1985 : ministère de la Culture, Parc national des Calanques ; 1991 = déclaration (DRAC) | aucun |
+| D27 | Capitole : construction commencée en 1190 | corrigée | 1190 = début des achats d'immeubles et de terrains pour la maison commune : Inventaire général (POP), Ville de Toulouse | carte d31-3 : « En 1190 débutent à Toulouse les achats d'immeubles et de terrains pour constituer la maison commune, le futur Capitole. » ; source : notice de l'Inventaire (avant : Wikipédia) |
+| D10 | Mont-Saint-Michel : 708 ou 710 | maintenue (fiche confirmée) | 708 : Universalis, World History Encyclopedia | aucun (carte nor-1 et fiche Lieux) |
+
+Bilan : **2 corrigées, 2 maintenues, 2 acceptées sans consensus**, 0 en suspens. Aucune divergence ajoutée au-delà des 6 demandées : les autres (Vercingétorix, Mitterrand, Chambord, etc.) sont de priorité moyenne ou basse, et Tautavel avait été tranché par Tim le 14/12. Frise : aucun événement touché (le résumé de Napoléon et les cartes de la frise ne changent pas). `node tools/verif-textes.mjs origin/main` : 2 textes modifiés, tous deux tracés, aucun autre.
+
+#### Divergences tranchées en faveur de la fiche
+
+- **Grotte Cosquer (D22)** : entrée trouvée en 1985 (ministère de la Culture : « En 1985, le plongeur professionnel Henri Cosquer découvre à 37 mètres sous l'eau l'entrée d'une galerie » ; Parc national des Calanques : « il découvre en 1985, près du cap Morgiou, la célèbre grotte »). Le « 1991 » de Larousse est la date de la déclaration.
+- **Mont-Saint-Michel (D10)** : 708 (Universalis : « en 708, une apparition de l'archange Michel décida l'évêque d'Avranches à construire une église » ; World History Encyclopedia : « La date de fondation du Mont-Saint-Michel - 708 »). Carte nor-1 et fiche Lieux maintenues.
+
 ### V3.1c — Sources académiques ciblées de l'onglet Régions (cache `histoswip-v27`)
 
 95 cartes ciblées sur 865 (13 premières cartes de région, 12 chefs-lieux, 65 événements de portée nationale, 5 cartes structurantes), comparées à l'Encyclopédie Larousse (partie en accès libre) avec la règle des 100 % : une carte ne change de source que si la page contient tous ses faits. Aucun texte modifié.
@@ -176,7 +196,7 @@ Résultat : **0 corrigée**, **14 maintenues** (fiche confirmée par une source 
 
 #### V3.3 — Divergences non tranchées
 
-> ⚠️ À TRANCHER (V3.3) : textes inchangés ; une correction demande 2 sources indépendantes.
+> ⚠️ À TRANCHER (V3.3) : textes inchangés ; une correction demande 2 sources indépendantes. **Mise à jour V3.3 (15/12)** : Napoléon et Capitole corrigés, Mont-Saint-Michel et Cosquer confirmés, Struthof et Rance sans consensus (tableau « V3.3 — Divergences prioritaires » ci-dessus) ; les autres restent à trancher.
 > - **Vercingétorix** (Personnages) : Naissance : « vers 72 » pour Larousse et Universalis (« VERCINGÉTORIX (env. 72-46 av. J.-C.) », « Né vers ~ 72 ») ; « vers 82 » pour Wikipédia (date « retenue par convention », naissance « autour de -80 » d'après Goudineau) et World History Encyclopedia (« 82-46 av. J.-C. »). Date estimée, déjà signalée sur la fiche. Gergovie au printemps : Universalis (« au printemps de 52 avant J.-C. ») confirme la fiche. Six ans de captivité : Larousse seule diverge.
 > - **Aliénor d'Aquitaine** (Personnages) : Wikipédia elle-même donne « le 31 mars ou le 1er avril 1204 » : les deux dates sont citables (avis de Tim). « Seize ans » (Larousse) et « une quinzaine d'années » (fiche) : Larousse seule.
 > - **Napoléon Bonaparte** (Personnages) : Larousse : « sacré par le pape Pie VII à Notre-Dame » ; Fondation Napoléon : le couple « est conduit devant l'autel pour recevoir les onctions » puis Napoléon « se saisit de la couronne […] et la pose sur sa tête ». La formule de la fiche « il se sacre empereur » mêle sacre (onction par le pape) et couronnement : reformulation à étudier en V3.3.

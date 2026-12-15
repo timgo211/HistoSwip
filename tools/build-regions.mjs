@@ -12,6 +12,7 @@ const dir = path.join(root, "tools/regions");
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const main = read("data/main.json");
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
+const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 const map = read("data/map.json");
 const geo = read("data/map-geo.json");
 
@@ -22,6 +23,12 @@ for (const line of fs.readFileSync(path.join(dir, "urls.txt"), "utf8").split("\n
   if (!line.trim() || line.startsWith("#")) continue;
   const [key, label, slug] = line.split("|");
   sources[key] = wiki(label, slug);
+}
+
+// Lot V3.3 : sources des cartes corrigées (tools/sources/divergences-v33.mjs).
+for (const c of v33.corrections.filter((x) => x.ou.startsWith("regions:"))) {
+  const { label, url } = v33.sources[c.source.apres];
+  sources[c.source.apres] = { label, url };
 }
 
 const lots = fs.readdirSync(dir).filter((f) => /^lot.*\.mjs$/.test(f)).sort();
@@ -63,6 +70,10 @@ for (const id of cibles) {
 }
 for (const id of [...Object.keys(v31c.remplacees), ...Object.keys(v31c.conservees)])
   if (!cibles.includes(id)) v31cErr.push(`V3.1c : décision pour une carte non ciblée ${id}`);
+for (const c of v33.corrections.filter((x) => x.ou.startsWith("regions:"))) {
+  const card = allCards.get(c.ou.slice(8));
+  if (!card || card[c.champ] !== c.apres || card.source !== c.source.apres) v31cErr.push(`V3.3 : carte ${c.ou} différente du texte corrigé ou de sa source`);
+}
 if (v31cErr.length) { console.error(v31cErr.join("\n")); process.exit(1); }
 
 const usedMain = {};

@@ -545,6 +545,8 @@ node tests/a11y.js         # V2.2 : axe-core sur 35 écrans × 2 thèmes, nom ac
 node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées), CLS de l'Accueil, scripts différés, cache des polices
 ```
 
+Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` (deux sources indépendantes au moins).
+
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
 
 ## Suivi des manques

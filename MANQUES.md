@@ -1,16 +1,17 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 15/12/2026, lot V3.1c, cache v27)**
+**Résumé (mis à jour le 15/12/2026, lot V3.3, cache v28)**
 
 - **73 éléments suivis** : 5 priorité haute, 27 moyenne, 41 basse.
-- Statuts : 56 à faire, 0 en cours, 17 acceptés tels quels.
+- Statuts : 50 à faire, 0 en cours, 4 résolus, 19 acceptés tels quels.
 - Plus gros poste : les cartes et fiches encore sourcées par Wikipédia seule (section 4), dont 770 cartes Régions jamais analysées.
-- Les textes ne changent qu'avec 2 sources indépendantes : les divergences (section 2) attendent la V3.3.
-- **Prochaine étape recommandée** : V3.3, trancher les divergences de priorité haute (Struthof, sacre de Napoléon), puis V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
+- Les textes ne changent qu'avec 2 sources indépendantes : les autres divergences (section 2) restent à trancher.
+- V3.3 : 6 divergences traitées (2 corrigées, 2 fiches confirmées, 2 sans consensus).
+- **Prochaine étape recommandée** : V3.2 (mode Défi), puis V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
 <!-- resume:end -->
 
-Ce fichier liste tout ce qui manque, reste incertain ou a été reporté dans HistoSwip. Il est mis à jour à chaque pull request (voir README, « Suivi des manques »). Chaque élément a un identifiant, une description, le ou les onglets concernés, une priorité (**haute**, **moyenne**, **basse**) et un statut (**à faire**, **en cours**, **accepté tel quel**). Les détails et les sources sont dans [SOURCES.md](SOURCES.md) et [AUDIT.md](AUDIT.md).
+Ce fichier liste tout ce qui manque, reste incertain ou a été reporté dans HistoSwip. Il est mis à jour à chaque pull request (voir README, « Suivi des manques »). Chaque élément a un identifiant, une description, le ou les onglets concernés, une priorité (**haute**, **moyenne**, **basse**) et un statut (**à faire**, **en cours**, **résolu** avec la nature de la résolution, **accepté tel quel**). Les détails et les sources sont dans [SOURCES.md](SOURCES.md) et [AUDIT.md](AUDIT.md).
 
 ## 1. Cases vides
 
@@ -33,7 +34,7 @@ Une carte ou une fiche n'est corrigée que si 2 sources indépendantes confirmen
 
 | Id | Description | Onglet(s) | Priorité | Statut |
 |---|---|---|---|---|
-| D1 | Napoléon Bonaparte : « il se sacre empereur » mêle sacre (onction par Pie VII) et couronnement (Larousse, Fondation Napoléon) : reformulation à étudier. | Personnages | haute | à faire |
+| D1 | Napoléon Bonaparte : « il se sacre empereur » mêle sacre (onction par Pie VII) et couronnement. **V3.3 : corrigé** en « il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête » (Larousse, Hérodote, Fondation Napoléon, World History Encyclopedia). | Personnages | haute | résolu (correction appliquée) |
 | D2 | Vercingétorix : naissance « vers 72 » (Larousse, Universalis) ou « vers 82 » (Wikipédia, World History Encyclopedia) ; six ans de captivité (Larousse seule). | Personnages | moyenne | à faire |
 | D3 | Aliénor d'Aquitaine : mort le 31 mars ou le 1er avril 1204 (les deux citables) ; « seize ans » (Larousse) ou « une quinzaine d'années » (fiche). | Personnages | basse | à faire |
 | D4 | François Mitterrand : onze fois ministre (Wikipédia) ou dix (Larousse) sous la IVe République ; aucune seconde source ne départage. | Personnages | moyenne | à faire |
@@ -42,7 +43,7 @@ Une carte ou une fiche n'est corrigée que si 2 sources indépendantes confirmen
 | D7 | Mémorial de Verdun : initiative de Genevoix (fiche) ou de la fédération « Ceux de Verdun » (site du Mémorial). | Lieux | moyenne | à faire |
 | D8 | Mémorial de la Shoah : nom de 1956 (« Mémorial » ou « Tombeau » du martyr juif inconnu). | Lieux | basse | à faire |
 | D9 | Familistère de Guise : achèvement en 1884 (fiche) ou Palais social de 1859 à 1879 (Inventaire général). | Lieux | basse | à faire |
-| D10 | Mont-Saint-Michel : apparition à Aubert en 708 (fiche, « selon la tradition », et carte Régions nor-1) ou 710 (Larousse). | Lieux, Régions | moyenne | à faire |
+| D10 | Mont-Saint-Michel : apparition à Aubert en 708 (carte nor-1 et fiche Lieux, « selon la tradition ») ou 710 (Larousse). **V3.3 : 708 confirmé** par Universalis et World History Encyclopedia. | Lieux, Régions | moyenne | résolu (fiche confirmée) |
 | D11 | Saint-Sernin de Toulouse : début du chantier vers 1080 (fiche) ou dès 1070 (Universalis). | Lieux | basse | à faire |
 | D12 | Opéra Garnier : reprise du chantier en 1873 (fiche) ou en 1872 (Opéra national de Paris). | Lieux | basse | à faire |
 | D13 | Chambord : achèvement sous Louis XIV (fiche) ou sous Henri II (Universalis). | Lieux | moyenne | à faire |
@@ -52,14 +53,14 @@ Une carte ou une fiche n'est corrigée que si 2 sources indépendantes confirmen
 | D17 | Théâtre antique de Lyon : « entièrement dégagé et restauré » (fiche) ou « partiellement reconstruit » (Lugdunum). | Lieux | basse | à faire |
 | D18 | Sacré-Cœur : première pierre en 1875 (fiche) ou travaux commencés en 1876 (diocèse de Paris). | Lieux | basse | à faire |
 | D19 | Chartres : vitraux « environ 2 600 m² » (fiche) ou « plus de 2 000 m² » (Larousse) : compatible, chiffre à sourcer. | Lieux | basse | à faire |
-| D20 | Struthof : environ 17 000 morts (carte ges-9) ou 22 000 (Larousse). Écart important. | Régions | haute | à faire |
+| D20 | Struthof : environ 17 000 morts (carte ges-9) ou 22 000 (Larousse). **V3.3 : pas de consensus** : 17 000 (mémorial CERD, ministère des Armées), 19 000 à 20 000 (USHMM), plus de 22 000 (Archives d'Alsace, Larousse). Carte inchangée. | Régions | haute | accepté tel quel (pas de consensus) |
 | D21 | Tautavel : crâne de 450 000 ans (carte occ-1, choix validé par Tim le 14/12) ou niveau « de plus de 300 000 ans » (Larousse). | Régions | moyenne | à faire |
-| D22 | Grotte Cosquer : entrée trouvée en 1985 (carte pac-1) ou « inventée en 1991 » (Larousse ; 1991 est la déclaration officielle). | Régions | basse | à faire |
-| D23 | Usine marémotrice de la Rance : 1966 (carte bre-7) ou 1967 (Larousse). | Régions | basse | à faire |
+| D22 | Grotte Cosquer : entrée trouvée en 1985 (carte pac-1) ou « inventée en 1991 » (Larousse). **V3.3 : 1985 confirmé** (ministère de la Culture, Parc national des Calanques) ; 1991 est la déclaration. | Régions | basse | résolu (fiche confirmée) |
+| D23 | Usine marémotrice de la Rance : 1966 (carte bre-7) ou 1967 (Larousse). **V3.3 : pas de consensus** : inauguration le 26 novembre 1966 confirmée (Inventaire, EDF), mais mise en service 1966 (EDF), 1967 (Larousse) ou progressive de fin 1967 à 1968 (Inventaire). Carte inchangée. | Régions | basse | accepté tel quel (pas de consensus) |
 | D24 | Paix de Nimègue : 1678 (carte bfc-7) ou « 1678-1679 » (Larousse, qui compte tous les traités). | Régions | basse | à faire |
 | D25 | Notre-Dame de Paris : chantier « lancé en 1163 » (carte idf-4) ; Larousse met la première pierre au conditionnel (« aurait été posée en 1163 »). | Régions | basse | à faire |
 | D26 | Siège de La Rochelle : digue pour affamer la ville (carte naq-6) ou contre les vaisseaux anglais (Larousse, « Richelieu »). Les deux rôles sont compatibles ; à préciser. | Régions | basse | à faire |
-| D27 | Capitole de Toulouse : construction commencée en 1190 (carte d31-3) ou « début du XIIIe s. » (Larousse, « Toulouse »). | Régions | basse | à faire |
+| D27 | Capitole de Toulouse : « construction » commencée en 1190 (carte d31-3) ou édifice érigé « début du XIIIe s. » (Larousse). **V3.3 : corrigé** : 1190 est le début des achats d'immeubles et de terrains pour la maison commune (Inventaire général, Ville de Toulouse). | Régions | basse | résolu (correction appliquée) |
 
 ## 3. Sources inaccessibles
 
@@ -89,7 +90,7 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | W3 | Frise : 139 événements sur 178 reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche. | Frise | basse | accepté tel quel |
 | W4 | Personnages : 30 fiches sur 31 restées sur Wikipédia (SOURCES.md, bilan V3.1b). | Personnages | moyenne | à faire |
 | W5 | Lieux de mémoire : 31 fiches sur 31 restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite). | Lieux | moyenne | à faire |
-| W6 | Régions, cartes ciblées par la V3.1c : 85 sur 95 restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »). | Régions | moyenne | à faire |
+| W6 | Régions, cartes ciblées par la V3.1c : 84 sur 95 restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »). | Régions | moyenne | à faire |
 | W7 | Régions, cartes non analysées : 725 sur 865 restées sur Wikipédia, à traiter en V3.1d (voir A5). | Régions | moyenne | à faire |
 <!-- wp:end -->
 

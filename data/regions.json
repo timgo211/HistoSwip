@@ -1176,6 +1176,10 @@
    "label": "« édit de Nantes », Encyclopédie Larousse",
    "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720"
   },
+  "v33-pop-capitole": {
+   "label": "Notice IA31133207, « Hôtel de ville appelé Capitole », Inventaire général (POP, ministère de la Culture)",
+   "url": "https://pop.culture.gouv.fr/notice/merimee/IA31133207"
+  },
   "valencay": {
    "label": "« Château de Valençay », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Valen%C3%A7ay"
@@ -9642,8 +9646,8 @@
        "icon": "palace",
        "date": "1190",
        "title": "Le futur Capitole",
-       "text": "En 1190 débute à Toulouse la construction du futur Capitole.",
-       "source": "hToulouse"
+       "text": "En 1190 débutent à Toulouse les achats d'immeubles et de terrains pour constituer la maison commune, le futur Capitole.",
+       "source": "v33-pop-capitole"
       },
       {
        "type": "recit",

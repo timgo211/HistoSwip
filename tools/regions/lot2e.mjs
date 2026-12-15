@@ -69,7 +69,7 @@ export const depts = {
   R("d31-8", "bell", "250", "Saint Saturnin", "En 250, saint Saturnin, premier évêque de Toulouse, subit le martyre.", "hToulouse"),
   R("d31-1", "crown", "9 juillet 455", "Un empereur proclamé à Toulouse", "Le 9 juillet 455, Avitus est proclamé empereur romain d'Occident à Tolosa.", "hToulouse"),
   Q("d31-2", "sword", "Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ?", ["Eudes", "Charles Martel", "Pépin le Bref", "Hunald"], 0, "En 721, le duc Eudes repousse l'armée arabe lors du siège de Toulouse.", "hToulouse"),
-  R("d31-3", "palace", "1190", "Le futur Capitole", "En 1190 débute à Toulouse la construction du futur Capitole.", "hToulouse"),
+  R("d31-3", "palace", "1190", "Le futur Capitole", "En 1190 débutent à Toulouse les achats d'immeubles et de terrains pour constituer la maison commune, le futur Capitole.", "v33-pop-capitole"),
   R("d31-9", "sword", "1209", "La croisade des Albigeois", "La croisade des Albigeois commence en 1209, après le meurtre du légat du pape Pierre de Castelnau.", "hToulouse"),
   Q("d31-10", "tower", "Qui échoue en 1211 dans un premier siège de Toulouse ?", ["Simon de Montfort", "Philippe Auguste", "Raymond VI", "Louis VIII"], 0, "En 1211, le premier siège de Toulouse par Simon de Montfort échoue.", "hToulouse"),
   Q("d31-11", "scale", "Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ?", ["Grégoire IX", "Innocent III", "Jean XXII", "Boniface VIII"], 0, "En 1233-1234, des tribunaux d'Inquisition sont installés par le pape Grégoire IX.", "hToulouse"),

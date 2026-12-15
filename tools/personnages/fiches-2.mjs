@@ -315,7 +315,7 @@ export default [
     etapes: [
       ["Ajaccio et Brienne", "Napoléon Bonaparte naît le 15 août 1769 à Ajaccio, en Corse, un an après le rattachement de l'île à la France. Boursier du roi, il étudie à l'école militaire de Brienne puis à Paris, et devient officier d'artillerie.", ["wp", "ref1"]],
       ["Le général de la Révolution", "Remarqué au siège de Toulon en 1793, il commande l'armée d'Italie en 1796-1797 et y remporte une série de victoires. Il mène ensuite l'expédition d'Égypte (1798-1799).", ["wp", "ref1"]],
-      ["Du coup d'État au sacre", "Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, il se sacre empereur à Notre-Dame.", ["wp", "ref1"]],
+      ["Du coup d'État au sacre", "Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, à Notre-Dame, il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête.", ["wp", "v33-larousse-napoleon", "v33-fn-sacre", "ref1"]],
       ["Le maître de l'Europe", "Vainqueur à Austerlitz (1805) et à Iéna (1806), il domine le continent. Mais la guerre d'Espagne et la campagne de Russie de 1812 épuisent son armée. Il abdique en 1814 et part pour l'île d'Elbe.", ["wp", "ref1"]],
       ["Waterloo et Sainte-Hélène", "Revenu au pouvoir en 1815 pour les Cent-Jours, il est battu à Waterloo le 18 juin. Exilé à Sainte-Hélène, il y meurt le 5 mai 1821. Ses cendres sont ramenées aux Invalides en 1840.", ["wp", "ref1"]],
     ],
