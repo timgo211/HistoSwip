@@ -85,6 +85,23 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
 
+### V3.3-suite — Divergences tranchées (cache `histoswip-v32`)
+
+Douze divergences reprises à partir d'une recherche transmise par Tim ; chaque source proposée a été lue avant d'agir. Détail, passages et liens : SOURCES.md (« Bilan V3.3-suite ») et `tools/sources/divergences-v33-suite.mjs`.
+
+| Item | Décision | Sources lues | Texte modifié |
+|---|---|---|---|
+| D4 Mitterrand | fiche confirmée (onze) | INA (Serge Berstein), Assemblée nationale | non |
+| D8 Mémorial de la Shoah | corrigée | EHNE, dossier de presse du Mémorial de la Shoah | oui : « Tombeau du martyr juif inconnu » en 1956, Mémorial en 1974 |
+| D7 Mémorial de Verdun | corrigée | Mémorial de Verdun, URCAUE Lorraine | oui : initiative de « Ceux de Verdun », rejointe en 1959 par le CNSV |
+| D26 La Rochelle | corrigée | Larousse, Hérodote | oui : digue qui ferme le port aux navires anglais (le rôle contre les sorties n'est dans aucune page lue) |
+| D24 Nimègue | fiche confirmée (1678) | Hérodote, texte du traité (Digithèque MJP) | non : la Franche-Comté est cédée par le traité du 17 septembre 1678 |
+| D23 Rance | corrigée | Inventaire général, EDF (lus en V3.3) | oui : inaugurée le 26 novembre 1966, date de mise en service retirée |
+| D22 Cosquer | corrigée | ministère de la Culture, Parc national des Calanques (lus en V3.3) | oui : déclaration de 1991 ajoutée |
+| D20, D2, D3, D9, D25 | divergences documentées | sources déjà lues (V3.1b à V3.3) | non |
+
+Contrôles : 12 suites vertes ; axe-core 0 violation sur 46 écrans × 2 thèmes ; Lighthouse 13 mobile 98 / 96 / 100 / 100, CLS 0 à 0,0004 sur 3 passages ; `tools/verif-textes.mjs origin/main` : 8 textes modifiés (6 dans les données, 2 recopiés par la frise), tous tracés à 2 sources.
+
 ### V4.2 — Écoute continue des fiches (cache `histoswip-v31`)
 
 Nouvelle fonction, sans contenu nouveau : bouton « ▶️ Écouter tout » sur les 82 fiches à étapes (20 batailles, 31 personnages, 31 lieux), lecture enchaînée des étapes synchronisée avec l'animation (voir README, « Écoute continue »). Mesures du 15/12/2026 :

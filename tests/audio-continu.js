@@ -31,7 +31,7 @@ const LIEUX = JSON.parse(read('data/lieux.json')).lieux;
 /* ---------- 1. Fichiers ---------- */
 const sw = read('sw.js');
 const html = read('index.html');
-ok(['audio-continu.js', 'audio-continu.css'].every((f) => sw.includes(`"${f}"`)) && sw.includes('"histoswip-v31"'), 'service worker : audio-continu.js et .css en cache, cache v31');
+ok(['audio-continu.js', 'audio-continu.css'].every((f) => sw.includes(`"${f}"`)) && Number((sw.match(/"histoswip-v(\d+)"/) || [])[1]) >= 31, 'service worker : audio-continu.js et .css en cache, cache ≥ v31');
 ok(['bataille', 'personnage', 'lieu'].every((k) => html.includes(`data-ecoute="${k}"`)), 'index.html : bouton « Écouter tout » dans les 3 fiches (HTML statique, pas de décalage)');
 ok(/<script src="audio\.js" defer><\/script>\s*<script src="audio-continu\.js" defer>/.test(html), 'audio-continu.js chargé juste après audio.js');
 ok(!/speechSynthesis/.test(read('audio-continu.js').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '')), 'audio-continu.js n\'appelle pas speechSynthesis : la voix passe par audio.js');

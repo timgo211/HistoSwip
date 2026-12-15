@@ -693,7 +693,7 @@ node tests/hasard.js       # V4.1 : Au hasard : pool (5 sources), mélange, navi
 node tests/audio-continu.js  # V4.2 : écoute continue : 82 fiches, lancement, enchaînement, synchro voix/animation, pause/reprise, arrêts, fin, 🔊, sans voix, mouvement réduit, axe-core
 ```
 
-Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` (deux sources indépendantes au moins).
+Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` ou `divergences-v33-suite.mjs` (deux sources indépendantes au moins).
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
 

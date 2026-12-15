@@ -306,7 +306,7 @@ export default [
     etapes: [
       ["La bataille de 1916", "Du 21 février au 19 décembre 1916, les armées allemande et française s'affrontent autour de Verdun. La bataille fait plus de 300 000 morts et disparus, et environ 700 000 victimes au total.", ["wp", "ref1"]],
       ["Un village rayé de la carte", "Fleury-devant-Douaumont, au cœur des combats, est entièrement détruit. Comme huit autres villages de la zone rouge, il n'est jamais reconstruit et reste une commune « morte pour la France ».", ["wp"]],
-      ["Le mémorial des anciens combattants", "À l'initiative de l'écrivain Maurice Genevoix, ancien combattant, le Comité national du souvenir de Verdun construit un mémorial sur l'emplacement de la gare de Fleury. Il est inauguré en 1967.", ["wp"]],
+      ["Le mémorial des anciens combattants", "À l'initiative de la fédération d'anciens combattants « Ceux de Verdun », rejointe en 1959 par le Comité national du souvenir de Verdun que préside l'écrivain Maurice Genevoix, un mémorial est construit sur l'emplacement de la gare de Fleury. Il est inauguré en 1967.", ["wp"]],
       ["Les lieux du souvenir", "Le mémorial s'inscrit dans un champ de bataille de mémoire : l'ossuaire de Douaumont (1932), qui abrite les restes d'environ 130 000 soldats non identifiés, et la nécropole voisine. En 1984, François Mitterrand et Helmut Kohl s'y tiennent la main.", ["wp"]],
       ["Un musée d'histoire", "Rénové et agrandi, le mémorial rouvre le 21 février 2016, cent ans après le début de la bataille. Il présente le point de vue des soldats des deux camps.", ["wp"]],
     ],
@@ -331,7 +331,7 @@ export default [
     resume: "Au cœur du Marais, le Mémorial de la Shoah réunit un lieu de recueillement, le mur des Noms des 76 000 Juifs déportés de France, et un centre d'archives créé dès 1943 dans la clandestinité.",
     etapes: [
       ["Des archives dans la clandestinité", "En 1943, à Grenoble, Isaac Schneersohn fonde clandestinement le Centre de documentation juive contemporaine (CDJC) pour rassembler les preuves de la persécution des Juifs.", ["wp", "ref1"]],
-      ["Le Mémorial du martyr juif inconnu", "En 1956, le Mémorial du martyr juif inconnu est inauguré rue Geoffroy-l'Asnier, à Paris. Il abrite une crypte et accueille les archives du CDJC.", ["wp"]],
+      ["Le Tombeau du martyr juif inconnu", "En 1956, le Tombeau du martyr juif inconnu est inauguré rue Geoffroy-l'Asnier, à Paris ; il devient le Mémorial du martyr juif inconnu en 1974. Il abrite une crypte et accueille les archives du CDJC.", ["wp"]],
       ["Le mur des Noms", "Le 25 janvier 2005, le président Jacques Chirac inaugure le Mémorial de la Shoah, agrandi. Le mur des Noms porte les noms d'environ 76 000 Juifs déportés de France, dont 11 000 enfants. Le mur des Justes honore ceux qui en ont sauvé.", ["wp"]],
       ["Transmettre", "Le Mémorial accueille expositions, ateliers pour les scolaires et formations d'enseignants. En 2012, il ouvre un second site à Drancy, face à la cité de la Muette, ancien camp d'internement.", ["wp"]],
       ["Le rôle de Simone Veil", "Simone Veil, rescapée d'Auschwitz-Birkenau, préside de 2000 à 2007 la Fondation pour la mémoire de la Shoah, qui soutient le Mémorial.", ["wp"]],

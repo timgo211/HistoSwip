@@ -24,6 +24,7 @@ import f2 from "./lieux/fiches-2.mjs";
 import photos from "./lieux/photos.mjs";
 import legendes from "./lieux/legendes.mjs";
 import * as v31bs from "./sources/lieux-v31b-suite.mjs";
+import * as v33s from "./sources/divergences-v33-suite.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -116,6 +117,18 @@ const out = fiches.map((l, order) => {
     (src || []).forEach((k) => { if (!sources[k]) fail(l.id, `étape ${i + 1} : source inconnue ${k}`); });
     return { titre, texte, sources: src };
   });
+  // Lot V3.3-suite : étapes corrigées (tools/sources/divergences-v33-suite.mjs). Le texte doit
+  // être exactement le texte corrigé ; les sources qui le confirment s'ajoutent à l'étape.
+  for (const c of v33s.corrections.filter((x) => x.ou === `lieux:${l.id}`)) {
+    const m = c.champ.match(/^etapes\[(\d+)\]\.(titre|texte)$/);
+    const e = m && etapes[Number(m[1])];
+    if (!e || e[m[2]] !== c.apres) { fail(l.id, `V3.3-suite : ${c.champ} différent du texte corrigé`); continue; }
+    c.sourcesAjoutees.forEach((k) => {
+      if (!v33s.sources[k]) fail(l.id, `V3.3-suite : source inconnue ${k}`);
+      sources[k] = { ...v33s.sources[k] };
+      if (!e.sources.includes(k)) e.sources = [...e.sources, k];
+    });
+  }
   // Décision de Tim (V3.1b-suite) : les ouvrages de `refs` n'ont pas été consultés ; ils ne
   // sont plus des sources d'étape mais une bibliographie indicative, affichée à part
   // (« Pour aller plus loin »).

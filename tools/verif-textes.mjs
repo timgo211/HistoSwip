@@ -1,5 +1,6 @@
 // Vérifie qu'aucun texte affiché n'a changé par rapport à une révision git, sauf les
-// corrections tracées dans tools/sources/divergences-v33.mjs (chacune appuyée sur 2 sources).
+// corrections tracées dans tools/sources/divergences-v33.mjs et divergences-v33-suite.mjs
+// (chacune appuyée sur 2 sources).
 // Usage : node tools/verif-textes.mjs [réf]   (réf par défaut : origin/main)
 // Compare toutes les chaînes de data/main.json, regions.json, personnages.json, lieux.json,
 // batailles.json et frise.json, hors champs de source (label, url, source, sources…).
@@ -8,6 +9,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import * as v33 from "./sources/divergences-v33.mjs";
+import * as v33s from "./sources/divergences-v33-suite.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ref = process.argv[2] || "origin/main";
@@ -22,8 +24,8 @@ function flat(x, p = "", out = {}) {
   return out;
 }
 
-const allowed = new Map(v33.corrections.map((c) => [c.avant, c]));
-const decided = new Map(v33.decisions.map((d) => [d.id, d]));
+const allowed = new Map([...v33.corrections, ...v33s.corrections].map((c) => [c.avant, c]));
+const decided = new Map([...v33.decisions, ...v33s.decisions].map((d) => [d.id, d]));
 const changes = [], errors = [];
 for (const f of FILES) {
   const before = flat(JSON.parse(execFileSync("git", ["show", `${ref}:${f}`], { cwd: root, encoding: "utf8", maxBuffer: 64 << 20 })));

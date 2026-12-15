@@ -13,6 +13,7 @@ const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const main = read("data/main.json");
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
 const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
+const v33s = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33-suite.mjs")));
 const map = read("data/map.json");
 const geo = read("data/map-geo.json");
 
@@ -73,6 +74,11 @@ for (const id of [...Object.keys(v31c.remplacees), ...Object.keys(v31c.conservee
 for (const c of v33.corrections.filter((x) => x.ou.startsWith("regions:"))) {
   const card = allCards.get(c.ou.slice(8));
   if (!card || card[c.champ] !== c.apres || card.source !== c.source.apres) v31cErr.push(`V3.3 : carte ${c.ou} différente du texte corrigé ou de sa source`);
+}
+// Lot V3.3-suite : la carte porte le texte corrigé (sa source ne change pas).
+for (const c of v33s.corrections.filter((x) => x.ou.startsWith("regions:"))) {
+  const card = allCards.get(c.ou.slice(8));
+  if (!card || card[c.champ] !== c.apres) v31cErr.push(`V3.3-suite : carte ${c.ou} différente du texte corrigé`);
 }
 if (v31cErr.length) { console.error(v31cErr.join("\n")); process.exit(1); }
 
