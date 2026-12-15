@@ -2,6 +2,15 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.2 — Mode Défi (15/12/2026, cache v29)
+
+- Nouveau mode Défi : 10 questions chronométrées (15 s), tirées des quiz existants (5 de l'Accueil, 5 des Régions), sans copie de contenu. Point d'entrée unique : un bouton « Défi » sur l'Accueil, sous « Commencer » ; pas de 6e onglet.
+- Retour juste / faux / temps écoulé avec explication et source, « Voir la fiche » vers la carte d'origine (retour au Défi), écran de score (temps, détail des XP, questions manquées, « Recommencer »).
+- XP : +5 par bonne réponse, +2 en moins de 5 s, +10 à partir de 8/10, dans le compteur unique de l'app ; série comptée dès une bonne réponse.
+- Révision espacée dans le navigateur : 3 questions manquées tirées en priorité par partie, sortie après 2 réussites consécutives, 100 au plus. Historique des 5 dernières parties et meilleur score.
+- Accessibilité : clavier complet, Échap avec confirmation (chronomètre en pause), alerte « Plus que 5 secondes » en `aria-live`, chronomètre statique avec « réduire les animations », bouton « Écouter ».
+- Nouveaux fichiers `defi.js`, `defi.css`, `data/defi-config.json` (en cache hors ligne) ; nouvelle variable `--color-scrim` (voile de la confirmation) ; 10e suite `tests/defi.js` ; tests/a11y.js couvre 5 états du Défi. README : section « Mode Défi ».
+
 ## V3.3 — Divergences prioritaires (15/12/2026, cache v28)
 
 - 6 divergences traitées selon la règle des 2 sources indépendantes : 2 corrigées, 2 fiches confirmées, 2 sans consensus (textes inchangés).

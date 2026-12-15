@@ -1,7 +1,7 @@
 // Tests d'accessibilité du lot V2.2 (WCAG niveau A).
 // Usage : python3 -m http.server 8000, puis node tests/a11y.js
 // Prérequis : axe-core installé (npm i -g axe-core, ou AXE_PATH=/chemin/axe.min.js).
-// Couvre : axe-core sur 35 écrans (5 par section) en clair et en sombre ; nom accessible
+// Couvre : axe-core sur 35 écrans (5 par section) + 5 états du Défi (V3.2) en clair et en sombre ; nom accessible
 // qui commence par le texte visible ; un seul <main> et un seul <h1> par écran, titres
 // sans saut de niveau ; Échap (fiches, infobulle, filtres) avec retour du focus ; carte
 // des batailles sans contrôle imbriqué ; mineurs n° 2 à 6 de l'audit.
@@ -23,7 +23,7 @@ const tab = async (p, t) => { await click(p, `#tabbar [data-tab=${t}]`); await W
 const home = async (p) => { await tab(p, 'home'); };
 
 // 35 écrans : les mêmes que l'audit (AUDIT.md, section A).
-const SCREENS = [
+const ALL_SCREENS = [
   ['Accueil', async () => {}],
   ['Accueil · flux', async (p) => { await click(p, '#start-btn'); await W(p, 600); }],
   ['Accueil · sources', async (p) => { await click(p, '#open-sources'); await W(p, 400); }],
@@ -59,7 +59,16 @@ const SCREENS = [
   ['Lieux · Versailles', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=versailles]'); await W(p, 600); }],
   ['Lieux · Verdun', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=verdun]'); await W(p, 600); }],
   ['Lieux · Alésia', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=alesia]'); await W(p, 600); }],
+  // Mode Défi (V3.2) : introduction, question, retour, confirmation de sortie, score
+  ['Défi · introduction', async (p) => { await click(p, '#open-defi'); await p.waitForSelector('[data-defi=start]'); }],
+  ['Défi · question', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 300); }],
+  ['Défi · retour', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 200); await click(p, '[data-defi-choice="0"]'); await W(p, 300); }],
+  ['Défi · quitter ?', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 200); await p.keyboard.press('Escape'); await W(p, 200); }],
+  ['Défi · score', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); for (let i = 0; i < 10; i++) { await click(p, `[data-defi-choice="${i % 4}"]`); await click(p, '[data-defi=next]'); } await p.waitForSelector('#defi-score'); }],
 ];
+
+// A11Y_SCREENS=Défi : ne passe que les écrans dont le nom contient ce texte (mise au point).
+const SCREENS = process.env.A11Y_SCREENS ? ALL_SCREENS.filter(([n]) => n.includes(process.env.A11Y_SCREENS)) : ALL_SCREENS;
 
 // Texte visible d'un élément (ce qu'un utilisateur de commande vocale lit à l'écran) :
 // textes non masqués, sans les éléments aria-hidden ni visuellement cachés.

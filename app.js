@@ -66,7 +66,7 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen", "lieux-screen", "lieu-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen", "lieux-screen", "lieu-screen", "defi-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
   const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise", "personnages-screen": "home", "personnage-screen": "home", "lieux-screen": "home", "lieu-screen": "home" };
   // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
@@ -123,6 +123,7 @@
     $("#streak").textContent = fmt(streak);
     $("#streak-unit").textContent = streak > 1 ? "jours" : "jour";
     $("#xp-total").textContent = fmt(state.xp);
+    window.HistoDefi.renderEntry();
 
     const next = nextChapter();
     const started = Object.keys(state.done).length > 0;
@@ -461,6 +462,7 @@
     if (!confirm("Effacer votre XP, votre série et votre progression ?")) return;
     state = defaults();
     save();
+    window.HistoDefi.reset();
     renderHome();
   });
 
@@ -499,6 +501,8 @@
     }
     // Fiches Batailles, Personnages, Lieux : même effet que le bouton Retour
     if (CLOSE_OF[visible]) { $(CLOSE_OF[visible]).click(); return done(); }
+    // Défi (V3.2) : confirmation avant de quitter une partie en cours, ou fermeture de la confirmation
+    if (visible === "defi-screen") { window.HistoDefi.escape(); return done(); }
   });
 
   // Rangées de filtres (V2.3) : « has-more » tant qu'il reste du contenu caché à droite.
@@ -616,6 +620,19 @@
     openLien: (lien, back) => openLien(lien, back),
   });
   $("#open-lieux").addEventListener("click", () => window.HistoLieux.open());
+
+  /* ---------- Mode Défi (logique dans defi.js), depuis le bouton de l'Accueil ---------- */
+  // L'XP et la série du Défi sont ceux de l'app : credit() ajoute l'XP et, si au moins une
+  // bonne réponse, compte la journée dans la série.
+  window.HistoDefi.init({
+    show,
+    goHome,
+    chapters: () => CHAPTERS,
+    sources: () => SOURCES,
+    openLien: (lien, back) => openLien(lien, back),
+    credit: (xp, streak) => { state.xp += xp; if (streak) touchStreak(); save(); },
+    streak: () => currentStreak(),
+  });
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */
   function openMap() {

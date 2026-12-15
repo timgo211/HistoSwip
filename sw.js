@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v28";
+const CACHE = "histoswip-v29";
 const ASSETS = [
   "./",
   "index.html",
@@ -26,6 +26,9 @@ const ASSETS = [
   "lieux.js",
   "lieux.css",
   "data/lieux.json",
+  "defi.js",
+  "defi.css",
+  "data/defi-config.json",
   "regions.js",
   "map.js",
   "icons.js",

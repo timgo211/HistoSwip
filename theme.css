@@ -28,6 +28,7 @@
   --color-error-soft: #F8E1DC;
 
   --shadow-card: 0 1px 2px rgba(28, 31, 40, .05), 0 6px 18px rgba(28, 31, 40, .06);
+  --color-scrim: rgba(28, 31, 40, .45);   /* voile derrière une boîte de confirmation (Défi) */
 
   /* Carte de France (onglet Carte) : une seule teinte, l'ambre, en dégradé */
   --color-map-strong: #E8A93B;    /* domaine royal, Empire romain… */
@@ -99,6 +100,7 @@
   --color-error-soft: #3f2623;
 
   --shadow-card: 0 1px 2px rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .3);
+  --color-scrim: rgba(0, 0, 0, .6);
 
   /* Carte de France : l'ambre vif reste pour le domaine royal, les teintes
      douces deviennent des bruns ambrés (plus proches du fond = plus discrets). */

@@ -27,6 +27,7 @@
   <link rel="stylesheet" href="frise.css">
   <link rel="stylesheet" href="personnages.css">
   <link rel="stylesheet" href="lieux.css">
+  <link rel="stylesheet" href="defi.css">
 </head>
 <body>
   <!-- Accueil -->
@@ -57,6 +58,13 @@
 
     <button id="start-btn" class="btn-primary" type="button">Commencer</button>
     <p id="start-hint" class="start-hint"></p>
+
+    <!-- Mode Défi (V3.2) : point d'entrée unique, sous le bouton principal et au-dessus d'« Explorer ». -->
+    <button id="open-defi" class="defi-cta" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5 L12 9.5 M10 2.5 L14 2.5 M12 2.5 L12 6 M18.2 6.8 L19.6 5.4"/></svg>
+      <span><b>Défi</b><small id="defi-cta-sub">10 questions chronométrées</small></span>
+      <svg class="defi-cta-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg>
+    </button>
 
     <!-- Explorer : sections hors barre d'onglets (5 onglets maximum). Une tuile par section. -->
     <section class="explore" aria-labelledby="explore-h">
@@ -408,6 +416,27 @@
     <div id="li-details"></div>
   </section>
 
+
+  <!-- Mode Défi (V3.2) : introduction, questions chronométrées, score (defi.js) -->
+  <section id="defi-screen" class="screen defi-screen" hidden aria-labelledby="defi-h">
+    <div class="defi-top">
+      <button id="close-defi" class="icon-btn" type="button" aria-label="Quitter le défi">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+      </button>
+      <h1 id="defi-h" class="defi-h">Défi</h1>
+      <span id="defi-count" class="defi-count mono" hidden></span>
+    </div>
+    <div id="defi-body" class="defi-body"></div>
+    <p id="defi-live" class="visually-hidden" aria-live="assertive"></p>
+    <div id="defi-confirm" class="defi-confirm" role="alertdialog" aria-modal="true" aria-labelledby="defi-confirm-h" aria-describedby="defi-confirm-p" hidden>
+      <div class="defi-confirm-box">
+        <h2 id="defi-confirm-h">Quitter le défi ?</h2>
+        <p id="defi-confirm-p">La partie en cours ne sera pas comptée. Les XP déjà gagnés sont conservés.</p>
+        <button type="button" class="btn-primary" data-defi="stay">Continuer le défi</button>
+        <button type="button" class="link-btn" data-defi="leave">Quitter</button>
+      </div>
+    </div>
+  </section>
   </main>
 
   <!-- Barre d'onglets -->
@@ -443,6 +472,7 @@
   <script src="frise.js" defer></script>
   <script src="personnages.js" defer></script>
   <script src="lieux.js" defer></script>
+  <script src="defi.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>
