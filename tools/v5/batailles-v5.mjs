@@ -64,7 +64,7 @@ export const batailles = [
         { label: "Les châteaux repris", pos: { ora: [76, 20], gro: [40, 58], vil: [30, 58], gau: [14, 58] }, arrows: [{ side: "a", kind: "move", pts: [[6, 62], [26, 60]] }] },
         { label: "L'embuscade", pos: { ora: [52, 32], gro: [48, 44], vil: [56, 20], gau: [22, 56], lom: [70, 16] }, arrows: [{ side: "b", kind: "move", pts: [[74, 22], [56, 30]] }, { side: "a", kind: "move", pts: [[46, 52], [50, 38]] }, { side: "a", kind: "move", pts: [[60, 12], [55, 26]] }] },
         { label: "La déroute", pos: { ora: [40, 34, "out"], gro: [46, 40], vil: [52, 26], gau: [24, 54], lom: [70, 16] }, arrows: [{ side: "b", kind: "retreat", pts: [[38, 36], [26, 42]] }, { side: "b", kind: "retreat", pts: [[44, 28], [66, 18]] }, { side: "a", kind: "fire", pts: [[30, 54], [36, 40]] }] },
-        { label: "Fuite par le Rhône", pos: { ora: [84, 4, "out"], gro: [46, 40], vil: [56, 24], gau: [24, 54], lom: [72, 14] }, arrows: [{ side: "b", kind: "retreat", pts: [[76, 14], [86, 4]] }] },
+        { label: "Fuite par le Rhône", pos: { ora: [84, 9, "out"], gro: [46, 40], vil: [56, 24], gau: [24, 54], lom: [72, 14] }, arrows: [{ side: "b", kind: "retreat", pts: [[76, 16], [86, 7]] }] },
       ],
     },
     uncertain: [
@@ -167,7 +167,7 @@ export const batailles = [
       basisSources: ["wp-agnadel"],
       terrain: [
         { t: "river", d: "M10 0 C14 20 6 44 12 70", label: "l'Adda", lx: 14, ly: 6, anchor: "start" },
-        { t: "town", x: 8, y: 30, label: "Cassano", lx: 6, ly: 26, anchor: "end" },
+        { t: "town", x: 8, y: 30, label: "Cassano", lx: 10, ly: 27, anchor: "start" },
         { t: "town", x: 54, y: 16, label: "Treviglio", lx: 56, ly: 13, anchor: "start" },
         { t: "hill", cx: 60, cy: 42, rx: 10, ry: 5.5, label: "coteau", lx: 72, ly: 40, anchor: "start" },
         { t: "town", x: 48, y: 50, label: "Agnadel", lx: 46, ly: 55, anchor: "end" },
@@ -179,10 +179,10 @@ export const batailles = [
         { id: "amb", side: "a", kind: "cav", label: "Charles d'Amboise", lp: "b" },
         { id: "sui", side: "a", kind: "inf", label: "piquiers suisses", lp: "b", small: true },
         { id: "alv", side: "b", kind: "inf", label: "Alviano", lp: "t" },
-        { id: "pit", side: "b", kind: "inf", label: "Pitigliano", lp: "r" },
+        { id: "pit", side: "b", kind: "inf", label: "Pitigliano", lp: "l" },
       ],
       phases: [
-        { label: "La ligue contre Venise", pos: { roi: [4, 44], amb: [4, 56], alv: [56, 22], pit: [64, 28] }, arrows: [] },
+        { label: "La ligue contre Venise", pos: { roi: [14, 44], amb: [14, 56], alv: [56, 22], pit: [64, 28] }, arrows: [] },
         { label: "Le passage de l'Adda", pos: { roi: [22, 32], amb: [30, 46], alv: [58, 24], pit: [66, 30] }, arrows: [{ side: "a", kind: "move", pts: [[4, 32], [18, 32]] }, { side: "b", kind: "move", pts: [[66, 34], [70, 50]] }] },
         { label: "Le choc d'Agnadel", pos: { roi: [24, 32], amb: [44, 48], sui: [48, 40], alv: [60, 40], pit: [78, 58] }, arrows: [{ side: "a", kind: "move", pts: [[38, 46], [52, 42]] }, { side: "b", kind: "fire", pts: [[57, 40], [51, 40]] }, { side: "b", kind: "move", pts: [[72, 52], [80, 62]] }] },
         { label: "L'encerclement", pos: { roi: [56, 30], art: [48, 30], amb: [46, 48], sui: [52, 44], alv: [60, 40, "out"], pit: [84, 62] }, arrows: [{ side: "a", kind: "move", pts: [[28, 32], [52, 30]] }, { side: "a", kind: "fire", pts: [[50, 32], [57, 38]] }, { side: "a", kind: "move", pts: [[46, 50], [56, 46]] }] },
@@ -240,10 +240,10 @@ export const batailles = [
         { id: "gen", side: "a", kind: "inf", label: "arbalétriers génois", lp: "b" },
         { id: "ch1", side: "a", kind: "cav", label: "Alençon", lp: "t" },
         { id: "ch2", side: "a", kind: "cav", label: "chevalerie", lp: "b" },
-        { id: "roi", side: "a", kind: "cav", label: "Philippe VI", lp: "r", small: true },
+        { id: "roi", side: "a", kind: "cav", label: "Philippe VI", lp: "l", small: true },
       ],
       phases: [
-        { label: "La chevauchée anglaise", pos: { pn: [12, 40], nor: [12, 28], ed: [6, 34] }, arrows: [{ side: "b", kind: "move", pts: [[2, 60], [8, 44]] }] },
+        { label: "La chevauchée anglaise", pos: { pn: [24, 42], nor: [24, 28], ed: [20, 35] }, arrows: [{ side: "b", kind: "move", pts: [[10, 62], [20, 47]] }] },
         { label: "Les Anglais sur le plateau", pos: { pn: [32, 40], nor: [32, 24], arc: [36, 32], ed: [20, 32], ch2: [92, 52] }, arrows: [{ side: "b", kind: "move", pts: [[14, 40], [28, 40]] }, { side: "a", kind: "move", pts: [[98, 64], [92, 56]] }] },
         { label: "Les Génois reculent", pos: { pn: [32, 40], nor: [32, 24], arc: [36, 32], ed: [20, 32], gen: [56, 38], ch1: [70, 44], ch2: [80, 50], roi: [88, 56] }, arrows: [{ side: "b", kind: "fire", pts: [[38, 32], [52, 37]] }, { side: "a", kind: "retreat", pts: [[58, 40], [64, 46]] }, { side: "a", kind: "move", pts: [[76, 46], [64, 42]] }] },
         { label: "Les charges brisées", pos: { pn: [32, 40], nor: [32, 24], arc: [36, 32], ed: [20, 32], gen: [64, 46, "out"], ch1: [42, 34, "out"], ch2: [44, 44, "out"], roi: [84, 54] }, arrows: [{ side: "a", kind: "move", pts: [[62, 38], [46, 34]] }, { side: "a", kind: "move", pts: [[64, 48], [48, 44]] }, { side: "b", kind: "fire", pts: [[38, 30], [42, 32]] }, { side: "b", kind: "fire", pts: [[38, 36], [42, 42]] }] },

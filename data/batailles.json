@@ -12107,7 +12107,7 @@
       "pos": {
        "ora": [
         84,
-        4,
+        9,
         "out"
        ],
        "gro": [
@@ -12134,11 +12134,11 @@
         "pts": [
          [
           76,
-          14
+          16
          ],
          [
           86,
-          4
+          7
          ]
         ]
        }
@@ -12790,9 +12790,9 @@
       "x": 8,
       "y": 30,
       "label": "Cassano",
-      "lx": 6,
-      "ly": 26,
-      "anchor": "end"
+      "lx": 10,
+      "ly": 27,
+      "anchor": "start"
      },
      {
       "t": "town",
@@ -12876,7 +12876,7 @@
       "side": "b",
       "kind": "inf",
       "label": "Pitigliano",
-      "lp": "r"
+      "lp": "l"
      }
     ],
     "phases": [
@@ -12884,11 +12884,11 @@
       "label": "La ligue contre Venise",
       "pos": {
        "roi": [
-        4,
+        14,
         44
        ],
        "amb": [
-        4,
+        14,
         56
        ],
        "alv": [
@@ -13400,7 +13400,7 @@
       "side": "a",
       "kind": "cav",
       "label": "Philippe VI",
-      "lp": "r",
+      "lp": "l",
       "small": true
      }
     ],
@@ -13409,16 +13409,16 @@
       "label": "La chevauchée anglaise",
       "pos": {
        "pn": [
-        12,
-        40
+        24,
+        42
        ],
        "nor": [
-        12,
+        24,
         28
        ],
        "ed": [
-        6,
-        34
+        20,
+        35
        ]
       },
       "arrows": [
@@ -13427,12 +13427,12 @@
         "kind": "move",
         "pts": [
          [
-          2,
-          60
+          10,
+          62
          ],
          [
-          8,
-          44
+          20,
+          47
          ]
         ]
        }

@@ -98,7 +98,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   await tryF('epoques', 'antiquite', 1, 'Antiquité (Vercingétorix)');
   await tryF('epoques', 'revolution-empire', P.filter((x) => x.epoque === 'revolution-empire').length, 'Révolution-Empire');
   await tryF('types', 'explorateur', 1, 'type Explorateur (Jacques Cartier)');
-  await tryF('types', 'scientifique', 2, 'type Scientifique (Pasteur, Marie Curie)');
+  await tryF('types', 'scientifique', 3, 'type Scientifique (Pasteur, Marie Curie, Charles Janet)');
   await tryF('types', 'resistant', P.filter((x) => x.types.includes('resistant')).length, 'type Résistant');
   await p.click('[data-pe-f=epoques][data-val=xxe]'); await p.click('[data-pe-f=types][data-val=resistant]'); await p.waitForTimeout(150);
   ok((await count(p)) === P.filter((x) => x.epoque === 'xxe' && x.types.includes('resistant')).length, `époque + type combinés : ${await count(p)}`);

@@ -142,7 +142,7 @@ const cardAt = (p, i) => `.hz-slide[data-pos="${i}"] .hasard-card`;
         return !c || (c.type === 'quiz' ? it.q.question !== c.question : it.text !== c.text || it.title !== c.title);
       }
       const id = it.uid.split(':')[1];
-      if (it.source === 'personnages') { const x = PERS.find((y) => y.id === id); return it.text !== x.resume || it.title !== x.nom || !it.img || it.img.src !== x.portrait.src; }
+      if (it.source === 'personnages') { const x = PERS.find((y) => y.id === id); return it.text !== x.resume || it.title !== x.nom || (x.portrait.src ? !it.img || it.img.src !== x.portrait.src : !!it.img); } // médaillon SVG (sans fichier) : icône
       if (it.source === 'lieux') { const x = LIEUX.find((y) => y.id === id); return it.text !== x.resume || it.title !== x.nom || !it.img; }
       const x = BATS.find((y) => y.id === id); return it.text !== x.summary || it.title !== x.name;
     });
