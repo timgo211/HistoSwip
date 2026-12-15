@@ -398,6 +398,66 @@
    "label": "« Crécy, bataille de », Encyclopædia Universalis Junior",
    "url": "https://junior.universalis.fr/encyclopedie/crecy-bataille-de",
    "kind": "encyclopédie"
+  },
+  "wp-chesapeake": {
+   "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake",
+   "kind": "encyclopédie"
+  },
+  "cb-chesapeake": {
+   "label": "Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)",
+   "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf",
+   "kind": "revue de la Marine nationale"
+  },
+  "wp-ivry": {
+   "label": "« Bataille d'Ivry », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry",
+   "kind": "encyclopédie"
+  },
+  "larousse-henri4": {
+   "label": "« Henri IV », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595",
+   "kind": "encyclopédie"
+  },
+  "eure-ivry": {
+   "label": "Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)",
+   "url": "https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf",
+   "kind": "site officiel (préfecture)"
+  },
+  "herodote-ivry": {
+   "label": "Alban Dignat, « 14 mars 1590 - Henri IV et son panache vainqueurs à Ivry », Herodote.net (2020)",
+   "url": "https://www.herodote.net/histoire/evenement.php?jour=15900314",
+   "kind": "revue d'histoire en ligne"
+  },
+  "wp-sedan": {
+   "label": "« Bataille de Sedan », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan",
+   "kind": "encyclopédie"
+  },
+  "larousse-sedan": {
+   "label": "« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737",
+   "kind": "encyclopédie"
+  },
+  "wp-isly": {
+   "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)",
+   "kind": "encyclopédie"
+  },
+  "herodote-isly": {
+   "label": "André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net",
+   "url": "https://www.herodote.net/14_aout_1844-evenement-18440814.php",
+   "kind": "revue d'histoire en ligne"
+  },
+  "wp-tanger": {
+   "label": "« Traité de Tanger (1844) », Wikipédia (fr)",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tanger_(1844)",
+   "kind": "encyclopédie"
+  },
+  "emmena-tanger": {
+   "label": "Kenneth J. Perkins, « Tangier, Treaty of », Encyclopedia of the Modern Middle East and North Africa (Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tangier-treaty",
+   "kind": "encyclopédie universitaire (en anglais)"
   }
  },
  "battles": [
@@ -13744,6 +13804,2082 @@
    "notConsulted": [
     "David Fiasson, Crécy 1346. La bataille des cinq rois, indiqué dans la demande (Cairn) : non consulté, Cairn refusant la lecture automatique",
     "Jean Froissart, Chroniques ; Giovanni Villani, Nuova Cronica (cités par Wikipédia)"
+   ]
+  },
+  {
+   "id": "chesapeake",
+   "name": "Bataille de la baie de Chesapeake",
+   "short": "Chesapeake",
+   "year": 1781,
+   "month": 9,
+   "date": "5 septembre 1781",
+   "epoque": "ancien-regime",
+   "types": [
+    "hors-europe",
+    "navale"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "À l'entrée de la baie de Chesapeake, au large des caps de Virginie (États-Unis)",
+    "lat": 36.93,
+    "lon": -75.95,
+    "dept": null,
+    "region": null,
+    "note": "Bataille navale au large des États-Unis : pas de région associée."
+   },
+   "placeSources": [
+    "wp-chesapeake",
+    "cb-chesapeake"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Royaume de France",
+     "color": "blue",
+     "leaders": [
+      "François Joseph Paul, comte de Grasse",
+      "Louis-Antoine de Bougainville (escadre de tête)"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Royaume de Grande-Bretagne",
+     "color": "red",
+     "leaders": [
+      "Thomas Graves",
+      "Samuel Hood"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-chesapeake",
+    "cb-chesapeake"
+   ],
+   "strength": "24 vaisseaux de ligne français contre 19 britanniques (Wikipédia et Cols bleus, qui donne aussi 1 542 canons contre 1 410). Pertes françaises : 230 tués et blessés selon Wikipédia, 220 selon Cols bleus. Pertes britanniques : 90 morts et 246 blessés selon l'encadré de Wikipédia et Cols bleus, 300 tués selon le texte de Wikipédia ; 5 navires endommagés et 1 sabordé (le Terrible).",
+   "strengthSources": [
+    "wp-chesapeake",
+    "cb-chesapeake"
+   ],
+   "summary": "Le 5 septembre 1781, à l'entrée de la baie de Chesapeake, la flotte du comte de Grasse repousse l'escadre britannique de Graves. Privé de tout secours par la mer, Cornwallis capitule à Yorktown le 19 octobre : c'est la victoire décisive de la guerre d'indépendance des États-Unis.",
+   "summarySources": [
+    "wp-chesapeake",
+    "cb-chesapeake"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "De Grasse quitte les Antilles",
+     "text": "À l'été 1781, l'amiral de Grasse est à Saint-Domingue avec 24 vaisseaux de ligne. À la demande de Rochambeau, il fait route vers la Chesapeake, où Cornwallis s'est retranché à Yorktown avec 8 000 soldats britanniques. Arrivé fin août, il débarque ses troupes et bloque la baie.",
+     "sources": [
+      "wp-chesapeake"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "L'escadre de Graves",
+     "text": "Le matin du 5 septembre, l'escadre britannique de Graves et Hood se présente à l'entrée de la baie. Surpris au mouillage, de Grasse rassemble ses vaisseaux en hâte et sort à sa rencontre, laissant quelques navires garder la baie.",
+     "sources": [
+      "wp-chesapeake",
+      "cb-chesapeake"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Le duel d'artillerie",
+     "text": "Le combat s'engage entre les têtes et les centres des deux lignes. La canonnade dure plusieurs heures ; le tir français endommage gravement l'avant-garde britannique.",
+     "sources": [
+      "wp-chesapeake",
+      "cb-chesapeake"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Graves rompt le combat",
+     "text": "Au coucher du soleil, Graves cesse le combat. Le vaisseau Terrible, trop endommagé, est sabordé dans la nuit. Les deux flottes s'observent quelques jours, puis Graves regagne New York.",
+     "sources": [
+      "wp-chesapeake",
+      "cb-chesapeake"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Yorktown capitule",
+     "text": "De retour dans la baie, de Grasse y trouve l'escadre de Barras venue de Newport. Assiégé par Washington, Rochambeau et La Fayette, Cornwallis capitule à Yorktown le 19 octobre 1781 : l'indépendance des États-Unis est en vue.",
+     "sources": [
+      "wp-chesapeake"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (flotte française au mouillage dans la baie, escadre de Graves arrivant du nord, sortie de De Grasse, combat des avant-gardes, retrait britannique, arrivée de Barras) et l'article de Cols bleus (sortie en hâte, duel d'artillerie sur l'avant et le centre, fin du combat au coucher du soleil). Positions et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-chesapeake",
+     "cb-chesapeake"
+    ],
+    "terrain": [
+     {
+      "t": "sea"
+     },
+     {
+      "t": "land",
+      "d": "M0 0 L24 0 C22 8 26 14 20 22 L12 28 L0 28Z"
+     },
+     {
+      "t": "land",
+      "d": "M0 40 L16 40 C22 44 20 52 26 58 C24 64 28 68 30 70 L0 70Z"
+     },
+     {
+      "t": "town",
+      "x": 18,
+      "y": 22,
+      "label": "cap Charles",
+      "lx": 16,
+      "ly": 18,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 18,
+      "y": 42,
+      "label": "cap Henry",
+      "lx": 16,
+      "ly": 47,
+      "anchor": "end"
+     },
+     {
+      "t": "plain",
+      "x": 6,
+      "y": 34,
+      "label": "baie",
+      "anchor": "start"
+     },
+     {
+      "t": "plain",
+      "x": 84,
+      "y": 66,
+      "label": "océan Atlantique"
+     }
+    ],
+    "units": [
+     {
+      "id": "fav",
+      "side": "a",
+      "kind": "ship",
+      "label": "Bougainville",
+      "lp": "r"
+     },
+     {
+      "id": "fce",
+      "side": "a",
+      "kind": "ship",
+      "label": "de Grasse",
+      "lp": "r"
+     },
+     {
+      "id": "far",
+      "side": "a",
+      "kind": "ship",
+      "label": "arrière-garde",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "bar",
+      "side": "a",
+      "kind": "ship",
+      "label": "Barras",
+      "lp": "r",
+      "small": true
+     },
+     {
+      "id": "bav",
+      "side": "b",
+      "kind": "ship",
+      "label": "avant-garde",
+      "lp": "t"
+     },
+     {
+      "id": "bce",
+      "side": "b",
+      "kind": "ship",
+      "label": "London (Graves)",
+      "lp": "t"
+     },
+     {
+      "id": "bar2",
+      "side": "b",
+      "kind": "ship",
+      "label": "Hood",
+      "lp": "t",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "De Grasse dans la baie",
+      "pos": {
+       "fav": [
+        12,
+        30
+       ],
+       "fce": [
+        12,
+        35
+       ],
+       "far": [
+        12,
+        40
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          60,
+          66
+         ],
+         [
+          30,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'escadre de Graves",
+      "pos": {
+       "fav": [
+        30,
+        44
+       ],
+       "fce": [
+        24,
+        40
+       ],
+       "far": [
+        16,
+        36
+       ],
+       "bav": [
+        62,
+        12
+       ],
+       "bce": [
+        74,
+        18
+       ],
+       "bar2": [
+        86,
+        24
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          90,
+          4
+         ],
+         [
+          66,
+          10
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          18,
+          38
+         ],
+         [
+          36,
+          48
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le duel d'artillerie",
+      "pos": {
+       "fav": [
+        48,
+        50
+       ],
+       "fce": [
+        38,
+        44
+       ],
+       "far": [
+        28,
+        40
+       ],
+       "bav": [
+        56,
+        30
+       ],
+       "bce": [
+        68,
+        26
+       ],
+       "bar2": [
+        80,
+        22
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          48,
+          46
+         ],
+         [
+          54,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          56,
+          34
+         ],
+         [
+          50,
+          46
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          40,
+          40
+         ],
+         [
+          64,
+          29
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Graves rompt le combat",
+      "pos": {
+       "fav": [
+        50,
+        50
+       ],
+       "fce": [
+        40,
+        46
+       ],
+       "far": [
+        30,
+        42
+       ],
+       "bav": [
+        72,
+        24,
+        "out"
+       ],
+       "bce": [
+        80,
+        20
+       ],
+       "bar2": [
+        88,
+        16
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          66,
+          26
+         ],
+         [
+          86,
+          12
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Yorktown capitule",
+      "pos": {
+       "fav": [
+        12,
+        30
+       ],
+       "fce": [
+        12,
+        35
+       ],
+       "far": [
+        12,
+        40
+       ],
+       "bar": [
+        30,
+        26
+       ],
+       "bce": [
+        84,
+        12,
+        "out"
+       ],
+       "bar2": [
+        90,
+        8,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          46
+         ],
+         [
+          22,
+          38
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          60,
+          4
+         ],
+         [
+          30,
+          26
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Pertes britanniques : 90 morts et 246 blessés (encadré de Wikipédia, Cols bleus) ou 300 tués et 246 blessés (texte de Wikipédia). Pertes françaises : 230 (Wikipédia) ou 220 (Cols bleus).",
+    "Fin de l'affrontement : Cols bleus date du 13 septembre la séparation des deux flottes ; Wikipédia fait revenir de Grasse dans la baie le 11 septembre.",
+    "Date de la reddition de Yorktown : le 19 octobre selon Wikipédia et la légende de Cols bleus ; le texte de Cols bleus laisse entendre le 17 octobre.",
+    "Le nom de « bataille des caps de Virginie » est aussi employé (Wikipédia)."
+   ],
+   "sources": [
+    "wp-chesapeake",
+    "cb-chesapeake"
+   ],
+   "notConsulted": [
+    "Rémi Monaque, Une histoire de la marine de guerre française, Perrin, 2016 (cité par Wikipédia)",
+    "Michel Vergé-Franceschi (dir.), Dictionnaire d'histoire maritime, Robert Laffont, 2002 (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "ivry",
+   "name": "Bataille d'Ivry",
+   "short": "Ivry",
+   "year": 1590,
+   "month": 3,
+   "date": "14 mars 1590",
+   "epoque": "ancien-regime",
+   "types": [
+    "france",
+    "religieuse"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire royale",
+   "place": {
+    "label": "Plaine de Saint-André, entre Nonancourt et Ivry-la-Bataille (Eure)",
+    "lat": 48.93,
+    "lon": 1.41,
+    "dept": "27",
+    "deptName": "Eure",
+    "region": "nor",
+    "regionName": "Normandie",
+    "note": "Un obélisque marque le champ de bataille sur la commune d'Épieds (préfecture de l'Eure)."
+   },
+   "placeSources": [
+    "wp-ivry",
+    "eure-ivry"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Armée royale",
+     "color": "blue",
+     "leaders": [
+      "Henri IV",
+      "François de Montpensier",
+      "Armand de Gontaut-Biron",
+      "Jean d'Aumont"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Ligue catholique et renforts espagnols",
+     "color": "red",
+     "leaders": [
+      "Charles de Lorraine, duc de Mayenne",
+      "Philippe d'Egmont (tué)",
+      "duc de Nemours",
+      "duc d'Aumale"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-ivry",
+    "eure-ivry"
+   ],
+   "strength": "Armée royale : 8 000 fantassins et 3 000 cavaliers (Wikipédia, préfecture de l'Eure) ; 10 300 hommes selon l'encadré de Wikipédia. Armée de la Ligue : 12 000 fantassins et mercenaires allemands et 4 000 cavaliers, dont 2 000 venus des Pays-Bas espagnols (Wikipédia, préfecture de l'Eure). Herodote.net parle de forces « trois fois plus nombreuses » du côté de Mayenne. Pertes de la Ligue : environ 6 000 soldats (Larousse) ; 6 000 tués ou blessés et 4 000 prisonniers (encadré de Wikipédia). Armée royale : 500 (encadré de Wikipédia).",
+   "strengthSources": [
+    "wp-ivry",
+    "eure-ivry",
+    "larousse-henri4",
+    "herodote-ivry"
+   ],
+   "summary": "Le 14 mars 1590, dans la plaine de Saint-André près d'Ivry, Henri IV écrase l'armée de la Ligue catholique du duc de Mayenne, pourtant plus nombreuse. Cette victoire des guerres de Religion lui ouvre la route de Paris, qu'il assiège à partir de mai.",
+   "summarySources": [
+    "wp-ivry",
+    "larousse-henri4",
+    "eure-ivry"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Un roi contesté",
+     "text": "Henri IV, protestant, est roi depuis 1589, mais la Ligue catholique refuse de le reconnaître. Vainqueur du duc de Mayenne à Arques en septembre 1589, il assiège Dreux, place ligueuse. Mayenne, renforcé de troupes espagnoles, vient la secourir.",
+     "sources": [
+      "wp-ivry",
+      "larousse-henri4"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Face à face dans la plaine",
+     "text": "Henri IV lève le siège et déploie son armée dans la plaine de Saint-André, entre Nonancourt et Ivry. Mayenne arrive trop tard pour combattre le jour même. À l'aube du 14 mars, les deux armées sont face à face ; celle de la Ligue est rangée en croissant.",
+     "sources": [
+      "wp-ivry",
+      "eure-ivry"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "Le choc des cavaleries",
+     "text": "Les six canons royaux ouvrent le feu, puis les cavaleries s'affrontent. Les reîtres de la Ligue bousculent les chevau-légers du roi et l'aile d'Aumont, mais Montpensier et Biron rétablissent la situation.",
+     "sources": [
+      "wp-ivry",
+      "eure-ivry"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Le panache du roi",
+     "text": "Henri IV charge les lanciers d'Egmont, venus des Pays-Bas. Dans la mêlée, on le croit mort ou prisonnier ; il rallie ses hommes et repart à l'attaque. Egmont est tué, Mayenne et ses lieutenants s'enfuient.",
+     "sources": [
+      "wp-ivry",
+      "eure-ivry"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Vers Paris",
+     "text": "L'armée de la Ligue est complètement défaite : elle perd environ 6 000 soldats et les lansquenets sont massacrés ; seuls les Suisses obtiennent la vie sauve. Henri IV entreprend le blocus de Paris le 7 mai 1590.",
+     "sources": [
+      "wp-ivry",
+      "larousse-henri4",
+      "eure-ivry"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia et la fiche de la préfecture de l'Eure (armées face à face dans la plaine de Saint-André, armée de la Ligue en croissant, lanciers d'Egmont à son aile gauche face à l'aile droite du roi, tir des six canons royaux, charge des reîtres contre Aumont, contre-charge de Montpensier et Biron, charge du roi). Positions et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-ivry",
+     "eure-ivry"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M70 0 C66 14 74 24 68 40 C64 52 72 62 70 70",
+      "label": "l'Eure",
+      "lx": 74,
+      "ly": 8,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 76,
+      "y": 56,
+      "label": "Ivry",
+      "lx": 79,
+      "ly": 57,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 6,
+      "y": 62,
+      "label": "vers Nonancourt",
+      "lx": 8,
+      "ly": 67,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 10,
+      "y": 6,
+      "label": "vers Dreux",
+      "lx": 13,
+      "ly": 7,
+      "anchor": "start"
+     },
+     {
+      "t": "plain",
+      "x": 40,
+      "y": 66,
+      "label": "plaine de Saint-André"
+     }
+    ],
+    "units": [
+     {
+      "id": "roi",
+      "side": "a",
+      "kind": "cav",
+      "label": "Henri IV",
+      "lp": "b"
+     },
+     {
+      "id": "mon",
+      "side": "a",
+      "kind": "cav",
+      "label": "Montpensier",
+      "lp": "b"
+     },
+     {
+      "id": "aum",
+      "side": "a",
+      "kind": "cav",
+      "label": "Aumont",
+      "lp": "b"
+     },
+     {
+      "id": "inf",
+      "side": "a",
+      "kind": "inf",
+      "label": "infanterie royale",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "art",
+      "side": "a",
+      "kind": "art",
+      "label": "6 canons",
+      "lp": "t",
+      "small": true
+     },
+     {
+      "id": "egm",
+      "side": "b",
+      "kind": "cav",
+      "label": "lances d'Egmont",
+      "lp": "t"
+     },
+     {
+      "id": "may",
+      "side": "b",
+      "kind": "cav",
+      "label": "Mayenne",
+      "lp": "t"
+     },
+     {
+      "id": "rei",
+      "side": "b",
+      "kind": "cav",
+      "label": "reîtres",
+      "lp": "t"
+     },
+     {
+      "id": "lig",
+      "side": "b",
+      "kind": "inf",
+      "label": "infanterie ligueuse",
+      "lp": "t",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "Mayenne marche sur Dreux",
+      "pos": {
+       "roi": [
+        40,
+        50
+       ],
+       "mon": [
+        26,
+        48
+       ],
+       "aum": [
+        54,
+        48
+       ],
+       "inf": [
+        40,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          60,
+          6
+         ],
+         [
+          48,
+          16
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Face à face",
+      "pos": {
+       "roi": [
+        44,
+        48
+       ],
+       "mon": [
+        30,
+        48
+       ],
+       "aum": [
+        58,
+        48
+       ],
+       "inf": [
+        44,
+        58
+       ],
+       "art": [
+        50,
+        40
+       ],
+       "egm": [
+        60,
+        22
+       ],
+       "may": [
+        46,
+        18
+       ],
+       "rei": [
+        30,
+        22
+       ],
+       "lig": [
+        46,
+        10
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Le choc des cavaleries",
+      "pos": {
+       "roi": [
+        44,
+        46
+       ],
+       "mon": [
+        30,
+        38
+       ],
+       "aum": [
+        56,
+        50
+       ],
+       "inf": [
+        44,
+        58
+       ],
+       "art": [
+        50,
+        40,
+        "out"
+       ],
+       "egm": [
+        60,
+        26
+       ],
+       "may": [
+        46,
+        20
+       ],
+       "rei": [
+        52,
+        42
+       ],
+       "lig": [
+        46,
+        10
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          50,
+          38
+         ],
+         [
+          52,
+          30
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          34,
+          24
+         ],
+         [
+          50,
+          38
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          28,
+          44
+         ],
+         [
+          46,
+          40
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le panache du roi",
+      "pos": {
+       "roi": [
+        56,
+        32
+       ],
+       "mon": [
+        40,
+        36
+       ],
+       "aum": [
+        54,
+        46
+       ],
+       "inf": [
+        44,
+        50
+       ],
+       "egm": [
+        62,
+        26,
+        "out"
+       ],
+       "may": [
+        46,
+        20
+       ],
+       "rei": [
+        50,
+        40,
+        "out"
+       ],
+       "lig": [
+        46,
+        12
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          46,
+          44
+         ],
+         [
+          54,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          40
+         ],
+         [
+          44,
+          26
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Déroute de la Ligue",
+      "pos": {
+       "roi": [
+        50,
+        24
+       ],
+       "mon": [
+        40,
+        26
+       ],
+       "aum": [
+        54,
+        34
+       ],
+       "inf": [
+        46,
+        34
+       ],
+       "may": [
+        40,
+        6,
+        "out"
+       ],
+       "lig": [
+        48,
+        12,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          44,
+          16
+         ],
+         [
+          30,
+          4
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          52,
+          12
+         ],
+         [
+          66,
+          4
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs : 11 000 royaux contre 16 000 ligueurs environ (Wikipédia, préfecture de l'Eure) ; Herodote.net parle d'une Ligue « trois fois plus nombreuse ».",
+    "Le « panache blanc » : la harangue d'Henri IV est rapportée par Agrippa d'Aubigné, puis résumée en « Ralliez-vous à mon panache blanc » ; Wikipédia la juge « probablement apocryphe », et Herodote.net note que la chronique ne dit pas que le panache était blanc.",
+    "Wikipédia écrit que Paris est assiégé par Henri IV « depuis près d'un an » avant la bataille ; le Larousse date le début du blocus de Paris du 7 mai 1590, après Ivry. La fiche suit le Larousse."
+   ],
+   "sources": [
+    "wp-ivry",
+    "larousse-henri4",
+    "eure-ivry",
+    "herodote-ivry"
+   ],
+   "notConsulted": [
+    "Article de Cairn indiqué dans la demande, qui donne à la fois le 14 mai et le 14 mars : non consulté (Cairn refuse la lecture automatique) ; la date du 14 mars 1590 est celle des quatre sources lues",
+    "Agrippa d'Aubigné, Histoire universelle (cité par Wikipédia)"
+   ]
+  },
+  {
+   "id": "sedan",
+   "name": "Bataille de Sedan",
+   "short": "Sedan",
+   "year": 1870,
+   "month": 9,
+   "date": "1er septembre 1870",
+   "epoque": "xixe",
+   "types": [
+    "france"
+   ],
+   "result": "defaite",
+   "resultLabel": "Défaite française",
+   "place": {
+    "label": "Sedan et ses environs (Bazeilles, Floing, Illy), Ardennes",
+    "lat": 49.7,
+    "lon": 4.94,
+    "dept": "08",
+    "deptName": "Ardennes",
+    "region": "ges",
+    "regionName": "Grand Est"
+   },
+   "placeSources": [
+    "wp-sedan",
+    "larousse-sedan"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "Empire français (armée de Châlons)",
+     "color": "blue",
+     "leaders": [
+      "Napoléon III",
+      "Patrice de Mac-Mahon (blessé)",
+      "Auguste-Alexandre Ducrot",
+      "Emmanuel de Wimpffen"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Prusse et États allemands",
+     "color": "red",
+     "leaders": [
+      "Helmuth von Moltke",
+      "Guillaume Ier de Prusse"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-sedan",
+    "larousse-sedan"
+   ],
+   "strength": "Armée française : environ 120 000 hommes (Wikipédia et Larousse), avec 560 canons selon Wikipédia, 400 selon le Larousse. Armées allemandes : 200 000 hommes et 780 canons selon Wikipédia (qui parle ailleurs de 242 000 hommes qui prennent les Français en tenaille) ; environ 240 000 hommes et 800 bouches à feu selon le Larousse. Pertes françaises (Wikipédia) : 3 220 morts, 14 811 blessés, 104 000 prisonniers ; le Larousse compte 83 000 hommes dans l'armée qui capitule. Pertes allemandes (Wikipédia) : 1 310 morts, 6 443 blessés, 2 017 disparus.",
+   "strengthSources": [
+    "wp-sedan",
+    "larousse-sedan"
+   ],
+   "summary": "Le 1er septembre 1870, l'armée de Châlons, encerclée autour de Sedan par les armées allemandes de Moltke, est écrasée. Napoléon III capitule le lendemain avec toute son armée ; le 4 septembre, la République est proclamée à Paris.",
+   "summarySources": [
+    "wp-sedan",
+    "larousse-sedan"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "L'armée de Châlons vers Metz",
+     "text": "En août 1870, l'armée de Bazaine est enfermée dans Metz. Mac-Mahon reçoit l'ordre d'aller la secourir avec l'armée de Châlons. Renseigné, Moltke lance ses armées à sa poursuite. Battu à Beaumont le 30 août, Mac-Mahon se replie sur Sedan.",
+     "sources": [
+      "wp-sedan",
+      "larousse-sedan"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Bazeilles",
+     "text": "Le 1er septembre avant l'aube, les Bavarois attaquent Bazeilles, défendue par les troupes de marine. Mac-Mahon, blessé au début de la matinée, remet le commandement à Ducrot, qui ordonne la retraite vers Mézières. Le général de Wimpffen, muni d'une lettre du ministre, prend alors le commandement et annule l'ordre.",
+     "sources": [
+      "wp-sedan",
+      "larousse-sedan"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "L'encerclement",
+     "text": "L'armée du prince héritier de Prusse franchit la Meuse à Donchery et remonte par l'ouest, celle du prince de Saxe par l'est. Vers deux heures de l'après-midi, elles font leur jonction sur le plateau d'Illy : l'armée française est encerclée.",
+     "sources": [
+      "wp-sedan",
+      "larousse-sedan"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "Le drapeau blanc",
+     "text": "Les chasseurs d'Afrique du général Margueritte chargent pour tenter une percée, sans succès. L'armée reflue en désordre dans Sedan, sous les obus. Napoléon III fait hisser le drapeau blanc et écrit au roi de Prusse pour lui remettre son épée.",
+     "sources": [
+      "wp-sedan",
+      "larousse-sedan"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "La chute de l'Empire",
+     "text": "La capitulation est signée le 2 septembre au château de Bellevue. Les soldats prisonniers sont parqués sur la presqu'île d'Iges, puis emmenés en Allemagne. Le 4 septembre 1870, la déchéance de l'empereur est proclamée à Paris et la République instaurée.",
+     "sources": [
+      "wp-sedan",
+      "larousse-sedan"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (armée française dans le triangle Floing-Illy-Bazeilles, entre la Meuse et la Givonne ; attaque bavaroise sur Bazeilles ; IIIe armée par Donchery et l'ouest, IVe armée par l'est ; jonction à Illy ; reflux dans Sedan ; roi de Prusse à Frénois) et le Larousse (retraite vers Mézières, charges de Margueritte, drapeau blanc). Positions et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-sedan",
+     "larousse-sedan"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M0 40 C14 46 20 60 32 58 C44 56 40 42 52 46 C64 50 70 62 100 60",
+      "label": "la Meuse",
+      "lx": 84,
+      "ly": 66,
+      "anchor": "start"
+     },
+     {
+      "t": "river",
+      "d": "M76 0 C72 14 74 28 70 50",
+      "label": "la Givonne",
+      "lx": 79,
+      "ly": 10,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 50,
+      "y": 40,
+      "label": "Sedan",
+      "lx": 48,
+      "ly": 37,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 68,
+      "y": 54,
+      "label": "Bazeilles",
+      "lx": 70,
+      "ly": 52,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 40,
+      "y": 22,
+      "label": "Floing",
+      "lx": 38,
+      "ly": 22,
+      "anchor": "end"
+     },
+     {
+      "t": "town",
+      "x": 56,
+      "y": 8,
+      "label": "Illy",
+      "lx": 59,
+      "ly": 8,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 12,
+      "y": 50,
+      "label": "Donchery",
+      "lx": 10,
+      "ly": 55,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 36,
+      "y": 66,
+      "label": "Frénois",
+      "lx": 39,
+      "ly": 67,
+      "anchor": "start"
+     },
+     {
+      "t": "plain",
+      "x": 22,
+      "y": 64,
+      "label": "presqu'île d'Iges",
+      "anchor": "middle"
+     }
+    ],
+    "units": [
+     {
+      "id": "f7",
+      "side": "a",
+      "kind": "inf",
+      "label": "7e corps (Douay)",
+      "lp": "t"
+     },
+     {
+      "id": "f1",
+      "side": "a",
+      "kind": "inf",
+      "label": "1er corps (Ducrot)",
+      "lp": "r"
+     },
+     {
+      "id": "f12",
+      "side": "a",
+      "kind": "inf",
+      "label": "12e corps",
+      "lp": "t"
+     },
+     {
+      "id": "mar",
+      "side": "a",
+      "kind": "cav",
+      "label": "Margueritte",
+      "lp": "t",
+      "small": true
+     },
+     {
+      "id": "bav",
+      "side": "b",
+      "kind": "inf",
+      "label": "Bavarois",
+      "lp": "b"
+     },
+     {
+      "id": "a3",
+      "side": "b",
+      "kind": "inf",
+      "label": "IIIe armée",
+      "lp": "b"
+     },
+     {
+      "id": "a4",
+      "side": "b",
+      "kind": "inf",
+      "label": "IVe armée (Saxe)",
+      "lp": "l"
+     },
+     {
+      "id": "art",
+      "side": "b",
+      "kind": "art",
+      "label": "artillerie",
+      "lp": "b",
+      "small": true
+     }
+    ],
+    "phases": [
+     {
+      "label": "Repli sur Sedan",
+      "pos": {
+       "f7": [
+        42,
+        30
+       ],
+       "f1": [
+        62,
+        26
+       ],
+       "f12": [
+        60,
+        44
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          90,
+          50
+         ],
+         [
+          66,
+          46
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          98,
+          68
+         ],
+         [
+          84,
+          60
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Bazeilles",
+      "pos": {
+       "f7": [
+        42,
+        30
+       ],
+       "f1": [
+        62,
+        26
+       ],
+       "f12": [
+        62,
+        46
+       ],
+       "bav": [
+        78,
+        58
+       ],
+       "a4": [
+        86,
+        32
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          78,
+          54
+         ],
+         [
+          70,
+          50
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          64,
+          48
+         ],
+         [
+          74,
+          56
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "L'encerclement",
+      "pos": {
+       "f7": [
+        44,
+        28
+       ],
+       "f1": [
+        62,
+        24
+       ],
+       "f12": [
+        60,
+        44
+       ],
+       "bav": [
+        70,
+        56
+       ],
+       "a4": [
+        82,
+        18
+       ],
+       "a3": [
+        28,
+        30
+       ],
+       "art": [
+        36,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          14,
+          46
+         ],
+         [
+          24,
+          32
+         ],
+         [
+          44,
+          12
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          84,
+          24
+         ],
+         [
+          62,
+          8
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          38,
+          56
+         ],
+         [
+          48,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le drapeau blanc",
+      "pos": {
+       "f7": [
+        46,
+        34
+       ],
+       "f1": [
+        56,
+        34
+       ],
+       "f12": [
+        56,
+        42
+       ],
+       "mar": [
+        40,
+        22
+       ],
+       "bav": [
+        66,
+        50
+       ],
+       "a4": [
+        70,
+        14
+       ],
+       "a3": [
+        32,
+        22
+       ],
+       "art": [
+        36,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          26
+         ],
+         [
+          34,
+          20
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          60,
+          30
+         ],
+         [
+          52,
+          38
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "fire",
+        "pts": [
+         [
+          38,
+          56
+         ],
+         [
+          50,
+          42
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La capitulation",
+      "pos": {
+       "f7": [
+        24,
+        60,
+        "out"
+       ],
+       "f1": [
+        26,
+        62,
+        "out"
+       ],
+       "f12": [
+        22,
+        62,
+        "out"
+       ],
+       "bav": [
+        64,
+        46
+       ],
+       "a4": [
+        62,
+        18
+       ],
+       "a3": [
+        40,
+        26
+       ],
+       "art": [
+        36,
+        58
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "retreat",
+        "pts": [
+         [
+          48,
+          44
+         ],
+         [
+          30,
+          58
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs allemands : 200 000 hommes (Wikipédia) ou environ 240 000 (Larousse ; 242 000 dans un autre passage de Wikipédia). Canons français : 560 (Wikipédia) ou 400 (Larousse).",
+    "Prisonniers : 104 000 selon l'encadré de Wikipédia ; le Larousse compte 83 000 hommes dans l'armée qui capitule, et Wikipédia environ 80 000 hommes parqués sur la presqu'île d'Iges.",
+    "Heure de la blessure de Mac-Mahon : vers 6 heures selon le Larousse, 7 heures selon Wikipédia."
+   ],
+   "sources": [
+    "wp-sedan",
+    "larousse-sedan"
+   ],
+   "notConsulted": [
+    "Universalis, « Sedan, bataille de (1er sept. 1870) » : lecture automatique refusée par le site",
+    "Fondation Napoléon, « La bataille de Sedan » (napoleon.org) : trouvée, non lue dans ce lot"
+   ]
+  },
+  {
+   "id": "isly",
+   "name": "Bataille d'Isly",
+   "short": "Isly",
+   "year": 1844,
+   "month": 8,
+   "date": "14 août 1844",
+   "epoque": "xixe",
+   "types": [
+    "hors-europe",
+    "coloniale"
+   ],
+   "result": "victoire",
+   "resultLabel": "Victoire française",
+   "place": {
+    "label": "Bords de l'oued Isly, près d'Oujda (Maroc), non loin de la frontière algéro-marocaine",
+    "lat": 34.66,
+    "lon": -1.95,
+    "dept": null,
+    "region": null,
+    "note": "Hors du territoire français : pas de région associée."
+   },
+   "placeSources": [
+    "wp-isly",
+    "herodote-isly"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "name": "France (armée d'Afrique)",
+     "color": "blue",
+     "leaders": [
+      "Thomas Robert Bugeaud, gouverneur général de l'Algérie",
+      "colonel Yusuf (spahis)"
+     ]
+    },
+    {
+     "id": "b",
+     "name": "Empire chérifien (Maroc)",
+     "color": "red",
+     "leaders": [
+      "Moulay Mohammed, fils du sultan Abderrahmane"
+     ]
+    }
+   ],
+   "sidesSources": [
+    "wp-isly",
+    "herodote-isly"
+   ],
+   "strength": "Armée française : 11 000 hommes selon le texte de Wikipédia et Herodote.net, 10 000 (8 500 fantassins, 1 400 cavaliers, 400 supplétifs) selon l'encadré de Wikipédia. Armée marocaine : 45 000 hommes selon l'encadré de Wikipédia, dont 20 000 à 25 000 cavaliers lancés à la charge (texte) ; 60 000 cavaliers selon Herodote.net. Pertes (Wikipédia) : 27 morts et 99 blessés français ; 800 morts marocains, 11 canons et 18 drapeaux pris.",
+   "strengthSources": [
+    "wp-isly",
+    "herodote-isly"
+   ],
+   "summary": "Le 14 août 1844, sur l'oued Isly, près de la frontière algéro-marocaine, l'armée de Bugeaud disperse l'armée marocaine venue soutenir l'émir Abd el-Kader. Par le traité de Tanger du 10 septembre, le sultan s'engage à ne plus aider l'émir.",
+   "summarySources": [
+    "wp-isly",
+    "herodote-isly",
+    "wp-tanger",
+    "emmena-tanger"
+   ],
+   "steps": [
+    {
+     "kind": "contexte",
+     "phase": 0,
+     "title": "Abd el-Kader au Maroc",
+     "text": "Pendant la conquête de l'Algérie, l'émir Abd el-Kader, chassé par les troupes de Bugeaud, trouve refuge au Maroc, dont le sultan le soutient. Une armée marocaine se rassemble près d'Oujda. Le 6 août 1844, la marine française du prince de Joinville bombarde Tanger.",
+     "sources": [
+      "wp-isly",
+      "wp-tanger"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 1,
+     "title": "Le losange de Bugeaud",
+     "text": "Bugeaud marche sur le camp marocain avec environ 11 000 hommes. Face à une armée faite surtout de cavaliers, il forme son infanterie en un grand losange de petits carrés, la cavalerie au centre, l'artillerie à la pointe.",
+     "sources": [
+      "wp-isly",
+      "herodote-isly"
+     ]
+    },
+    {
+     "kind": "deroulement",
+     "phase": 2,
+     "title": "La charge marocaine",
+     "text": "Au point du jour, la cavalerie marocaine charge en masse. Elle ne parvient pas à percer les lignes de tirailleurs et se trouve coupée en deux par les carrés qui avancent.",
+     "sources": [
+      "wp-isly"
+     ]
+    },
+    {
+     "kind": "issue",
+     "phase": 3,
+     "title": "La prise du camp",
+     "text": "La cavalerie française sort du losange et disperse les cavaliers marocains. Les spahis du colonel Yusuf s'emparent du camp, dont les onze canons n'ont tiré qu'une fois. L'armée marocaine se retire vers Taza.",
+     "sources": [
+      "wp-isly"
+     ]
+    },
+    {
+     "kind": "consequences",
+     "phase": 4,
+     "title": "Le traité de Tanger",
+     "text": "Le lendemain, la marine française bombarde Mogador. Le 10 septembre 1844, par le traité de Tanger, le sultan s'engage à considérer Abd el-Kader comme hors la loi et à ne plus lui porter assistance. Bugeaud est fait duc d'Isly.",
+     "sources": [
+      "wp-tanger",
+      "emmena-tanger",
+      "wp-isly"
+     ]
+    }
+   ],
+   "tactical": {
+    "basis": "D'après l'article Wikipédia (losange de petits carrés, cavalerie à l'intérieur, artillerie à la pointe ; charge de la cavalerie marocaine coupée en deux ; sortie de la cavalerie française ; prise du camp par les spahis de Yusuf ; repli marocain). Positions et distances : reconstitution libre à partir des sources textuelles.",
+    "basisSources": [
+     "wp-isly"
+    ],
+    "terrain": [
+     {
+      "t": "river",
+      "d": "M0 38 C20 34 34 40 50 34 C66 28 80 34 100 30",
+      "label": "oued Isly",
+      "lx": 96,
+      "ly": 26,
+      "anchor": "end"
+     },
+     {
+      "t": "hill",
+      "cx": 24,
+      "cy": 18,
+      "rx": 16,
+      "ry": 9,
+      "label": "camp marocain",
+      "lx": 42,
+      "ly": 10,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 4,
+      "y": 6,
+      "label": "vers Taza",
+      "lx": 6,
+      "ly": 4,
+      "anchor": "start"
+     },
+     {
+      "t": "town",
+      "x": 96,
+      "y": 62,
+      "label": "vers Oujda et l'Algérie",
+      "lx": 94,
+      "ly": 66,
+      "anchor": "end"
+     }
+    ],
+    "units": [
+     {
+      "id": "car",
+      "side": "a",
+      "kind": "inf",
+      "label": "carrés (losange)",
+      "lp": "b"
+     },
+     {
+      "id": "fcav",
+      "side": "a",
+      "kind": "cav",
+      "label": "cavalerie",
+      "lp": "l",
+      "small": true
+     },
+     {
+      "id": "spa",
+      "side": "a",
+      "kind": "cav",
+      "label": "spahis (Yusuf)",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "mcav",
+      "side": "b",
+      "kind": "cav",
+      "label": "cavalerie marocaine",
+      "lp": "b"
+     },
+     {
+      "id": "mca2",
+      "side": "b",
+      "kind": "cav",
+      "label": "cavaliers",
+      "lp": "b",
+      "small": true
+     },
+     {
+      "id": "camp",
+      "side": "b",
+      "kind": "camp",
+      "label": "camp (11 canons)",
+      "lp": "b"
+     }
+    ],
+    "phases": [
+     {
+      "label": "Abd el-Kader au Maroc",
+      "pos": {
+       "car": [
+        80,
+        56
+       ],
+       "camp": [
+        24,
+        18
+       ],
+       "mcav": [
+        34,
+        26
+       ]
+      },
+      "arrows": []
+     },
+     {
+      "label": "Le losange de Bugeaud",
+      "pos": {
+       "car": [
+        64,
+        48
+       ],
+       "fcav": [
+        64,
+        50
+       ],
+       "camp": [
+        24,
+        18
+       ],
+       "mcav": [
+        34,
+        26
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          80,
+          60
+         ],
+         [
+          68,
+          50
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La charge marocaine",
+      "pos": {
+       "car": [
+        56,
+        46
+       ],
+       "fcav": [
+        56,
+        48
+       ],
+       "camp": [
+        24,
+        18
+       ],
+       "mcav": [
+        44,
+        38
+       ],
+       "mca2": [
+        68,
+        36
+       ]
+      },
+      "arrows": [
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          36,
+          28
+         ],
+         [
+          48,
+          40
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "move",
+        "pts": [
+         [
+          40,
+          24
+         ],
+         [
+          64,
+          34
+         ]
+        ]
+       },
+       {
+        "side": "a",
+        "kind": "fire",
+        "pts": [
+         [
+          54,
+          44
+         ],
+         [
+          48,
+          40
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "La prise du camp",
+      "pos": {
+       "car": [
+        50,
+        42
+       ],
+       "fcav": [
+        42,
+        32
+       ],
+       "spa": [
+        28,
+        22
+       ],
+       "camp": [
+        24,
+        18,
+        "out"
+       ],
+       "mcav": [
+        34,
+        28,
+        "out"
+       ],
+       "mca2": [
+        74,
+        30,
+        "out"
+       ]
+      },
+      "arrows": [
+       {
+        "side": "a",
+        "kind": "move",
+        "pts": [
+         [
+          44,
+          38
+         ],
+         [
+          30,
+          24
+         ]
+        ]
+       },
+       {
+        "side": "b",
+        "kind": "retreat",
+        "pts": [
+         [
+          20,
+          16
+         ],
+         [
+          8,
+          8
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": "Le traité de Tanger",
+      "pos": {
+       "car": [
+        38,
+        30
+       ],
+       "spa": [
+        26,
+        20
+       ],
+       "fcav": [
+        32,
+        26
+       ]
+      },
+      "arrows": []
+     }
+    ]
+   },
+   "uncertain": [
+    "Effectifs marocains : 45 000 hommes (encadré de Wikipédia), dont 20 000 à 25 000 cavaliers à la charge (texte de Wikipédia), ou 60 000 cavaliers (Herodote.net). Effectifs français : 10 000 ou 11 000.",
+    "Date : le texte de Wikipédia place la marche de nuit « du 15 au 16 août », en contradiction avec la date du 14 août donnée par son encadré, par Herodote.net et par l'article sur le traité de Tanger. La fiche retient le 14 août 1844.",
+    "Bombardement de Mogador : « le lendemain de la bataille » selon l'article de Wikipédia sur le traité de Tanger ; l'article sur Isly le cite sans date.",
+    "L'article de Wikipédia porte un bandeau « sources à lier » (2012)."
+   ],
+   "sources": [
+    "wp-isly",
+    "herodote-isly",
+    "wp-tanger",
+    "emmena-tanger"
+   ],
+   "notConsulted": [
+    "Texte du traité de Tanger (Digithèque MJP, université de Perpignan) : page en erreur lors de la lecture",
+    "Universalis, « Bugeaud » : lecture automatique refusée par le site"
    ]
   }
  ]

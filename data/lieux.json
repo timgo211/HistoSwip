@@ -3167,6 +3167,226 @@
     "date": "1943-02-17",
     "affichage": "17 février 1943 - 24 août 1944"
    }
+  },
+  {
+   "id": "fort-delgres",
+   "nom": "Fort Delgrès",
+   "commune": "Basse-Terre",
+   "dept": null,
+   "region": {
+    "id": "gp",
+    "nom": "Guadeloupe"
+   },
+   "epoque": "ancien-regime",
+   "type": "memoire",
+   "dates": "Construit à partir de 1649, classé monument historique en 1977",
+   "resume": "À Basse-Terre, l'ancien fort Saint-Charles, bâti à partir de 1649, est le lieu où Louis Delgrès et ses compagnons résistent en mai 1802 aux troupes envoyées par Bonaparte pour rétablir l'esclavage. Il porte son nom depuis 1989.",
+   "photo": {
+    "src": "assets/images/lieux/lieu-fort-delgres.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Entrée du Fort Delgrès.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_Fort_Delgr%C3%A8s.JPG",
+    "auteur": "LPLT",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013",
+    "alt": "Pont de pierre à arches menant à la porte d'un fort aux hauts murs de pierre sombre, mer et montagnes verdoyantes en arrière-plan",
+    "legende": "Entrée du fort Delgrès, Basse-Terre, LPLT, 2013 (CC BY-SA 3.0)"
+   },
+   "etapes": [
+    {
+     "titre": "Le donjon de Houël",
+     "texte": "Après 1649, Charles Houël, gouverneur et seigneur de la Guadeloupe, fait bâtir un donjon sur une hauteur qui domine Basse-Terre, capitale de l'île. Agrandi au XVIIIe siècle, il devient une véritable forteresse.",
+     "sources": [
+      "wp",
+      "pop"
+     ]
+    },
+    {
+     "titre": "Convoité par les Anglais",
+     "texte": "En 1691, les Anglais le bombardent pendant 35 jours, puis se retirent à l'arrivée de renforts de Martinique. En 1759, les Français doivent l'évacuer ; les Anglais l'occupent jusqu'en 1763, puis de nouveau en 1794.",
+     "sources": [
+      "wp",
+      "pop"
+     ]
+    },
+    {
+     "titre": "La résistance de Delgrès",
+     "texte": "En mai 1802, le général Richepance débarque pour rétablir l'esclavage. Le 10 mai, l'officier Louis Delgrès fait afficher à Basse-Terre sa proclamation « À l'univers entier ». Il se retranche dans le fort Saint-Charles, qu'il abandonne le 22 mai.",
+     "sources": [
+      "wpdelgres",
+      "herodote",
+      "wp",
+      "pop"
+     ]
+    },
+    {
+     "titre": "Matouba",
+     "texte": "Réfugiés au pied de la Soufrière, à Matouba, Delgrès et ses compagnons se font sauter le 28 mai 1802 plutôt que de se rendre. L'esclavage est rétabli en Guadeloupe ; en 1803, le fort est rebaptisé fort Richepance.",
+     "sources": [
+      "wpdelgres",
+      "herodote",
+      "pop"
+     ]
+    },
+    {
+     "titre": "Un monument historique",
+     "texte": "Cédé par l'État au département en 1975, le fort est classé monument historique le 21 novembre 1977. Le conseil général lui donne en 1989 le nom de fort Delgrès, en hommage au héros de la résistance au rétablissement de l'esclavage.",
+     "sources": [
+      "wp",
+      "pop"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Nom de fort Delgrès : donné en 1989 par le conseil général selon Wikipédia ; la notice Mérimée l'indique seulement comme nom d'usage.",
+    "Nombre de compagnons morts à Matouba : environ 300 selon l'article de Wikipédia sur Louis Delgrès ; Herodote.net ne donne pas de chiffre.",
+    "Rebaptême en fort Richepance : 1803 selon Wikipédia, 30 mars 1803 selon la notice Mérimée."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Fort Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+    },
+    "pop": {
+     "label": "« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100904"
+    },
+    "herodote": {
+     "label": "« 10 mai 1802 - Le dernier cri de l'innocence et du désespoir », Herodote.net",
+     "url": "https://www.herodote.net/10_mai_1802-evenement-18020510.php"
+    },
+    "wpdelgres": {
+     "label": "« Louis Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Delgr%C3%A8s"
+    }
+   },
+   "bibliographie": [],
+   "regionsLien": "region-gp",
+   "batailles": [],
+   "personnages": [],
+   "liens": [
+    {
+     "lien": "regions-gp-1",
+     "label": "La déclaration de Delgrès (Guadeloupe)"
+    },
+    {
+     "lien": "regions-gp-3",
+     "label": "Le sacrifice du Matouba (Guadeloupe)"
+    }
+   ],
+   "ordre": 32,
+   "lot": "V5-suite",
+   "frise": {
+    "date": "1802-05-20",
+    "affichage": "20-22 mai 1802"
+   }
+  },
+  {
+   "id": "habitation-clement",
+   "nom": "Habitation Clément",
+   "commune": "Le François",
+   "dept": null,
+   "region": {
+    "id": "mq",
+    "nom": "Martinique"
+   },
+   "epoque": "xixe",
+   "type": "xixe",
+   "dates": "Maison de maître des années 1820-1840, classée monument historique en 1996",
+   "resume": "Au François, en Martinique, l'ancienne habitation sucrière de l'Acajou, où travaillaient des esclaves, devient en 1887 la propriété d'Homère Clément, qui y crée une distillerie de rhum. Sa maison de maître est classée monument historique.",
+   "photo": {
+    "src": "assets/images/lieux/lieu-habitation-clement.webp",
+    "largeur": 400,
+    "hauteur": 266,
+    "statut": "local",
+    "fichier": "Martinique - Habitation créole.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Martinique_-_Habitation_cr%C3%A9ole.jpg",
+    "auteur": "JLXP",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019",
+    "alt": "Maison créole à étage, toit de tuiles brunes et façade de bois à persiennes, entourée de grands arbres et d'une haie verte",
+    "legende": "Maison de maître de l'habitation Clément, Le François, JLXP, 2019 (CC BY-SA 4.0)"
+   },
+   "etapes": [
+    {
+     "titre": "Une habitation sucrière",
+     "texte": "Dès 1770, plusieurs petites habitations, avec maison du maître, village d'esclaves et plantations de canne, occupent le site. L'habitation de l'Acajou couvre 46 hectares en 1798, où travaillent 30 esclaves ; ils sont 81 en 1836.",
+     "sources": [
+      "wp"
+     ]
+    },
+    {
+     "titre": "La maison de maître",
+     "texte": "La maison de maître actuelle, de style antillais traditionnel, est construite dans les années 1820-1840. Elle sera réparée après un cyclone, en 1891.",
+     "sources": [
+      "pop",
+      "wp"
+     ]
+    },
+    {
+     "titre": "L'abolition",
+     "texte": "L'esclavage est aboli en 1848. La propriétaire, Françoise Maillet, reçoit une indemnité pour l'affranchissement de ses esclaves, puis fait venir des travailleurs engagés de l'Inde. Endettée, l'habitation est saisie en 1886.",
+     "sources": [
+      "wp"
+     ]
+    },
+    {
+     "titre": "Homère Clément",
+     "texte": "Le 19 avril 1887, Homère Clément, l'un des premiers médecins de couleur de la Martinique, achète le domaine aux enchères. En 1917, il y construit une distillerie : le rhum Clément devient célèbre. Sa famille y vit jusqu'en 1986.",
+     "sources": [
+      "wp",
+      "fondation"
+     ]
+    },
+    {
+     "titre": "Un lieu de patrimoine",
+     "texte": "Racheté en 1986 par le groupe Bernard Hayot, le domaine s'ouvre au public. La maison de maître et ses dépendances sont classées monument historique le 9 août 1996. Restaurée à partir de 2003, l'habitation reçoit le label Maison des Illustres en 2011.",
+     "sources": [
+      "pop",
+      "fondation",
+      "wp"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Date de la maison de maître : années 1820-1840 selon la notice Mérimée ; la Fondation Clément parle d'une maison créole du XVIIIe siècle.",
+    "Protection : la maison est inscrite en 1991 puis classée en 1996 selon Wikipédia ; la notice Mérimée indique que l'inscription de 1991 a été annulée et donne le classement du 9 août 1996.",
+    "Les chiffres sur les esclaves et l'histoire des propriétaires avant 1887 viennent de Wikipédia seule."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Habitation Clément », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+    },
+    "pop": {
+     "label": "« Habitation Clément ou Domaine de l'Acajou », notice Mérimée PA00105971, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105971"
+    },
+    "fondation": {
+     "label": "« L'Habitation Clément », Fondation Clément",
+     "url": "https://fondation-clement.org/en/know-us-better/the-habitation-clement"
+    }
+   },
+   "bibliographie": [],
+   "regionsLien": "region-mq",
+   "batailles": [],
+   "personnages": [],
+   "liens": [
+    {
+     "lien": "regions-mq-3",
+     "label": "Le 22 mai (Martinique)"
+    }
+   ],
+   "ordre": 33,
+   "lot": "V5-suite",
+   "frise": {
+    "date": "1887-04-19",
+    "affichage": "19 avril 1887"
+   }
   }
  ]
 }

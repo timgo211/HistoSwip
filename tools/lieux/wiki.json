@@ -190,5 +190,17 @@
   "url": "https://fr.wikipedia.org/wiki/Prison_Montluc",
   "image": "Prison_Militaire_Montluc_Lyon.jpg",
   "extract": ""
+ },
+ "fort-delgres": {
+  "title": "Fort Delgrès",
+  "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s",
+  "image": "Entrée_du_Fort_Delgrès.JPG",
+  "extract": ""
+ },
+ "habitation-clement": {
+  "title": "Habitation Clément",
+  "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment",
+  "image": "Martinique_-_Habitation_créole.jpg",
+  "extract": ""
  }
 }

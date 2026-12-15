@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v35";
+const CACHE = "histoswip-v36";
 const ASSETS = [
   "./",
   "index.html",
@@ -90,6 +90,9 @@ const ASSETS = [
   "assets/images/personnages/personnage-simone-veil.webp",
   "assets/images/personnages/personnage-renee-bordereau.webp",
   "assets/images/personnages/personnage-charles-janet.webp",
+  "assets/images/personnages/personnage-angelique-du-coudray.webp",
+  "assets/images/personnages/personnage-sophie-germain.webp",
+  "assets/images/personnages/personnage-jeanne-villepreux-power.webp",
   // personnages:end
   // lieux:start (généré par tools/build-lieux.mjs)
   "assets/images/lieux/lieu-lascaux.webp",
@@ -124,6 +127,8 @@ const ASSETS = [
   "assets/images/lieux/lieu-mucem.webp",
   "assets/images/lieux/lieu-memorial-acte.webp",
   "assets/images/lieux/lieu-montluc.webp",
+  "assets/images/lieux/lieu-fort-delgres.webp",
+  "assets/images/lieux/lieu-habitation-clement.webp",
   // lieux:end
 ];
 // Portraits servis depuis Wikimedia (statut « externe ») : mis en cache à l'installation,

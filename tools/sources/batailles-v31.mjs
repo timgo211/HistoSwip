@@ -21,4 +21,6 @@ export const etapesConservees = {
   // Lot V5 (15/12/2026) : batailles ajoutées ; étapes de déroulement sourcées par Wikipédia seule.
   heliopolis: "Lot V5. Michèle Battesti (Fondation Napoléon) : date, effectif français et armée « six fois plus puissante », sans les quatre carrés, El-Matarieh, El-Merg ni les charges de cavalerie",
   agnadel: "Lot V5. Larousse (Agnadel, ligue de Cambrai, Dictionnaire de l'Histoire de France) : victoire du 14 mai 1509, sans le passage de l'Adda, le coteau, le fossé ni Pitigliano",
+  chesapeake: "Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras",
+  isly: "Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins",
 };

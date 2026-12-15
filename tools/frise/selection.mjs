@@ -76,6 +76,7 @@ export default [
   ["henri-iv", "1610", "1610", ["accueil:rel-3"]],
   ["bearn", "1620", "1620", ["regions:d64-1"]],
   ["martinique", "1635-09", "Septembre 1635", ["regions:mq-1"]],
+  ["ivry", "1590-03-14", "14 mars 1590", ["batailles:ivry", "regions:dept-27"]], // lot V5-suite
   ["rocroi", "1643-05-19", "19 mai 1643", ["batailles:rocroi", "regions:dept-08"]],
   ["louis-xiv", "1643", "1643 – 1715", ["accueil:lxiv-1"], "Louis XIV, le plus long règne"],
   ["bourbon", "1649", "1649", ["regions:re-1"], "L'Isle Bourbon (La Réunion)"],
@@ -94,6 +95,7 @@ export default [
   ["lorraine", "1766", "1766", ["carte:1766", "regions:d88-1"]],
   ["corse", "1769", "1769", ["carte:1769", "regions:cor-5"]],
   // Révolution et Empire
+  ["chesapeake", "1781-09-05", "5 septembre 1781", ["batailles:chesapeake"]], // lot V5-suite
   ["etats-generaux", "1789-05-05", "5 mai 1789", ["accueil:lum-3"]],
   ["bastille", "1789-07-14", "14 juillet 1789", ["accueil:rev-1", "regions:idf-7"]],
   ["nuit-4-aout", "1789-08-04", "4 août 1789", ["accueil:rev-2"], "La fin des privilèges"],
@@ -123,12 +125,14 @@ export default [
   ["trois-glorieuses", "1830", "1830", ["accueil:xix-1"]],
   ["canuts", "1831", "1831", ["regions:ara-5"]],
   ["mayotte-1841", "1841-04", "Avril 1841", ["regions:yt-1"]],
+  ["isly", "1844-08-14", "14 août 1844", ["batailles:isly"]], // lot V5-suite
   ["abolition", "1848-04-27", "27 avril 1848", ["accueil:xix-2", "regions:gf-1"]],
   ["abolition-martinique", "1848-05-22", "22 mai 1848", ["regions:mq-3"], "Abolition en Martinique : le 22 mai"],
   ["coup-1851", "1851-12-02", "2 décembre 1851", ["regions:d83-3"]],
   ["lourdes", "1858", "1858", ["regions:occ-7"]],
   ["solferino", "1859-06-24", "24 juin 1859", ["batailles:solferino"]],
   ["turin", "1860", "1860", ["carte:1860", "regions:pac-7"], "Nice et la Savoie deviennent françaises"],
+  ["sedan", "1870-09-01", "1er septembre 1870", ["batailles:sedan", "regions:dept-08"]], // lot V5-suite
   ["belfort", "1870", "1870-1871", ["regions:d90-3"]],
   ["empire-allemand", "1871-01-18", "18 janvier 1871", ["regions:d78-8"]],
   ["francfort", "1871@5", "1871", ["carte:1871", "regions:ges-7"], "Traité de Francfort : l'Alsace-Moselle annexée"],

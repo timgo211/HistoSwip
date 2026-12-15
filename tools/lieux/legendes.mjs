@@ -33,4 +33,6 @@ export default {
   "mucem": { titre: "Le fort Saint-Jean et la tour du roi René", auteur: "Jean-Pierre Dalbéra", alt: "Le fort Saint-Jean à l'entrée du Vieux-Port de Marseille, avec sa haute tour carrée, relié au MuCEM." },
   "memorial-acte": { titre: "Le Mémorial ACTe la nuit", alt: "Le Mémorial ACTe à Pointe-à-Pitre, bâtiment sombre couvert d'une résille argentée éclairée de bleu la nuit." },
   montluc: { titre: "Entrée de la prison militaire de Montluc, Lyon", auteur: "Xavier Caré", date: "2011", alt: "Porche en pierre portant l'inscription « Prison militaire », grande porte blanche encadrée de deux drapeaux tricolores, plaque commémorative sur le mur" },
+  "fort-delgres": { titre: "Entrée du fort Delgrès, Basse-Terre", auteur: "LPLT", date: "2013", alt: "Pont de pierre à arches menant à la porte d'un fort aux hauts murs de pierre sombre, mer et montagnes verdoyantes en arrière-plan" },
+  "habitation-clement": { titre: "Maison de maître de l'habitation Clément, Le François", auteur: "JLXP", date: "2019", alt: "Maison créole à étage, toit de tuiles brunes et façade de bois à persiennes, entourée de grands arbres et d'une haie verte" },
 };

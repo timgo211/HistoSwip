@@ -49,7 +49,7 @@ const TYPES = [
   { id: "memoire", label: "Lieu de mémoire" },
   { id: "moderne", label: "Musée ou monument moderne" },
 ];
-const VOLUME = 32; // 30 lieux demandés + la citadelle de Bonifacio (décision de Tim, lot 4) + Montluc (V5)
+const VOLUME = 34; // 30 lieux demandés + la citadelle de Bonifacio (décision de Tim, lot 4) + Montluc (V5) + Fort Delgrès et Habitation Clément (V5-suite)
 
 const fiches = [...f1, ...f2, ...f3];
 const errors = [];

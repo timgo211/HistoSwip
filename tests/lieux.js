@@ -17,7 +17,7 @@ const L = D.lieux;
 const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'Révolution-Empire', 'XIXe', 'XXe-XXIe'];
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
 // Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc). Frise : 178 + 8 (lot V5).
-const NB_LIEUX = 32, NB_FRISE = 186, NB_PERS = 34, NB_BAT = 24;
+const NB_LIEUX = 34, NB_FRISE = 196, NB_PERS = 38, NB_BAT = 28;
 ok(L.length === NB_LIEUX, `${NB_LIEUX} lieux (30 + citadelle de Bonifacio + lots V5) : ${L.length}`);
 ok(EP.every((e) => L.some((l) => l.epoque === e)), 'les 7 époques sont couvertes');
 ok(D.types.length === 9 && D.types.every((t) => L.some((l) => l.type === t.id)), 'les 9 types sont utilisés');

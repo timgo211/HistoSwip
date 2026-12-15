@@ -766,5 +766,53 @@
   "webp": "assets/images/lieux/lieu-montluc.webp",
   "bytes": 11914,
   "quality": 70
+ },
+ "fort-delgres": {
+  "file": "Entrée du Fort Delgrès.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_Fort_Delgr%C3%A8s.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Entr%C3%A9e_du_Fort_Delgr%C3%A8s.JPG/500px-Entr%C3%A9e_du_Fort_Delgr%C3%A8s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Entr%C3%A9e_du_Fort_Delgr%C3%A8s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "LPLT",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "usageTerms": "Creative Commons Attribution-Share Alike 3.0",
+  "date": "2013-06-01",
+  "description": "Entrée du fort Delgrès et monts Caraïbes dans le fond. ( Basse-Terre , Guadeloupe )",
+  "objectName": "Entrée du Fort Delgrès",
+  "restrictions": "",
+  "width": 400,
+  "height": 300,
+  "wiki": {
+   "title": "Fort Delgrès",
+   "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+  },
+  "webp": "assets/images/lieux/lieu-fort-delgres.webp",
+  "bytes": 19112,
+  "quality": 70
+ },
+ "habitation-clement": {
+  "file": "Martinique - Habitation créole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Martinique_-_Habitation_cr%C3%A9ole.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Martinique_-_Habitation_cr%C3%A9ole.jpg/500px-Martinique_-_Habitation_cr%C3%A9ole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Martinique_-_Habitation_cr%C3%A9ole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "JLXP",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "usageTerms": "Creative Commons Attribution-Share Alike 4.0",
+  "date": "2019-08-29",
+  "description": "Martinique - Clément Mansion - Historic Creole House",
+  "objectName": "Martinique - Habitation créole",
+  "restrictions": "",
+  "width": 400,
+  "height": 266,
+  "wiki": {
+   "title": "Habitation Clément",
+   "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+  },
+  "webp": "assets/images/lieux/lieu-habitation-clement.webp",
+  "bytes": 38692,
+  "quality": 55
  }
 }

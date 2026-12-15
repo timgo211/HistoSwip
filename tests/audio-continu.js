@@ -35,7 +35,7 @@ ok(['audio-continu.js', 'audio-continu.css'].every((f) => sw.includes(`"${f}"`))
 ok(['bataille', 'personnage', 'lieu'].every((k) => html.includes(`data-ecoute="${k}"`)), 'index.html : bouton « Écouter tout » dans les 3 fiches (HTML statique, pas de décalage)');
 ok(/<script src="audio\.js" defer><\/script>\s*<script src="audio-continu\.js" defer>/.test(html), 'audio-continu.js chargé juste après audio.js');
 ok(!/speechSynthesis/.test(read('audio-continu.js').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '')), 'audio-continu.js n\'appelle pas speechSynthesis : la voix passe par audio.js');
-const NB_FICHES = 90; // 20 + 31 + 31 (V4.2) + 8 (lot V5)
+const NB_FICHES = 100; // 20 + 31 + 31 (V4.2) + 8 (lot V5) + 10 (lot V5-suite)
 ok(BATS.length + PERS.length + LIEUX.length === NB_FICHES, `${NB_FICHES} fiches à étapes (${BATS.length} batailles, ${PERS.length} personnages, ${LIEUX.length} lieux)`);
 
 /* ---------- Synthèse simulée ---------- */

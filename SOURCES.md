@@ -13,8 +13,8 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | Régions : outre-mer (5 territoires) | 40 | — | — |
 | **Régions, total** | **865** | **447** | **323** |
 | **Total des cartes** | **993** | **531** | |
-| Batailles (lots 1 à 3) : 24 batailles, 120 étapes | — | — | 63 |
-| Frise : 186 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
+| Batailles (lots 1 à 3) : 28 batailles, 140 étapes | — | — | 75 |
+| Frise : 196 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
 
 ### Accueil, par période
 
@@ -482,7 +482,7 @@ Méthode : pour chaque carte, la notice Larousse, Universalis ou le site institu
 | Onglet | Analysées | Source remplacée | Restées sur Wikipédia | Déjà hors Wikipédia |
 |---|---:|---:|---:|---:|
 | Accueil (cartes) | 128 | 55 | 72 | 1 |
-| Batailles (étapes) | 34 sur 120 | 0 | 34 | 86 |
+| Batailles (étapes) | 39 sur 140 | 0 | 39 | 101 |
 | Frise (événements issus de l'Accueil, suivent leur fiche) | 35 | 16 | 19 | — |
 | Personnages (V3.1b, voir section Personnages) | 31 fiches | 1 | 30 | 0 |
 | Lieux, Régions | non traités (V3.1b-suite, V3.1c) | — | — | — |
@@ -605,7 +605,7 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 
 #### Étapes de bataille restées sur Wikipédia seule
 
-34 étapes sur 120. Les sources académiques déjà citées par chaque bataille ont été relues pour ces étapes : aucune ne les couvre en entier (horaires, noms d'unités, manœuvres).
+39 étapes sur 140. Les sources académiques déjà citées par chaque bataille ont été relues pour ces étapes : aucune ne les couvre en entier (horaires, noms d'unités, manœuvres).
 
 - **Bataille d'Azincourt** (« La marche vers Calais », « La charge brisée ») : Dictionnaire de l'Histoire de France (Larousse) : récit sans la dysenterie, le siège d'Harfleur ni les pieux (Universalis refuse la lecture automatique).
 - **Bataille de Marignan** (« La reconquête du Milanais », « Le 13 septembre », « Le 14 au matin », « L'arrivée des Vénitiens ») : Larousse (Marignan) et Dictionnaire de l'Histoire de France : ni le col de l'Argentière, ni Schiner, ni les horaires, ni d'Alviano (« renforts vénitiens » sans détail).
@@ -624,6 +624,8 @@ Wikipédia : source secondaire, aucune source académique accessible ne couvre l
 - **Bataille de Bir Hakeim** (« 27 mai : l'Ariete repoussée », « Encerclés et bombardés ») : Larousse : encerclement de 16 jours, sans l'Ariete, les Stukas, les obus ni le convoi d'eau ; Chemins de mémoire injoignable.
 - **Bataille d'Héliopolis** (« Quatre carrés dans la nuit », « Les charges brisées ») : Lot V5. Michèle Battesti (Fondation Napoléon) : date, effectif français et armée « six fois plus puissante », sans les quatre carrés, El-Matarieh, El-Merg ni les charges de cavalerie.
 - **Bataille d'Agnadel** (« Le passage de l'Adda », « Le choc d'Agnadel ») : Lot V5. Larousse (Agnadel, ligue de Cambrai, Dictionnaire de l'Histoire de France) : victoire du 14 mai 1509, sans le passage de l'Adda, le coteau, le fossé ni Pitigliano.
+- **Bataille de la baie de Chesapeake** (« De Grasse quitte les Antilles », « Yorktown capitule ») : Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras.
+- **Bataille d'Isly** (« Abd el-Kader au Maroc », « La charge marocaine », « La prise du camp ») : Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins.
 <!-- accueil:end -->
 
 ## Carte interactive
@@ -1614,7 +1616,7 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 <!-- batailles:start -->
 ## Onglet Batailles (lots 1 à 3)
 
-24 batailles, 120 étapes, 63 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
+28 batailles, 140 étapes, 75 sources distinctes. Chaque étape du récit cite ses sources ; chaque schéma tactique indique ce qui l'a inspiré. Aucun tracé n'est présenté comme exact : la mention « reconstitution schématique » est affichée sous chaque schéma.
 
 Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatique. Les ouvrages universitaires cités par les articles ont donc été listés comme « non consultés directement ». Certaines notices de l'Encyclopædia Universalis (Azincourt, Rocroi) refusent aussi la lecture automatique ; elles sont signalées dans la fiche concernée. Les autres articles Universalis signés par des universitaires ont été lus dans leur partie en accès libre.
 
@@ -1791,6 +1793,24 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Époque : la bataille est classée « Ancien Régime » (après 1492), selon le découpage de l'onglet Carte.
 - **Ouvrages de référence non consultés directement** : P. de Vallière (cité par Wikipédia pour les effectifs suisses) ; Aucun article universitaire en accès libre trouvé (pas de notice Universalis « Bataille de Marignan »)
 
+### Bataille d'Ivry (14 mars 1590)
+
+- **Lieu** : Plaine de Saint-André, entre Nonancourt et Ivry-la-Bataille (Eure) — [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Camps** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Résumé** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Étape 1, Un roi contesté** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595)
+- **Étape 2, Face à face dans la plaine** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Étape 3, Le choc des cavaleries** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Étape 4, Le panache du roi** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Étape 5, Vers Paris** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf)
+- **Effectifs** : [« Bataille d'Ivry », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Ivry), [Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)](https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf), [« Henri IV », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595), [Alban Dignat, « 14 mars 1590 - Henri IV et son panache vainqueurs à Ivry », Herodote.net (2020)](https://www.herodote.net/histoire/evenement.php?jour=15900314)
+- **Tracé tactique** : D'après l'article Wikipédia et la fiche de la préfecture de l'Eure (armées face à face dans la plaine de Saint-André, armée de la Ligue en croissant, lanciers d'Egmont à son aile gauche face à l'aile droite du roi, tir des six canons royaux, charge des reîtres contre Aumont, contre-charge de Montpensier et Biron, charge du roi). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs : 11 000 royaux contre 16 000 ligueurs environ (Wikipédia, préfecture de l'Eure) ; Herodote.net parle d'une Ligue « trois fois plus nombreuse ».
+  - Le « panache blanc » : la harangue d'Henri IV est rapportée par Agrippa d'Aubigné, puis résumée en « Ralliez-vous à mon panache blanc » ; Wikipédia la juge « probablement apocryphe », et Herodote.net note que la chronique ne dit pas que le panache était blanc.
+  - Wikipédia écrit que Paris est assiégé par Henri IV « depuis près d'un an » avant la bataille ; le Larousse date le début du blocus de Paris du 7 mai 1590, après Ivry. La fiche suit le Larousse.
+- **Ouvrages de référence non consultés directement** : Article de Cairn indiqué dans la demande, qui donne à la fois le 14 mai et le 14 mars : non consulté (Cairn refuse la lecture automatique) ; la date du 14 mars 1590 est celle des quatre sources lues ; Agrippa d'Aubigné, Histoire universelle (cité par Wikipédia)
+
 ### Bataille de Rocroi (19 mai 1643)
 
 - **Lieu** : Rocroi, Ardennes — [« Bataille de Rocroi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Rocroi), [« Rocroi », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Rocroi_08230/141264)
@@ -1845,6 +1865,25 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Effectifs et pertes : écarts importants entre Wikipédia et Universalis.
   - Orientation et distances : schématiques ; seule la position relative des villages et du bois suit Wikipédia.
 - **Ouvrages de référence non consultés directement** : Alain Tripnaux (cité par Wikipédia pour les pertes)
+
+### Bataille de la baie de Chesapeake (5 septembre 1781)
+
+- **Lieu** : À l'entrée de la baie de Chesapeake, au large des caps de Virginie (États-Unis) — [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Camps** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Résumé** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Étape 1, De Grasse quitte les Antilles** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake)
+- **Étape 2, L'escadre de Graves** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Étape 3, Le duel d'artillerie** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Étape 4, Graves rompt le combat** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Étape 5, Yorktown capitule** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake)
+- **Effectifs** : [« Bataille de la baie de Chesapeake », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake), [Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf)
+- **Tracé tactique** : D'après l'article Wikipédia (flotte française au mouillage dans la baie, escadre de Graves arrivant du nord, sortie de De Grasse, combat des avant-gardes, retrait britannique, arrivée de Barras) et l'article de Cols bleus (sortie en hâte, duel d'artillerie sur l'avant et le centre, fin du combat au coucher du soleil). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Pertes britanniques : 90 morts et 246 blessés (encadré de Wikipédia, Cols bleus) ou 300 tués et 246 blessés (texte de Wikipédia). Pertes françaises : 230 (Wikipédia) ou 220 (Cols bleus).
+  - Fin de l'affrontement : Cols bleus date du 13 septembre la séparation des deux flottes ; Wikipédia fait revenir de Grasse dans la baie le 11 septembre.
+  - Date de la reddition de Yorktown : le 19 octobre selon Wikipédia et la légende de Cols bleus ; le texte de Cols bleus laisse entendre le 17 octobre.
+  - Le nom de « bataille des caps de Virginie » est aussi employé (Wikipédia).
+- **Ouvrages de référence non consultés directement** : Rémi Monaque, Une histoire de la marine de guerre française, Perrin, 2016 (cité par Wikipédia) ; Michel Vergé-Franceschi (dir.), Dictionnaire d'histoire maritime, Robert Laffont, 2002 (cité par Wikipédia)
 
 ### Bataille de Valmy (20 septembre 1792)
 
@@ -1960,6 +1999,25 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Positions et distances : schématiques.
 - **Ouvrages de référence non consultés directement** : Jacques Logie (cité par Wikipédia pour les pertes)
 
+### Bataille d'Isly (14 août 1844)
+
+- **Lieu** : Bords de l'oued Isly, près d'Oujda (Maroc), non loin de la frontière algéro-marocaine — [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)), [André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net](https://www.herodote.net/14_aout_1844-evenement-18440814.php)
+- **Camps** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)), [André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net](https://www.herodote.net/14_aout_1844-evenement-18440814.php)
+- **Résumé** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)), [André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net](https://www.herodote.net/14_aout_1844-evenement-18440814.php), [« Traité de Tanger (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tanger_(1844)), [Kenneth J. Perkins, « Tangier, Treaty of », Encyclopedia of the Modern Middle East and North Africa (Encyclopedia.com)](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tangier-treaty)
+- **Étape 1, Abd el-Kader au Maroc** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)), [« Traité de Tanger (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tanger_(1844))
+- **Étape 2, Le losange de Bugeaud** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)), [André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net](https://www.herodote.net/14_aout_1844-evenement-18440814.php)
+- **Étape 3, La charge marocaine** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844))
+- **Étape 4, La prise du camp** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844))
+- **Étape 5, Le traité de Tanger** : [« Traité de Tanger (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tanger_(1844)), [Kenneth J. Perkins, « Tangier, Treaty of », Encyclopedia of the Modern Middle East and North Africa (Encyclopedia.com)](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tangier-treaty), [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844))
+- **Effectifs** : [« Bataille d'Isly (1844) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)), [André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net](https://www.herodote.net/14_aout_1844-evenement-18440814.php)
+- **Tracé tactique** : D'après l'article Wikipédia (losange de petits carrés, cavalerie à l'intérieur, artillerie à la pointe ; charge de la cavalerie marocaine coupée en deux ; sortie de la cavalerie française ; prise du camp par les spahis de Yusuf ; repli marocain). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs marocains : 45 000 hommes (encadré de Wikipédia), dont 20 000 à 25 000 cavaliers à la charge (texte de Wikipédia), ou 60 000 cavaliers (Herodote.net). Effectifs français : 10 000 ou 11 000.
+  - Date : le texte de Wikipédia place la marche de nuit « du 15 au 16 août », en contradiction avec la date du 14 août donnée par son encadré, par Herodote.net et par l'article sur le traité de Tanger. La fiche retient le 14 août 1844.
+  - Bombardement de Mogador : « le lendemain de la bataille » selon l'article de Wikipédia sur le traité de Tanger ; l'article sur Isly le cite sans date.
+  - L'article de Wikipédia porte un bandeau « sources à lier » (2012).
+- **Ouvrages de référence non consultés directement** : Texte du traité de Tanger (Digithèque MJP, université de Perpignan) : page en erreur lors de la lecture ; Universalis, « Bugeaud » : lecture automatique refusée par le site
+
 ### Bataille de Solférino (24 juin 1859)
 
 - **Lieu** : Solférino, province de Mantoue, Lombardie, Italie — [« Bataille de Solférino », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino), [« Bataille de Solferino (24 juin 1859) », Encyclopædia Universalis](https://www.universalis.fr/encyclopedie/bataille-de-solferino/)
@@ -1978,6 +2036,24 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
   - Rôle du général piémontais Mollard dans la victoire : évoqué par Wikipédia de façon peu claire, non retenu.
   - Positions et distances : schématiques ; le front réel s'étend sur environ 20 km du nord au sud.
 - **Ouvrages de référence non consultés directement** : Henri Dunant, Un souvenir de Solférino, 1862 (cité par Wikipédia et Universalis) ; Pierre Pélissier, Solférino, 24 juin 1859, Perrin (cité par Wikipédia) ; Suite de l'article Universalis réservée aux abonnés (auteur non affiché)
+
+### Bataille de Sedan (1er septembre 1870)
+
+- **Lieu** : Sedan et ses environs (Bazeilles, Floing, Illy), Ardennes — [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Camps** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Résumé** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Étape 1, L'armée de Châlons vers Metz** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Étape 2, Bazeilles** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Étape 3, L'encerclement** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Étape 4, Le drapeau blanc** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Étape 5, La chute de l'Empire** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Effectifs** : [« Bataille de Sedan », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Sedan), [« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737)
+- **Tracé tactique** : D'après l'article Wikipédia (armée française dans le triangle Floing-Illy-Bazeilles, entre la Meuse et la Givonne ; attaque bavaroise sur Bazeilles ; IIIe armée par Donchery et l'ouest, IVe armée par l'est ; jonction à Illy ; reflux dans Sedan ; roi de Prusse à Frénois) et le Larousse (retraite vers Mézières, charges de Margueritte, drapeau blanc). Positions et distances : reconstitution libre à partir des sources textuelles.
+- **Non cartographié ou incertain** :
+  - Effectifs allemands : 200 000 hommes (Wikipédia) ou environ 240 000 (Larousse ; 242 000 dans un autre passage de Wikipédia). Canons français : 560 (Wikipédia) ou 400 (Larousse).
+  - Prisonniers : 104 000 selon l'encadré de Wikipédia ; le Larousse compte 83 000 hommes dans l'armée qui capitule, et Wikipédia environ 80 000 hommes parqués sur la presqu'île d'Iges.
+  - Heure de la blessure de Mac-Mahon : vers 6 heures selon le Larousse, 7 heures selon Wikipédia.
+- **Ouvrages de référence non consultés directement** : Universalis, « Sedan, bataille de (1er sept. 1870) » : lecture automatique refusée par le site ; Fondation Napoléon, « La bataille de Sedan » (napoleon.org) : trouvée, non lue dans ce lot
 
 ### Bataille de Verdun (21 février – décembre 1916)
 
@@ -2075,7 +2151,7 @@ Sites académiques (Persée, Cairn, OpenEdition) : refusent la lecture automatiq
 
 ### Cases sans source (lots 1 à 3)
 
-- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 24 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
+- **Tracés exacts** : aucune source consultée ne fournit un tracé des mouvements pour ces 28 batailles. Tous les schémas sont des reconstitutions libres à partir des sources textuelles, ce que chaque fiche indique.
 - **Lignes de front de Verdun et de la Somme** : approximatives, aucune carte de référence consultée.
 - **Emplacements discutés** : camps romains de Gergovie par rapport au plateau, camp français de Castillon (deux hypothèses), direction de la sortie de Bir Hakeim : non donnés ou non tranchés par les sources lues, schémas libres.
 - **Diên Biên Phu** : seuls les points d'appui orientés par Wikipédia sont dessinés (Gabrielle, Béatrice, Dominique, Éliane, Isabelle) ; Anne-Marie, Huguette et Claudine sont omis pour la lisibilité.
@@ -2097,7 +2173,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 3. **Fusion** : quand le même fait existe dans plusieurs onglets (Verdun : bataille, carte de l'accueil, département de la Meuse), un seul événement est créé, avec un lien par onglet. Les batailles livrées en France renvoient aussi au département concerné dans l'onglet Régions.
 4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.
 5. **Plafond** : 200 au plus (relevé de 150 à 200 au lot 3 pour les personnages), 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.
-6. **Personnages** (lot 3, complété aux lots V5) : chacune des 34 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : la source principale de la fiche (l'article de Wikipédia, ou à défaut la première source consultée).
+6. **Personnages** (lot 3, complété aux lots V5) : chacune des 38 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : la source principale de la fiche (l'article de Wikipédia, ou à défaut la première source consultée).
 7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche ; les 31 lieux du lot 4 restent hors de la frise (option a).
 
 ### Volume
@@ -2107,22 +2183,22 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 | Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 8 |
 | Antiquité (800 av. J.-C. – 475) | 15 |
 | Moyen Âge (476 – 1491) | 36 |
-| Ancien Régime (1492 – 1788) | 36 |
-| Révolution-Empire (1789 – 1815) | 30 |
-| XIXe (1816 – 1913) | 27 |
-| XXe-XXIe (1914 – 2026) | 34 |
-| **Total** | **186** |
+| Ancien Régime (1492 – 1788) | 39 |
+| Révolution-Empire (1789 – 1815) | 31 |
+| XIXe (1816 – 1913) | 32 |
+| XXe-XXIe (1914 – 2026) | 35 |
+| **Total** | **196** |
 
 | Onglet source | Événements qui y renvoient |
 |---|---:|
 | Accueil | 43 |
 | Carte | 28 |
-| Régions | 98 |
-| Batailles | 24 |
-| Personnages | 34 |
-| Lieux | 1 |
+| Régions | 100 |
+| Batailles | 28 |
+| Personnages | 38 |
+| Lieux | 3 |
 
-38 événements renvoient à plusieurs onglets ; 133 sont liés à une région (filtre Région).
+40 événements renvoient à plusieurs onglets ; 141 sont liés à une région (filtre Région).
 
 ### Événements et fiches liées
 
@@ -2205,6 +2281,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Août 1539 : L'ordonnance de Villers-Cotterêts → Accueil › ren-3 ; Régions › d02-3
 - 24 août 1572 : La Saint-Barthélemy → Accueil › rel-1 ; Régions › idf-5
 - 2 août 1589 : Henri IV (1553 – 1610) → Personnages › Henri IV
+- 14 mars 1590 : Bataille d'Ivry → Batailles › Bataille d'Ivry ; Régions › Eure (27)
 - 1598 : L'édit de Nantes → Accueil › rel-2 ; Régions › pdl-3
 - 1601 : Traité de Lyon : la Bresse et le Bugey → Carte › tracé de 1601
 - 1610 : La mort d'Henri IV → Accueil › rel-3
@@ -2228,10 +2305,12 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1720 : La peste de Marseille → Régions › d13-1
 - 11 mai 1745 : Bataille de Fontenoy → Batailles › Bataille de Fontenoy
 - 1751 – 1772 : L'Encyclopédie → Accueil › lum-2
+- 1759 : Angélique du Coudray (1712 ou 1714 – 1794) → Personnages › Angélique du Coudray
 - 1763 : Voltaire (1694 – 1778) → Personnages › Voltaire
 - 30 juin 1764 : La Bête du Gévaudan → Régions › d48-1
 - 1766 : Réunion de la Lorraine → Carte › tracé de 1766 ; Régions › d88-1
 - 1769 : La Corse devient française → Carte › tracé de 1769 ; Régions › cor-5
+- 5 septembre 1781 : Bataille de la baie de Chesapeake → Batailles › Bataille de la baie de Chesapeake
 
 **Révolution-Empire**
 
@@ -2256,6 +2335,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 18 brumaire an VIII (9 novembre 1799) : Napoléon Bonaparte (1769 – 1821) → Personnages › Napoléon Bonaparte
 - 20 mars 1800 : Bataille d'Héliopolis → Batailles › Bataille d'Héliopolis
 - 10 mai 1802 : La déclaration de Delgrès → Régions › gp-1
+- 20-22 mai 1802 : Fort Delgrès → Lieux de mémoire › Fort Delgrès
 - 16 juin 1802 : L'esclavage rétabli en Guadeloupe → Régions › gp-5
 - 1804 : Le Code civil → Accueil › emp-1
 - 2 décembre 1804 : Le sacre de Napoléon → Accueil › emp-2
@@ -2268,11 +2348,14 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 **XIXe**
 
+- 1816 : Sophie Germain (1776 – 1831) → Personnages › Sophie Germain
 - 1827 : Le premier chemin de fer français → Régions › d42-11
 - Vers 1827 : Niépce invente la photographie → Régions › bfc-9
 - 1830 : Les Trois Glorieuses → Accueil › xix-1
 - 1831 : La révolte des canuts → Régions › ara-5
+- 1832 : Jeanne Villepreux-Power (1794 – 1871) → Personnages › Jeanne Villepreux-Power
 - Avril 1841 : La vente de Mayotte → Régions › yt-1
+- 14 août 1844 : Bataille d'Isly → Batailles › Bataille d'Isly
 - 27 avril 1848 : L'abolition de l'esclavage → Accueil › xix-2 ; Régions › gf-1
 - 22 mai 1848 : Abolition en Martinique : le 22 mai → Régions › mq-3
 - 10 décembre 1848 : Napoléon III (1808 – 1873) → Personnages › Napoléon III
@@ -2282,12 +2365,14 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1860 : Nice et la Savoie deviennent françaises → Carte › tracé de 1860 ; Régions › pac-7
 - 1862 : Victor Hugo (1802 – 1885) → Personnages › Victor Hugo
 - 1870-1871 : Denfert-Rochereau tient Belfort → Régions › d90-3
+- 1er septembre 1870 : Bataille de Sedan → Batailles › Bataille de Sedan ; Régions › Ardennes (08)
 - 18 janvier 1871 : L'Empire allemand proclamé à Versailles → Régions › d78-8
 - 1871 : Traité de Francfort : l'Alsace-Moselle annexée → Carte › tracé de 1871 ; Régions › ges-7
 - 1872 : Impression, soleil levant → Régions › nor-7
 - Février 1879 : Jules Ferry (1832 – 1893) → Personnages › Jules Ferry
 - 1881 – 1882 : L'école de Jules Ferry → Accueil › xix-3
 - 6 juillet 1885 : Louis Pasteur (1822 – 1895) → Personnages › Louis Pasteur
+- 19 avril 1887 : Habitation Clément → Lieux de mémoire › Habitation Clément
 - 1889 : La tour Eiffel → Régions › idf-9
 - 1898 : Marie Curie (1867 – 1934) → Personnages › Marie Curie
 - 1900 : Charles Janet (1849 – 1932) → Personnages › Charles Janet
@@ -2321,6 +2406,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 19 mars 1946 : Guyane, Antilles, Réunion : départements → Régions › gf-7
 - 13 mars – 7 mai 1954 : Bataille de Diên Biên Phu → Batailles › Bataille de Diên Biên Phu
 - 1958 : La Constitution de la Ve République → Accueil › ve-1
+- 1958 : Marthe Gautier (1925 – 2022) → Personnages › Marthe Gautier
 - 8 janvier 1959 : Charles de Gaulle (1890 – 1970) → Personnages › Charles de Gaulle
 - 1960 : 21 circonscriptions d'action régionale → Carte › tracé de 1960
 - 1966 : L'usine marémotrice de la Rance → Régions › bre-7
@@ -2400,7 +2486,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 
 Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du personnage, ou depuis le lot V3.1b la source académique qui couvre toute la fiche, Les ouvrages cités en fin de fiche sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.
 
-**Portraits** : 33 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 1 médaillons SVG. Aucune image générée par IA.
+**Portraits** : 36 téléchargés (WEBP dans `assets/images/personnages/`), 0 servis depuis Wikimedia Commons (⚠️ à vérifier), 2 médaillons SVG. Aucune image générée par IA.
 
 ### Crédits photographiques / Personnages
 
@@ -2440,6 +2526,10 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 | Renée Bordereau | [Renée Bordereau Langevin.png](https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Bordereau_Langevin.png) | Graveur non identifié | 1814 | Public domain | `assets/images/personnages/personnage-renee-bordereau.webp` |
 | Sophie de Sapinaud | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
 | Charles Janet | [Portrait de Charles Janet vers 1925.jpg](https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_Janet_vers_1925.jpg) | Studio Bernerat (Beauvais), photo versée par Cardiocerascordatum | vers 1925 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/personnages/personnage-charles-janet.webp` |
+| Angélique du Coudray | [Angélique du Coudray by Le Villain after Lecler.png](https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_du_Coudray_by_Le_Villain_after_Lecler.png) | François Le Villain, d'après Auguste Toussaint Lecler | XVIIIe siècle | Public domain | `assets/images/personnages/personnage-angelique-du-coudray.webp` |
+| Sophie Germain | [Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg](https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques,_1896_(Illustration_page_4).jpg) | Illustrateur non identifié (édition de 1896, BnF) | 1896 | Public domain | `assets/images/personnages/personnage-sophie-germain.webp` |
+| Jeanne Villepreux-Power | [Jeanne Villepreux-Power (cropped).jpg](https://commons.wikimedia.org/wiki/File:Jeanne_Villepreux-Power_(cropped).jpg) | André-Adolphe-Eugène Disdéri | 1861 | Public domain | `assets/images/personnages/personnage-jeanne-villepreux-power.webp` |
+| Marthe Gautier | Médaillon SVG (initiales), aucune image libre retenue | — | — | — | — |
 
 ### Sources des fiches
 
@@ -2477,6 +2567,10 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 - **Renée Bordereau** : [« Renée Bordereau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau) ; [Notice « Mémoires de Renée Bordereau, dite Langevin », catalogue général de la BnF (fac-similé de l'édition de 1814)](https://catalogue.bnf.fr/ark:/12148/cb34721024s)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Renée Bordereau, Mémoires de Renée Bordereau, dite Langevin, touchant sa vie militaire dans la Vendée, Paris, L.-G. Michaud, 1814 (numérisés sur Gallica). ; « Vendéennes » (OpenEdition), indiqué dans la demande : OpenEdition refuse la lecture automatique.
 - **Sophie de Sapinaud** : [Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)](https://www.idref.fr/030342449) ; [« Famille de Sapinaud », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Famille_de_Sapinaud) ; [« Charles Sapinaud de La Rairie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Sapinaud_de_La_Rairie) ; [« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)](https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Sophie de Sapinaud de La Rairie, Mémoires de la belle Vendéenne, 1925 (d'abord publiés dans la Revue du Bas-Poitou, 1923-1925).
 - **Charles Janet** : [« Charles Janet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Janet) ; [Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf) ; [Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf) ; [Philip J. Stewart, « Charles Janet: unrecognized genius of the periodic system », Foundations of Chemistry, 12, 2010 (résumé)](https://link.springer.com/doi/10.1007/s10698-008-9062-5)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Loïc Casson, De la fourmi à l'atome : Charles Janet (1849-1932), thèse, 2018 (HAL), indiquée dans la demande : HAL bloque la lecture automatique.
+- **Angélique du Coudray** : [« Angélique du Coudray », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray) ; [Anne Debal-Morche, « Des cours de formation à l'accouchement au 18e siècle : les cours d'accouchement de Madame du Coudray », Archives départementales d'Indre-et-Loire](https://archives.touraine.fr/document/les-cours-d-accouchement-de-madame-du-coudray) ; [« Le Boursier du Coudray, Angélique Marguerite », base Shewrote (université Radboud de Nimègue)](https://shewrote.rich.ru.nl/persons/a609a8b1-4b70-4fda-9525-175adeac752b) ; [Olivia Campbell, « How a French Midwife Solved a Public Health Crisis », JSTOR Daily, 25 mars 2020](https://daily.jstor.org/how-a-french-midwife-solved-a-public-health-crisis)<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Nina Rattner Gelbart, The King's Midwife: A History and Mystery of Madame du Coudray, University of California Press, 1998 (citée par JSTOR Daily) : non consultée.
+- **Sophie Germain** : [« Sophie Germain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Sophie_Germain) ; [« Sophie Germain », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Sophie_Germain/121228) ; [« [Femmes oubliées de l'histoire] Sophie Germain », Université Paris Cité](https://u-paris.fr/femmes-oubliees-de-lhistoire-sophie-germain/)
+- **Jeanne Villepreux-Power** : [« Jeanne Villepreux-Power », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power) ; [« Jeannette Villepreux-Power », Oxford University Museum of Natural History](https://oumnh.ox.ac.uk/node/572111) ; [Claude Arnal, notice sur Jeanne Villepreux-Power, bulletin de la Malacological Society of London](https://malacsoc.org.uk/malacological_bulletin/BULL34/JEANNE.htm)
+- **Marthe Gautier** : [« Marthe Gautier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marthe_Gautier) ; [« Marthe Gautier, découvreuse de la trisomie 21, est décédée », Handicap.fr avec l'AFP, 3 mai 2022](https://informations.handicap.fr/a-marthe-gautier-decouvreuse-trisomie-21-est-decedee-32823.php) ; [Léa Galanopoulo, « A supernumerary discoverer », CNRS News](https://news.cnrs.fr/node/2263) ; [« Marthe Gautier », Ville de Paris](https://www.paris.fr/pages/marthe-gautier-31691)
 
 ### Bilan du lot V3.1b (Personnages)
 
@@ -2533,6 +2627,10 @@ Ces fiches n'ont pas de décision V3.1b : elles sont sourcées dès leur créati
 - **Renée Bordereau** (V5) : [« Renée Bordereau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ren%C3%A9e_Bordereau) ; [Notice « Mémoires de Renée Bordereau, dite Langevin », catalogue général de la BnF (fac-similé de l'édition de 1814)](https://catalogue.bnf.fr/ark:/12148/cb34721024s)
 - **Sophie de Sapinaud** (V5) : [Notice d'autorité « Sapinaud de La Rairie, Sophie-Céleste-Éléonore (1770-1854) », IdRef (Abes)](https://www.idref.fr/030342449) ; [« Famille de Sapinaud », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Famille_de_Sapinaud) ; [« Charles Sapinaud de La Rairie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Sapinaud_de_La_Rairie) ; [« Mémoires de la belle Vendéenne », La Maraîchine Normande (blog, 2013) : extraits des Mémoires transcrits d'après la Revue du Bas-Poitou (1923-1925)](https://shenandoahdavis.canalblog.com/archives/2013/11/08/28389679.html)
 - **Charles Janet** (V5) : [« Charles Janet », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Charles_Janet) ; [Janine Casevitz-Veulersse, « Charles Janet (1849-1932) », Actes des Colloques Insectes sociaux, vol. 4, 1988](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/Publis/1987/ACTES-COLLOQUES-INSECTES-SOCIAUX-VOL4-Janet.pdf) ; [Johan Billen et Edward O. Wilson, « Social insect histology from the nineteenth century: the magnificent pioneer sections of Charles Janet », Arthropod Structure & Development, 37, 2008](https://dictionnaire-amoureux-des-fourmis.fr/Noms%20propres/J/Janet/Billen%20&%20Wilson%202008%20Janet%20ASD.pdf) ; [Philip J. Stewart, « Charles Janet: unrecognized genius of the periodic system », Foundations of Chemistry, 12, 2010 (résumé)](https://link.springer.com/doi/10.1007/s10698-008-9062-5)
+- **Angélique du Coudray** (V5-suite) : [« Angélique du Coudray », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray) ; [Anne Debal-Morche, « Des cours de formation à l'accouchement au 18e siècle : les cours d'accouchement de Madame du Coudray », Archives départementales d'Indre-et-Loire](https://archives.touraine.fr/document/les-cours-d-accouchement-de-madame-du-coudray) ; [« Le Boursier du Coudray, Angélique Marguerite », base Shewrote (université Radboud de Nimègue)](https://shewrote.rich.ru.nl/persons/a609a8b1-4b70-4fda-9525-175adeac752b) ; [Olivia Campbell, « How a French Midwife Solved a Public Health Crisis », JSTOR Daily, 25 mars 2020](https://daily.jstor.org/how-a-french-midwife-solved-a-public-health-crisis)
+- **Sophie Germain** (V5-suite) : [« Sophie Germain », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Sophie_Germain) ; [« Sophie Germain », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Sophie_Germain/121228) ; [« [Femmes oubliées de l'histoire] Sophie Germain », Université Paris Cité](https://u-paris.fr/femmes-oubliees-de-lhistoire-sophie-germain/)
+- **Jeanne Villepreux-Power** (V5-suite) : [« Jeanne Villepreux-Power », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power) ; [« Jeannette Villepreux-Power », Oxford University Museum of Natural History](https://oumnh.ox.ac.uk/node/572111) ; [Claude Arnal, notice sur Jeanne Villepreux-Power, bulletin de la Malacological Society of London](https://malacsoc.org.uk/malacological_bulletin/BULL34/JEANNE.htm)
+- **Marthe Gautier** (V5-suite) : [« Marthe Gautier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Marthe_Gautier) ; [« Marthe Gautier, découvreuse de la trisomie 21, est décédée », Handicap.fr avec l'AFP, 3 mai 2022](https://informations.handicap.fr/a-marthe-gautier-decouvreuse-trisomie-21-est-decedee-32823.php) ; [Léa Galanopoulo, « A supernumerary discoverer », CNRS News](https://news.cnrs.fr/node/2263) ; [« Marthe Gautier », Ville de Paris](https://www.paris.fr/pages/marthe-gautier-31691)
 <!-- personnages:end -->
 
 <!-- lieux:start -->
@@ -2542,7 +2640,7 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 
 **Frise** : les 31 lieux du lot 4 n'entrent pas dans la frise (décision du lot 4, option a). Depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`).
 
-**Photos** : 32 téléchargées (WEBP dans `assets/images/lieux/`), 0 servies depuis Wikimedia Commons (⚠️ à vérifier), 0 schémas SVG. Aucune image générée par IA.
+**Photos** : 34 téléchargées (WEBP dans `assets/images/lieux/`), 0 servies depuis Wikimedia Commons (⚠️ à vérifier), 0 schémas SVG. Aucune image générée par IA.
 
 ### Crédits photographiques / Lieux
 
@@ -2580,6 +2678,8 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 | MuCEM | [Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg](https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_des_Civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e_-_MuCEM_(Marseille)_(14178627994).jpg) | Jean-Pierre Dalbéra | 2014-05-09 10:12 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | `assets/images/lieux/lieu-mucem.webp` |
 | Mémorial ACTe | [Mémorial ACTe 3.jpg](https://commons.wikimedia.org/wiki/File:M%C3%A9morial_ACTe_3.jpg) | Gregor Julien Straube | 2019-01-23 21:04:34 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/lieux/lieu-memorial-acte.webp` |
 | Mémorial national de la prison de Montluc | [Prison Militaire Montluc Lyon.jpg](https://commons.wikimedia.org/wiki/File:Prison_Militaire_Montluc_Lyon.jpg) | Xavier Caré | 2011 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | `assets/images/lieux/lieu-montluc.webp` |
+| Fort Delgrès | [Entrée du Fort Delgrès.JPG](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_Fort_Delgr%C3%A8s.JPG) | LPLT | 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | `assets/images/lieux/lieu-fort-delgres.webp` |
+| Habitation Clément | [Martinique - Habitation créole.jpg](https://commons.wikimedia.org/wiki/File:Martinique_-_Habitation_cr%C3%A9ole.jpg) | JLXP | 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | `assets/images/lieux/lieu-habitation-clement.webp` |
 
 #### Photos alternatives (autre image que celle de l'article Wikipédia)
 
@@ -2624,6 +2724,8 @@ Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'a
 - **MuCEM** : [« Musée des civilisations de l'Europe et de la Méditerranée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Ministère de la Culture, présentation du MuCEM, musée national (service à compétence nationale).
 - **Mémorial ACTe** : [« Mémorial ACTe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/M%C3%A9morial_ACTe) ; [« Mémorial ACTe : formes et mémoires », service éducatif du Mémorial ACTe, académie de Guadeloupe (PDF)](https://pedagogie.ac-guadeloupe.fr/sites/default/files/File/obroutin/macte_-formes_et_memoires.pdf) ; [« Mémorial ACTe », fiche de l'immeuble FR-97120-49691, PSS-archi](https://www.pss-archi.eu/immeubles/FR-97120-49691.html) ; [« In memory: Guadeloupe's new Mémorial ACTe remembers the slave trade », Wallpaper* (en anglais)](https://wallpaper.com/architecture/in-memory-guadeloupes-new-mmorial-acte-remembers-the-slave-trade) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Loi n° 2001-434 du 21 mai 2001 tendant à la reconnaissance de la traite et de l'esclavage en tant que crime contre l'humanité (loi Taubira).
 - **Mémorial national de la prison de Montluc** : [« Prison Montluc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prison_Montluc) ; [« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées](https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc) ; [« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)](https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf)
+- **Fort Delgrès** : [« Fort Delgrès », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s) ; [« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA97100904) ; [« 10 mai 1802 - Le dernier cri de l'innocence et du désespoir », Herodote.net](https://www.herodote.net/10_mai_1802-evenement-18020510.php) ; [« Louis Delgrès », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Delgr%C3%A8s)
+- **Habitation Clément** : [« Habitation Clément », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment) ; [« Habitation Clément ou Domaine de l'Acajou », notice Mérimée PA00105971, Plateforme ouverte du patrimoine (ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/PA00105971) ; [« L'Habitation Clément », Fondation Clément](https://fondation-clement.org/en/know-us-better/the-habitation-clement)
 
 ### Bilan du lot V3.1b-suite (Lieux de mémoire)
 
@@ -2675,6 +2777,8 @@ Règle : une fiche ne change de source que si la nouvelle page contient tous ses
 Ces fiches n'ont pas de décision V3.1b-suite : elles sont sourcées dès leur création. Chaque étape cite les pages lues (Wikipédia par l'API MediaWiki, les autres par WebFetch, le 15/12/2026). Les divergences sont signalées sur la fiche (« Points incertains ») et dans AUDIT.md.
 
 - **Mémorial national de la prison de Montluc** (V5) : [« Prison Montluc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prison_Montluc) ; [« Le Mémorial national de la prison de Montluc », Chemins de mémoire, ministère des Armées](https://www.cheminsdememoire.gouv.fr/fr/le-memorial-national-de-la-prison-de-montluc) ; [« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)](https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf)
+- **Fort Delgrès** (V5-suite) : [« Fort Delgrès », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s) ; [« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA97100904) ; [« 10 mai 1802 - Le dernier cri de l'innocence et du désespoir », Herodote.net](https://www.herodote.net/10_mai_1802-evenement-18020510.php) ; [« Louis Delgrès », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Delgr%C3%A8s)
+- **Habitation Clément** (V5-suite) : [« Habitation Clément », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment) ; [« Habitation Clément ou Domaine de l'Acajou », notice Mérimée PA00105971, Plateforme ouverte du patrimoine (ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/PA00105971) ; [« L'Habitation Clément », Fondation Clément](https://fondation-clement.org/en/know-us-better/the-habitation-clement)
 <!-- lieux:end -->
 
 ## Polices (auto-hébergées depuis la V2.1)

@@ -196,5 +196,29 @@
   "url": "https://fr.wikipedia.org/wiki/Charles_Janet",
   "image": "Portrait_de_Charles_Janet_vers_1925.jpg",
   "extract": ""
+ },
+ "angelique-du-coudray": {
+  "title": "Angélique du Coudray",
+  "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray",
+  "image": "Angélique_du_Coudray_by_Le_Villain_after_Lecler.png",
+  "extract": ""
+ },
+ "sophie-germain": {
+  "title": "Sophie Germain",
+  "url": "https://fr.wikipedia.org/wiki/Sophie_Germain",
+  "image": "Germain_-_Œuvres_philosophiques,_1896_(Illustration_page_4).jpg",
+  "extract": ""
+ },
+ "jeanne-villepreux-power": {
+  "title": "Jeanne Villepreux-Power",
+  "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power",
+  "image": "Jeanne_Villepreux-Power_(cropped).jpg",
+  "extract": ""
+ },
+ "marthe-gautier": {
+  "title": "Marthe Gautier",
+  "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier",
+  "image": "",
+  "extract": ""
  }
 }

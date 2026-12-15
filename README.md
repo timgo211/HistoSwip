@@ -8,10 +8,10 @@ L'Histoire de France, une carte à la fois. Application web mobile-first, instal
 - **Carte** : la France de la Préhistoire à aujourd'hui, avec souverains, fiefs et préfets en infobulles.
 - **Régions** : 13 régions (10 cartes chacune), les 96 départements (6 à 16 cartes chacun) et 5 territoires d'outre-mer, soit 865 cartes, dont 447 quiz.
 - **Mode sombre** (clair, sombre ou auto) et **mode audio** (lecture à voix haute de chaque carte) : voir plus bas.
-- **Batailles** (lots 1 à 3, puis V5) : carte du monde des grandes batailles, avec 24 batailles, de Gergovie à Diên Biên Phu, racontées en 5 étapes et animées sur un schéma tactique.
+- **Batailles** (lots 1 à 3, puis V5 et V5-suite) : carte du monde des grandes batailles, avec 28 batailles, de Gergovie à Diên Biên Phu, racontées en 5 étapes et animées sur un schéma tactique.
 - **Frise** : 147 grands repères de toute l'app sur une seule ligne du temps, de la Préhistoire à 2022. Chaque repère ouvre sa fiche dans l'onglet d'origine.
-- **Lieux de mémoire** : 32 lieux, de Lascaux au mémorial de Montluc, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
-- **Défi** et **Au hasard** (depuis l'Accueil) : 10 questions chronométrées, ou un flux sans fin tiré dans les 1 083 cartes et fiches de l'app (voir plus bas).
+- **Lieux de mémoire** : 34 lieux, de Lascaux au mémorial de Montluc, au fort Delgrès et à l'habitation Clément, avec photo, récit sourcé, audio et liens vers Régions, Batailles et Personnages.
+- **Défi** et **Au hasard** (depuis l'Accueil) : 10 questions chronométrées, ou un flux sans fin tiré dans les 1 093 cartes et fiches de l'app (voir plus bas).
 - Au total, 993 cartes (hors batailles). Les cases sans source fiable restent vides ; la liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - Chaque carte cite sa source, avec un lien : encyclopédie Larousse, sites institutionnels (Assemblée nationale, Conseil constitutionnel, Unesco, Fondation Charles de Gaulle, info.gouv.fr), textes antiques (Wikisource) et articles de Wikipédia en français. Depuis la V3.1, 55 des 128 cartes de l'Accueil citent une source académique ou institutionnelle ; les autres restent sur Wikipédia, faute de source accessible qui couvre toute la carte. Depuis la V3.1b, la même règle s'applique aux fiches Personnages (décisions dans `tools/sources/personnages-lieux-v31b.mjs`). La page « Sources » de l'app et [SOURCES.md](SOURCES.md) les regroupent par période, avec le bilan carte par carte.
 
@@ -87,7 +87,7 @@ XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une
 
 ## Onglet Batailles (lots 1 à 3)
 
-Les grandes batailles de l'histoire de France, sur une carte du monde. Lot 1 : 3 batailles pilotes (Alésia, Bouvines, Austerlitz). Lot 2 : Azincourt, Marignan, Rocroi, Fontenoy, Valmy, Trafalgar, Waterloo, Verdun, la Somme, le Débarquement de Normandie. Lot 3 : Gergovie, Castillon, Denain, Iéna, Solférino, Bir Hakeim, Diên Biên Phu. Lot V5 : Crécy, Anthon, Agnadel, Héliopolis. Soit 24 batailles, sur les 6 époques et les types En France, En Europe, Hors Europe, Navale et Coloniale.
+Les grandes batailles de l'histoire de France, sur une carte du monde. Lot 1 : 3 batailles pilotes (Alésia, Bouvines, Austerlitz). Lot 2 : Azincourt, Marignan, Rocroi, Fontenoy, Valmy, Trafalgar, Waterloo, Verdun, la Somme, le Débarquement de Normandie. Lot 3 : Gergovie, Castillon, Denain, Iéna, Solférino, Bir Hakeim, Diên Biên Phu. Lot V5 : Crécy, Anthon, Agnadel, Héliopolis. Lot V5-suite : Ivry, Chesapeake, Isly, Sedan. Soit 28 batailles, sur les 6 époques et les types En France, En Europe, Hors Europe, Navale et Coloniale.
 
 ### Naviguer dans l'onglet Batailles
 
@@ -122,7 +122,7 @@ Technique : SVG et CSS uniquement (transform, opacity, stroke-dashoffset), aucun
 
 ## Onglet Frise
 
-La ligne du temps de toute l'app : 186 événements (147 au lot 2, plus les 31 fiches Personnages du lot 3 ; lot V5 : 4 batailles, 3 personnages et le mémorial de Montluc, seul lieu de la frise), de la grotte Chauvet (il y a environ 36 000 ans) aux feux de 2022. La frise ne contient **aucun contenu historique propre** : chaque événement est un point de navigation vers une fiche existante (carte de l'accueil, carte ou département de l'onglet Régions, bataille, tracé de l'onglet Carte), dont il reprend le titre, une à deux phrases et la source. Les personnages y figurent à la date de leur fait marquant : titre « Nom (dates) », contexte = résumé de la fiche.
+La ligne du temps de toute l'app : 196 événements (147 au lot 2, plus les 31 fiches Personnages du lot 3 ; lot V5 : 4 batailles, 3 personnages et le mémorial de Montluc ; lot V5-suite : 4 batailles, 4 personnages, le fort Delgrès et l'habitation Clément ; ces 3 lieux sont les seuls de la frise), de la grotte Chauvet (il y a environ 36 000 ans) aux feux de 2022. La frise ne contient **aucun contenu historique propre** : chaque événement est un point de navigation vers une fiche existante (carte de l'accueil, carte ou département de l'onglet Régions, bataille, tracé de l'onglet Carte), dont il reprend le titre, une à deux phrases et la source. Les personnages y figurent à la date de leur fait marquant : titre « Nom (dates) », contexte = résumé de la fiche.
 
 ### Naviguer dans la frise
 
@@ -188,7 +188,7 @@ Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fai
 
 ## Personnages
 
-33 personnages de l'Histoire de France (dont Renée Bordereau, Sophie de Sapinaud et Charles Janet, ajoutés au lot V5), plus une figure de la Préhistoire (l'homme de Cro-Magnon, présenté comme un squelette réel et non comme un individu nommé). Chaque fiche a un portrait, un récit en 4 à 6 étapes sourcées, les points incertains ou débattus, un bouton 🔊 Écouter et des liens vers les autres onglets.
+37 personnages de l'Histoire de France (dont Renée Bordereau, Sophie de Sapinaud et Charles Janet, ajoutés au lot V5, puis Angélique du Coudray, Sophie Germain, Jeanne Villepreux-Power et Marthe Gautier au lot V5-suite), plus une figure de la Préhistoire (l'homme de Cro-Magnon, présenté comme un squelette réel et non comme un individu nommé). Chaque fiche a un portrait, un récit en 4 à 6 étapes sourcées, les points incertains ou débattus, un bouton 🔊 Écouter et des liens vers les autres onglets.
 
 ### Naviguer
 
@@ -240,7 +240,7 @@ Choix des images : photo ou portrait réel d'abord (après 1820 environ) ; sinon
 
 ## Lieux de mémoire
 
-32 lieux emblématiques de l'Histoire de France, sur les 7 époques, dans les 13 régions de métropole et en Guadeloupe (Mémorial ACTe). Chaque fiche a une photo, un récit en 4 à 6 étapes sourcées (construction, histoire, rôle historique, état actuel, protection), les points incertains ou débattus, un bouton 🔊 Écouter et des liens croisés. Les lieux n'entrent pas dans la frise (décision du lot 4, option a) : leurs dates sont des fourchettes de chantier, pas des événements. Exception demandée au lot V5 : le mémorial de Montluc (champ `frise` de la fiche : période d'internement par la Gestapo, 1943-1944).
+34 lieux emblématiques de l'Histoire de France, sur les 7 époques, dans les 13 régions de métropole, en Guadeloupe (Mémorial ACTe, fort Delgrès) et en Martinique (habitation Clément). Chaque fiche a une photo, un récit en 4 à 6 étapes sourcées (construction, histoire, rôle historique, état actuel, protection), les points incertains ou débattus, un bouton 🔊 Écouter et des liens croisés. Les lieux n'entrent pas dans la frise (décision du lot 4, option a) : leurs dates sont des fourchettes de chantier, pas des événements. Exception demandée aux lots V5 et V5-suite : le mémorial de Montluc (période d'internement par la Gestapo, 1943-1944), le fort Delgrès (résistance de Delgrès, mai 1802) et l'habitation Clément (achat par Homère Clément, 1887), datés par le champ `frise` de la fiche.
 
 ### Naviguer
 
@@ -455,7 +455,7 @@ HistoAudio.arrive(el.querySelector("[data-audio-scope]"));
 
 ## Écoute continue
 
-Depuis la V4.2, les fiches à étapes (24 batailles, 34 personnages, 32 lieux depuis le lot V5) ont un bouton **« ▶️ Écouter tout »** en haut à droite, à côté de l'époque. Il lit toute la fiche d'un seul geste, étape par étape, et l'affichage suit la lecture. Le module est `audio-continu.js` (styles : `audio-continu.css`) ; la voix reste celle d'`audio.js` (même voix fr-FR, débit 0,95), aucun autre moteur audio.
+Depuis la V4.2, les fiches à étapes (28 batailles, 38 personnages, 34 lieux depuis le lot V5-suite) ont un bouton **« ▶️ Écouter tout »** en haut à droite, à côté de l'époque. Il lit toute la fiche d'un seul geste, étape par étape, et l'affichage suit la lecture. Le module est `audio-continu.js` (styles : `audio-continu.css`) ; la voix reste celle d'`audio.js` (même voix fr-FR, débit 0,95), aucun autre moteur audio.
 
 ### Fonctionnement
 
@@ -736,7 +736,7 @@ Protocole manuel, à refaire avant chaque version publiée (environ 45 minutes).
 
 Pour une relecture par un historien (V4.3) :
 
-1. `node tools/audit-contenu.mjs` exporte les 1 443 contenus affichés (128 cartes de l'Accueil, 865 cartes des Régions, 120 étapes de bataille, 170 étapes de personnage, 160 étapes de lieu) dans `tools/relecture/contenus.csv` (tableur, séparateur « ; ») et `tools/relecture/contenus.json`. Chaque ligne donne le texte exact, la ou les sources (libellé et URL), le statut de la source et, quand un lot de sourcing l'a relevé, le passage de la source qui couvre le contenu (79 contenus) ou la raison pour laquelle il est resté sur Wikipédia. Rien n'est inventé : sans passage relevé, la colonne est vide.
+1. `node tools/audit-contenu.mjs` exporte les 1 493 contenus affichés (128 cartes de l'Accueil, 865 cartes des Régions, 140 étapes de bataille, 190 étapes de personnage, 170 étapes de lieu) dans `tools/relecture/contenus.csv` (tableur, séparateur « ; ») et `tools/relecture/contenus.json`. Chaque ligne donne le texte exact, la ou les sources (libellé et URL), le statut de la source et, quand un lot de sourcing l'a relevé, le passage de la source qui couvre le contenu (79 contenus) ou la raison pour laquelle il est resté sur Wikipédia. Rien n'est inventé : sans passage relevé, la colonne est vide.
 2. `python3 -m http.server 8000` à la racine, puis http://localhost:8000/tools/relecture.html : le contenu à gauche, la source et le passage à droite (bouton pour afficher la page de la source, sinon lien dans un nouvel onglet), boutons ✓ juste, ✗ erreur, ? à vérifier et un commentaire. Filtres par onglet, statut et verdict ; raccourcis 1, 2, 3, j, k. Les verdicts restent dans le navigateur (`localStorage`, clé `histoswip:relecture`) et s'exportent en JSON.
 3. Un ✗ ne change pas le texte de l'app : la correction suit la règle des 2 sources indépendantes et passe par `tools/sources/divergences-*.mjs` (contrôlé par `node tools/verif-textes.mjs origin/main`).
 
@@ -815,7 +815,7 @@ tests/a11y.js         tests d'accessibilité WCAG A : axe-core, noms accessibles
 tests/aria.js         arbre d'accessibilité : rôles, noms, états (Playwright getByRole, ariaSnapshot)
 tests/cross-browser.js  5 parcours critiques sur Chromium, WebKit et Firefox
 tests/relecture.js    export des contenus et page de relecture
-tools/audit-contenu.mjs  export des 1 443 contenus pour la relecture (CSV, JSON)
+tools/audit-contenu.mjs  export des 1 493 contenus pour la relecture (CSV, JSON)
 tools/relecture.html  page de relecture humaine (✓ ✗ ?, localStorage, export JSON)
 tools/relecture/      contenus exportés (générés)
 CHANGELOG.md          journal des grandes versions

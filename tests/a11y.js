@@ -1,7 +1,7 @@
 // Tests d'accessibilité du lot V2.2 (WCAG niveau A).
 // Usage : python3 -m http.server 8000, puis node tests/a11y.js
 // Prérequis : axe-core installé (npm i -g axe-core, ou AXE_PATH=/chemin/axe.min.js).
-// Couvre : axe-core sur 35 écrans (5 par section) + 8 fiches du lot V5 + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) en clair et en sombre ; nom accessible
+// Couvre : axe-core sur 35 écrans (5 par section) + 8 fiches du lot V5 + 10 du lot V5-suite + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) en clair et en sombre ; nom accessible
 // qui commence par le texte visible ; un seul <main> et un seul <h1> par écran, titres
 // sans saut de niveau ; Échap (fiches, infobulle, filtres) avec retour du focus ; carte
 // des batailles sans contrôle imbriqué ; mineurs n° 2 à 6 de l'audit.
@@ -68,6 +68,17 @@ const ALL_SCREENS = [
   ['V5 · Personnage Sophie de Sapinaud', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=sophie-de-sapinaud]'); await W(p, 600); }],
   ['V5 · Personnage Charles Janet', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=charles-janet]'); await W(p, 600); }],
   ['V5 · Lieu Montluc', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=montluc]'); await W(p, 600); }],
+  // Lot V5-suite : les 10 nouvelles fiches.
+  ['V5-suite · Bataille Chesapeake étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=chesapeake]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5-suite · Bataille Ivry étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=ivry]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5-suite · Bataille Sedan étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=sedan]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5-suite · Bataille Isly étape 3', async (p) => { await tab(p, 'batailles'); await click(p, '#bat-views [data-view=liste]'); await W(p, 300); await click(p, '#bat-list [data-open=isly]'); await W(p, 800); await click(p, '#bat-dots [data-step="2"]'); await W(p, 500); }],
+  ['V5-suite · Personnage Angélique du Coudray', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=angelique-du-coudray]'); await W(p, 600); }],
+  ['V5-suite · Personnage Sophie Germain', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=sophie-germain]'); await W(p, 600); }],
+  ['V5-suite · Personnage Jeanne Villepreux-Power', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=jeanne-villepreux-power]'); await W(p, 600); }],
+  ['V5-suite · Personnage Marthe Gautier', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=marthe-gautier]'); await W(p, 600); }],
+  ['V5-suite · Lieu Fort Delgrès', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=fort-delgres]'); await W(p, 600); }],
+  ['V5-suite · Lieu Habitation Clément', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=habitation-clement]'); await W(p, 600); }],
   // Mode Défi (V3.2) : introduction, question, retour, confirmation de sortie, score
   ['Défi · introduction', async (p) => { await click(p, '#open-defi'); await p.waitForSelector('[data-defi=start]'); }],
   ['Défi · question', async (p) => { await click(p, '#open-defi'); await click(p, '[data-defi=start]'); await W(p, 300); }],

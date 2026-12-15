@@ -14,7 +14,7 @@ const ok = (cond, msg) => { console.log(`${cond ? 'OK  ' : 'ÉCHEC'} ${msg}`); i
 const D = JSON.parse(fs.readFileSync(path.join(root, 'data/personnages.json'), 'utf8'));
 const P = D.personnages;
 const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'Révolution-Empire', 'XIXe', 'XXe-XXIe'];
-const NB = 34; // lot 3 (30 + 1 figure de la Préhistoire) + lot V5 (3)
+const NB = 38; // lot 3 (30 + 1 figure de la Préhistoire) + lot V5 (3) + lot V5-suite (4)
 ok(P.length === NB && P.filter((p) => p.representant).length === 1, `${NB - 1} personnages + 1 figure de la Préhistoire (${P.length})`);
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
 ok(EP.every((e) => P.some((p) => p.epoque === e)), 'les 7 époques sont couvertes');
@@ -98,7 +98,7 @@ const count = (p) => p.$$eval('#pe-grid .pe-card', (x) => x.length);
   await tryF('epoques', 'antiquite', 1, 'Antiquité (Vercingétorix)');
   await tryF('epoques', 'revolution-empire', P.filter((x) => x.epoque === 'revolution-empire').length, 'Révolution-Empire');
   await tryF('types', 'explorateur', 1, 'type Explorateur (Jacques Cartier)');
-  await tryF('types', 'scientifique', 3, 'type Scientifique (Pasteur, Marie Curie, Charles Janet)');
+  await tryF('types', 'scientifique', 7, 'type Scientifique (Pasteur, Marie Curie, Charles Janet, Angélique du Coudray, Sophie Germain, Jeanne Villepreux-Power, Marthe Gautier)');
   await tryF('types', 'resistant', P.filter((x) => x.types.includes('resistant')).length, 'type Résistant');
   await p.click('[data-pe-f=epoques][data-val=xxe]'); await p.click('[data-pe-f=types][data-val=resistant]'); await p.waitForTimeout(150);
   ok((await count(p)) === P.filter((x) => x.epoque === 'xxe' && x.types.includes('resistant')).length, `époque + type combinés : ${await count(p)}`);

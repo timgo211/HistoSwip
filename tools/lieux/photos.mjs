@@ -38,4 +38,6 @@ export default [
   { id: "mucem", wiki: "Musée des Civilisations de l'Europe et de la Méditerranée", fichier: "Le Musée des Civilisations de l'Europe et de la Méditerranée - MuCEM (Marseille) (14178627994).jpg", raison: "Le fichier de l'image de l'article n'existe plus sur Wikimedia Commons. Retenue : photo actuelle du fort Saint-Jean, qui fait partie du musée." },
   { id: "memorial-acte", wiki: "Mémorial ACTe" },
   { id: "montluc", wiki: "Prison Montluc" },
+  { id: "fort-delgres", wiki: "Fort Delgrès" },
+  { id: "habitation-clement", wiki: "Habitation Clément" },
 ];

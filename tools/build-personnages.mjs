@@ -48,7 +48,7 @@ const TYPES = [
 
 const fiches = [...f1, ...f2, ...f3, ...f4];
 // Volume attendu : 30 personnages + 1 figure de la Préhistoire (lot 3), + 3 au lot V5.
-const VOLUME = 34;
+const VOLUME = 38; // + 4 au lot V5-suite
 const errors = [];
 const fail = (id, msg) => errors.push(`${id} : ${msg}`);
 

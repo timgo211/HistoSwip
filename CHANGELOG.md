@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V5-suite — Enrichissement ciblé, suite (15/12/2026, cache v36)
+
+- Batailles (24 → 28) : Ivry (14 mars 1590, guerres de Religion), Chesapeake (5 septembre 1781, navale), Isly (14 août 1844, coloniale), Sedan (1er septembre 1870), avec schémas animés ; Ivry (Eure) et Sedan (Ardennes) renvoient à Régions.
+- Personnages (34 → 38) : Angélique du Coudray, Sophie Germain, Jeanne Villepreux-Power, Marthe Gautier.
+- Lieux de mémoire (32 → 34) : fort Delgrès (Basse-Terre, Guadeloupe) et habitation Clément (Le François, Martinique).
+- Frise (186 → 196) : les 10 nouveaux contenus.
+- Dates et effectifs comparés sur deux sources ; écarts affichés dans les fiches et listés dans AUDIT.md (« V5-suite »).
+
 ## V5 — Enrichissement ciblé (15/12/2026, cache v35)
 
 - Batailles (20 → 24) : Crécy (26 août 1346), Anthon (11 juin 1430), Agnadel (14 mai 1509), Héliopolis (20 mars 1800), chacune en 5 étapes sourcées avec schéma animé « Reconstitution schématique à but pédagogique », placée sur la carte du monde ; Crécy et Anthon renvoient à leur département dans Régions.
