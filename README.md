@@ -286,6 +286,52 @@ Le script refuse un identifiant en double, une époque, un type, un département
 
 Choix des images : photo actuelle du lieu d'abord ; sinon photo d'archive ou gravure du domaine public ; à défaut, schéma SVG. Jamais d'image générée par IA. Les photos ne sont jamais filtrées en mode sombre.
 
+## Mode Défi
+
+Une partie de 10 questions chronométrées, tirées des quiz existants. Aucune question n'est écrite pour le Défi : il relit les quiz de l'Accueil (`data/main.json`) et des Régions (`data/regions.json`). Les batailles n'ont pas de quiz (récits par étapes), elles ne sont pas tirées.
+
+### Accès
+
+Un seul point d'entrée : le bouton « Défi » de l'Accueil, sous « Commencer » et au-dessus d'« Explorer ». Il affiche le record une fois une partie jouée. Pas de 6e onglet : la barre du bas est masquée pendant le Défi.
+
+### Déroulement
+
+1. **Introduction** : « 10 questions, chronomètre, prêt ? », série actuelle, meilleur score, 5 dernières parties (date, score, temps) et nombre total de parties. Bouton « Lancer le défi ».
+2. **Questions** : « Question 3/10 », onglet et chapitre ou département d'origine, 4 choix, bouton « Écouter » (question et choix lus, jamais la réponse). La barre du chronomètre (15 s) se vide et passe au rouge les 5 dernières secondes ; « Plus que 5 secondes » est annoncé aux lecteurs d'écran (`aria-live`). Avec « réduire les animations », la barre avance par secondes entières, sans transition.
+3. **Retour** : juste (ambre), faux (rouge, bonne réponse mise en évidence) ou temps écoulé (compté manqué). Toujours l'explication et la source de la carte. « Voir la fiche » ouvre la carte d'origine dans son onglet ; le bouton × du flux ramène au Défi, au même endroit. « Suivant ».
+4. **Score** : score sur 10, temps total (temps de réponse cumulé), XP gagnés et leur détail, série, nombre de questions en révision, questions manquées avec la bonne réponse et « Revoir la fiche », « Recommencer », « Retour à l'accueil ». « Excellent ! » à partir de 8/10.
+
+Clavier : Tab parcourt les choix, Entrée valide, puis Entrée sur « Suivant ». Échap (ou ×) pendant une partie ouvre une confirmation (« Continuer le défi » / « Quitter ») et met le chronomètre en pause ; Échap la referme. Une partie abandonnée n'entre pas dans l'historique ; les XP déjà gagnés restent.
+
+### Score et XP
+
+- 1 point par bonne réponse, 0 si le temps est écoulé.
+- +5 XP par bonne réponse, +2 si la réponse arrive en moins de 5 s, +10 à partir de 8/10.
+- Les XP s'ajoutent au compteur unique de l'app dès la réponse ; une bonne réponse compte la journée dans la série.
+
+### Révision espacée
+
+Chaque question manquée (fausse ou temps écoulé) est gardée dans le navigateur avec son nombre d'échecs et de réussites consécutives. À chaque partie, 3 des 10 questions sont tirées en priorité parmi elles ; le reste suit la répartition Accueil / Régions (5 / 5, révision comprise). Une question sort de la révision après 2 bonnes réponses consécutives ; un nouvel échec remet son compteur de réussites à 0. 100 questions au plus : les plus anciennes sortent d'abord.
+
+### Stockage
+
+`localStorage`, clé `histoswip:defi` : `revision` (`{ "<onglet>:<carte>": { miss, ok, last } }`), `history` (5 dernières parties : score, total, temps en ms, date), `best`, `played`. « Réinitialiser ma progression » l'efface aussi. L'XP et la série restent dans `histoswip:v1`.
+
+### Réglages (`data/defi-config.json`)
+
+```json
+{
+  "questions": 10,
+  "tirage": { "accueil": 5, "regions": 5 },
+  "chrono": { "secondes": 15, "alerte": 5 },
+  "xp": { "bonneReponse": 5, "rapide": 2, "rapideSecondes": 5, "excellent": 10, "excellentScore": 8 },
+  "revision": { "parPartie": 3, "sortieApres": 2, "max": 100 },
+  "historique": 5
+}
+```
+
+`tirage` donne la proportion Accueil / Régions ; `chrono.alerte` le moment où la barre rougit et où l'annonce est faite. Une clé absente prend la valeur par défaut de `defi.js`. Après une modification, augmentez `CACHE` dans `sw.js`.
+
 ## Thèmes clair et sombre
 
 - **Bouton** : l'icône en haut à droite de l'accueil passe de **clair** (soleil) à **sombre** (lune) puis **auto** (demi-cercle), et ainsi de suite. L'écran **Paramètres** (roue dentée) propose les trois choix côte à côte.
@@ -313,6 +359,7 @@ Toutes les couleurs de l'app sont dans `theme.css` : le thème clair sur `:root`
 | `--color-on-accent` | texte posé sur l'ambre ou sur l'erreur | `#1C1F28` | `#1C1F28` |
 | `--color-error` (`-soft`) | mauvaise réponse | `#e08080` | `#e08080` |
 | `--shadow-card` | ombre des cartes (pas une couleur seule) | | |
+| `--color-scrim` | voile derrière une boîte de confirmation (Défi) | encre à 45 % | noir à 60 % |
 | `--color-map-*` | carte de France : `strong`, `mid`, `light`, `soft`, `region`, `region-2`, `neutral`, `annexe`, `hatch`, `hatch-edge`, `line` | dégradés d'ambre | bruns ambrés |
 | `--color-sea`, `--color-land`, `--color-land-edge`, `--color-land-border` | carte du monde (Batailles) | | |
 | `--color-camp-blue` / `-red` (`-soft`) | camps : France / adversaire | `#3F5F8F` / `#B04A3E` | `#7FA6E0` / `#E8806F` |
@@ -541,8 +588,9 @@ node tests/frise.js        # frise : données, ouverture de chaque fiche, filtre
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
 node tests/parcours.js     # audit : focus des fiches au clavier, injection HTML, 320-1920 px, mémoire sur 2 tours
-node tests/a11y.js         # V2.2 : axe-core sur 35 écrans × 2 thèmes, nom accessible = texte visible, main + h1, Échap, carte des batailles (axe-core : npm i -g axe-core)
+node tests/a11y.js         # V2.2 : axe-core sur 35 écrans + 5 états du Défi × 2 thèmes, nom accessible = texte visible, main + h1, Échap, carte des batailles (axe-core : npm i -g axe-core)
 node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées), CLS de l'Accueil, scripts différés, cache des polices
+node tests/defi.js         # V3.2 : Défi : tirage, score, XP, série, retours, chronomètre (horloge simulée), révision, localStorage, clavier, Échap, sombre, audio
 ```
 
 Avant une pull request qui touche au contenu, `node tools/verif-textes.mjs origin/main` compare tous les textes de `data/*.json` à `main` : il échoue si un texte change sans correction tracée dans `tools/sources/divergences-v33.mjs` (deux sources indépendantes au moins).
@@ -595,6 +643,9 @@ personnages.css       styles des Personnages et des tuiles « Explorer » de l'A
 assets/images/personnages/  portraits WEBP (Wikimedia Commons, crédits dans SOURCES.md)
 lieux.js              section Lieux de mémoire : grille, filtres, recherche, fiche, liens croisés
 lieux.css             styles des Lieux de mémoire
+defi.js               mode Défi : tirage, chronomètre, score, XP, révision espacée, historique
+defi.css              styles du Défi et de son bouton sur l'Accueil
+data/defi-config.json réglages du Défi (nombre de questions, répartition, chrono, XP, révision)
 assets/images/lieux/  photos WEBP des lieux (Wikimedia Commons, crédits dans SOURCES.md)
 data/lieux.json       lieux : fiches, photos, sources (généré par tools/build-lieux.mjs)
 data/main.json        contenu historique et sources

@@ -1,14 +1,15 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 15/12/2026, lot V3.3, cache v28)**
+**Résumé (mis à jour le 15/12/2026, lot V3.2, cache v29)**
 
-- **73 éléments suivis** : 5 priorité haute, 27 moyenne, 41 basse.
-- Statuts : 50 à faire, 0 en cours, 4 résolus, 19 acceptés tels quels.
+- **76 éléments suivis** : 5 priorité haute, 27 moyenne, 44 basse.
+- Statuts : 51 à faire, 0 en cours, 4 résolus, 21 acceptés tels quels.
 - Plus gros poste : les cartes et fiches encore sourcées par Wikipédia seule (section 4), dont 770 cartes Régions jamais analysées.
 - Les textes ne changent qu'avec 2 sources indépendantes : les autres divergences (section 2) restent à trancher.
 - V3.3 : 6 divergences traitées (2 corrigées, 2 fiches confirmées, 2 sans consensus).
-- **Prochaine étape recommandée** : V3.2 (mode Défi), puis V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
+- V3.2 : mode Défi ajouté ; 3 limites notées (A13 à A15).
+- **Prochaine étape recommandée** : V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
 <!-- resume:end -->
 
 Ce fichier liste tout ce qui manque, reste incertain ou a été reporté dans HistoSwip. Il est mis à jour à chaque pull request (voir README, « Suivi des manques »). Chaque élément a un identifiant, une description, le ou les onglets concernés, une priorité (**haute**, **moyenne**, **basse**) et un statut (**à faire**, **en cours**, **résolu** avec la nature de la résolution, **accepté tel quel**). Les détails et les sources sont dans [SOURCES.md](SOURCES.md) et [AUDIT.md](AUDIT.md).
@@ -123,3 +124,6 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A10 | Logo « Swip » ambre sur crème (contraste 1,83:1, exempté par le WCAG) : mineur 1 de l'audit. | tous | basse | accepté tel quel |
 | A11 | Frise en vue liste : 54 images/s avec le CPU bridé ×6 (mineur 8 de l'audit). | Frise | basse | accepté tel quel |
 | A12 | Écran de démarrage iOS (`apple-touch-startup-image`) non fourni. | tous | basse | à faire |
+| A13 | Défi : les batailles ne sont pas tirées, car elles n'ont pas de quiz (récits par étapes). Les ajouter demanderait d'écrire et de sourcer des questions. | Défi, Batailles | basse | à faire |
+| A14 | Défi : avec « Lecture automatique » activée, la lecture de la question prend sur les 15 s du chronomètre (pas de pause pendant la lecture). Réglable dans `data/defi-config.json` (`chrono.secondes`). | Défi | basse | accepté tel quel |
+| A15 | Défi : révision, historique et record sont gardés dans le navigateur (localStorage), sans synchronisation entre appareils ; vider les données du site les efface. | Défi | basse | accepté tel quel |
