@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HistoSwip — relecture des contenus</title>
+<!-- Outil de relecture humaine (V4.3, ex-A4). Aucune dépendance, aucune requête externe sauf
+     l'ouverture de la page source choisie par le relecteur.
+     Usage : node tools/audit-contenu.mjs, puis python3 -m http.server 8000 à la racine du dépôt
+     et http://localhost:8000/tools/relecture.html (ou ouvrir ce fichier et charger contenus.json
+     avec le bouton « Charger un fichier »). Les verdicts restent dans ce navigateur (localStorage)
+     et s'exportent en JSON. Rien n'est modifié dans l'app : les corrections suivent la règle des
+     2 sources indépendantes (README, « Relecture humaine »). -->
+<style>
+  :root { --bg: #F6F1E7; --card: #fff; --text: #1C1F28; --text2: #4a4f5c; --border: #ddd3c2; --ok: #1d6b3a; --ko: #a3262a; --doute: #8F5F0E; --accent: #FBEBCB; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1a1815; --card: #24211c; --text: #f0ebe2; --text2: #c9c1b3; --border: #3d3830; --ok: #7fd49b; --ko: #ff9a9a; --doute: #E8A93B; --accent: #3a3020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--text); }
+  header { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--border); padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  h1 { font-size: 18px; margin: 0 12px 0 0; }
+  label { font-size: 13px; color: var(--text2); display: inline-flex; gap: 6px; align-items: center; }
+  select, input[type=search], button, textarea { font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 5px 9px; }
+  button { cursor: pointer; min-height: 36px; }
+  button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+  #stats { font-size: 13px; color: var(--text2); margin-left: auto; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; padding: 16px; max-width: 1500px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; min-width: 0; }
+  h2 { font-size: 16px; margin: 0 0 8px; }
+  .meta { font-size: 13px; color: var(--text2); margin: 0 0 10px; }
+  .texte { white-space: pre-wrap; font-size: 16px; }
+  .passage { background: var(--accent); border-radius: 10px; padding: 10px 12px; white-space: pre-wrap; }
+  .note { font-size: 13px; color: var(--text2); }
+  .src a { color: var(--text); word-break: break-word; }
+  .verdicts { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 8px; }
+  .verdicts button { font-size: 16px; min-width: 120px; }
+  .verdicts button[aria-pressed=true][data-v=ok] { background: var(--ok); color: var(--card); border-color: var(--ok); }
+  .verdicts button[aria-pressed=true][data-v=ko] { background: var(--ko); color: var(--card); border-color: var(--ko); }
+  .verdicts button[aria-pressed=true][data-v=doute] { background: var(--doute); color: var(--card); border-color: var(--doute); }
+  textarea { width: 100%; min-height: 70px; }
+  nav.pager { display: flex; gap: 8px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+  iframe { width: 100%; height: 60vh; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+  .hint { font-size: 12px; color: var(--text2); }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Relecture des contenus</h1>
+  <label>Onglet <select id="f-onglet"><option value="">tous</option></select></label>
+  <label>Statut de la source <select id="f-statut"><option value="">tous</option></select></label>
+  <label>Verdict <select id="f-verdict"><option value="">tous</option><option value="none">non relus</option><option value="ok">✓ juste</option><option value="ko">✗ erreur</option><option value="doute">? à vérifier</option></select></label>
+  <label>Recherche <input type="search" id="f-q" placeholder="id, titre, texte…"></label>
+  <button type="button" id="export">Exporter les verdicts (JSON)</button>
+  <label class="hint">Charger un fichier <input type="file" id="load" accept=".json,application/json"></label>
+  <span id="stats" role="status"></span>
+</header>
+<main id="main" hidden>
+  <section aria-labelledby="c-titre">
+    <p class="meta" id="c-meta"></p>
+    <h2 id="c-titre"></h2>
+    <div class="texte" id="c-texte"></div>
+    <div class="verdicts" role="group" aria-label="Verdict">
+      <button type="button" data-v="ok" aria-pressed="false" aria-keyshortcuts="1">✓ Juste</button>
+      <button type="button" data-v="ko" aria-pressed="false" aria-keyshortcuts="2">✗ Erreur</button>
+      <button type="button" data-v="doute" aria-pressed="false" aria-keyshortcuts="3">? À vérifier</button>
+    </div>
+    <label for="c-com" style="display:block">Commentaire (fait erroné, source consultée, page…)</label>
+    <textarea id="c-com"></textarea>
+    <nav class="pager" aria-label="Contenus">
+      <button type="button" id="prev" aria-keyshortcuts="k">← Précédent</button>
+      <span id="pos"></span>
+      <button type="button" id="next" aria-keyshortcuts="j">Suivant →</button>
+      <button type="button" id="next-todo">Prochain non relu</button>
+    </nav>
+    <p class="hint">Raccourcis hors du champ de commentaire : 1 = ✓, 2 = ✗, 3 = ?, j = suivant, k = précédent.</p>
+  </section>
+  <section aria-labelledby="s-h">
+    <h2 id="s-h">Source</h2>
+    <div class="src" id="s-list"></div>
+    <h2 style="margin-top:14px">Passage relevé dans la source</h2>
+    <div id="s-passage"></div>
+    <p class="note" id="s-note"></p>
+    <p><button type="button" id="embed">Afficher la page de la source ici</button>
+      <span class="hint">Beaucoup de sites refusent l'affichage intégré : utilisez alors le lien, qui s'ouvre dans un nouvel onglet.</span></p>
+    <div id="frame"></div>
+  </section>
+</main>
+<p id="empty" style="padding:16px">Chargement de <code>tools/relecture/contenus.json</code>… Si rien ne s'affiche, lancez <code>node tools/audit-contenu.mjs</code>, servez le dépôt (<code>python3 -m http.server 8000</code>) ou chargez le fichier avec le bouton « Charger un fichier ».</p>
+<script>
+(() => {
+  "use strict";
+  const KEY = "histoswip:relecture";
+  const $ = (s) => document.querySelector(s);
+  let all = [], list = [], i = 0;
+  let store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch { store = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { /* stockage plein ou refusé */ } };
+  const LBL = { ok: "✓ juste", ko: "✗ erreur", doute: "? à vérifier" };
+
+  function init(data) {
+    all = data.contenus || [];
+    const fill = (sel, vals) => vals.forEach((v) => { const o = document.createElement("option"); o.value = o.textContent = v; sel.append(o); });
+    fill($("#f-onglet"), [...new Set(all.map((r) => r.onglet))]);
+    fill($("#f-statut"), [...new Set(all.map((r) => r.statut))]);
+    $("#empty").hidden = true; $("#main").hidden = false;
+    filter();
+  }
+  function filter() {
+    const o = $("#f-onglet").value, st = $("#f-statut").value, v = $("#f-verdict").value, q = $("#f-q").value.trim().toLowerCase();
+    list = all.filter((r) => (!o || r.onglet === o) && (!st || r.statut === st)
+      && (!v || (v === "none" ? !store[r.id] || !store[r.id].v : store[r.id] && store[r.id].v === v))
+      && (!q || `${r.id} ${r.titre} ${r.texte} ${r.fiche}`.toLowerCase().includes(q)));
+    i = Math.min(i, Math.max(0, list.length - 1));
+    render();
+  }
+  function stats() {
+    const n = all.length, done = all.filter((r) => store[r.id] && store[r.id].v);
+    const c = (v) => done.filter((r) => store[r.id].v === v).length;
+    $("#stats").textContent = `${done.length} / ${n} relus · ✓ ${c("ok")} · ✗ ${c("ko")} · ? ${c("doute")} · filtre : ${list.length}`;
+  }
+  function render() {
+    stats();
+    const r = list[i];
+    $("#frame").textContent = "";
+    if (!r) { $("#c-titre").textContent = "Aucun contenu pour ce filtre"; $("#c-texte").textContent = ""; $("#c-meta").textContent = ""; $("#s-list").textContent = ""; $("#s-passage").textContent = ""; $("#s-note").textContent = ""; $("#pos").textContent = "0 / 0"; return; }
+    $("#c-meta").textContent = `${r.onglet} · ${r.fiche}${r.date ? " · " + r.date : ""} · ${r.id}`;
+    $("#c-titre").textContent = r.titre;
+    $("#c-texte").textContent = r.texte;
+    $("#pos").textContent = `${i + 1} / ${list.length}`;
+    const s = store[r.id] || {};
+    document.querySelectorAll(".verdicts button").forEach((b) => b.setAttribute("aria-pressed", String(s.v === b.dataset.v)));
+    $("#c-com").value = s.c || "";
+    const ul = document.createElement("ul");
+    r.sources.forEach((x) => { const li = document.createElement("li"); const a = document.createElement("a"); a.href = x.url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = x.label; li.append(a); ul.append(li); });
+    $("#s-list").replaceChildren(ul);
+    const p = document.createElement("div");
+    if (r.passage) { p.className = "passage"; p.textContent = r.passage; } else { p.className = "note"; p.textContent = "Aucun passage relevé : comparer avec la page de la source."; }
+    $("#s-passage").replaceChildren(p);
+    $("#s-note").textContent = `Statut : ${r.statut}.${r.note ? " " + r.note : ""}`;
+  }
+  function setVerdict(v) {
+    const r = list[i]; if (!r) return;
+    store[r.id] = Object.assign(store[r.id] || {}, { v: store[r.id] && store[r.id].v === v ? null : v, date: new Date().toISOString() });
+    save(); render();
+  }
+  document.querySelectorAll(".verdicts button").forEach((b) => b.addEventListener("click", () => setVerdict(b.dataset.v)));
+  $("#c-com").addEventListener("input", () => { const r = list[i]; if (!r) return; store[r.id] = Object.assign(store[r.id] || {}, { c: $("#c-com").value }); save(); });
+  $("#prev").addEventListener("click", () => { if (i > 0) { i--; render(); } });
+  $("#next").addEventListener("click", () => { if (i < list.length - 1) { i++; render(); } });
+  $("#next-todo").addEventListener("click", () => { const k = list.findIndex((r, j) => j > i && !(store[r.id] && store[r.id].v)); if (k >= 0) { i = k; render(); } });
+  ["#f-onglet", "#f-statut", "#f-verdict"].forEach((s) => $(s).addEventListener("change", () => { i = 0; filter(); }));
+  $("#f-q").addEventListener("input", () => { i = 0; filter(); });
+  $("#embed").addEventListener("click", () => {
+    const r = list[i]; if (!r || !r.sources[0]) return;
+    const f = document.createElement("iframe"); f.src = r.sources[0].url; f.title = `Page de la source : ${r.sources[0].label}`;
+    f.setAttribute("sandbox", "allow-same-origin"); f.referrerPolicy = "no-referrer";
+    $("#frame").replaceChildren(f);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("textarea, input, select") || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "1") setVerdict("ok"); else if (e.key === "2") setVerdict("ko"); else if (e.key === "3") setVerdict("doute");
+    else if (e.key === "j") $("#next").click(); else if (e.key === "k") $("#prev").click();
+  });
+  $("#export").addEventListener("click", () => {
+    const out = all.filter((r) => store[r.id] && (store[r.id].v || store[r.id].c)).map((r) => ({ id: r.id, onglet: r.onglet, titre: r.titre, verdict: store[r.id].v ? LBL[store[r.id].v] : null, commentaire: store[r.id].c || "", date: store[r.id].date || null, sources: r.sources.map((s) => s.url) }));
+    const blob = new Blob([JSON.stringify({ outil: "HistoSwip relecture", exporte: new Date().toISOString(), relus: out.length, total: all.length, verdicts: out }, null, 1)], { type: "application/json" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `relecture-histoswip-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  $("#load").addEventListener("change", async (e) => { const f = e.target.files[0]; if (f) init(JSON.parse(await f.text())); });
+  fetch("relecture/contenus.json").then((r) => r.json()).then(init).catch(() => { /* ouverture en file:// : bouton « Charger un fichier » */ });
+  window.__relecture = { count: () => all.length, list: () => list.length, store: () => store };
+})();
+</script>
+</body>
+</html>
