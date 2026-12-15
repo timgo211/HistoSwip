@@ -231,7 +231,7 @@
    ],
    "region": "pac",
    "region_nom": "Provence-Alpes-Côte d'Azur",
-   "contexte": "Près de Marseille, la grotte Cosquer s'ouvre à 37 mètres sous la mer. Son entrée, trouvée en 1985 par Henri Cosquer, cache des mains négatives et des animaux peints.",
+   "contexte": "Près de Marseille, la grotte Cosquer s'ouvre à 37 mètres sous la mer. Son entrée, trouvée en 1985 par Henri Cosquer, qui ne déclare sa découverte qu'en 1991, cache des mains négatives et des animaux peints.",
    "source": {
     "fiche": "regions:pac-1",
     "cle": "cosquer",
@@ -4800,7 +4800,7 @@
    ],
    "region": "bre",
    "region_nom": "Bretagne",
-   "contexte": "Inaugurée par le général de Gaulle et mise en service en 1966, l'usine de la Rance produit de l'électricité grâce aux marées. Elle fut la plus puissante du monde pendant 45 ans.",
+   "contexte": "Inaugurée par le général de Gaulle le 26 novembre 1966, l'usine de la Rance produit de l'électricité grâce aux marées. Elle fut la plus puissante du monde pendant 45 ans.",
    "source": {
     "fiche": "regions:bre-7",
     "cle": "rance",

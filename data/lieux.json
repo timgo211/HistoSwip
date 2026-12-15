@@ -2489,9 +2489,11 @@
     },
     {
      "titre": "Le mémorial des anciens combattants",
-     "texte": "À l'initiative de l'écrivain Maurice Genevoix, ancien combattant, le Comité national du souvenir de Verdun construit un mémorial sur l'emplacement de la gare de Fleury. Il est inauguré en 1967.",
+     "texte": "À l'initiative de la fédération d'anciens combattants « Ceux de Verdun », rejointe en 1959 par le Comité national du souvenir de Verdun que préside l'écrivain Maurice Genevoix, un mémorial est construit sur l'emplacement de la gare de Fleury. Il est inauguré en 1967.",
      "sources": [
-      "wp"
+      "wp",
+      "v33s-memorial-verdun",
+      "v33s-urcaue-verdun"
      ]
     },
     {
@@ -2516,6 +2518,14 @@
     "wp": {
      "label": "« Mémorial de Verdun », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_Verdun"
+    },
+    "v33s-memorial-verdun": {
+     "label": "« History of the Memorial », Mémorial de Verdun (memorial-verdun.fr)",
+     "url": "https://memorial-verdun.fr/en/ressources/ressources-historiques/historique-du-memorial"
+    },
+    "v33s-urcaue-verdun": {
+     "label": "Fiche EPT-55-01, « Mémorial de Verdun », Itinéraires d'architecture, URCAUE Lorraine, 2017 (PDF)",
+     "url": "https://www.itinerairesdarchitecture.fr/upload/fiche/EPT-55-01.pdf"
     }
    },
    "bibliographie": [
@@ -2589,10 +2599,12 @@
      ]
     },
     {
-     "titre": "Le Mémorial du martyr juif inconnu",
-     "texte": "En 1956, le Mémorial du martyr juif inconnu est inauguré rue Geoffroy-l'Asnier, à Paris. Il abrite une crypte et accueille les archives du CDJC.",
+     "titre": "Le Tombeau du martyr juif inconnu",
+     "texte": "En 1956, le Tombeau du martyr juif inconnu est inauguré rue Geoffroy-l'Asnier, à Paris ; il devient le Mémorial du martyr juif inconnu en 1974. Il abrite une crypte et accueille les archives du CDJC.",
      "sources": [
-      "wp"
+      "wp",
+      "v33s-ehne-shoah",
+      "v33s-mds-dossier"
      ]
     },
     {
@@ -2624,6 +2636,14 @@
     "wp": {
      "label": "« Mémorial de la Shoah », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_la_Shoah"
+    },
+    "v33s-ehne-shoah": {
+     "label": "« Du Centre de documentation juive contemporaine au Mémorial de la Shoah », Encyclopédie d'histoire numérique de l'Europe (EHNE)",
+     "url": "https://ehne.fr/fr/node/12267/printable/print"
+    },
+    "v33s-mds-dossier": {
+     "label": "Dossier de presse du Mémorial de la Shoah (PDF)",
+     "url": "https://www.memorialdelashoah.org/wp-content/uploads/2016/05/dossier-presse-memorial-vf.pdf"
     }
    },
    "bibliographie": [

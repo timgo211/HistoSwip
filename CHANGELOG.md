@@ -2,6 +2,18 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.3-suite — Divergences tranchées (15/12/2026, cache v32)
+
+- 12 divergences traitées, chacune vérifiée sur les pages citées : 5 corrections, 2 fiches confirmées, 5 divergences documentées sans changement de texte.
+- Mémorial de la Shoah (Lieux) : le monument de 1956 est le « Tombeau du martyr juif inconnu », devenu Mémorial en 1974 (EHNE, Mémorial de la Shoah).
+- Mémorial de Verdun (Lieux) : initiative de la fédération « Ceux de Verdun », rejointe en 1959 par le Comité national du souvenir de Verdun de Maurice Genevoix (Mémorial de Verdun, URCAUE Lorraine).
+- Siège de La Rochelle (Régions, quiz) : la digue ferme le port aux navires anglais (Larousse, Hérodote).
+- Usine de la Rance (Régions, Frise) : inaugurée le 26 novembre 1966 ; la date de mise en service, sans consensus, est retirée.
+- Grotte Cosquer (Régions, Frise) : découverte en 1985, déclarée en 1991.
+- Confirmés : Mitterrand onze fois ministre (INA, Assemblée nationale) ; Franche-Comté cédée en 1678 (traité du 17 septembre 1678).
+- Documentés dans SOURCES.md, textes inchangés : Struthof, Vercingétorix, Aliénor d'Aquitaine, Familistère de Guise, Notre-Dame de Paris.
+- Nouveau `tools/sources/divergences-v33-suite.mjs`, appliqué par les générateurs et contrôlé par `tools/verif-textes.mjs`.
+
 ## V4.2 — Écoute continue des fiches (15/12/2026, cache v31)
 
 - Nouveau bouton « ▶️ Écouter tout » en haut des 82 fiches à étapes (20 batailles, 31 personnages, 31 lieux) : lecture de toute la fiche d'un seul geste, étape par étape. Il devient « ⏸ Pause » pendant la lecture et « ▶️ Reprendre » en pause, puis revient à « Écouter tout » à la fin (fiche gardée à l'écran).

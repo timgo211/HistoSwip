@@ -1,16 +1,17 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 15/12/2026, lot V4.2, cache v31)**
+**Résumé (mis à jour le 15/12/2026, lot V3.3-suite, cache v32)**
 
 - **82 éléments suivis** : 5 priorité haute, 28 moyenne, 49 basse.
-- Statuts : 52 à faire, 0 en cours, 5 résolus, 25 acceptés tels quels.
+- Statuts : 43 à faire, 0 en cours, 11 résolus, 28 acceptés tels quels.
 - Plus gros poste : les cartes et fiches encore sourcées par Wikipédia seule (section 4), dont 770 cartes Régions jamais analysées.
 - Les textes ne changent qu'avec 2 sources indépendantes : les autres divergences (section 2) restent à trancher.
 - V3.3 : 6 divergences traitées (2 corrigées, 2 fiches confirmées, 2 sans consensus).
 - V3.2 : mode Défi ajouté ; 3 limites notées (A13 à A15).
 - V4.1 : mode Au hasard ajouté ; 3 limites notées (A16 à A18) ; A7 résolu.
 - V4.2 : écoute continue des fiches ajoutée ; 3 limites notées (A19 à A21).
+- V3.3-suite : 12 divergences traitées (5 corrigées, 2 fiches confirmées, 5 documentées sans changement de texte).
 - **Prochaine étape recommandée** : V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
 <!-- resume:end -->
 
@@ -38,14 +39,14 @@ Une carte ou une fiche n'est corrigée que si 2 sources indépendantes confirmen
 | Id | Description | Onglet(s) | Priorité | Statut |
 |---|---|---|---|---|
 | D1 | Napoléon Bonaparte : « il se sacre empereur » mêle sacre (onction par Pie VII) et couronnement. **V3.3 : corrigé** en « il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête » (Larousse, Hérodote, Fondation Napoléon, World History Encyclopedia). | Personnages | haute | résolu (correction appliquée) |
-| D2 | Vercingétorix : naissance « vers 72 » (Larousse, Universalis) ou « vers 82 » (Wikipédia, World History Encyclopedia) ; six ans de captivité (Larousse seule). | Personnages | moyenne | à faire |
-| D3 | Aliénor d'Aquitaine : mort le 31 mars ou le 1er avril 1204 (les deux citables) ; « seize ans » (Larousse) ou « une quinzaine d'années » (fiche). | Personnages | basse | à faire |
-| D4 | François Mitterrand : onze fois ministre (Wikipédia) ou dix (Larousse) sous la IVe République ; aucune seconde source ne départage. | Personnages | moyenne | à faire |
+| D2 | Vercingétorix : naissance « vers 72 » (Larousse, Universalis) ou « vers 82 » (Wikipédia, World History Encyclopedia) ; six ans de captivité (Larousse seule). **V3.3-suite** : divergence documentée dans SOURCES.md, fiche inchangée. | Personnages | moyenne | accepté tel quel (divergence documentée) |
+| D3 | Aliénor d'Aquitaine : mort le 31 mars ou le 1er avril 1204 (les deux citables) ; « seize ans » (Larousse) ou « une quinzaine d'années » (fiche). **V3.3-suite** : divergence documentée dans SOURCES.md, fiche inchangée. | Personnages | basse | accepté tel quel (divergence documentée) |
+| D4 | François Mitterrand : onze fois ministre (Wikipédia) ou dix (Larousse) sous la IVe République ; aucune seconde source ne départage. **V3.3-suite : onze confirmé** (INA / Serge Berstein ; Assemblée nationale, 11 fonctions dont 3 de secrétaire d'État) ; Larousse isolé. | Personnages | moyenne | résolu (fiche confirmée) |
 | D5 | 14 divergences Personnages maintenues après vérification (V3.1b-suite, tableau B d'AUDIT.md). | Personnages | basse | accepté tel quel |
 | D6 | Mémorial ACTe : architectes et matériau de la façade diffèrent entre la fiche et le service éducatif du Mémorial. | Lieux | moyenne | à faire |
-| D7 | Mémorial de Verdun : initiative de Genevoix (fiche) ou de la fédération « Ceux de Verdun » (site du Mémorial). | Lieux | moyenne | à faire |
-| D8 | Mémorial de la Shoah : nom de 1956 (« Mémorial » ou « Tombeau » du martyr juif inconnu). | Lieux | basse | à faire |
-| D9 | Familistère de Guise : achèvement en 1884 (fiche) ou Palais social de 1859 à 1879 (Inventaire général). | Lieux | basse | à faire |
+| D7 | Mémorial de Verdun : initiative de Genevoix (fiche) ou de la fédération « Ceux de Verdun » (site du Mémorial). **V3.3-suite : corrigé** : initiative de la fédération « Ceux de Verdun », rejointe en 1959 par le CNSV de Genevoix (Mémorial de Verdun, URCAUE Lorraine). | Lieux | moyenne | résolu (correction appliquée) |
+| D8 | Mémorial de la Shoah : nom de 1956 (« Mémorial » ou « Tombeau » du martyr juif inconnu). **V3.3-suite : corrigé** : Tombeau du martyr juif inconnu en 1956, Mémorial en 1974 (EHNE, Mémorial de la Shoah). | Lieux | basse | résolu (correction appliquée) |
+| D9 | Familistère de Guise : achèvement en 1884 (fiche) ou Palais social de 1859 à 1879 (Inventaire général). **V3.3-suite** : divergence documentée dans SOURCES.md, fiche inchangée. | Lieux | basse | accepté tel quel (divergence documentée) |
 | D10 | Mont-Saint-Michel : apparition à Aubert en 708 (carte nor-1 et fiche Lieux, « selon la tradition ») ou 710 (Larousse). **V3.3 : 708 confirmé** par Universalis et World History Encyclopedia. | Lieux, Régions | moyenne | résolu (fiche confirmée) |
 | D11 | Saint-Sernin de Toulouse : début du chantier vers 1080 (fiche) ou dès 1070 (Universalis). | Lieux | basse | à faire |
 | D12 | Opéra Garnier : reprise du chantier en 1873 (fiche) ou en 1872 (Opéra national de Paris). | Lieux | basse | à faire |
@@ -56,13 +57,13 @@ Une carte ou une fiche n'est corrigée que si 2 sources indépendantes confirmen
 | D17 | Théâtre antique de Lyon : « entièrement dégagé et restauré » (fiche) ou « partiellement reconstruit » (Lugdunum). | Lieux | basse | à faire |
 | D18 | Sacré-Cœur : première pierre en 1875 (fiche) ou travaux commencés en 1876 (diocèse de Paris). | Lieux | basse | à faire |
 | D19 | Chartres : vitraux « environ 2 600 m² » (fiche) ou « plus de 2 000 m² » (Larousse) : compatible, chiffre à sourcer. | Lieux | basse | à faire |
-| D20 | Struthof : environ 17 000 morts (carte ges-9) ou 22 000 (Larousse). **V3.3 : pas de consensus** : 17 000 (mémorial CERD, ministère des Armées), 19 000 à 20 000 (USHMM), plus de 22 000 (Archives d'Alsace, Larousse). Carte inchangée. | Régions | haute | accepté tel quel (pas de consensus) |
+| D20 | Struthof : environ 17 000 morts (carte ges-9) ou 22 000 (Larousse). **V3.3 : pas de consensus** : 17 000 (mémorial CERD, ministère des Armées), 19 000 à 20 000 (USHMM), plus de 22 000 (Archives d'Alsace, Larousse). Carte inchangée. **V3.3-suite** : divergence documentée dans SOURCES.md. | Régions | haute | accepté tel quel (divergence documentée) |
 | D21 | Tautavel : crâne de 450 000 ans (carte occ-1, choix validé par Tim le 14/12) ou niveau « de plus de 300 000 ans » (Larousse). | Régions | moyenne | à faire |
-| D22 | Grotte Cosquer : entrée trouvée en 1985 (carte pac-1) ou « inventée en 1991 » (Larousse). **V3.3 : 1985 confirmé** (ministère de la Culture, Parc national des Calanques) ; 1991 est la déclaration. | Régions | basse | résolu (fiche confirmée) |
-| D23 | Usine marémotrice de la Rance : 1966 (carte bre-7) ou 1967 (Larousse). **V3.3 : pas de consensus** : inauguration le 26 novembre 1966 confirmée (Inventaire, EDF), mais mise en service 1966 (EDF), 1967 (Larousse) ou progressive de fin 1967 à 1968 (Inventaire). Carte inchangée. | Régions | basse | accepté tel quel (pas de consensus) |
-| D24 | Paix de Nimègue : 1678 (carte bfc-7) ou « 1678-1679 » (Larousse, qui compte tous les traités). | Régions | basse | à faire |
-| D25 | Notre-Dame de Paris : chantier « lancé en 1163 » (carte idf-4) ; Larousse met la première pierre au conditionnel (« aurait été posée en 1163 »). | Régions | basse | à faire |
-| D26 | Siège de La Rochelle : digue pour affamer la ville (carte naq-6) ou contre les vaisseaux anglais (Larousse, « Richelieu »). Les deux rôles sont compatibles ; à préciser. | Régions | basse | à faire |
+| D22 | Grotte Cosquer : entrée trouvée en 1985 (carte pac-1) ou « inventée en 1991 » (Larousse). **V3.3 : 1985 confirmé** (ministère de la Culture, Parc national des Calanques) ; 1991 est la déclaration. **V3.3-suite** : déclaration de 1991 ajoutée à la carte (ministère de la Culture, Parc national des Calanques). | Régions | basse | résolu (correction appliquée) |
+| D23 | Usine marémotrice de la Rance : 1966 (carte bre-7) ou 1967 (Larousse). **V3.3 : pas de consensus** : inauguration le 26 novembre 1966 confirmée (Inventaire, EDF), mais mise en service 1966 (EDF), 1967 (Larousse) ou progressive de fin 1967 à 1968 (Inventaire). Carte inchangée. **V3.3-suite : corrigé** : la carte donne l'inauguration du 26 novembre 1966 (Inventaire, EDF) et ne date plus la mise en service. | Régions | basse | résolu (correction appliquée) |
+| D24 | Paix de Nimègue : 1678 (carte bfc-7) ou « 1678-1679 » (Larousse, qui compte tous les traités). **V3.3-suite : 1678 confirmé** pour la Franche-Comté, cédée par le traité franco-espagnol du 17 septembre 1678 (Hérodote, texte du traité) ; « 1678-1679 » vaut pour l'ensemble des traités. | Régions | basse | résolu (fiche confirmée) |
+| D25 | Notre-Dame de Paris : chantier « lancé en 1163 » (carte idf-4) ; Larousse met la première pierre au conditionnel (« aurait été posée en 1163 »). **V3.3-suite** : divergence documentée dans SOURCES.md, carte inchangée. | Régions | basse | accepté tel quel (divergence documentée) |
+| D26 | Siège de La Rochelle : digue pour affamer la ville (carte naq-6) ou contre les vaisseaux anglais (Larousse, « Richelieu »). Les deux rôles sont compatibles ; à préciser. **V3.3-suite : corrigé** : digue qui ferme le port aux navires anglais (Larousse, Hérodote) ; le rôle contre les sorties des Rochelais n'est confirmé par aucune page lue. | Régions | basse | résolu (correction appliquée) |
 | D27 | Capitole de Toulouse : « construction » commencée en 1190 (carte d31-3) ou édifice érigé « début du XIIIe s. » (Larousse). **V3.3 : corrigé** : 1190 est le début des achats d'immeubles et de terrains pour la maison commune (Inventaire général, Ville de Toulouse). | Régions | basse | résolu (correction appliquée) |
 
 ## 3. Sources inaccessibles
