@@ -116,8 +116,8 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await p.textContent('#bat-name')) === 'Bataille de Castillon' && (await p.textContent('[data-goregion]')).includes('Gironde'), 'Nouvelle-Aquitaine → fiche Castillon (Gironde)');
   await p.click('#close-battle'); await p.waitForTimeout(400);
   ok((await p.textContent('#region-h')) === 'Nouvelle-Aquitaine', 'retour fiche Castillon → Nouvelle-Aquitaine');
-  ok((await regBattles('nor')).join() === 'normandie', 'Normandie : Débarquement');
-  ok((await regBattles('ges')).sort().join() === 'rocroi,valmy,verdun', 'Grand Est : Rocroi, Valmy, Verdun');
+  ok((await regBattles('nor')).sort().join() === 'ivry,normandie', 'Normandie : Ivry, Débarquement');
+  ok((await regBattles('ges')).sort().join() === 'rocroi,sedan,valmy,verdun', 'Grand Est : Rocroi, Valmy, Sedan, Verdun');
   await p.click('[data-battle-open=verdun]'); await p.waitForTimeout(700);
   ok((await p.textContent('#bat-name')) === 'Bataille de Verdun' && (await p.textContent('[data-goregion]')).includes('Meuse'), 'Grand Est → fiche Verdun (Meuse)');
   await p.click('#close-battle'); await p.waitForTimeout(400);
