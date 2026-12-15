@@ -81,7 +81,7 @@ XP et série sont ceux de toute l'app (+5 par carte, +10 par bonne réponse, une
 
 ### Données (`data/regions.json`)
 
-- Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`.
+- Généré par `node tools/build-regions.mjs` à partir de `tools/regions/` : `urls.txt` (URL vérifiées, `clé|titre|slug Wikipédia`) et un fichier par lot (`lot1.mjs` pour les régions, puis un par lot de départements). Le script refuse un identifiant en double, une réponse hors limites ou une source absente, et régénère la section « Onglet Régions » de `SOURCES.md`. Depuis la V3.1c, il applique aussi `tools/sources/regions-v31c.mjs` (sources académiques des cartes ciblées : chaque carte ciblée doit avoir une décision, remplacée avec passage cité ou conservée avec raison) et écrit le « Bilan du lot V3.1c ».
 - Structure : `groups` (métropole, outre-mer), `sources`, `regions[]` avec `id`, `name`, `chefLieu`, `icon`, `cards` (vue d'ensemble) et `depts[]` (`code`, `name`, `cards`). Les territoires d'outre-mer ont en plus `code` et `status`, et pas de départements. Les cartes ont le même format que `data/main.json`.
 
 ## Onglet Batailles (lots 1 à 3)
@@ -546,6 +546,14 @@ node tests/perf.js         # V2.1 : 0 requête externe (polices auto-hébergées
 ```
 
 `tests/theme-audio.js` remplace la synthèse vocale par une version simulée (voix configurables, énoncés enregistrés). Le test peut ainsi vérifier ce qui est lu, la pause, la reprise et l'arrêt, sans dépendre des voix de la machine. Un dernier test interroge la vraie synthèse du navigateur et vérifie seulement que rien ne plante. Le Chromium sans interface des tests n'a aucune voix : l'écoute réelle se vérifie sur un téléphone.
+
+## Suivi des manques
+
+[MANQUES.md](MANQUES.md) liste tout ce qui manque, reste incertain ou a été reporté : cases vides, divergences non tranchées entre sources, sources inaccessibles, cartes et fiches encore sourcées par Wikipédia seule, points incertains, améliorations reportées. Un résumé en tête donne le total, le nombre d'éléments par priorité et la prochaine étape recommandée.
+
+- Chaque élément a un identifiant (C1, D1, S1…), une description, le ou les onglets concernés, une priorité (haute, moyenne, basse) et un statut (à faire, en cours, accepté tel quel).
+- **Le fichier est mis à jour à chaque pull request** : un élément traité passe en « accepté tel quel » ou disparaît avec une mention dans le CHANGELOG ; un manque découvert y est ajouté.
+- La section 4 (« Fiches restées sur Wikipédia ») et les compteurs du résumé sont recalculés par `node tools/build-manques.mjs` à partir de `data/*.json` et de `MANQUES.md`. Les autres sections sont écrites à la main.
 
 ## Limites connues
 

@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.1c — Sources académiques ciblées des Régions, suivi des manques (15/12/2026, cache v27)
+
+- Régions : 95 cartes ciblées sur 865 (premières cartes de région, chefs-lieux, grands événements, cartes structurantes) comparées à l'Encyclopédie Larousse. 10 cartes couvertes en entier passent sur Larousse ; 85 restent sur Wikipédia, avec la raison pour chacune dans SOURCES.md (« Bilan du lot V3.1c »). Aucun texte modifié. Décisions et passages : `tools/sources/regions-v31c.mjs`, appliqué par `tools/build-regions.mjs`.
+- Frise : 3 événements suivent la nouvelle source de leur carte.
+- Nouveau fichier MANQUES.md : cases vides, divergences non tranchées, sources inaccessibles, fiches restées sur Wikipédia, points incertains, améliorations reportées, avec priorité et statut ; section 4 et compteurs recalculés par `node tools/build-manques.mjs`. README : section « Suivi des manques ».
+- AUDIT.md : bilan V3.1c, 9 écarts Larousse ≠ carte pour la V3.3.
+- Correctif : `tools/build-regions.mjs` refonctionne (6 clés de source recopiées dans `tools/regions/urls.txt`, sortie identique).
+
 ## V3.1b-suite — Bibliographie séparée, divergences, Lieux de mémoire (14/12/2026, cache v26)
 
 - Personnages et Lieux : les ouvrages cités en fin de fiche, qui n'ont pas été consultés, ne sont plus présentés comme des sources. Ils s'affichent dans un bloc à part, « Pour aller plus loin (bibliographie indicative, non consultée) », sous le bloc « Sources », qui ne liste que les pages lues. README expliqué.

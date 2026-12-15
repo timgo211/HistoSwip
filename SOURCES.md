@@ -525,6 +525,128 @@ Sources des tracés, des souverains, des titulaires de fiefs et des préfets (fi
 
 Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, puis départements. Chaque source est suivie des cartes qui l'utilisent.
 
+### Bilan du lot V3.1c (sources académiques ciblées)
+
+Règle : une carte ne change de source que si la nouvelle page contient tous ses faits (récit : date, titre et texte ; quiz : question, bonne réponse et explication). Aucun texte n'a été modifié. Décisions et passages cités : `tools/sources/regions-v31c.mjs`. Pages lues par WebFetch les 14 et 15/12/2026 (Encyclopédie Larousse, partie en accès libre) ; le proxy de test bloque larousse.fr : liens « non testables ».
+
+**95 cartes ciblées sur 865** : 10 remplacées, 85 restées sur Wikipédia (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la carte). Les 770 autres cartes n'ont pas été analysées (lot V3.1d).
+
+**Cartes remplacées**
+
+- `pdl-3` (Pays de la Loire) — L'édit de Nantes : [« édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720) ; avant : [« Édit de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes). Passages : « signé par Henri IV à Nantes le 13 avril 1598 » ; « définit les droits des protestants en France » ; « la liberté de culte dans deux localités par bailliage » ; « mit fin aux guerres de Religion »
+- `nor-5` (Normandie) — Jeanne d'Arc brûlée à Rouen : [« sainte Jeanne d'Arc », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788) ; avant : [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc). Passages : « Jeanne est faite prisonnière […] livre aussitôt à Jean de Luxembourg » ; tribunal présidé par Cauchon, « soutien déterminé des Anglais », choisi par « le duc de Bedford » (tribunal d'Inquisition) ; « qui la font périr le 30 mai sur le bûcher […] sur la place du Vieux-Marché, à Rouen »
+- `naq-3` (Nouvelle-Aquitaine) — Aliénor d'Aquitaine : [« Aliénor d'Aquitaine », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Ali%C3%A9nor_dAquitaine/104832) ; avant : [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine). Passages : « Aliénor hérite du duché d'Aquitaine » ; « on la marie au prince Louis, fils du roi de France » ; « Aliénor épouse Henri Plantagenêt en 1154 » ; « Henri II Plantagenêt devient roi d'Angleterre et réunit au domaine anglais l'Aquitaine qu'Aliénor lui a apportée en dot »
+- `cvl-6` (Centre-Val de Loire) — Quiz : Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ? : [« Léonard de Vinci », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493) ; avant : [« Château du Clos-Lucé », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos-Luc%C3%A9). Passages : François Ier « l'invite à sa cour » ; « manoir du Cloux (actuel château du Clos-Lucé), près du château d'Amboise » ; « C'est au Clos-Lucé qu'il s'éteindra le 2 mai 1519 »
+- `idf-5` (Île-de-France) — Le massacre de la Saint-Barthélemy : [« la Saint-Barthélemy », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107) ; avant : [« Massacre de la Saint-Barthélemy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy). Passages : « Massacre de protestants qui eut lieu principalement à Paris le 24 août 1572 » ; « Aux premières heures du 24 août » ; « quelque 3 000 victimes » ; venus à Paris « pour le mariage d'Henri de Navarre (futur Henri IV) avec Marguerite de Valois (18 août) »
+- `idf-8` (Île-de-France) — Quiz : Quel préfet de la Seine transforme Paris sous Napoléon III ? : [« Napoléon III », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_III/134750) ; avant : [« Transformations de Paris sous le Second Empire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire). Passages : « Napoléon III passa aux actes en assignant au baron Haussmann, préfet de la Seine de 1853 à 1870, la tâche de transformer la ville » ; « Haussmann fit percer de larges artères »
+- `occ-7` (Occitanie) — Les apparitions de Lourdes : [« Lourdes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Lourdes_65100/130488) ; avant : [« Apparitions mariales de Lourdes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes). Passages : « une enfant de quatorze ans, Bernadette Soubirous, eut près de la grotte de Massabielle 18 fois la vision » (1858) d'« une dame vêtue de blanc qui se déclara être « l'Immaculée Conception » » ; « le pèlerinage marial de Lourdes est l'un des plus importants du monde »
+- `bre-2` (Bretagne) — Quiz : Quels rois de France Anne de Bretagne épouse-t-elle successivement ? : [« Anne de Bretagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Anne_de_Bretagne/105575) ; avant : [« Anne de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Anne_de_Bretagne). Passages : duchesse de Bretagne ; « Anne accepte d'épouser [Charles VIII] (1491) » ; « se remarie-t-elle avec [Louis XII] (1499) »
+- `bre-5` (Bretagne) — La révolte des Bonnets rouges : [« révolte du papier timbré », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/r%C3%A9volte_du_papier_timbr%C3%A9/180595) ; avant : [« La Révolte des bonnets rouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges). Passages : « révolte des Bonnets rouges » ; « en juillet 1675 » ; nouvelles charges : « une taxe sur le tabac et la vaisselle d'étain », « la création d'un papier timbré spécial » ; « Le mouvement gagna rapidement les campagnes de Basse-Bretagne » (paysans) ; « Cette révolte fut impitoyablement réprimée »
+- `ges-2` (Grand Est) — Quiz : Quel texte de 842, prononcé à Strasbourg, est l'un des plus anciens écrits en langue romane ? : [« serment de Strasbourg », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/serment_de_Strasbourg/145310) ; avant : [« Serments de Strasbourg », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Serments_de_Strasbourg). Passages : Louis le Germanique et Charles le Chauve « se rencontrèrent à Strasbourg » le « 14 février 842 » ; serments prononcés « en langue tudesque » et « en langue romane » ; ils « constituent les plus anciens monuments des langues française et allemande »
+
+**Cartes restées sur Wikipédia** (ce qui manque dans la meilleure page lue)
+
+*Première carte de chaque région* (13 ciblées, 13 restées)
+
+- `ara-1` (Auvergne-Rhône-Alpes) — Les fresques de la grotte Chauvet : Larousse « grotte Chauvet » : Ardèche, lions, rhinocéros, chevaux, 1994 présents ; « parmi les plus anciennes » et 36 000 ans absents
+- `bfc-1` (Bourgogne-Franche-Comté) — Le siège d'Alésia : Larousse « Alésia » et « Vercingétorix » : « scelle la conquête de la Gaule » absent ; « chef arverne » absent de la notice Alésia
+- `bre-1` (Bretagne) — Les alignements de Carnac : Larousse « Carnac » : Morbihan, près de 2 800 menhirs présents ; plusieurs kilomètres, Néolithique absents
+- `cvl-1` (Centre-Val de Loire) — Le siège d'Avaricum : Larousse « Vercingétorix » : Avaricum, Bourges, Bituriges absents
+- `cor-1` (Corse) — Les statues-menhirs de Filitosa : Larousse « Filitosa » : statues-menhirs et âge du bronze présents ; Corse-du-Sud, visages, armes, « parmi les plus célèbres » absents
+- `ges-1` (Grand Est) — Le baptême de Clovis à Reims : Larousse « Clovis » : baptême « à Reims » non explicite ; Reims ville du sacre absent
+- `hdf-1` (Hauts-de-France) — Clovis victorieux à Soissons : Larousse « Clovis » : Soissons et Seine présents ; 486 et « dernier représentant du pouvoir romain » absents
+- `idf-1` (Île-de-France) — Lutèce, la ville des Parisii : Larousse « Lutèce » : « capitale des Parisii, qui est devenue Paris » présent ; gallo-romaine, île de la Cité, rive gauche, origine du nom absents
+- `nor-1` (Normandie) — Le Mont-Saint-Michel : Larousse « Le Mont-Saint-Michel » : la page date la fondation d'Aubert de 710 (carte : 708), cf. V3.1b-suite
+- `naq-1` (Nouvelle-Aquitaine) — La grotte de Lascaux : Larousse « Lascaux » : Dordogne, 1940, fermeture présents ; « centaines de peintures et gravures » absent
+- `occ-1` (Occitanie) — L'Homme de Tautavel : Larousse « Tautavel » : la page date le crâne de 1971 d'un niveau « de plus de 300 000 ans » (divergence avec 450 000 ans)
+- `pdl-1` (Pays de la Loire) — L'abbaye de Fontevraud : Larousse « Fontevraud-l'Abbaye » : 1101 et Robert d'Arbrissel présents ; Henri II, Richard, Aliénor non nommés (« premiers souverains Plantagenêts »)
+- `pac-1` (Provence-Alpes-Côte d'Azur) — La grotte Cosquer : Larousse « grotte Cosquer » : Marseille, 37 m présents ; mains négatives, datations absentes ; la page date l'« invention » de 1991 (carte : entrée trouvée en 1985)
+
+*Chefs-lieux de région* (12 ciblées, 11 restées)
+
+- `ara-3` (Auvergne-Rhône-Alpes) — Lugdunum, capitale des Gaules : Larousse « Lyon » : « Trois Gaules » absent (page : « capitale des Gaules (caput Galliarum) »)
+- `d21-8` (Bourgogne-Franche-Comté, Côte-d'Or) — Le palais des ducs à Dijon : Larousse Dijon « le palais ducal fit l'objet d'une reconstruction » sans date ; 1365 et tour Neuve absents
+- `bre-9` (Bretagne) — L'incendie du parlement de Bretagne : Larousse Rennes « gravement endommagé par un incendie en 1994 » ; marins-pêcheurs et fusée de détresse absents
+- `cvl-4` (Centre-Val de Loire) — Quiz : Quelle ville Jeanne d'Arc fait-elle libérer du siège anglais en mai 1429 ? : Larousse « sainte Jeanne d'Arc » : siège levé le 8 mai présent ; « première grande victoire » absent
+- `d2A-1` (Corse, Corse-du-Sud) — La maison natale de Napoléon : Larousse Ajaccio « la maison Bonaparte, où naquit le futur Napoléon Ier » ; don de 1923 par Victor Napoléon absent
+- `ges-10` (Grand Est) — Quiz : Quelle institution de l'Union européenne siège officiellement à Strasbourg ? : Larousse Parlement européen : siège de Strasbourg et sessions plénières absents
+- `d59-1` (Hauts-de-France, Nord) — Louis XIV prend Lille : Larousse « Louis XIV » : siège de Lille absent
+- `nor-4` (Normandie) — Quiz : Quel roi de France prend Rouen et conquiert la Normandie en 1204 ? : Larousse « Philippe II Auguste » : perte de la Normandie par Jean présente ; prise de Rouen en 1204 absente
+- `d33-1` (Nouvelle-Aquitaine, Gironde) — Capitale d'Aquitaine Seconde : Larousse Bordeaux « Christianisée au ive s. […] elle devient la métropole de l'Aquitaine Seconde (370-508) » : « métropole », dans une phrase sur la christianisation, peut désigner le siège archiépiscopal ; « chef-lieu » non explicite (non retenu)
+- `d31-3` (Occitanie, Haute-Garonne) — Le futur Capitole : Larousse Toulouse : « maison commune » des consuls, le Capitole, érigée « début du xiiie s. » ; 1190 absent (divergence)
+- `pac-2` (Provence-Alpes-Côte d'Azur) — Quiz : Quels Grecs fondent Massalia, l'actuelle Marseille, vers 600 av. J.-C. ? : Larousse Phocée « Fondation de Massalia (Marseille) par des Ioniens de Phocée », datation « VIe s. avant J.-C. » seulement ; « vers 600 » absent
+
+*Événements de portée nationale* (65 ciblées, 57 restées)
+
+- `ara-2` (Auvergne-Rhône-Alpes) — Quiz : Où Vercingétorix tient-il tête à César en 52 av. J.-C., près de l'actuelle Clermont-Ferrand ? : Larousse « Vercingétorix » : « près de l'actuelle Clermont-Ferrand » absent (page : juin 52, oppidum de Gergovie, siège levé)
+- `ara-4` (Auvergne-Rhône-Alpes) — Quiz : Quel pape appelle à la première croisade lors du concile de Clermont, en 1095 ? : Larousse « Urbain II » : prédication de 1095 au concile de Clermont présente ; concile « réuni par Urbain II » absent
+- `ara-5` (Auvergne-Rhône-Alpes) — La révolte des canuts : Larousse « Lyon » : tarif minimum, « premières grandes insurrections ouvrières » absents
+- `ara-6` (Auvergne-Rhône-Alpes) — Quiz : En quelle année la Savoie est-elle rattachée à la France par le traité de Turin ? : Larousse « Napoléon III » : cession de 1860 présente ; traité de Turin comme cause et plébiscite absents
+- `ara-8` (Auvergne-Rhône-Alpes) — Quiz : Quelle station accueille en 1924 la compétition reconnue ensuite comme les premiers Jeux olympiques d'hiver ? : Larousse JO Chamonix 1924 : « Semaine internationale des sports d'hiver » et requalification CIO 1925 absentes
+- `ara-9` (Auvergne-Rhône-Alpes) — Vichy, capitale de l'État français : Larousse gouvernement de Vichy : Allier absent ; Larousse Vichy (ville) : Allier + « capitale de l'État français de 1940 à 1944 » mais Pétain/collaboration absents
+- `ara-10` (Auvergne-Rhône-Alpes) — Quiz : Où Jean Moulin est-il arrêté par la Gestapo le 21 juin 1943 ? : Larousse « Lyon » : Moulin, Caluire, Dugoujon absents
+- `bfc-3` (Bourgogne-Franche-Comté) — La fondation de Cluny : Larousse « Cluny » : 909/910, Guillaume d'Aquitaine, « plus vaste édifice religieux de l'Occident médiéval » présents ; Saint-Pierre de Rome absent
+- `bfc-4` (Bourgogne-Franche-Comté) — Quiz : Quel ordre monastique naît à Cîteaux, en Côte-d'Or, en 1098 ? : Larousse « Cîteaux » : Côte-d'Or, 1098, Robert présents ; « berceau de l'ordre » et rayonnement par Bernard absents
+- `bfc-6` (Bourgogne-Franche-Comté) — Quiz : Où meurt Charles le Téméraire, dernier grand duc de Bourgogne, en 1477 ? : Larousse « Charles le Téméraire » : « meurt en 1477 devant Nancy au cours d'une escarmouche » ; janvier, bataille, duc de Lorraine, « dernier grand duc » absents
+- `bfc-7` (Bourgogne-Franche-Comté) — La Franche-Comté devient française : Larousse « Louis XIV » : conquête et Nimègue présents ; la page date la paix de Nimègue « 1678-1679 », sans dater la cession de la Franche-Comté
+- `bfc-9` (Bourgogne-Franche-Comté) — Niépce invente la photographie : Larousse « Nicéphore Niépce » : 1827, Saint-Loup-de-Varennes, vue de la fenêtre présents ; « Point de vue du Gras », Saône-et-Loire absents
+- `bre-3` (Bretagne) — L'union de la Bretagne à la France : Larousse « Anne de Bretagne » : union de 1532, privilèges, parlement absents
+- `bre-4` (Bretagne) — Quiz : De quel port breton part Jacques Cartier pour explorer le Canada en 1534 ? : Larousse « Jacques Cartier » : « le Malouin », 20 avril 1534 présents ; port de départ non nommé
+- `bre-8` (Bretagne) — Quiz : Quel pétrolier provoque une immense marée noire sur les côtes du Finistère en 1978 ? : Larousse « Amoco Cadiz » : pétrolier, 1978, Finistère, « plus de 400 km de rivage » présents ; Portsall et « marée noire » absents
+- `cvl-3` (Centre-Val de Loire) — La cathédrale de Chartres : Larousse « cathédrale Notre-Dame de Chartres » : « chef-d'œuvre de l'art gothique » et vitraux du XIIIe présents ; Belle Verrière absente
+- `cvl-7` (Centre-Val de Loire) — Chambord, le rêve de François Ier : Larousse « Chambord » : 1519, Loir-et-Cher, escalier présents ; la page rattache Léonard de Vinci à la symétrie du château, pas à l'escalier
+- `cvl-10` (Centre-Val de Loire) — Quiz : Quel souverain est surnommé le « roi de Bourges » avant d'être sacré à Reims en 1429 ? : Larousse « sainte Jeanne d'Arc » et « guerre de Cent Ans » : « roi de Bourges » et sacre de 1429 présents ; règne « depuis le Berry » absent
+- `cor-3` (Corse) — Pascal Paoli et la Corse indépendante : Larousse : pas d’article « Pascal Paoli » (seulement une image) ; aucune autre page lue ne couvre la carte
+- `cor-4` (Corse) — Quiz : Par quel traité de 1768 Gênes cède-t-elle l'administration de la Corse à la France ? : Larousse Louis XV « achetée à Gênes (1768) », traité de Versailles absent
+- `cor-6` (Corse) — Quiz : Quel futur empereur naît à Ajaccio en 1769 ? : Larousse Napoléon Ier / Ajaccio : 15 août absent ; Ajaccio date la réunion 1768
+- `cor-8` (Corse) — Quiz : Quand la Corse est-elle libérée, devenant le premier département français libéré ? : Larousse de Gaulle : fait corse absent
+- `ges-3` (Grand Est) — Jeanne d'Arc naît à Domrémy : Larousse « sainte Jeanne d'Arc » : « aux confins de la Champagne et de la Lorraine » absent
+- `ges-6` (Grand Est) — Quiz : Dans quel département se déroule la bataille de Valmy, le 20 septembre 1792 ? : Larousse « Révolution française » : 20 septembre et République du lendemain présents ; Marne et arrêt de l'invasion absents
+- `ges-7` (Grand Est) — L'annexion de l'Alsace-Moselle : Larousse « Première Guerre mondiale » : traité de Francfort, Moselle absents
+- `ges-8` (Grand Est) — Quiz : Quelle bataille de 1916, dans la Meuse, dure près de dix mois ? : Larousse « Première Guerre mondiale » : Meuse présente ; durée de dix mois et symbole absents
+- `ges-9` (Grand Est) — Le camp du Struthof : Larousse « Struthof » : mai 1941 présent ; « seul camp » absent ; divergence : « On estime que 22 000 déportés y moururent » (carte : environ 17 000)
+- `hdf-2` (Hauts-de-France) — Quiz : Près de quelle ville Philippe Auguste remporte-t-il la bataille de Bouvines en 1214 ? : Larousse « bataille de Bouvines » et « Philippe II Auguste » : 27 juillet 1214 présent ; « entre Lille et Tournai » absent
+- `hdf-4` (Hauts-de-France) — Quiz : Quel roi d'Angleterre assiège Calais en 1346-1347, épisode des « bourgeois de Calais » ? : Larousse « guerre de Cent Ans » : prise de Calais par Édouard III et 1558 présents ; « bourgeois de Calais » et 1346 absents
+- `hdf-5` (Hauts-de-France) — Le désastre d'Azincourt : Larousse « guerre de Cent Ans » : 25 octobre 1415 présent ; Pas-de-Calais, Henri V, archers absents
+- `hdf-8` (Hauts-de-France) — Quiz : Quelle offensive franco-britannique de 1916 se déroule en Picardie ? : Larousse « Première Guerre mondiale » : 1er juillet, Joffre et Haig présents ; Picardie et « plus meurtrières » absents
+- `hdf-9` (Hauts-de-France) — L'armistice de Rethondes : Larousse « Première Guerre mondiale » : Rethondes présent ; wagon, forêt de Compiègne, Oise absents
+- `hdf-10` (Hauts-de-France) — Quiz : De quel port sont évacués plus de 300 000 soldats alliés en mai-juin 1940 ? : Larousse « Dunkerque » : 29 mai-4 juin 1940, rembarquement de 338 000 soldats dont 110 000 Français présents ; opération Dynamo et corps expéditionnaire britannique absents
+- `idf-3` (Île-de-France) — Saint-Denis, nécropole des rois : Larousse Saint-Denis (93200) « qui devint la nécropole des rois de France », « Suger fait reconstruire la façade et le chevet », « premier monument gothique » ; « la plupart des rois » absent (quantification non reprise)
+- `idf-4` (Île-de-France) — Quiz : En quelle année commence la construction de Notre-Dame de Paris ? : Larousse Maurice de Sully « décida la construction de la cathédrale Notre-Dame », première pierre « aurait été posée en 1163 » (conditionnel : non retenu)
+- `idf-6` (Île-de-France) — Quiz : En quelle année Louis XIV installe-t-il la cour à Versailles ? : Larousse « Louis XIV » et « château de Versailles » : 1682 présent ; « résidence officielle du roi » et « siège du gouvernement » absents
+- `idf-7` (Île-de-France) — La prise de la Bastille : Larousse « Révolution française » : prise du 14 juillet présente ; « symbole de l'arbitraire royal » et fête nationale de 1880 absents
+- `idf-10` (Île-de-France) — Quiz : Quel jour Paris est-il libéré en 1944 ? : Larousse de Gaulle : détails absents
+- `nor-2` (Normandie) — Quiz : Quel chef viking reçoit en 911 le territoire qui deviendra la Normandie ? : Larousse « Rollon » : 911, Saint-Clair-sur-Epte, Charles le Simple présents ; Rouen absent (« basse vallée de la Seine »)
+- `nor-3` (Normandie) — Guillaume conquiert l'Angleterre : Larousse « bataille de Hastings » : 1066 et victoire de Guillaume présents ; traversée de la Manche et tapisserie de Bayeux absentes
+- `nor-8` (Normandie) — Quiz : Quel jour a lieu le débarquement allié sur les plages normandes ? : Larousse de Gaulle : détails absents
+- `naq-2` (Nouvelle-Aquitaine) — Quiz : Qui arrête une armée omeyyade près de Poitiers en 732 ? : Larousse « Charles Martel » : 732, maire du palais, Abd al-Rahman présents ; « entre Tours et Poitiers » absent (« aux environs de Poitiers »)
+- `naq-4` (Nouvelle-Aquitaine) — Quiz : Quelle bataille de 1453, en Gironde, met fin à la guerre de Cent Ans ? : Larousse « guerre de Cent Ans » : 17 juillet 1453 présent ; Gironde, chute de Bordeaux, Guyenne absents
+- `naq-6` (Nouvelle-Aquitaine) — Quiz : Quel ministre dirige le siège de La Rochelle protestante en 1627-1628 ? : Larousse « Richelieu » : digue et capitulation du 28 octobre 1628 présentes ; digue pour « affamer » la ville absente (la page : contre les vaisseaux anglais)
+- `naq-9` (Nouvelle-Aquitaine) — Le massacre d'Oradour-sur-Glane : Larousse « Oradour-sur-Glane » : 10 juin 1944, Haute-Vienne, Das Reich présents ; village en ruine conservé absent
+- `occ-3` (Occitanie) — La cité de Carcassonne : Larousse « Carcassonne » : cité et Viollet-le-Duc présents ; double enceinte, tours, XIXe siècle absents
+- `occ-4` (Occitanie) — Quiz : Quelle ville est saccagée en 1209, au début de la croisade des albigeois ? : Larousse « Béziers » : sac de 1209 et massacre présents ; 22 juillet absent
+- `occ-5` (Occitanie) — La chute de Montségur : Larousse « Montségur » : Ariège et chute en 1244 présents ; capitulation, long siège, plus de deux cents cathares brûlés absents
+- `occ-6` (Occitanie) — Quiz : Qui conçoit le canal du Midi, construit de 1666 à 1681 ? : Larousse « canal du Midi » et « Pierre Paul Riquet » : construction 1666-1681 et mort en 1680 présentes ; « conçoit » absent, Garonne reformulé (Toulouse-Sète)
+- `occ-9` (Occitanie) — La révolte des vignerons : Larousse : aucun article sur la révolte des vignerons de 1907 ni sur Marcelin Albert (recherches « Marcelin Albert », « révolte des vignerons 1907 »)
+- `pdl-4` (Pays de la Loire) — Quiz : Quel soulèvement contre la Révolution embrase l'ouest à partir de 1793 ? : Larousse « Révolution française » : Vendée et « armées catholiques et royales » présents ; début en 1793 et affrontement avec les troupes républicaines seulement implicites
+- `pdl-9` (Pays de la Loire) — Nantes et la traite négrière : Larousse Nantes : « commerce triangulaire avec la traite des Noirs » sans chiffres ; premier port négrier, 1 744 expéditions, 41 % et mémorial absents
+- `pac-4` (Provence-Alpes-Côte d'Azur) — Quiz : Quelle ville accueille les papes au XIVe siècle, qui y font bâtir un immense palais ? : Larousse « palais des Papes » : Palais Vieux sous Benoît XII, « papes avignonnais » présents ; « immense » et résidence explicite absents
+- `pac-5` (Provence-Alpes-Côte d'Azur) — La Provence devient française : Larousse Provence « qui meurt dès 1481 en léguant la Provence à la France » ; legs au roi Louis XI et union au royaume absents
+- `pac-6` (Provence-Alpes-Côte d'Azur) — Quiz : Quels soldats popularisent en 1792 le chant qui deviendra La Marseillaise ? : Larousse « Révolution française » : fédérés marseillais absents
+- `pac-7` (Provence-Alpes-Côte d'Azur) — Nice choisit la France : Larousse « Napoléon III » : plébiscite et Alpes-Maritimes absents
+- `pac-9` (Provence-Alpes-Côte d'Azur) — Le débarquement de Provence : Larousse de Gaulle : détails absents
+
+*Cartes structurantes* (5 ciblées, 4 restées)
+
+- `bfc-5` (Bourgogne-Franche-Comté) — Les Hospices de Beaune : Larousse « Beaune » : hôtel-Dieu fondé par Rolin en 1443 présent ; Guigone de Salins, 1859 absents
+- `cvl-2` (Centre-Val de Loire) — Quiz : Quel évêque de Tours, au IVe siècle, devient l'un des saints les plus vénérés de Gaule ? : Larousse : aucun article « saint Martin de Tours » trouvé par la recherche
+- `bre-7` (Bretagne) — L'usine marémotrice de la Rance : Larousse « usine marémotrice de la Rance » : de Gaulle, 45 ans absents ; la page date l'usine de 1967 (carte : 1966)
+- `ges-4` (Grand Est) — Quiz : Quel duc de Lorraine, ancien roi de Pologne, donne son nom à la grande place de Nancy ? : Larousse « Stanislas Leszczynski » : beau-père de Louis XV présent ; duc de Lorraine, place Stanislas absents
+
+**Cartes non analysées (lot V3.1d)**
+
+770 cartes, dont 725 sourcées par Wikipédia (les autres citent déjà une source institutionnelle, surtout en outre-mer) : 730 en métropole (40 cartes de région, 690 cartes de département) et 40 en outre-mer. Par région : Auvergne-Rhône-Alpes 104, Bourgogne-Franche-Comté 58, Bretagne 30, Centre-Val de Loire 39, Corse 17, Grand Est 64, Hauts-de-France 36, Île-de-France 61, Normandie 38, Nouvelle-Aquitaine 80, Occitanie 117, Pays de la Loire 36, Provence-Alpes-Côte d'Azur 50, Guadeloupe 10, Martinique 10, Guyane 7, La Réunion 7, Mayotte 6.
+
 ### Auvergne-Rhône-Alpes — 113 cartes
 
 **Vue d'ensemble** (10 cartes)
@@ -657,10 +779,10 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Vue d'ensemble** (10 cartes)
 
 - [« Alignements de Carnac », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Alignements_de_Carnac) — Les alignements de Carnac
-- [« Anne de Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Anne_de_Bretagne) — Quiz : Quels rois de France Anne de Bretagne épouse-t-elle successivement ?
+- [« Anne de Bretagne », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Anne_de_Bretagne/105575) — Quiz : Quels rois de France Anne de Bretagne épouse-t-elle successivement ?
 - [« Union du duché de Bretagne à la couronne de France », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Union_du_duch%C3%A9_de_Bretagne_%C3%A0_la_couronne_de_France) — L'union de la Bretagne à la France
 - [« Chronologie de la Bretagne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Chronologie_de_la_Bretagne) — Quiz : De quel port breton part Jacques Cartier pour explorer le Canada en 1534 ?
-- [« La Révolte des bonnets rouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges) — La révolte des Bonnets rouges
+- [« révolte du papier timbré », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/r%C3%A9volte_du_papier_timbr%C3%A9/180595) — La révolte des Bonnets rouges
 - [« Ordre de la Libération », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ordre_de_la_Lib%C3%A9ration) — Quiz : Quelle île bretonne est l'une des cinq communes Compagnons de la Libération ?
 - [« Usine marémotrice de la Rance », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance) — L'usine marémotrice de la Rance
 - [« Amoco Cadiz », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Amoco_Cadiz) — Quiz : Quel pétrolier provoque une immense marée noire sur les côtes du Finistère en 1978 ?
@@ -703,7 +825,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres) — La cathédrale de Chartres
 - [« Siège d'Orléans (1428-1429) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)) — Quiz : Quelle ville Jeanne d'Arc fait-elle libérer du siège anglais en mai 1429 ?
 - [« Jacques Cœur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jacques_C%C5%93ur) — Jacques Cœur, l'argentier du roi · Quiz : Quel souverain est surnommé le « roi de Bourges » avant d'être sacré à Reims en 1429 ?
-- [« Château du Clos-Lucé », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos-Luc%C3%A9) — Quiz : Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ?
+- [« Léonard de Vinci », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493) — Quiz : Où Léonard de Vinci passe-t-il ses dernières années, invité par François Ier ?
 - [« Château de Chambord », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord) — Chambord, le rêve de François Ier
 - [« Château de Chenonceau », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau) — Quiz : Quel château de la Loire enjambe le Cher sur une galerie à arches ?
 - [« Domaine de George Sand », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Domaine_de_George_Sand) — George Sand à Nohant
@@ -769,7 +891,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 **Vue d'ensemble** (10 cartes)
 
 - [« Baptême de Clovis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis) — Le baptême de Clovis à Reims
-- [« Serments de Strasbourg », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Serments_de_Strasbourg) — Quiz : Quel texte de 842, prononcé à Strasbourg, est l'un des plus anciens écrits en langue romane ?
+- [« serment de Strasbourg », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/serment_de_Strasbourg/145310) — Quiz : Quel texte de 842, prononcé à Strasbourg, est l'un des plus anciens écrits en langue romane ?
 - [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc) — Jeanne d'Arc naît à Domrémy
 - [« Stanislas Leszczynski », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Stanislas_Leszczynski) — Quiz : Quel duc de Lorraine, ancien roi de Pologne, donne son nom à la grande place de Nancy ?
 - [« La Marseillaise », Wikipédia (fr)](https://fr.wikipedia.org/wiki/La_Marseillaise) — La Marseillaise naît à Strasbourg
@@ -871,10 +993,10 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Siège de Paris (451) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Paris_(451)) — Quiz : Quelle sainte, selon la tradition, encourage les Parisiens face à Attila en 451 ?
 - [« Basilique Saint-Denis », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Basilique_Saint-Denis) — Saint-Denis, nécropole des rois
 - [« Cathédrale Notre-Dame de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris) — Quiz : En quelle année commence la construction de Notre-Dame de Paris ?
-- [« Massacre de la Saint-Barthélemy », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy) — Le massacre de la Saint-Barthélemy
+- [« la Saint-Barthélemy », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107) — Le massacre de la Saint-Barthélemy
 - [« Château de Versailles », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles) — Quiz : En quelle année Louis XIV installe-t-il la cour à Versailles ?
 - [« Prise de la Bastille », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Prise_de_la_Bastille) — La prise de la Bastille
-- [« Transformations de Paris sous le Second Empire », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire) — Quiz : Quel préfet de la Seine transforme Paris sous Napoléon III ?
+- [« Napoléon III », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_III/134750) — Quiz : Quel préfet de la Seine transforme Paris sous Napoléon III ?
 - [« Exposition universelle de 1889 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Exposition_universelle_de_1889) — La tour Eiffel
 - [« Libération de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris) — Quiz : Quel jour Paris est-il libéré en 1944 ?
 
@@ -925,7 +1047,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Traité de Saint-Clair-sur-Epte », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Clair-sur-Epte) — Quiz : Quel chef viking reçoit en 911 le territoire qui deviendra la Normandie ?
 - [« Tapisserie de Bayeux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux) — Guillaume conquiert l'Angleterre
 - [« Siège de Rouen (1204) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_(1204)) — Quiz : Quel roi de France prend Rouen et conquiert la Normandie en 1204 ?
-- [« Jeanne d'Arc », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jeanne_d'Arc) — Jeanne d'Arc brûlée à Rouen
+- [« sainte Jeanne d'Arc », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788) — Jeanne d'Arc brûlée à Rouen
 - [« Histoire du Havre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Havre) — Quiz : Quel roi fonde le port du Havre, d'abord appelé Havre de Grâce ?
 - [« Impression, Soleil levant », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Impression,_Soleil_levant) — Impression, soleil levant
 - [« Débarquement de Normandie », Wikipédia (fr)](https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie) — Quiz : Quel jour a lieu le débarquement allié sur les plages normandes ?
@@ -966,7 +1088,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Grotte de Lascaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Grotte_de_Lascaux) — La grotte de Lascaux
 - [« Bataille de Poitiers (732) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_(732)) — Quiz : Qui arrête une armée omeyyade près de Poitiers en 732 ?
-- [« Aliénor d'Aquitaine », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine) — Aliénor d'Aquitaine
+- [« Aliénor d'Aquitaine », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Ali%C3%A9nor_dAquitaine/104832) — Aliénor d'Aquitaine
 - [« Bataille de Castillon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Castillon) — Quiz : Quelle bataille de 1453, en Gironde, met fin à la guerre de Cent Ans ?
 - [« Liste des maires de Bordeaux », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bordeaux) — Montaigne, maire de Bordeaux
 - [« Siège de La Rochelle (1627-1628) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_La_Rochelle_(1627-1628)) — Quiz : Quel ministre dirige le siège de La Rochelle protestante en 1627-1628 ?
@@ -1041,7 +1163,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 - [« Siège de Béziers », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_B%C3%A9ziers) — Quiz : Quelle ville est saccagée en 1209, au début de la croisade des albigeois ?
 - [« Siège de Montségur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Monts%C3%A9gur) — La chute de Montségur
 - [« Canal du Midi », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Canal_du_Midi) — Quiz : Qui conçoit le canal du Midi, construit de 1666 à 1681 ?
-- [« Apparitions mariales de Lourdes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes) — Les apparitions de Lourdes
+- [« Lourdes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/Lourdes_65100/130488) — Les apparitions de Lourdes
 - [« Grèves de Carmaux de 1892-1895 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_Carmaux_de_1892-1895) — Quiz : De quelle ville minière du Tarn Jean Jaurès est-il le député ?
 - [« Révolte des vignerons de 1907 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/R%C3%A9volte_des_vignerons_de_1907) — La révolte des vignerons
 - [« Concorde (avion) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Concorde_(avion)) — Quiz : De quelle ville décolle en 1969 le prototype du Concorde pour son premier vol ?
@@ -1121,7 +1243,7 @@ Généré par `tools/build-regions.mjs`. Pour chaque région : vue d'ensemble, p
 
 - [« Abbaye Notre-Dame de Fontevraud », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Fontevraud) — L'abbaye de Fontevraud
 - [« Tenture de l'Apocalypse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Tenture_de_l'Apocalypse) — Quiz : Quelle célèbre tapisserie médiévale est conservée au château d'Angers ?
-- [« Édit de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes) — L'édit de Nantes
+- [« édit de Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720) — L'édit de Nantes
 - [« Guerre de Vendée », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e) — Quiz : Quel soulèvement contre la Révolution embrase l'ouest à partir de 1793 ?
 - [« Maison de Jules Verne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maison_de_Jules_Verne) — Jules Verne, enfant de Nantes
 - [« 24 Heures du Mans 1923 », Wikipédia (fr)](https://fr.wikipedia.org/wiki/24_Heures_du_Mans_1923) — Quiz : En quelle année se court la première édition des 24 Heures du Mans ?

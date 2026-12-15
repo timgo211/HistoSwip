@@ -24,10 +24,6 @@
    "label": "« Siège d'Alésia », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d'Al%C3%A9sia"
   },
-  "alienor": {
-   "label": "« Aliénor d'Aquitaine », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Ali%C3%A9nor_d%27Aquitaine"
-  },
   "amboise1560": {
    "label": "« Conjuration d'Amboise », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Conjuration_d%27Amboise"
@@ -43,10 +39,6 @@
   "anglocorse": {
    "label": "« Royaume de Corse (1794-1796) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Royaume_de_Corse_(1794-1796)"
-  },
-  "anneBretagne": {
-   "label": "« Anne de Bretagne », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Anne_de_Bretagne"
   },
   "apocalypse": {
    "label": "« Tenture de l'Apocalypse », Wikipédia (fr)",
@@ -103,10 +95,6 @@
   "beziers": {
    "label": "« Siège de Béziers », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_B%C3%A9ziers"
-  },
-  "bonnetsRouges": {
-   "label": "« La Révolte des bonnets rouges », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges"
   },
   "bourgesCath": {
    "label": "« Cathédrale Saint-Étienne de Bourges », Wikipédia (fr)",
@@ -235,10 +223,6 @@
   "clermont1095": {
    "label": "« Concile de Clermont », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Concile_de_Clermont"
-  },
-  "closLuce": {
-   "label": "« Château du Clos-Lucé », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Clos-Luc%C3%A9"
   },
   "clovis": {
    "label": "« Baptême de Clovis », Wikipédia (fr)",
@@ -764,10 +748,6 @@
    "label": "« Histoire de Toulouse », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Toulouse"
   },
-  "haussmannTransf": {
-   "label": "« Transformations de Paris sous le Second Empire », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire"
-  },
   "herodoteGevaudan": {
    "label": "« 30 juin 1764 : la Bête du Gévaudan fait sa première victime », Hérodote",
    "url": "https://www.herodote.net/30_juin_1764-evenement-17640630.php"
@@ -839,10 +819,6 @@
   "loi1946": {
    "label": "Loi n° 46-451 du 19 mars 1946 (texte), Université de Perpignan, « La France d'outre-mer »",
    "url": "https://mjp.univ-perp.fr/france/loi1946-451.htm"
-  },
-  "lourdes": {
-   "label": "« Apparitions mariales de Lourdes », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes"
   },
   "lutece": {
    "label": "« Lutèce », Wikipédia (fr)",
@@ -923,10 +899,6 @@
   "nancy1477": {
    "label": "« Bataille de Nancy (1477) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Nancy_(1477)"
-  },
-  "nantes": {
-   "label": "« Édit de Nantes », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
   },
   "napoleon": {
    "label": "« Napoléon Ier », Wikipédia (fr)",
@@ -1072,10 +1044,6 @@
    "label": "« Combats de Saumur », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Combats_de_Saumur"
   },
-  "sermentsStrasbourg": {
-   "label": "« Serments de Strasbourg », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Serments_de_Strasbourg"
-  },
   "siegeLille": {
    "label": "« Siège de Lille (1667) », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Lille_(1667)"
@@ -1091,10 +1059,6 @@
   "somme": {
    "label": "« Bataille de la Somme », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme"
-  },
-  "stBarth": {
-   "label": "« Massacre de la Saint-Barthélemy », Wikipédia (fr)",
-   "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Saint-Barth%C3%A9lemy"
   },
   "stBrieuc": {
    "label": "« Saint-Brieuc », Wikipédia (fr)",
@@ -1171,6 +1135,46 @@
   "uxellodunum": {
    "label": "« Siège d'Uxellodunum », Wikipédia (fr)",
    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Uxellodunum"
+  },
+  "v31c-bre2": {
+   "label": "« Anne de Bretagne », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/Anne_de_Bretagne/105575"
+  },
+  "v31c-bre5": {
+   "label": "« révolte du papier timbré », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/r%C3%A9volte_du_papier_timbr%C3%A9/180595"
+  },
+  "v31c-cvl6": {
+   "label": "« Léonard de Vinci », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493"
+  },
+  "v31c-ges2": {
+   "label": "« serment de Strasbourg », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/serment_de_Strasbourg/145310"
+  },
+  "v31c-idf5": {
+   "label": "« la Saint-Barthélemy », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/la_Saint-Barth%C3%A9lemy/142107"
+  },
+  "v31c-idf8": {
+   "label": "« Napoléon III », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_III/134750"
+  },
+  "v31c-naq3": {
+   "label": "« Aliénor d'Aquitaine », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/Ali%C3%A9nor_dAquitaine/104832"
+  },
+  "v31c-nor5": {
+   "label": "« sainte Jeanne d'Arc », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788"
+  },
+  "v31c-occ7": {
+   "label": "« Lourdes », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/ville/Lourdes_65100/130488"
+  },
+  "v31c-pdl3": {
+   "label": "« édit de Nantes », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720"
   },
   "valencay": {
    "label": "« Château de Valençay », Wikipédia (fr)",
@@ -3638,7 +3642,7 @@
      ],
      "answer": 1,
      "explanation": "Duchesse de Bretagne, Anne épouse Charles VIII en 1491, puis Louis XII en 1499.",
-     "source": "anneBretagne"
+     "source": "v31c-bre2"
     },
     {
      "type": "recit",
@@ -3671,7 +3675,7 @@
      "date": "1675",
      "title": "La révolte des Bonnets rouges",
      "text": "En 1675, des paysans de Basse-Bretagne se soulèvent contre de nouvelles taxes, dont le papier timbré. La révolte est durement réprimée.",
-     "source": "bonnetsRouges"
+     "source": "v31c-bre5"
     },
     {
      "type": "quiz",
@@ -4183,7 +4187,7 @@
      ],
      "answer": 1,
      "explanation": "Léonard de Vinci s'installe au Clos-Lucé, près du château d'Amboise, où il meurt en 1519.",
-     "source": "closLuce"
+     "source": "v31c-cvl6"
     },
     {
      "type": "recit",
@@ -5036,7 +5040,7 @@
      ],
      "answer": 1,
      "explanation": "Les Serments de Strasbourg, échangés en 842 par Charles le Chauve et Louis le Germanique, sont rédigés en langue romane et en langue tudesque.",
-     "source": "sermentsStrasbourg"
+     "source": "v31c-ges2"
     },
     {
      "type": "recit",
@@ -6600,7 +6604,7 @@
      "date": "24 août 1572",
      "title": "Le massacre de la Saint-Barthélemy",
      "text": "À Paris, des milliers de protestants sont massacrés à partir de la nuit du 24 août 1572, quelques jours après le mariage d'Henri de Navarre et de Marguerite de Valois.",
-     "source": "stBarth"
+     "source": "v31c-idf5"
     },
     {
      "type": "quiz",
@@ -6639,7 +6643,7 @@
      ],
      "answer": 1,
      "explanation": "Le baron Haussmann perce de grands boulevards et modernise Paris sous le Second Empire.",
-     "source": "haussmannTransf"
+     "source": "v31c-idf8"
     },
     {
      "type": "recit",
@@ -7490,7 +7494,7 @@
      "date": "30 mai 1431",
      "title": "Jeanne d'Arc brûlée à Rouen",
      "text": "Capturée puis jugée par un tribunal ecclésiastique favorable aux Anglais, Jeanne d'Arc est brûlée vive sur la place du Vieux-Marché de Rouen.",
-     "source": "jeanne"
+     "source": "v31c-nor5"
     },
     {
      "type": "quiz",
@@ -8047,7 +8051,7 @@
      "date": "XIIe siècle",
      "title": "Aliénor d'Aquitaine",
      "text": "Duchesse d'Aquitaine, Aliénor épouse le roi Louis VII, puis Henri Plantagenêt, futur roi d'Angleterre. Son héritage fait passer l'Aquitaine aux Anglais.",
-     "source": "alienor"
+     "source": "v31c-naq3"
     },
     {
      "type": "quiz",
@@ -9225,7 +9229,7 @@
      "date": "1858",
      "title": "Les apparitions de Lourdes",
      "text": "En 1858, Bernadette Soubirous affirme avoir vu la Vierge dans la grotte de Massabielle, à Lourdes. La ville devient un grand lieu de pèlerinage.",
-     "source": "lourdes"
+     "source": "v31c-occ7"
     },
     {
      "type": "quiz",
@@ -10781,7 +10785,7 @@
      "date": "1598",
      "title": "L'édit de Nantes",
      "text": "En 1598, Henri IV signe à Nantes un édit qui accorde aux protestants la liberté de culte dans certains lieux et met fin aux guerres de Religion.",
-     "source": "nantes"
+     "source": "v31c-pdl3"
     },
     {
      "type": "quiz",

@@ -85,6 +85,38 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
 
+### V3.1c — Sources académiques ciblées de l'onglet Régions (cache `histoswip-v27`)
+
+95 cartes ciblées sur 865 (13 premières cartes de région, 12 chefs-lieux, 65 événements de portée nationale, 5 cartes structurantes), comparées à l'Encyclopédie Larousse (partie en accès libre) avec la règle des 100 % : une carte ne change de source que si la page contient tous ses faits. Aucun texte modifié.
+
+| Catégorie | Ciblées | Source remplacée | Restées sur Wikipédia |
+|---|---:|---:|---:|
+| Première carte de chaque région | 13 | 0 | 13 |
+| Chefs-lieux de région | 12 | 1 | 11 |
+| Événements de portée nationale | 65 | 8 | 57 |
+| Cartes structurantes | 5 | 1 | 4 |
+| **Total** | **95** | **10** | **85** |
+
+- Remplacées (Larousse) : édit de Nantes (pdl-3), Jeanne d'Arc à Rouen (nor-5), Aliénor d'Aquitaine (naq-3), Léonard de Vinci au Clos-Lucé (cvl-6), Saint-Barthélemy (idf-5), Haussmann (idf-8), Lourdes (occ-7), Anne de Bretagne (bre-2), Bonnets rouges (bre-5), serments de Strasbourg (ges-2). Passages cités : `tools/sources/regions-v31c.mjs` ; raison de chaque carte restée : `SOURCES.md`, « Bilan du lot V3.1c ».
+- Frise : 3 événements suivent la nouvelle source de leur carte (Jeanne d'Arc à Rouen, Bonnets rouges, Lourdes).
+- Les 770 autres cartes Régions ne sont pas analysées (lot V3.1d, listé dans `SOURCES.md` et `MANQUES.md`).
+- Constat : les notices Larousse sont trop générales pour les cartes de chef-lieu et de première carte de région (lieux, chiffres, superlatifs absents) ; elles couvrent surtout des événements nationaux bien délimités.
+- ⚠️ Correctif de générateur : `node tools/build-regions.mjs` échouait sur `main` depuis la V3.1 (7 clés de source, comme `alesia` ou `jeanne`, étaient lues dans `data/main.json`, d'où la V3.1 les a retirées). Les 6 clés sont recopiées à l'identique dans `tools/regions/urls.txt` ; sur `main`, le générateur reproduit alors `data/regions.json` octet pour octet.
+
+#### Écarts relevés (V3.3, textes inchangés)
+
+| Carte | Sujet | Carte | Larousse |
+|---|---|---|---|
+| ges-9 | Struthof, morts | environ 17 000 | « On estime que 22 000 déportés y moururent » |
+| occ-1 | Tautavel, âge du crâne | 450 000 ans | niveau « de plus de 300 000 ans » |
+| pac-1 | Grotte Cosquer | entrée trouvée en 1985 | « Inventée en 1991 » |
+| bre-7 | Usine de la Rance | 1966 | 1967 |
+| nor-1 | Mont-Saint-Michel, Aubert | 708 | 710 (déjà noté en V3.1b-suite) |
+| bfc-7 | Paix de Nimègue | 1678 | « 1678-1679 » |
+| idf-4 | Notre-Dame de Paris | chantier lancé en 1163 | première pierre qui « aurait été posée en 1163 » |
+| naq-6 | Digue de La Rochelle | pour affamer la ville | contre les vaisseaux anglais |
+| d31-3 | Capitole de Toulouse | construction commencée en 1190 | « début du xiiie s. » |
+
 ### V3.1 — Sources académiques (cache `histoswip-v24`)
 
 | Onglet | Analysés | Source remplacée | Restés sur Wikipédia |
@@ -163,6 +195,7 @@ Résultat : **0 corrigée**, **14 maintenues** (fiche confirmée par une source 
 > - **Théâtre antique de Lyon (Fourvière)** (Lieux) : « entièrement dégagé et restauré à partir de 1933 » (fiche) ; « partially rebuilt during the first half of the twentieth century » (Lugdunum).
 > - **Basilique du Sacré-Cœur** (Lieux) : « La première pierre est posée en 1875 » (fiche) ; « Commencée en 1876 » (diocèse de Paris) ; pose de la pierre et début des travaux peuvent différer.
 > - **Cathédrale de Chartres** (Lieux) : Vitraux : « environ 2 600 m² » (fiche) ; « une surface de plus de 2000 m² » pour 172 vitraux (Larousse) : compatible, chiffre à sourcer.
+> - **Régions (V3.1c)** : 9 écarts Larousse ≠ carte (Struthof, Tautavel, Cosquer, Rance, Mont-Saint-Michel, Nimègue, Notre-Dame, digue de La Rochelle, Capitole de Toulouse), détaillés dans la section V3.1c ci-dessus et dans `MANQUES.md` (D20 à D27, D10).
 
 
 ### V3.1b — Sources académiques des Personnages (cache `histoswip-v25`)
@@ -441,6 +474,12 @@ Pas de fuite : le tas et le DOM se stabilisent après le premier tour.
 Seules les rangées de filtres débordent, à toutes les largeurs : elles défilent horizontalement par conception (mineur n° 13).
 
 ## D. Liens et sources
+
+### Mise à jour V3.1c (15/12/2026, cache `histoswip-v27`) : Régions
+
+**696 URL uniques** (692 après V3.1b-suite) : 4 nouvelles pages Larousse (Anne de Bretagne, révolte du papier timbré, serment de Strasbourg, Lourdes) ; 6 autres cartes reprennent des pages Larousse déjà citées. Les 10 pages ont été lues avec l'outil de lecture web les 14 et 15/12/2026 ; elles restent « non testables » par requête directe (proxy : larousse.fr refusé). Les 8 articles Wikipédia qui ne sourcent plus aucune carte restent cités dans le bilan (« avant : ») et avaient été vérifiés au lot 5. Les autres pages Larousse lues sans devenir source sont nommées, carte par carte, dans `SOURCES.md`.
+
+**Sources inaccessibles ou absentes (V3.1c)** : pas d'article Larousse pour Pascal Paoli, saint Martin de Tours, Marcelin Albert (révolte des vignerons de 1907) ni Massalia ; quota de lecture web de l'environnement (100 pages par heure) atteint plusieurs fois, sans page laissée non lue. Persée, Cairn, OpenEdition et Universalis complet restent inaccessibles (voir V3.1). Liste consolidée : `MANQUES.md`, section 3.
 
 ### Mise à jour V3.1b-suite (14/12/2026, cache `histoswip-v26`) : Lieux de mémoire
 

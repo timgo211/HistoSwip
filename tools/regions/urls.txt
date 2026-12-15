@@ -98,3 +98,10 @@ traiteNantes|Traite négrière à Nantes|Traite_n%C3%A9gri%C3%A8re_%C3%A0_Nantes
 cosquer|Grotte Cosquer|Grotte_Cosquer
 marseilleAntique|Marseille antique|Marseille_antique
 orange|Théâtre antique d'Orange|Th%C3%A9%C3%A2tre_antique_d'Orange
+# Clés autrefois lues dans data/main.json, retirées de ce fichier par la V3.1 (sources de l'Accueil) : recopiées ici à l'identique (V3.1c).
+alesia|Siège d'Alésia|Si%C3%A8ge_d'Al%C3%A9sia
+orleans|Siège d'Orléans (1428-1429)|Si%C3%A8ge_d'Orl%C3%A9ans_(1428-1429)
+chambord|Château de Chambord|Ch%C3%A2teau_de_Chambord
+jeanne|Jeanne d'Arc|Jeanne_d'Arc
+stBarth|Massacre de la Saint-Barthélemy|Massacre_de_la_Saint-Barth%C3%A9lemy
+nantes|Édit de Nantes|%C3%89dit_de_Nantes

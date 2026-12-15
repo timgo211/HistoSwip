@@ -1,6 +1,8 @@
 // Génère data/regions.json à partir des lots de tools/regions/.
 // Usage : node tools/build-regions.mjs
 // Vérifie : identifiants uniques, index de réponse, sources existantes.
+// Applique tools/sources/regions-v31c.mjs (lot V3.1c : sources académiques ciblées) :
+// chaque carte ciblée doit avoir une décision ; une carte remplacée reçoit sa propre clé.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -9,6 +11,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dir = path.join(root, "tools/regions");
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const main = read("data/main.json");
+const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
 const map = read("data/map.json");
 const geo = read("data/map-geo.json");
 
@@ -36,6 +39,31 @@ for (const f of lots) {
   for (const [code, d] of Object.entries(mod.depts || {})) deptCards[code] = d.cards;
   for (const d of mod.drom || []) drom.push(d);
 }
+
+// Lot V3.1c : remplacement de source des cartes couvertes à 100 %, texte inchangé.
+const allCards = new Map();
+for (const cards of [...Object.values(regionCards), ...Object.values(deptCards), ...drom.map((d) => d.cards)])
+  for (const c of cards) allCards.set(c.id, c);
+const v31cErr = [];
+const cibles = Object.values(v31c.cibles).flat();
+if (new Set(cibles).size !== cibles.length) v31cErr.push("V3.1c : carte ciblée en double");
+const wpAvant = {};
+for (const id of cibles) {
+  const c = allCards.get(id);
+  if (!c) { v31cErr.push(`V3.1c : carte ciblée inconnue ${id}`); continue; }
+  const rep = v31c.remplacees[id], kept = v31c.conservees[id];
+  if (!rep && !kept) v31cErr.push(`V3.1c : aucune décision pour ${id} (tools/sources/regions-v31c.mjs)`);
+  if (rep && kept) v31cErr.push(`V3.1c : ${id} à la fois remplacée et conservée`);
+  wpAvant[id] = c.source;
+  if (rep) {
+    const [key, passage] = rep;
+    if (!v31c.sources[key] || !passage) v31cErr.push(`V3.1c : source ou passage manquant pour ${id}`);
+    else { sources[key] = { label: v31c.sources[key].label, url: v31c.sources[key].url }; c.source = key; }
+  }
+}
+for (const id of [...Object.keys(v31c.remplacees), ...Object.keys(v31c.conservees)])
+  if (!cibles.includes(id)) v31cErr.push(`V3.1c : décision pour une carte non ciblée ${id}`);
+if (v31cErr.length) { console.error(v31cErr.join("\n")); process.exit(1); }
 
 const usedMain = {};
 const ids = new Set(main.chapters.flatMap((c) => c.cards.map((x) => x.id)));
@@ -110,6 +138,7 @@ const list = (cards) => {
   }
   return [...by].map(([k, uses]) => `- [${used[k].label}](${used[k].url}) — ${uses.join(" · ")}`);
 };
+md.push(...bilanV31c(), "");
 for (const g of out.groups) {
   for (const r of regions.filter((x) => x.group === g.id)) {
     const total = r.cards.length + r.depts.reduce((n, d) => n + d.cards.length, 0);
@@ -130,3 +159,36 @@ smd = /<!-- regions:start -->[\s\S]*<!-- regions:end -->/.test(smd)
   ? smd.replace(/<!-- regions:start -->[\s\S]*<!-- regions:end -->/, block)
   : smd.trimEnd() + "\n\n" + block + "\n";
 fs.writeFileSync(sp, smd);
+
+// « Bilan du lot V3.1c » (dans le bloc Régions de SOURCES.md).
+function bilanV31c() {
+  const titre = (c) => (c.type === "recit" ? c.title : "Quiz : " + c.question);
+  const where = new Map();
+  for (const r of regions) {
+    for (const c of r.cards) where.set(c.id, r.name);
+    for (const d of r.depts) for (const c of d.cards) where.set(c.id, `${r.name}, ${d.name}`);
+  }
+  const cat = { accueil: "Première carte de chaque région", chefsLieux: "Chefs-lieux de région", evenements: "Événements de portée nationale", structurantes: "Cartes structurantes" };
+  const lien = (k) => { const s = sources[k] || usedMain[k]; return `[${s.label}](${s.url})`; };
+  const nRep = Object.keys(v31c.remplacees).length, nCib = cibles.length;
+  const total = allCards.size;
+  const nonCibles = regions.flatMap((r) => [...r.cards.map((c) => [c, r.name, r.group]), ...r.depts.flatMap((d) => d.cards.map((c) => [c, `${r.name}, ${d.name}`, r.group]))]).filter(([c]) => !cibles.includes(c.id));
+  const out = [
+    "### Bilan du lot V3.1c (sources académiques ciblées)", "",
+    `Règle : une carte ne change de source que si la nouvelle page contient tous ses faits (récit : date, titre et texte ; quiz : question, bonne réponse et explication). Aucun texte n'a été modifié. Décisions et passages cités : \`tools/sources/regions-v31c.mjs\`. Pages lues par WebFetch les 14 et 15/12/2026 (Encyclopédie Larousse, partie en accès libre) ; le proxy de test bloque larousse.fr : liens « non testables ».`, "",
+    `**${nCib} cartes ciblées sur ${total}** : ${nRep} remplacées, ${nCib - nRep} restées sur Wikipédia (Wikipédia — source secondaire, aucune source académique accessible trouvée qui couvre toute la carte). Les ${total - nCib} autres cartes n'ont pas été analysées (lot V3.1d).`, "",
+    "**Cartes remplacées**", "",
+    ...Object.entries(v31c.remplacees).map(([id, [k, passage]]) => `- \`${id}\` (${where.get(id)}) — ${titre(allCards.get(id))} : ${lien(k)} ; avant : ${lien(wpAvant[id])}. Passages : ${passage}`), "",
+    "**Cartes restées sur Wikipédia** (ce qui manque dans la meilleure page lue)", "",
+  ];
+  for (const [k, ids] of Object.entries(v31c.cibles)) {
+    const kept = ids.filter((id) => v31c.conservees[id]);
+    out.push(`*${cat[k]}* (${ids.length} ciblées, ${kept.length} restées)`, "", ...kept.map((id) => `- \`${id}\` (${where.get(id)}) — ${titre(allCards.get(id))} : ${v31c.conservees[id]}`), "");
+  }
+  const byGroup = (g) => nonCibles.filter(([, , gr]) => gr === g);
+  const parRegion = new Map();
+  for (const [c, w] of nonCibles) { const r = w.split(",")[0]; parRegion.set(r, (parRegion.get(r) || 0) + 1); }
+  out.push("**Cartes non analysées (lot V3.1d)**", "",
+    `${nonCibles.length} cartes, dont ${nonCibles.filter(([c]) => /^https:\/\/fr\.wikipedia\.org\//.test((sources[c.source] || usedMain[c.source]).url)).length} sourcées par Wikipédia (les autres citent déjà une source institutionnelle, surtout en outre-mer) : ${byGroup("metropole").length} en métropole (${byGroup("metropole").filter(([c, w]) => !w.includes(",")).length} cartes de région, ${byGroup("metropole").filter(([c, w]) => w.includes(",")).length} cartes de département) et ${byGroup("drom").length} en outre-mer. Par région : ${[...parRegion].map(([r, n]) => `${r} ${n}`).join(", ")}.`);
+  return out;
+}
