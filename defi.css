@@ -89,3 +89,4 @@
 .defi-card .card-kind { white-space: nowrap; }
 .defi-feedback .feedback { padding-left: 12px; border-left: 4px solid var(--color-accent); }
 .defi-feedback .feedback.is-ko { border-left-color: var(--color-error); }
+.defi-chrono.is-waiting .defi-timer-fill { opacity: .45; }

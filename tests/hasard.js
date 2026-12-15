@@ -372,8 +372,8 @@ const cardAt = (p, i) => `.hz-slide[data-pos="${i}"] .hasard-card`;
       const run = async (label) => {
         await p.addScriptTag({ content: AXE });
         const res = await p.evaluate(() => window.axe.run(document, { resultTypes: ['violations'], rules: { 'label-content-name-mismatch': { enabled: true } } }));
-        // Le logo « Swip » (ambre sur crème) est exempté, comme dans tests/a11y.js (voir AUDIT.md).
-        const v = res.violations.map((x) => [x, x.id === 'color-contrast' ? x.nodes.filter((n) => !/^<span>Swip<\/span>$/.test(n.html)) : x.nodes])
+        // Plus d'exemption : le logo « Swip » est contrasté depuis la V4.3 (--color-logo).
+        const v = res.violations.map((x) => [x, x.nodes])
           .filter(([, n]) => n.length).map(([x, n]) => `${x.id}×${n.length} (${n[0].target.join(' ')})`);
         ok(v.length === 0, `${scheme} : axe-core 0 violation, ${label} ${v.join(' | ')}`);
       };

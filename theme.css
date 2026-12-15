@@ -21,6 +21,7 @@
   --color-accent: #E8A93B;
   --color-accent-hover: #f0b850;
   --color-accent-soft: #FBEBCB;   /* fond teinté d'ambre (badges, bonne réponse) */
+  --color-logo: #8F5F0E;          /* « Swip » du logo : ambre foncé, 4,89:1 sur le crème (V4.3, ex-A10) */
   --color-accent-shadow: #c98d24; /* ombre portée du bouton principal */
   --color-on-accent: #1C1F28;     /* texte posé sur l'ambre ou sur --color-error */
 
@@ -95,6 +96,7 @@
   --color-text-3: #9c9382;
 
   --color-accent: #E8A93B;        /* inchangé : 7,8:1 sur les cartes */
+  --color-logo: #E8A93B;          /* ambre d'origine : 8,6:1 sur le fond sombre */
   --color-accent-hover: #f0b850;
   --color-accent-soft: #3d3220;
   --color-accent-shadow: #9a6b1c;

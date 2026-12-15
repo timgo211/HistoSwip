@@ -21,6 +21,7 @@
 .pe-step { border-radius: 12px; transition: background-color .45s ease-out, box-shadow .45s ease-out; }
 .pe-step.is-reading { background: var(--color-accent-soft); box-shadow: 0 0 0 6px var(--color-accent-soft); }
 .pe-step.no-fade { transition: none; }
+.pe-step:focus-visible { outline: 3px solid var(--color-text); outline-offset: 4px; }
 /* Sur le fond ambre clair, la ligne des sources passe au gris foncé (contraste AA en clair et en sombre). */
 .pe-step.is-reading .pe-srcline { color: var(--color-text-2); }
 
