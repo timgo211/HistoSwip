@@ -112,28 +112,47 @@ window.HistoAudio = (() => {
     u.onend = () => {
       if (g !== gen || cur !== c || c.state !== "playing") return;
       c.i += 1; c.offset = 0;
-      if (c.i >= c.chunks.length) stop(); // fin : retour à l'état initial
-      else speakChunk();
+      if (c.i >= c.chunks.length) { // fin : retour à l'état initial
+        const fin = c.onEnd;
+        c.onAbort = null;
+        stop();
+        if (fin) fin();
+      } else speakChunk();
     };
     u.onerror = (e) => {
       if (g !== gen || cur !== c) return;
       if (e && (e.error === "interrupted" || e.error === "canceled")) return;
-      stop();
+      fail(c, e && e.error);
     };
     try {
       if (synth.paused) synth.resume();
       synth.speak(u);
-    } catch { stop(); }
+    } catch { fail(c, "speak"); }
+  }
+  // Erreur du moteur : arrêt, puis rappel onError (écoute continue, V4.2).
+  function fail(c, why) {
+    const f = c.onError;
+    c.onAbort = null;
+    stop();
+    if (f) f(why || "error");
   }
 
-  function play(scope) {
-    if (status === "unsupported" || status === "novoice") return;
+  /* opts (facultatif, utilisé par l'écoute continue, audio-continu.js) :
+       ctl: false  → le bouton 🔊 du conteneur ne change pas d'état ;
+       onEnd()     → fin normale de la lecture ;
+       onError(e)  → erreur du moteur (la lecture est arrêtée) ;
+       onAbort()   → lecture arrêtée par un autre appel (stop, changement d'écran, autre carte…).
+     Renvoie true si la lecture a démarré. */
+  function play(scope, opts = {}) {
+    if (status === "unsupported" || status === "novoice") return false;
     stop();
     const chunks = chunk(textOf(scope));
-    if (!chunks.length) return;
-    cur = { scope, key: scope.dataset.audioKey || "", ctl: scope.querySelector("[data-audio-ctl]"), chunks, i: 0, offset: 0, boundary: 0, state: "playing" };
+    if (!chunks.length) return false;
+    cur = { scope, key: scope.dataset.audioKey || "", ctl: opts.ctl === false ? null : scope.querySelector("[data-audio-ctl]"), chunks, i: 0, offset: 0, boundary: 0, state: "playing",
+      onEnd: opts.onEnd || null, onError: opts.onError || null, onAbort: opts.onAbort || null };
     setCtl(cur.ctl, "playing");
     speakChunk();
+    return !!cur;
   }
   function pause() {
     if (!cur || cur.state !== "playing") return;
@@ -153,8 +172,10 @@ window.HistoAudio = (() => {
   function stop() {
     gen++;
     if (supported) { try { synth.cancel(); } catch { /* rien */ } }
-    if (cur) setCtl(cur.ctl, "idle");
+    const c = cur;
+    if (c) setCtl(c.ctl, "idle");
     cur = null;
+    if (c && c.onAbort) c.onAbort();
   }
   const isCurrent = (scope) => !!cur && cur.scope === scope && cur.key === (scope.dataset.audioKey || "");
 
@@ -203,7 +224,7 @@ window.HistoAudio = (() => {
   function updateAllButtons() {
     document.querySelectorAll("[data-audio-ctl]").forEach((ctl) => {
       const scope = ctl.closest("[data-audio-scope]");
-      setCtl(ctl, cur && scope && isCurrent(scope) ? cur.state : "idle");
+      setCtl(ctl, cur && cur.ctl === ctl && scope && isCurrent(scope) ? cur.state : "idle");
     });
   }
   // Les boutons insérés après le chargement des voix prennent l'état courant.

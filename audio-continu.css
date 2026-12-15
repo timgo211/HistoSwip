@@ -1,0 +1,34 @@
+/* HistoSwip — écoute continue des fiches (V4.2, audio-continu.js).
+   Bouton « ▶️ Écouter tout » en haut des fiches Batailles, Personnages et Lieux.
+   Uniquement les variables de theme.css : le mode sombre suit sans règle propre. */
+.ecoute-ctl { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.ecoute-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 40px; padding: 6px 13px;
+  border: 1px solid var(--color-border); border-radius: 99px;
+  background: var(--color-surface); color: var(--color-text);
+  font: 600 14px var(--font-body); cursor: pointer; white-space: nowrap;
+  box-shadow: var(--shadow-card);
+}
+.ecoute-ico { font-size: 14px; line-height: 1; }
+.ecoute-ctl[data-state="playing"] .ecoute-btn { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); }
+.ecoute-ctl[data-state="paused"] .ecoute-btn { background: var(--color-accent-soft); border-color: var(--color-accent); }
+.ecoute-btn:disabled { cursor: default; opacity: .6; box-shadow: none; }
+.ecoute-btn:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
+.ecoute-msg { font-size: 12px; color: var(--color-text-2); }
+
+/* Personnages et Lieux : l'étape lue est mise en valeur (fondu court, attendu par la lecture) */
+.pe-step { border-radius: 12px; transition: background-color .45s ease-out, box-shadow .45s ease-out; }
+.pe-step.is-reading { background: var(--color-accent-soft); box-shadow: 0 0 0 6px var(--color-accent-soft); }
+.pe-step.no-fade { transition: none; }
+/* Sur le fond ambre clair, la ligne des sources passe au gris foncé (contraste AA en clair et en sombre). */
+.pe-step.is-reading .pe-srcline { color: var(--color-text-2); }
+
+/* Pendant l'écoute, la barre du haut (Retour + bouton) reste à l'écran : Pause toujours à portée.
+   padding et marge négative se compensent : aucun décalage de la mise en page. */
+.screen > .sources-top:has(.ecoute-ctl[data-state="playing"]),
+.screen > .sources-top:has(.ecoute-ctl[data-state="paused"]) {
+  position: sticky; top: 0; z-index: 6; background: var(--color-bg);
+  padding-block: calc(6px + var(--safe-top)) 6px; margin-block: calc(-6px - var(--safe-top)) -6px;
+}
+.pe-step { scroll-margin-top: calc(72px + var(--safe-top)); scroll-margin-bottom: calc(88px + var(--safe-bottom)); }

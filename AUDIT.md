@@ -85,6 +85,22 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
 
+### V4.2 — Écoute continue des fiches (cache `histoswip-v31`)
+
+Nouvelle fonction, sans contenu nouveau : bouton « ▶️ Écouter tout » sur les 82 fiches à étapes (20 batailles, 31 personnages, 31 lieux), lecture enchaînée des étapes synchronisée avec l'animation (voir README, « Écoute continue »). Mesures du 15/12/2026 :
+
+| Contrôle | Résultat |
+|---|---|
+| Suites de tests | 12 sur 12 vertes, dont la nouvelle `tests/audio-continu.js` (122 contrôles) |
+| axe-core | 0 violation sur 46 écrans (42 + 4 fiches en écoute continue : Austerlitz en lecture, Austerlitz en pause, Napoléon en lecture, Versailles en lecture) × 2 thèmes ; 823/823 noms accessibles commencent par le texte visible ; `tests/audio-continu.js` passe aussi axe sur une bataille et un personnage en lecture, en clair et en sombre |
+| Lighthouse 13 mobile (3 passages) | Performance 98, Accessibilité 96 (logo seul), Bonnes pratiques 100, SEO 100, CLS 0 / 0 / 0,0004, LCP 1,80 s (identique à la V4.1) |
+| Parcours scripté (Pixel 7 émulé, voix simulée) | Austerlitz : 5 étapes enchaînées, schéma synchronisé, voix finie avant l'animation puis l'inverse, pause pendant la voix (reprise au mot près, animations figées) et pendant la respiration, arrêt au point d'étape 4 puis relance depuis l'étape 4, Échap, Retour, fin propre ; Napoléon et Versailles : mise en valeur de l'étape lue, toucher l'étape 4 arrête puis relance depuis l'étape 4, fin propre ; 🔊 inchangé |
+| Textes | `tools/verif-textes.mjs origin/main` : 0 texte modifié ; aucun fichier `data/*.json` ni SOURCES.md modifié |
+
+Correctif trouvé par axe-core : en mode sombre, la ligne « Sources » d'une étape mise en valeur (fond ambre) passait sous 4,5:1 ; elle passe au gris foncé (`--color-text-2`) pendant la lecture.
+
+Limites notées dans MANQUES.md : A19 (reprise au début de la phrase si la voix ne signale pas les mots), A20 (choix de l'étape de départ au clavier impossible dans Personnages et Lieux), A21 (écoute réelle sur téléphone à vérifier par Tim). Non testé : vraie voix (le Chromium des tests n'en a aucune), lecteurs d'écran réels, iOS / Safari, Firefox.
+
 ### V4.1 — Mode Au hasard (cache `histoswip-v30`)
 
 Nouveau mode, sans contenu nouveau : un flux sans fin tiré dans les 1 075 éléments de l'app (128 cartes Accueil, 865 cartes Régions, 31 Personnages, 31 Lieux, 20 Batailles). Mesures du 15/12/2026 :

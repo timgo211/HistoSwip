@@ -1,7 +1,7 @@
 // Tests d'accessibilité du lot V2.2 (WCAG niveau A).
 // Usage : python3 -m http.server 8000, puis node tests/a11y.js
 // Prérequis : axe-core installé (npm i -g axe-core, ou AXE_PATH=/chemin/axe.min.js).
-// Couvre : axe-core sur 35 écrans (5 par section) + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) en clair et en sombre ; nom accessible
+// Couvre : axe-core sur 35 écrans (5 par section) + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) en clair et en sombre ; nom accessible
 // qui commence par le texte visible ; un seul <main> et un seul <h1> par écran, titres
 // sans saut de niveau ; Échap (fiches, infobulle, filtres) avec retour du focus ; carte
 // des batailles sans contrôle imbriqué ; mineurs n° 2 à 6 de l'audit.
@@ -73,7 +73,18 @@ const ALL_SCREENS = [
     await p.evaluate(() => { const f = document.querySelector('#hasard-feed'); const q = f.querySelector('.hz-quiz').parentElement; f.style.scrollBehavior = 'auto'; f.scrollTop = q.offsetTop; });
     await W(p, 400); await click(p, '.hz-quiz [data-hz-choice="0"]'); await W(p, 300);
   }],
+  // Écoute continue (V4.2) : fiches en lecture (synthèse vocale simulée, voir FAKE_TTS) ; audit après le fondu d'entrée.
+  ['Écoute · Austerlitz en lecture', async (p) => { await p.evaluate(() => HistoBatailles.openBattle('austerlitz')); await W(p, 900); await click(p, '[data-ecoute=bataille] .ecoute-btn'); await W(p, 1800); }, { tts: true }],
+  ['Écoute · Austerlitz en pause', async (p) => { await p.evaluate(() => HistoBatailles.openBattle('austerlitz')); await W(p, 900); await click(p, '[data-ecoute=bataille] .ecoute-btn'); await W(p, 1800); await click(p, '[data-ecoute=bataille] .ecoute-btn'); await W(p, 200); }, { tts: true }],
+  ['Écoute · Napoléon en lecture', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=napoleon]'); await W(p, 600); await click(p, '[data-ecoute=personnage] .ecoute-btn'); await W(p, 900); }, { tts: true }],
+  ['Écoute · Versailles en lecture', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=versailles]'); await W(p, 600); await click(p, '[data-ecoute=lieu] .ecoute-btn'); await W(p, 900); }, { tts: true }],
 ];
+// Synthèse vocale simulée (le Chromium des tests n'a aucune voix) : pour les écrans « en lecture ».
+const FAKE_TTS = () => {
+  const voices = [{ name: 'Amélie', lang: 'fr-FR', voiceURI: 'Amélie', localService: true, default: false }];
+  Object.defineProperty(window, 'speechSynthesis', { value: { speaking: false, paused: false, getVoices: () => voices, speak() {}, cancel() {}, pause() {}, resume() {}, addEventListener() {} }, configurable: true });
+  window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+};
 
 // A11Y_SCREENS=Défi : ne passe que les écrans dont le nom contient ce texte (mise au point).
 const SCREENS = process.env.A11Y_SCREENS ? ALL_SCREENS.filter(([n]) => n.includes(process.env.A11Y_SCREENS)) : ALL_SCREENS;
@@ -101,12 +112,13 @@ const VISIBLE_TEXT = () => {
 (async () => {
   const b = await chromium.launch();
   const errs = [];
-  const newPage = async (theme) => {
+  const newPage = async (theme, opts = {}) => {
     const ctx = await b.newContext({ ...devices['Pixel 7'], deviceScaleFactor: 1,
       // La CSP de l'app (V2.3) bloque l'injection d'axe-core en script inline : on la contourne pour l'audit seulement.
       bypassCSP: true });
     await ctx.addInitScript((t) => { try { localStorage.setItem('theme', t); } catch {} }, theme);
     await ctx.addInitScript(VISIBLE_TEXT);
+    if (opts.tts) await ctx.addInitScript(FAKE_TTS);
     const p = await ctx.newPage(); p.setDefaultTimeout(5000);
     p.on('pageerror', (e) => errs.push(e.message));
     return [ctx, p];
@@ -117,8 +129,8 @@ const VISIBLE_TEXT = () => {
     const tally = {};
     let serious = [];
     for (const theme of ['light', 'dark']) {
-      for (const [name, open] of SCREENS) {
-        const [ctx, p] = await newPage(theme); // contexte neuf : aucun état gardé d'un écran à l'autre
+      for (const [name, open, opts] of SCREENS) {
+        const [ctx, p] = await newPage(theme, opts); // contexte neuf : aucun état gardé d'un écran à l'autre
         await p.goto(URL); await W(p, 700);
         try { await open(p); } catch (e) { ok(false, `${name} (${theme}) : écran non ouvert (${e.message.split('\n')[0]})`); await ctx.close(); continue; }
         await p.addScriptTag({ content: AXE });
@@ -146,8 +158,8 @@ const VISIBLE_TEXT = () => {
   if (!ONLY || ONLY === 'structure') {
     let checked = 0;
     const bad = [], mains = [], h1s = [], order = [];
-    for (const [name, open] of SCREENS) {
-      const [ctx, p] = await newPage('light');
+    for (const [name, open, opts] of SCREENS) {
+      const [ctx, p] = await newPage('light', opts);
       await p.goto(URL); await W(p, 700);
       try { await open(p); } catch (e) { ok(false, `${name} : écran non ouvert`); await ctx.close(); continue; }
       const r = await p.evaluate(() => {

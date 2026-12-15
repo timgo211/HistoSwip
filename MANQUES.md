@@ -1,15 +1,16 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 15/12/2026, lot V4.1, cache v30)**
+**Résumé (mis à jour le 15/12/2026, lot V4.2, cache v31)**
 
-- **79 éléments suivis** : 5 priorité haute, 27 moyenne, 47 basse.
-- Statuts : 50 à faire, 0 en cours, 5 résolus, 24 acceptés tels quels.
+- **82 éléments suivis** : 5 priorité haute, 28 moyenne, 49 basse.
+- Statuts : 52 à faire, 0 en cours, 5 résolus, 25 acceptés tels quels.
 - Plus gros poste : les cartes et fiches encore sourcées par Wikipédia seule (section 4), dont 770 cartes Régions jamais analysées.
 - Les textes ne changent qu'avec 2 sources indépendantes : les autres divergences (section 2) restent à trancher.
 - V3.3 : 6 divergences traitées (2 corrigées, 2 fiches confirmées, 2 sans consensus).
 - V3.2 : mode Défi ajouté ; 3 limites notées (A13 à A15).
 - V4.1 : mode Au hasard ajouté ; 3 limites notées (A16 à A18) ; A7 résolu.
+- V4.2 : écoute continue des fiches ajoutée ; 3 limites notées (A19 à A21).
 - **Prochaine étape recommandée** : V3.1d (cartes Régions restantes) ; les tests sur appareils réels (section 6) ne peuvent être faits que par Tim.
 <!-- resume:end -->
 
@@ -131,3 +132,6 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A17 | Au hasard : les batailles s'affichent en résumé avec une icône, sans leur schéma animé (visible dans la fiche via « Voir la fiche »). | Au hasard, Batailles | basse | accepté tel quel |
 | A18 | Au hasard : l'état du flux reste en mémoire (retour depuis une fiche) ; fermer l'app ou rouvrir le mode relance un nouveau mélange. L'XP n'a pas de plafond (+1 par carte, +5 par bonne réponse, même pour un quiz déjà répondu ailleurs). | Au hasard | basse | accepté tel quel |
 | A15 | Défi : révision, historique et record sont gardés dans le navigateur (localStorage), sans synchronisation entre appareils ; vider les données du site les efface. | Défi | basse | accepté tel quel |
+| A19 | Écoute continue : la reprise après une pause se fait au mot près seulement si la voix signale les mots (événement `boundary`) ; sinon elle repart du début de la phrase en cours. | Batailles, Personnages, Lieux | basse | accepté tel quel |
+| A20 | Écoute continue, Personnages et Lieux : l'étape de départ se choisit en touchant l'étape ; au clavier, Échap arrête la lecture mais on ne peut pas choisir une étape (les étapes ne sont pas des boutons). | Personnages, Lieux | basse | à faire |
+| A21 | Écoute continue sur un vrai téléphone : enchaînement des 5 étapes, pause et reprise avec une vraie voix (Chromium des tests sans voix, synthèse simulée). À faire par Tim. | Batailles, Personnages, Lieux | moyenne | à faire |
