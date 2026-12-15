@@ -1600,9 +1600,9 @@
    "contexte": "Capturée puis jugée par un tribunal ecclésiastique favorable aux Anglais, Jeanne d'Arc est brûlée vive sur la place du Vieux-Marché de Rouen.",
    "source": {
     "fiche": "regions:nor-5",
-    "cle": "jeanne",
-    "label": "« Jeanne d'Arc », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc"
+    "cle": "v31c-nor5",
+    "label": "« sainte Jeanne d'Arc », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788"
    },
    "icone": "banner"
   },
@@ -2287,9 +2287,9 @@
    "contexte": "En 1675, des paysans de Basse-Bretagne se soulèvent contre de nouvelles taxes, dont le papier timbré. La révolte est durement réprimée.",
    "source": {
     "fiche": "regions:bre-5",
-    "cle": "bonnetsRouges",
-    "label": "« La Révolte des bonnets rouges », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volte_des_bonnets_rouges"
+    "cle": "v31c-bre5",
+    "label": "« révolte du papier timbré », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/r%C3%A9volte_du_papier_timbr%C3%A9/180595"
    },
    "icone": "banner"
   },
@@ -3669,9 +3669,9 @@
    "contexte": "En 1858, Bernadette Soubirous affirme avoir vu la Vierge dans la grotte de Massabielle, à Lourdes. La ville devient un grand lieu de pèlerinage.",
    "source": {
     "fiche": "regions:occ-7",
-    "cle": "lourdes",
-    "label": "« Apparitions mariales de Lourdes », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes"
+    "cle": "v31c-occ7",
+    "label": "« Lourdes », Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Lourdes_65100/130488"
    },
    "icone": "bell"
   },
