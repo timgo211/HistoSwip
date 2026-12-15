@@ -744,15 +744,15 @@ Pour une relecture par un historien (V4.3) :
 
 [MANQUES.md](MANQUES.md) liste tout ce qui manque, reste incertain ou a été reporté : cases vides, divergences non tranchées entre sources, sources inaccessibles, cartes et fiches encore sourcées par Wikipédia seule, points incertains, améliorations reportées. Un résumé en tête donne le total, le nombre d'éléments par priorité et la prochaine étape recommandée.
 
-- Chaque élément a un identifiant (C1, D1, S1…), une description, le ou les onglets concernés, une priorité (haute, moyenne, basse) et un statut (à faire, en cours, accepté tel quel).
-- **Le fichier est mis à jour à chaque pull request** : un élément traité passe en « accepté tel quel » ou disparaît avec une mention dans le CHANGELOG ; un manque découvert y est ajouté.
-- La section 4 (« Fiches restées sur Wikipédia ») et les compteurs du résumé sont recalculés par `node tools/build-manques.mjs` à partir de `data/*.json` et de `MANQUES.md`. Les autres sections sont écrites à la main.
+- Depuis le lot V4.3, le fichier ne garde que **ce qui n'a pas pu être traité**. Chaque élément a un identifiant (C1, D1, S1…), une description, le ou les onglets concernés, une priorité (haute, moyenne, basse), un statut (« à faire par Tim », « hors de portée », « accepté tel quel (pas de consensus) ») et une colonne « Traitement tenté » qui dit ce qui a été essayé.
+- **Un élément traité sort du fichier** avec une trace dans [AUDIT.md](AUDIT.md) (« V4.3 — Items de MANQUES.md traités » pour ce lot) et une mention dans le CHANGELOG ; un manque découvert y est ajouté. `node tools/build-manques.mjs` échoue si un identifiant disparaît sans trace dans AUDIT.md, ou si une divergence tranchée reste dans MANQUES.md.
+- La section 4 (« Fiches restées sur Wikipédia ») et les compteurs du résumé sont recalculés par `node tools/build-manques.mjs` à partir de `data/*.json` et de `MANQUES.md`, qui écrit aussi les bilans de divergences de SOURCES.md. Les autres sections sont écrites à la main.
 
 ## Limites connues
 
 Limites assumées de l'app ; le détail et les mesures sont dans [AUDIT.md](AUDIT.md).
 
-- **Cases vides** : quand aucune source fiable n'a été trouvée, la case reste vide plutôt que d'être devinée. C'est le cas de plusieurs préfets (préfets de 1800 et préfets de région non identifiés, préfets actuels seulement pour les régions sourcées). La liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
+- **Cases vides** : quand aucune source fiable n'a été trouvée, la case reste vide plutôt que d'être devinée. Depuis le lot V4.3, toutes les cases de préfets sont remplies, mais certaines restent marquées « partiel » ou « déduit » (Nord et Liamone en 1800, sept premiers préfets de région déduits d'une liste) : voir MANQUES.md, C5 à C7. La liste complète est dans [SOURCES.md](SOURCES.md#cases-vides-limites-assumées).
 - **Sources** : beaucoup de cartes reposent sur un article de Wikipédia en français. Les ouvrages, l'Encyclopædia Universalis ou des sites officiels complètent certaines fiches (batailles, personnages, lieux, préfets).
 - **Relecture** : pas de relecture humaine complète. L'audit a relu 28 contenus tirés au hasard ; les outils de relecture par un historien sont prêts (voir « Relecture humaine »).
 - **Liens non testables** : 84 liens (Universalis, Larousse, Légifrance…) n'ont pas pu être vérifiés depuis l'environnement de test, dont le réseau les bloque. Ils fonctionnent depuis l'app.

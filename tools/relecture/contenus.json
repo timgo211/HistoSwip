@@ -23292,15 +23292,20 @@
    "fiche": "Théâtre antique de Lyon (Fourvière)",
    "titre": "Oubli et redécouverte",
    "date": "",
-   "texte": "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé et restauré à partir de 1933.",
+   "texte": "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé à partir de 1933, puis restauré entre 1953 et 1965.",
    "sources": [
     {
      "cle": "wp",
      "label": "« Théâtre antique de Lyon », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_de_Lyon"
+    },
+    {
+     "cle": "v43-lugdunum",
+     "label": "Dossier « Les théâtres antiques de Fourvière », Lugdunum, musée et théâtres romains (Métropole de Lyon, PDF)",
+     "url": "https://lugdunum.grandlyon.com/content/download/528/3680?version=8"
     }
    ],
-   "statut": "Wikipédia seule",
+   "statut": "source non encyclopédique ou mixte",
    "passage": "",
    "note": "Fiche restée sur Wikipédia : 10 000 places et Nuits de Fourvière présents ; fondation de 43 av. J.-C., Auguste, dégagement de 1933, 1946, musée et UNESCO 1998 absents ; la page dit « partiellement reconstruit »."
   },
@@ -24894,15 +24899,25 @@
    "fiche": "Opéra Garnier",
    "titre": "Le concours de Charles Garnier",
    "date": "",
-   "texte": "En 1861, un jeune architecte, Charles Garnier, remporte le concours. La première pierre est posée en 1862. Le chantier est retardé par une nappe d'eau souterraine, contenue dans une cuve, puis interrompu par la guerre de 1870 ; il reprend après l'incendie de l'ancien opéra Le Peletier, en 1873.",
+   "texte": "En 1861, un jeune architecte, Charles Garnier, remporte le concours. La première pierre est posée en 1862. Le chantier est retardé par une nappe d'eau souterraine, contenue dans une cuve, puis interrompu par la guerre de 1870 ; il reprend en 1872, et l'incendie de l'ancien opéra Le Peletier, en 1873, oblige à l'achever.",
    "sources": [
     {
      "cle": "wp",
      "label": "« Opéra Garnier », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier"
+    },
+    {
+     "cle": "v43-garnier-opera",
+     "label": "« Palais Garnier », Opéra national de Paris (chronologie)",
+     "url": "https://www.operadeparis.fr/apropos/theatres-et-ateliers/palais-garnier"
+    },
+    {
+     "cle": "v43-garnier-orsay",
+     "label": "« L'Opéra de Charles Garnier », parcours, musée d'Orsay",
+     "url": "https://www.musee-orsay.fr/fr/ressources/parcours-lopera-de-charles-garnier-80"
     }
    ],
-   "statut": "Wikipédia seule",
+   "statut": "source non encyclopédique ou mixte",
    "passage": "",
    "note": "Fiche restée sur Wikipédia : Orsini, concours de 1861 (Garnier, 35 ans), première pierre de 1862, nappe d'eau, siège de Paris, 5 janvier 1875, Chagall (1964) et classement 1923 présents ; Haussmann, cuve, Mac Mahon, escalier, Gaston Leroux, danse et Bastille absents ; la page fait reprendre les travaux en 1872."
   },
@@ -25652,15 +25667,30 @@
    "fiche": "Mémorial ACTe",
    "titre": "Le bâtiment",
    "date": "",
-   "texte": "Conçu par les architectes guadeloupéens Pascal Berthelot, Mickaël Marton et Jean-Michel Mocka-Célestine, le bâtiment noir, couvert de fragments de quartz, évoque les millions de victimes de la traite ; une résille d'argent rappelle les racines.",
+   "texte": "Conçu par les ateliers d'architecture BMC (Pascal Berthelot et Jean-Michel Mocka-Célestine) et Doré & Marton, le bâtiment noir, en granit, évoque les millions de victimes de la traite ; une résille d'argent rappelle les racines.",
    "sources": [
     {
      "cle": "wp",
      "label": "« Mémorial ACTe », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_ACTe"
+    },
+    {
+     "cle": "v43-acte-educatif",
+     "label": "« Mémorial ACTe : formes et mémoires », service éducatif du Mémorial ACTe, académie de Guadeloupe (PDF)",
+     "url": "https://pedagogie.ac-guadeloupe.fr/sites/default/files/File/obroutin/macte_-formes_et_memoires.pdf"
+    },
+    {
+     "cle": "v43-acte-pss",
+     "label": "« Mémorial ACTe », fiche de l'immeuble FR-97120-49691, PSS-archi",
+     "url": "https://www.pss-archi.eu/immeubles/FR-97120-49691.html"
+    },
+    {
+     "cle": "v43-acte-wallpaper",
+     "label": "« In memory: Guadeloupe's new Mémorial ACTe remembers the slave trade », Wallpaper* (en anglais)",
+     "url": "https://wallpaper.com/architecture/in-memory-guadeloupes-new-mmorial-acte-remembers-the-slave-trade"
     }
    ],
-   "statut": "Wikipédia seule",
+   "statut": "source non encyclopédique ou mixte",
    "passage": "",
    "note": "Fiche restée sur Wikipédia : Aucun paragraphe couvert ; la page cite d'autres équipes d'architectes et des « boîtes de granit noir »."
   },

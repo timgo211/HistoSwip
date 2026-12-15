@@ -71,11 +71,11 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
   - chefs-lieux affichés d'après le Code officiel géographique de l'Insee : [Basse-Terre](https://www.insee.fr/fr/metadonnees/geographie/departement/971-guadeloupe), [Fort-de-France](https://www.insee.fr/fr/metadonnees/geographie/departement/972-martinique), [Cayenne](https://www.insee.fr/fr/metadonnees/geographie/departement/973-guyane), [Saint-Denis](https://www.insee.fr/fr/metadonnees/geographie/departement/974-la-reunion), [Mamoudzou](https://www.insee.fr/fr/metadonnees/geographie/departement/976-mayotte) ;
   - plus aucune case vide parmi celles signalées à l'étape 3.
 - **Onglet Carte, premiers préfets de 1800** :
-  - vide : Nord, affiché « premier préfet non identifié » pour montrer que la case a été recherchée. Charles Cochon de Lapparent n'est confirmé par aucune source comme préfet du Nord. Christophe Dieudonné n'est nommé que le 3 pluviôse an IX (1801), et son prédécesseur n'a pas été identifié ;
+  - Nord, recherche élargie le 15/12/2026 : Pierre-Mathieu Joubert (2 mars 1800 - 1801) selon la [liste des préfets du Nord](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_du_Nord) (Wikipédia, lue par l'API), affiché « partiel » : une seule liste le nomme, aucune autre source lue (napoleon.org, BnF, université de Lille) ne le recoupe. Charles Cochon de Lapparent n'est confirmé par aucune source comme préfet du Nord ; Christophe Dieudonné n'est nommé qu'en 1801 (voir MANQUES.md, C5).
   - Rhône : Raymond de Verninac Saint-Maur, nommé le 11 ventôse an VIII (Académie de Lyon). Champagny n'est pas le premier préfet du Rhône ;
   - Seine-Inférieure : Beugnot, nommé le 11 ventôse an VIII, désormais confirmé ;
-  - partiels, affichés avec la mention « date de nomination non confirmée » : Côte-d'Or (Guiraudet), Ille-et-Vilaine (Borie), Liamone (Galeazzini), Loire-Inférieure (Étienne-François Letourneur). napoleon.org ne cite pas ces départements.
-  - Le jeu de données des Archives nationales sur data.gouv.fr n'a pas pu être téléchargé : l'hôte est bloqué par le réseau de travail.
+  - confirmés le 15/12/2026 par les listes Wikipédia des préfets (lues par l'API), tous nommés le 2 mars 1800 (11 ventôse an VIII) : Côte-d'Or (Guiraudet), Ille-et-Vilaine (Borie), Loire-Inférieure (Étienne-François Letourneur). Liamone (Galeazzini, nommé le 1er avril 1800 selon la liste des préfets de la Corse) reste « partiel » (MANQUES.md, C6).
+  - Le jeu de données des Archives nationales sur data.gouv.fr n'a pas pu être téléchargé : l'hôte est bloqué par le réseau de travail. Contourné par les listes Wikipédia ci-dessus.
 - **Onglet Carte, premiers préfets de région** :
   - comblés au lot 0 (14/12/2026), pour les régions créées le 1er janvier 2016 :
     - Bourgogne-Franche-Comté : Christiane Barret ;
@@ -84,7 +84,9 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
     - Occitanie : Pascal Mailhos.
 
     Ces nominations datent du Conseil des ministres du 16 décembre 2015 (Weka) ; pour Fratacci et Mailhos, les décrets du 17 décembre 2015 sont sur Légifrance.
-  - vides, affichés « premier préfet de région non identifié » : Bretagne, Centre-Val de Loire et Pays de la Loire (1964), et Corse (1970). Les listes de préfets de Wikipédia et de ses miroirs ont été cherchées, mais leurs tableaux sont illisibles ou vides pour ces années. Les décrets de 1964 et de 1970 ne sont pas en ligne sur Légifrance, et la liste des préfets de Corse-du-Sud est inaccessible. Aucune source ne nomme ces premiers préfets ;
+  - comblés le 15/12/2026 (recherche élargie, listes Wikipédia des préfets lues par l'API) :
+    - Centre-Val de Loire : Pierre Dupuch, « premier préfet de la région Centre le 14 mars 1964 » ([liste des préfets du Loiret](https://fr.wikipedia.org/wiki/Liste_des_pr%C3%A9fets_du_Loiret)), « ok » ;
+    - Bretagne : Alexandre Stirn ; Pays de la Loire : Christian Lobut ; Corse : François Bourgin (1970). Préfets du chef-lieu en poste l'année de création de la région, sans décret de nomination lu : marqués « déduit » (MANQUES.md, C7). Les décrets de 1964 et 1970 ne sont pas sur Légifrance (S9).
   - déduits d'une liste : Auvergne-Rhône-Alpes, Hauts-de-France, Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur ;
   - partiel : Île-de-France.
 - **Onglet Carte, préfets de région en poste** : les 13 sont renseignés. L'infobulle précise que les préfets de région sont nommés en Conseil des ministres, avec un lien vers prefectures-regions.gouv.fr (le site « regions-gouv.fr » est introuvable). Pour l'Île-de-France et PACA, la source est le site de la préfecture de région. Pour les 11 autres, c'est le décret de nomination publié sur Légifrance (titre officiel), recoupé avec la liste de regions-et-departements.fr (mise à jour le 11/12/2026). Deux décrets sont postérieurs à la synchronisation de cette liste et l'emportent sur elle : Bretagne (Emmanuelle Dubée, 24 juin 2026) et Centre-Val de Loire (Pierre Ory, 25 novembre 2026, confirmé par Sud Radio). data.gouv.fr n'a pas été consulté, car l'hôte est bloqué.
@@ -95,6 +97,95 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
   - Tautavel : « environ 450 000 ans » dans les Pyrénées-Orientales. La carte Aude ne cite pas Tautavel ;
   - Bête du Gévaudan : « entre 80 et 100 décès en trois ans », d'après Hérodote. Aucune source lue n'attribue ce chiffre à Jean-Marc Moriceau. Wikipédia donne « 88 à 124 morts » selon certaines sources : ce sont des morts, pas des attaques non mortelles.
 - **Tranchés par Tim le 14/12/2026** : Clairvaux (1115), traité de Francfort (signé le 10 mai 1871, ratifié le 18 mai), Vienne (juin 1940 ; créée le 4 mars 1790 à partir du Poitou, de la Touraine et du Berry), Var (Toulon puis Draguignan ; insurrection de 1851 vaincue à Aups).
+
+<!-- v43:start -->
+## Bilan V4.3 — Divergences restantes de MANQUES.md
+
+Généré par `node tools/build-manques.mjs` à partir de `tools/sources/divergences-v43.mjs`. Règle de ce lot : 2 sources indépendantes confirment la fiche → maintenue ; 2 sources confirment l'autre valeur → corrigée ; sinon correction seulement si une source fiable et récente tranche (marquée ⚠️), à défaut divergence documentée. Pages lues le 15/12/2026.
+
+### D6 — Mémorial ACTe : architectes et revêtement : corrigée (résolu (correction appliquée))
+
+- Concerne : `lieux:memorial-acte`. Fiche : « Conçu par les architectes guadeloupéens Pascal Berthelot, Mickaël Marton et Jean-Michel Mocka-Célestine, le bâtiment noir, couvert de fragments de quartz » Divergence : Service éducatif : « boîtes de granit noir » ; architectes : Pascal Berthelot, Atelier Doré-Marton.
+- [« Mémorial ACTe : formes et mémoires », service éducatif du Mémorial ACTe, académie de Guadeloupe (PDF)](https://pedagogie.ac-guadeloupe.fr/sites/default/files/File/obroutin/macte_-formes_et_memoires.pdf) : Architectes : « Pascal Berthelot, Atelier Doré-Marton, Atelier Marc Mimram » (passerelle) ; façade : « boîtes de granit noir »
+- [« Mémorial ACTe », fiche de l'immeuble FR-97120-49691, PSS-archi](https://www.pss-archi.eu/immeubles/FR-97120-49691.html) : deux agences : « Atelier d'architecture BMC » (Pascal Berthelot, Jean-Michel Mocka-Célestine) et « Atelier d'architecture Doré & Marton » (Fabien Doré, Michaël Marton) ; « une résille qui protège un écrin »
+- [« In memory: Guadeloupe's new Mémorial ACTe remembers the slave trade », Wallpaper* (en anglais)](https://wallpaper.com/architecture/in-memory-guadeloupes-new-mmorial-acte-remembers-the-slave-trade) : architectes Berthelot/Mocka-Célestine, groupe d'architectes de Guadeloupe ; volume principal en « black granite » sous une résille de métal ; concept « silver roots on a black box »
+- Décision : Le granit noir est confirmé par deux sources indépendantes (service éducatif du Mémorial ; Wallpaper*) ; les « fragments de quartz » ne sont confirmés par aucune. Les architectes sont deux ateliers : BMC (Berthelot, Mocka-Célestine), confirmé par PSS-archi et Wallpaper*, et Doré & Marton, confirmé par PSS-archi et le service éducatif. Le texte nomme désormais les deux ateliers, sans prénom à l'orthographe incertaine (Mickaël ou Michaël).
+- Texte corrigé (`lieux:memorial-acte`, etapes[2].texte) : « Conçu par les architectes guadeloupéens Pascal Berthelot, Mickaël Marton et Jean-Michel Mocka-Célestine, le bâtiment noir, couvert de fragments de quartz, évoque les millions de victimes de la traite ; une résille d'argent rappelle les racines. » devient « Conçu par les ateliers d'architecture BMC (Pascal Berthelot et Jean-Michel Mocka-Célestine) et Doré & Marton, le bâtiment noir, en granit, évoque les millions de victimes de la traite ; une résille d'argent rappelle les racines. » Sources ajoutées à l'étape : [« Mémorial ACTe : formes et mémoires », service éducatif du Mémorial ACTe, académie de Guadeloupe (PDF)](https://pedagogie.ac-guadeloupe.fr/sites/default/files/File/obroutin/macte_-formes_et_memoires.pdf) ; [« Mémorial ACTe », fiche de l'immeuble FR-97120-49691, PSS-archi](https://www.pss-archi.eu/immeubles/FR-97120-49691.html) ; [« In memory: Guadeloupe's new Mémorial ACTe remembers the slave trade », Wallpaper* (en anglais)](https://wallpaper.com/architecture/in-memory-guadeloupes-new-mmorial-acte-remembers-the-slave-trade).
+
+### D11 — Saint-Sernin : début du chantier roman : acceptée telle quelle (accepté tel quel (pas de consensus))
+
+- Concerne : `lieux:saint-sernin`. Fiche : « Vers 1080, les chanoines lancent la construction » Divergence : Universalis : « dès 1070 ».
+- [Dépliant de visite de la basilique Saint-Sernin (basilique-saint-sernin.fr, PDF)](https://basilique-saint-sernin.fr/wp-content/uploads/2023/02/FR_DEPLIANT_TOURISME_ST_SERNIN_WEB.pdf) : « C'est au début des années 1070 que débute » la construction de l'église actuelle
+- [« Saint-Sernin de Toulouse », Encyclopædia Universalis (introduction)](https://www.universalis.fr/encyclopedie/saint-sernin-de-toulouse/) : « Les travaux de construction de Saint-Sernin étaient projetés ou avaient commencé dès 1070 »
+- [« Basilique Saint-Sernin », Toulouse Métropole](https://metropole.toulouse.fr/annuaire/basilique-saint-sernin) : « L'édifice actuel est construit à partir de 1080 en commençant par le chœur et les parties orientales »
+- Décision : Pas de consensus : la paroisse et Universalis (avec prudence : « projetés ou avaient commencé ») disent 1070 ; Toulouse Métropole et Wikipédia disent 1080. Les historiens hésitent entre un projet vers 1070 et un chantier vers 1080. Fiche inchangée, divergence documentée.
+
+### D12 — Opéra Garnier : reprise du chantier : corrigée (résolu (correction appliquée)) ⚠️
+
+- Concerne : `lieux:opera-garnier`. Fiche : « il reprend après l'incendie de l'ancien opéra Le Peletier, en 1873 » Divergence : Opéra national de Paris : travaux repris en 1872.
+- [« Palais Garnier », Opéra national de Paris (chronologie)](https://www.operadeparis.fr/apropos/theatres-et-ateliers/palais-garnier) : « Le Siège de Paris contraint Charles Garnier à interrompre les travaux. » ; « Quelques restaurations sont effectuées en 1872, puis les travaux reprennent. » ; « Dans la nuit du 28 au 29 octobre, l'Opéra de la rue Le Peletier est détruit par un incendie. »
+- [« L'Opéra de Charles Garnier », parcours, musée d'Orsay](https://www.musee-orsay.fr/fr/ressources/parcours-lopera-de-charles-garnier-80) : « 1870 : déclaration de guerre entre la France et la Prusse, arrêt des travaux » ; « 1873 : incendie de la salle de la rue Le Peletier, nécessité de terminer le chantier »
+- Décision : L'Opéra national de Paris, gestionnaire du palais, date la reprise de 1872, avant l'incendie ; le musée d'Orsay ne date pas la reprise mais fait de l'incendie de 1873 la raison d'achever le chantier. Aucune des deux ne dit que le chantier reprend après l'incendie. Correction minimale : reprise en 1872 (une seule source la date : règle de repli, signalée), achèvement pressé par l'incendie de 1873 (Orsay).
+- ⚠️ Correction appuyée sur la règle de repli : une seule source fiable et récente tranche (pas deux sources concordantes).
+- Texte corrigé (`lieux:opera-garnier`, etapes[1].texte) : « En 1861, un jeune architecte, Charles Garnier, remporte le concours. La première pierre est posée en 1862. Le chantier est retardé par une nappe d'eau souterraine, contenue dans une cuve, puis interrompu par la guerre de 1870 ; il reprend après l'incendie de l'ancien opéra Le Peletier, en 1873. » devient « En 1861, un jeune architecte, Charles Garnier, remporte le concours. La première pierre est posée en 1862. Le chantier est retardé par une nappe d'eau souterraine, contenue dans une cuve, puis interrompu par la guerre de 1870 ; il reprend en 1872, et l'incendie de l'ancien opéra Le Peletier, en 1873, oblige à l'achever. » Sources ajoutées à l'étape : [« Palais Garnier », Opéra national de Paris (chronologie)](https://www.operadeparis.fr/apropos/theatres-et-ateliers/palais-garnier) ; [« L'Opéra de Charles Garnier », parcours, musée d'Orsay](https://www.musee-orsay.fr/fr/ressources/parcours-lopera-de-charles-garnier-80).
+
+### D13 — Chambord : achèvement des travaux : maintenue (fiche confirmée) (résolu (fiche confirmée))
+
+- Concerne : `lieux:chambord`. Fiche : « Louis XIV fait achever les travaux » Divergence : Universalis : achèvement sous Henri II.
+- [« As history unfolds », Domaine national de Chambord (chambord.org, en anglais)](https://www.chambord.org/en/?p=1516) : « Only under the reign of Louis XIV is construction finally completed. »
+- [« Le château de Chambord », World History Encyclopedia (traduction française)](https://www.worldhistory.org/trans/fr/1-19055/le-chateau-de-chambord/) : le château est « en grande partie terminé en 1540 », les dernières ailes « ne furent pas terminées avant la mort de François Ier en 1547 » ; Louis XIV achève l'aile de la chapelle
+- Décision : Deux sources indépendantes (le Domaine national de Chambord ; World History Encyclopedia) placent l'achèvement sous Louis XIV. Hérodote attribue à Henri II l'achèvement du mur d'enceinte, ce qui explique sans doute la lecture d'Universalis. Fiche maintenue.
+
+### D14 — Chenonceau : fonction de Thomas Bohier : acceptée telle quelle (accepté tel quel (pas de consensus))
+
+- Concerne : `lieux:chenonceau`. Fiche : « Thomas Bohier, receveur des finances » Divergence : Guide officiel : « contrôleur général des Finances ».
+- [Guide de visite du château de Chenonceau (chenonceau.com, PDF, 2025)](https://www.chenonceau.com/wp-content/uploads/2025/11/guide-de-visite-FR.pdf) : « Contrôleur général des Finances de François 1er »
+- Décision : Pas de consensus : le guide du château écrit « contrôleur général des Finances » (titre qui n'existe qu'à partir de 1547, après la mort de Bohier en 1524) ; Wikipédia (en anglais) le dit « général des finances » de Normandie (1497) et trésorier ; aucune source lue ne dit « receveur des finances ». Aucune source académique accessible (Persée, OpenEdition derrière une protection anti-robots). Fiche inchangée, divergence documentée : à relire par un historien (tools/relecture.html).
+
+### D15 — Fontainebleau : durée d'occupation : acceptée telle quelle (accepté tel quel (divergence documentée))
+
+- Concerne : `lieux:fontainebleau`. Fiche : « Habité par les souverains pendant sept siècles, de Louis VII à Napoléon III » Divergence : Site du château : « 900 ans ».
+- [« Fontainebleau : 900 years of history », château de Fontainebleau (en anglais)](https://www.chateaudefontainebleau.fr/en/?p=13189) : titre « 900 years of history » ; le château passe « from the Middle Ages to the 19th century » ; Napoléon III « the last one »
+- [« Découvrez le château de Fontainebleau, musée national », France.fr (Atout France)](https://www.france.fr/fr/article/decouvrez-chateau-fontainebleau-musee-national/) : « 800 ans de royauté (du XIIème au XIXème siècle) » ; premières traces en 1137
+- Décision : Trois décomptes pour trois périodes : 900 ans d'histoire jusqu'à aujourd'hui (site du château), 800 ans « du XIIe au XIXe siècle » (France.fr), sept siècles de Louis VII (1137) à Napoléon III (1870) dans la fiche, qui donne ses bornes. Compatible, fiche inchangée, divergence documentée.
+
+### D16 — MuCEM : « cube de verre » : acceptée telle quelle (accepté tel quel (divergence documentée))
+
+- Concerne : `lieux:mucem`. Fiche : « un cube de verre enveloppé d'une résille de béton fibré » Divergence : Plaquette du Mucem : « cube minéral ».
+- [« Dossier pédagogique : l'architecture du Mucem », Mucem (PDF)](https://admin.mucem.org/wp-content/uploads/2025/07/dossier_pedagogique_architecture_mucem.pdf) : « La façade du cube intérieur, consacré aux expositions, est quant à elle en verre. » ; « Elle sert de filtre en protégeant le cube intérieur du Mucem »
+- [« The architecture of the Mucem », Mucem (en anglais)](https://mucem.org/en/the-architecture-of-the-mucem/) : « This cube of elegant concrete lace forms a perfect 72-metre square » ; « a mineral writing »
+- Décision : Les deux descriptions viennent du Mucem et portent sur deux niveaux : le cube intérieur est en verre (dossier pédagogique), l'ensemble vu de dehors est un cube de dentelle de béton, « minéral ». La fiche est exacte pour le cube intérieur ; une seule source le dit en toutes lettres. Fiche inchangée, divergence documentée.
+
+### D17 — Théâtre antique de Lyon : dégagement et restauration : corrigée (résolu (correction appliquée)) ⚠️
+
+- Concerne : `lieux:fourviere`. Fiche : « il est entièrement dégagé et restauré à partir de 1933 » Divergence : Lugdunum : « partiellement reconstruit ».
+- [Dossier « Les théâtres antiques de Fourvière », Lugdunum, musée et théâtres romains (Métropole de Lyon, PDF)](https://lugdunum.grandlyon.com/content/download/528/3680?version=8) : « En 1933, la Ville de Lyon entreprend le dégagement complet du monument » ; « Dès 1935, il apparut que le monument inconnu était un théâtre, qui fut entièrement dégagé. » ; « Les deux édifices sont par la suite restaurés entre 1953 et 1965. »
+- [« Lugdunum, théâtres romains de Lyon », Only Lyon, office du tourisme (visiterlyon.com)](https://www.visiterlyon.com/decouvrir/sites-et-monuments/antique/lugdunum-theatres-romains-de-lyon) : restauration au XXe siècle, décrite comme une réhabilitation et une reconstruction partielle
+- Décision : Le dégagement complet à partir de 1933 est confirmé (Lugdunum) ; la restauration date de 1953-1965 (Lugdunum seul la date : règle de repli, signalée) et non de 1933. Correction minimale de la date de restauration. La « reconstruction partielle » (Only Lyon) n'est pas ajoutée au texte.
+- ⚠️ Correction appuyée sur la règle de repli : une seule source fiable et récente tranche (pas deux sources concordantes).
+- Texte corrigé (`lieux:fourviere`, etapes[2].texte) : « Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé et restauré à partir de 1933. » devient « Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé à partir de 1933, puis restauré entre 1953 et 1965. » Sources ajoutées à l'étape : [Dossier « Les théâtres antiques de Fourvière », Lugdunum, musée et théâtres romains (Métropole de Lyon, PDF)](https://lugdunum.grandlyon.com/content/download/528/3680?version=8).
+
+### D18 — Sacré-Cœur : première pierre : maintenue (fiche confirmée) (résolu (fiche confirmée))
+
+- Concerne : `lieux:sacre-coeur`. Fiche : « La première pierre est posée en 1875 » Divergence : Diocèse de Paris : travaux commencés en 1876.
+- [« Le Sacré-Cœur de Montmartre, qui fête ses 150 ans, n'a pas pris une ride », Ville de Paris (paris.fr)](https://www.paris.fr/pages/le-sacre-coeur-de-montmartre-qui-fete-ses-150-ans-n-a-pas-pris-une-ride-30567) : « Le 16 juin 1875, la première pierre est posée. »
+- [« Le Sacré-Cœur de Montmartre fête ses 150 ans », Aleteia, 14 juin 2025](https://fr.aleteia.org/2025/06/14/video-le-sacre-coeur-de-montmartre-fete-ses-150-ans/) : « La première pierre de la basilique du Sacré-Cœur de Montmartre, à Paris, a été posée le 16 juin 1875 »
+- Décision : Deux sources indépendantes (Ville de Paris ; Aleteia, pour les 150 ans) confirment la première pierre du 16 juin 1875. Le « début des travaux en 1876 » du diocèse peut désigner les fondations, après la cérémonie. Fiche maintenue.
+
+### D19 — Chartres : surface des vitraux : acceptée telle quelle (accepté tel quel (divergence documentée))
+
+- Concerne : `lieux:chartres`. Fiche : « environ 2 600 m² de vitraux anciens » Divergence : Larousse : « plus de 2 000 m² ».
+- [Dossier de presse du Centre international du vitrail (Chartres, PDF)](https://www.centre-vitrail.org/wp-content/uploads/2023/02/dossier-de-presse-civ.pdf) : « 2600 m2 de vitraux » (rubrique « Quelques chiffres », cathédrale de Chartres)
+- Décision : Le Centre international du vitrail, à Chartres, donne 2 600 m², compatible avec « plus de 2 000 m² » (Larousse). Une seule source donne le chiffre exact ; la DRAC Centre-Val de Loire et World History Encyclopedia ne donnent que le nombre de baies. Fiche inchangée, chiffre sourcé (règle de repli).
+
+### D21 — Tautavel : âge du crâne : maintenue (fiche confirmée) (résolu (fiche confirmée))
+
+- Concerne : `regions:occ-1`. Fiche : « un crâne humain daté d'environ 450 000 ans est mis au jour en 1971 » Divergence : Larousse : niveau « de plus de 300 000 ans ».
+- [« Tautavel : la Caune de l'Arago, poursuite des recherches », préfecture de la région Occitanie, 20 mai 2022 (PDF)](https://www.prefectures-regions.gouv.fr/occitanie/content/download/95391/609529/file/20220520_Tautavel_-_La_Caune_de_l_Arago_poursuite_des_recherches.pdf) : « le crâne de « l'Homme de Tautavel » daté de 450 000 ans, sur le site de la Caune de l'Arago » ; cinquantenaire de la découverte en juillet 2021
+- [« Musée de Préhistoire de Tautavel », Musées d'Occitanie (en anglais)](https://musees-occitanie.fr/en/musee/musee-de-prehistoire-de-tautavel/) : l'Homme de Tautavel a 450 000 ans ; découverte en 1971 par le professeur de Lumley
+- Décision : Deux sources indépendantes (préfecture de la région Occitanie ; Musées d'Occitanie) donnent 450 000 ans et 1971. « Plus de 300 000 ans » (Larousse) est une borne basse compatible. Carte maintenue (choix déjà validé par Tim le 14/12).
+
+<!-- v43:end -->
 
 <!-- v33s:start -->
 ## Bilan V3.3-suite — Divergences tranchées

@@ -14,6 +14,7 @@ const pers = read("data/personnages.json"), lieux = read("data/lieux.json"), reg
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
 const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 const v33s = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33-suite.mjs")));
+const v43 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v43.mjs")));
 
 const acc = main.chapters.flatMap((c) => c.cards);
 const accWp = acc.filter((c) => isWp(main.sources[c.source]?.url)).length;
@@ -27,16 +28,18 @@ const rcWp = rc.filter((c) => isWp(reg.sources[c.source]?.url));
 const cibles = new Set(Object.values(v31c.cibles).flat());
 const rcCibWp = rcWp.filter((c) => cibles.has(c.id)).length;
 
+// V4.3 : MANQUES.md ne garde que ce qui n'a pas pu être traité, avec la colonne « Traitement tenté ».
+const T = "Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv.";
 const rows = [
-  ["W1", `Accueil : ${accWp} cartes sur ${acc.length} sourcées par Wikipédia seule (raison pour chacune : SOURCES.md, bilan V3.1).`, "Accueil", "moyenne", "à faire"],
-  ["W2", `Batailles : ${stepsWp} étapes sur ${steps.length} (${bat.battles.length} batailles) sourcées par Wikipédia seule (SOURCES.md, bilan V3.1).`, "Batailles", "moyenne", "à faire"],
-  ["W3", `Frise : ${evWp} événements sur ${ev.length} reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche.`, "Frise", "basse", "accepté tel quel"],
-  ["W4", `Personnages : ${pWp} fiches sur ${P.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b).`, "Personnages", "moyenne", "à faire"],
-  ["W5", `Lieux de mémoire : ${lWp} fiches sur ${L.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite).`, "Lieux", "moyenne", "à faire"],
-  ["W6", `Régions, cartes ciblées par la V3.1c : ${rcCibWp} sur ${cibles.size} restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »).`, "Régions", "moyenne", "à faire"],
-  ["W7", `Régions, cartes non analysées : ${rcWp.length - rcCibWp} sur ${rc.length} restées sur Wikipédia, à traiter en V3.1d (voir A5).`, "Régions", "moyenne", "à faire"],
+  ["W1", `Accueil : ${accWp} cartes sur ${acc.length} sourcées par Wikipédia seule (raison pour chacune : SOURCES.md, bilan V3.1).`, "Accueil", "moyenne", "hors de portée", T],
+  ["W2", `Batailles : ${stepsWp} étapes sur ${steps.length} (${bat.battles.length} batailles) sourcées par Wikipédia seule (SOURCES.md, bilan V3.1).`, "Batailles", "moyenne", "hors de portée", T],
+  ["W3", `Frise : ${evWp} événements sur ${ev.length} reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche.`, "Frise", "basse", "hors de portée", "Suit W1, W2, W4 à W7 : aucun traitement propre à la Frise."],
+  ["W4", `Personnages : ${pWp} fiches sur ${P.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b).`, "Personnages", "moyenne", "hors de portée", T],
+  ["W5", `Lieux de mémoire : ${lWp} fiches sur ${L.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite).`, "Lieux", "moyenne", "hors de portée", T + " V4.3 : 11 fiches comparées de nouveau pour les divergences, Lascaux comparée à la page de la DRAC (S5)."],
+  ["W6", `Régions, cartes ciblées par la V3.1c : ${rcCibWp} sur ${cibles.size} restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »).`, "Régions", "moyenne", "hors de portée", T],
+  ["W7", `Régions, cartes non analysées : ${rcWp.length - rcCibWp} sur ${rc.length} restées sur Wikipédia (voir A5).`, "Régions", "moyenne", "hors de portée", "Jamais analysées : voir A5 (V3.1d)."],
 ];
-const table = ["| Id | Description | Onglet(s) | Priorité | Statut |", "|---|---|---|---|---|", ...rows.map((r) => `| ${r.join(" | ")} |`)];
+const table = ["| Id | Description | Onglet(s) | Priorité | Statut | Traitement tenté |", "|---|---|---|---|---|---|", ...rows.map((r) => `| ${r.join(" | ")} |`)];
 
 const fp = path.join(root, "MANQUES.md");
 let md = fs.readFileSync(fp, "utf8");
@@ -46,20 +49,34 @@ md = md.replace(/<!-- wp:start -->[\s\S]*<!-- wp:end -->/, ["<!-- wp:start -->",
 const items = md.split("\n").filter((l) => /^\| [CDSWPA]\d+ \|/.test(l)).map((l) => l.split("|").map((c) => c.trim()));
 const ids = items.map((c) => c[1]);
 if (new Set(ids).size !== ids.length) { console.error("MANQUES.md : identifiant en double"); process.exit(1); }
-const count = (re) => items.filter((c) => c.some((x) => re.test(x))).length;
-const pr = { haute: count(/^haute$/), moyenne: count(/^moyenne$/), basse: count(/^basse$/) };
-const st = { afaire: count(/^à faire$/), encours: count(/^en cours$/), accepte: count(/^accepté tel quel( \((pas de consensus|divergence documentée)\))?$/), resolu: count(/^résolu \((fiche confirmée|correction appliquée|livré en V[0-9.]+)\)$/) };
-if (pr.haute + pr.moyenne + pr.basse !== items.length || st.afaire + st.encours + st.accepte + st.resolu !== items.length) {
-  console.error("MANQUES.md : priorité ou statut manquant sur une ligne"); process.exit(1);
+const count = (re) => items.filter((c) => re.test(c[5])).length;
+const pr = { haute: items.filter((c) => c[4] === "haute").length, moyenne: items.filter((c) => c[4] === "moyenne").length, basse: items.filter((c) => c[4] === "basse").length };
+const st = { tim: count(/^à faire par Tim$/), hors: count(/^hors de portée$/), accepte: count(/^accepté tel quel \(pas de consensus\)$/) };
+if (pr.haute + pr.moyenne + pr.basse !== items.length || st.tim + st.hors + st.accepte !== items.length) {
+  console.error("MANQUES.md : priorité ou statut manquant ou inconnu sur une ligne (statuts : à faire par Tim, hors de portée, accepté tel quel (pas de consensus))"); process.exit(1);
 }
-md = md.replace(/^- \*\*.*éléments suivis\*\* :.*$/m, `- **${items.length} éléments suivis** : ${pr.haute} priorité haute, ${pr.moyenne} moyenne, ${pr.basse} basse.`)
-  .replace(/^- Statuts :.*$/m, `- Statuts : ${st.afaire} à faire, ${st.encours} en cours, ${st.resolu} résolus, ${st.accepte} acceptés tels quels.`);
-// Statut attendu de chaque divergence traitée : la V3.3-suite remplace la V3.3 pour un même id.
-const attendus = new Map([...v33.decisions, ...v33s.decisions, ...v33s.nuances.map((n) => ({ id: n.id, statut: "accepté tel quel (divergence documentée)" }))].map((d) => [d.id, d]));
+const sansTraitement = items.filter((c) => !c[6] || c[6].length < 20).map((c) => c[1]);
+if (sansTraitement.length) { console.error(`MANQUES.md : « Traitement tenté » vide pour ${sansTraitement.join(", ")}`); process.exit(1); }
+md = md.replace(/^- \*\*.*éléments restants\*\* :.*$/m, `- **${items.length} éléments restants** : ${pr.haute} priorité haute, ${pr.moyenne} moyenne, ${pr.basse} basse.`)
+  .replace(/^- Statuts :.*$/m, `- Statuts : ${st.tim} à faire par Tim, ${st.hors} hors de portée, ${st.accepte} acceptés tels quels (pas de consensus).`);
+// Divergences traitées : une divergence corrigée ou confirmée sort de MANQUES.md (trace dans
+// AUDIT.md, « V4.3 — Items de MANQUES.md traités ») ; une divergence sans consensus y reste.
+// La décision la plus récente l'emporte (V4.3 > V3.3-suite > V3.3).
+const audit = fs.readFileSync(path.join(root, "AUDIT.md"), "utf8");
+const traites = (audit.split("## V4.3 — Items de MANQUES.md traités")[1] || "").split(/\n## /)[0];
+const attendus = new Map([...v33.decisions, ...v33s.decisions, ...v33s.nuances.map((n) => ({ id: n.id, statut: "accepté tel quel (divergence documentée)" })), ...v43.decisions].map((d) => [d.id, d]));
 for (const d of attendus.values()) {
   const row = items.find((c) => c[1] === d.id);
-  if (!row || !row.includes(d.statut)) { console.error(`MANQUES.md : ${d.id} doit avoir le statut « ${d.statut} » (tools/sources/divergences-v33*.mjs)`); process.exit(1); }
+  const resolu = /^résolu/.test(d.statut) || d.statut === "accepté tel quel (divergence documentée)";
+  if (row && resolu) { console.error(`MANQUES.md : ${d.id} est traité (${d.statut}) et doit sortir du fichier`); process.exit(1); }
+  if (!row && !new RegExp(`\\b${d.id}\\b`).test(traites)) { console.error(`AUDIT.md : ${d.id} sorti de MANQUES.md sans trace dans « V4.3 — Items de MANQUES.md traités »`); process.exit(1); }
 }
+// Tout identifiant de l'ancien MANQUES.md (82 éléments) doit être soit encore ici, soit tracé dans AUDIT.md.
+const anciens = [..."C".repeat(8)].map((_, i) => `C${i + 1}`).concat(Array.from({ length: 27 }, (_, i) => `D${i + 1}`), Array.from({ length: 11 }, (_, i) => `S${i + 1}`),
+  Array.from({ length: 7 }, (_, i) => `W${i + 1}`), Array.from({ length: 8 }, (_, i) => `P${i + 1}`), Array.from({ length: 21 }, (_, i) => `A${i + 1}`));
+const perdus = anciens.filter((id) => !items.some((c) => c[1] === id) && !new RegExp(`\\b${id}\\b`).test(traites));
+if (perdus.length) { console.error(`MANQUES.md : éléments sortis sans trace dans AUDIT.md : ${perdus.join(", ")}`); process.exit(1); }
+md = md.replace(/: \d+ sont résolus ou contournés/, `: ${anciens.filter((id) => !items.some((c) => c[1] === id)).length} sont résolus ou contournés`);
 fs.writeFileSync(fp, md);
 
 // SOURCES.md : bilan du lot V3.3, entre <!-- v33:start --> et <!-- v33:end -->.
@@ -96,5 +113,20 @@ let smd = fs.readFileSync(sp, "utf8");
 const blk = sb.join("\n");
 smd = /<!-- v33:start -->[\s\S]*<!-- v33:end -->/.test(smd) ? smd.replace(/<!-- v33:start -->[\s\S]*<!-- v33:end -->/, blk) : smd.replace("<!-- accueil:start -->", blk + "\n\n<!-- accueil:start -->");
 smd = /<!-- v33s:start -->[\s\S]*<!-- v33s:end -->/.test(smd) ? smd.replace(/<!-- v33s:start -->[\s\S]*<!-- v33s:end -->/, blk2) : smd.replace("<!-- v33:start -->", blk2 + "\n\n<!-- v33:start -->");
+// SOURCES.md : bilan du lot V4.3 (<!-- v43:start --> … <!-- v43:end -->), avant celui de la V3.3-suite.
+const S3 = { ...v33.sources, ...v33s.sources, ...v43.sources };
+const lien3 = (k) => `[${S3[k].label}](${S3[k].url})`;
+const V3 = { ...V, "acceptée": "acceptée telle quelle" };
+const sb3 = ["<!-- v43:start -->", "## Bilan V4.3 — Divergences restantes de MANQUES.md", "",
+  "Généré par `node tools/build-manques.mjs` à partir de `tools/sources/divergences-v43.mjs`. Règle de ce lot : 2 sources indépendantes confirment la fiche → maintenue ; 2 sources confirment l'autre valeur → corrigée ; sinon correction seulement si une source fiable et récente tranche (marquée ⚠️), à défaut divergence documentée. Pages lues le 15/12/2026.", ""];
+for (const d of v43.decisions) {
+  const corr = v43.corrections.filter((c) => c.decision === d.id);
+  sb3.push(`### ${d.id} — ${d.sujet} : ${V3[d.verdict]} (${d.statut})${d.signal ? " ⚠️" : ""}`, "", `- Concerne : ${d.ou.map((x) => "`" + x + "`").join(", ")}. Fiche : ${d.fiche} Divergence : ${d.divergente}`,
+    ...d.preuves.map(([k, passage]) => `- ${lien3(k)} : ${passage}`), `- Décision : ${d.raison}`, ...(d.signal ? ["- ⚠️ Correction appuyée sur la règle de repli : une seule source fiable et récente tranche (pas deux sources concordantes)."] : []),
+    ...corr.map((c) => `- Texte corrigé (\`${c.ou}\`, ${c.champ}) : « ${c.avant} » devient « ${c.apres} »${c.sourcesAjoutees ? ` Sources ajoutées à l'étape : ${c.sourcesAjoutees.map(lien3).join(" ; ")}.` : ""}`), "");
+}
+sb3.push("<!-- v43:end -->");
+const blk3 = sb3.join("\n");
+smd = /<!-- v43:start -->[\s\S]*<!-- v43:end -->/.test(smd) ? smd.replace(/<!-- v43:start -->[\s\S]*<!-- v43:end -->/, blk3) : smd.replace("<!-- v33s:start -->", blk3 + "\n\n<!-- v33s:start -->");
 fs.writeFileSync(sp, smd);
 console.log(`MANQUES.md : ${items.length} éléments (haute ${pr.haute}, moyenne ${pr.moyenne}, basse ${pr.basse}) ; Wikipédia : Accueil ${accWp}/${acc.length}, étapes ${stepsWp}/${steps.length}, Frise ${evWp}/${ev.length}, Personnages ${pWp}/${P.length}, Lieux ${lWp}/${L.length}, Régions ${rcWp.length}/${rc.length}`);

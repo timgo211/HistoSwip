@@ -788,3 +788,86 @@ Bilan : 1 erreur factuelle sur 28 (corrigée), 2 imprécisions mineures, 0 faute
 | SOURCES.md : sources par onglet, crédits photo complets | ✅ (vérifié par les tests ; raisons des 5 photos alternatives ajoutées par la PR #26) |
 | CHANGELOG | ✅ `CHANGELOG.md` (V2.3) |
 | Limites connues | ✅ section du README renvoyant à cet audit (V2.3) |
+
+## V4.3 — Items de MANQUES.md traités
+
+Lot V4.3 (15/12/2026, cache v33). Au départ, MANQUES.md suivait 82 éléments (C1 à C8, D1 à D27, S1 à S11, W1 à W7, P1 à P8, A1 à A21). Chaque élément sorti du fichier est listé ici avec ce qui a été fait ; ceux qui restent dans MANQUES.md portent une colonne « Traitement tenté ». `node tools/build-manques.mjs` refuse de s'exécuter si un identifiant a disparu des deux fichiers.
+
+### Carte (préfets et faits écartés)
+
+| Id | Traitement | Résultat |
+|---|---|---|
+| C1 | Recherche élargie : liste Wikipédia des préfets d'Ille-et-Vilaine (API MediaWiki), en poste en 1964 | Bretagne : Alexandre Stirn, marqué « déduit » (pas de décret lu ; suivi en C7) |
+| C2 | Liste des préfets du Loiret : Pierre Dupuch « premier préfet de la région Centre le 14 mars 1964 » | Centre-Val de Loire : rempli, « ok » |
+| C3 | Liste des préfets de la Loire-Atlantique, en poste en 1964 | Pays de la Loire : Christian Lobut, « déduit » (suivi en C7) |
+| C4 | Liste des préfets de la Corse, en poste en 1970 | Corse : François Bourgin, « déduit » (suivi en C7) |
+| C8 | Écarts déjà validés par Tim le 14/12/2026 ; vérifiés absents des cartes | Clos : décision prise, plus rien à faire |
+
+Par la même recherche, les premiers préfets de 1800 d'Ille-et-Vilaine (Borie), de la Loire-Atlantique (Letourneur) et de la Côte-d'Or (Guiraudet), tous nommés le 2 mars 1800, sont remplis (« ok ») ; Nord (Joubert) et Liamone (Galeazzini) restent « partiel » (C5, C6).
+
+### Divergences
+
+| Id | Traitement | Résultat |
+|---|---|---|
+| D1 | V3.3 : corrigé (sacre par Pie VII, puis couronnement) | résolu (correction appliquée) |
+| D2 | V3.3-suite (décision de Tim) : naissance « vers 72 » ou « vers 82 », les deux citées dans SOURCES.md ; date déjà présentée comme estimée | accepté tel quel (divergence documentée) |
+| D3 | V3.3-suite (décision de Tim) : 31 mars ou 1er avril 1204, les deux citées dans SOURCES.md | accepté tel quel (divergence documentée) |
+| D4 | V3.3-suite : « onze fois ministre » confirmé (INA, Assemblée nationale) | résolu |
+| D5 | V3.1b-suite : 14 divergences Personnages vérifiées une à une, fiches maintenues (tableau B) | résolu (fiche confirmée) |
+| D6 | V4.3 : granit noir confirmé par 2 sources ; « fragments de quartz » confirmés par aucune, retirés ; architectes précisés (BMC et Doré & Marton) | résolu (correction appliquée) |
+| D7 | V3.3-suite : initiative de Genevoix et de « Ceux de Verdun » | résolu |
+| D8 | V3.3-suite : Tombeau du martyr juif inconnu (1956), Mémorial (2005) | résolu |
+| D9 | V3.3-suite : divergence documentée dans SOURCES.md, fiche inchangée | accepté tel quel (divergence documentée) |
+| D10 | V3.3 : 708 confirmé (Universalis, World History Encyclopedia) | résolu (fiche confirmée) |
+| D12 | V4.3 : reprise du chantier en 1872 (Opéra national de Paris), incendie de 1873 qui oblige à achever (Orsay). ⚠️ règle de repli : une seule source date la reprise | résolu (correction appliquée) |
+| D13 | V4.3 : achèvement sous Louis XIV confirmé (Domaine national de Chambord, World History Encyclopedia) | résolu (fiche confirmée) |
+| D15 | V4.3 : trois décomptes pour trois périodes (900 ans, XIIe-XIXe siècle, Louis VII à Napoléon III) ; documenté | accepté tel quel (divergence documentée) |
+| D16 | V4.3 : cube de verre intérieur et résille de béton extérieure, deux niveaux décrits par le Mucem ; documenté | accepté tel quel (divergence documentée) |
+| D17 | V4.3 : dégagement à partir de 1933 confirmé, restauration datée 1953-1965 (Lugdunum). ⚠️ règle de repli : une seule source date la restauration | résolu (correction appliquée) |
+| D18 | V4.3 : première pierre du 16 juin 1875 confirmée (Ville de Paris, Aleteia) | résolu (fiche confirmée) |
+| D19 | V4.3 : 2 600 m² (Centre international du vitrail), compatible avec « plus de 2 000 m² » ; documenté | accepté tel quel (divergence documentée) |
+| D20 | V3.3 et V3.3-suite (décision de Tim) : 5 sources lues ; 17 000 (mémorial, tout le système), 19 000 à 20 000 (USHMM), plus de 22 000 (Archives d'Alsace, Larousse) : le chiffre dépend du périmètre, documenté dans SOURCES.md | accepté tel quel (divergence documentée) |
+| D21 | V4.3 : 450 000 ans et 1971 confirmés (préfecture de la région Occitanie, Musées d'Occitanie) | résolu (fiche confirmée) |
+| D22 | V3.3 et V3.3-suite : 1985 confirmé, déclaration de 1991 ajoutée | résolu |
+| D23 | V3.3-suite : inauguration du 26 novembre 1966 | résolu (correction appliquée) |
+| D24 | V3.3-suite : 1678 confirmé pour la Franche-Comté | résolu (fiche confirmée) |
+| D25 | V3.3-suite : première pierre « vers 1163 » documentée | accepté tel quel (divergence documentée) |
+| D26 | V3.3-suite : digue qui ferme le port aux navires anglais | résolu (correction appliquée) |
+| D27 | V3.3 : 1190 = achats d'immeubles pour la maison commune | résolu (correction appliquée) |
+
+Le détail des sources de D6 et D11 à D21 est dans SOURCES.md, « Bilan V4.3 ».
+
+### Sources inaccessibles
+
+| Id | Traitement | Résultat |
+|---|---|---|
+| S3 | Universalis Junior a la même limite qu'Universalis (introduction seule) | fusionné dans S2, qui reste |
+| S4 | Chemins de mémoire contourné : les faits des Batailles et des Lieux concernés sont sourcés par Larousse et les sites des mémoriaux eux-mêmes (memorial-verdun.fr, Mémorial de la Shoah, Struthof) | contourné |
+| S8 | data.gouv.fr reste bloqué ; contourné par les listes de préfets lues via l'API Wikipédia (cases C1 à C4 remplies) | contourné (reste suivi en C7 et S9) |
+
+### Points incertains
+
+Ces éléments étaient des incertitudes historiques **déjà signalées à l'utilisateur** dans l'app ou dans SOURCES.md. Elles ne sont pas des manques à combler : le traitement attendu (le signalement) est en place et a été vérifié le 15/12/2026.
+
+| Id | Vérification | Où c'est signalé |
+|---|---|---|
+| P1 | Emplacements discutés de Gergovie, Castillon, Bir Hakeim | SOURCES.md, « Emplacements discutés » |
+| P2 | Réplique de Cambronne et laudanum non retenus | SOURCES.md, bataille de Waterloo |
+| P3 | Dates estimées de Vercingétorix, rôle de Jeanne d'Arc, Cro-Magnon figure représentative | fiches Personnages |
+| P4 | Légende de l'escalier du roi d'Aragon, Mont-Saint-Michel « selon la tradition » | fiches Lieux |
+| P7 | Tracés à la maille des départements actuels | README, Carte et Limites connues |
+| P8 | Lascaux II (fac-similé) | légende de la photo, SOURCES.md (photos alternatives) |
+
+### Tests, décisions et limites
+
+| Id | Traitement | Résultat |
+|---|---|---|
+| A7 | Mode Défi livré en V3.2 (PR #35) | résolu |
+| A10 | Logo : nouvelle couleur `--color-logo` (#8F5F0E en clair, 4,89:1 sur la crème ; #E8A93B en sombre) ; exemption retirée des tests a11y, hasard, theme-audio | corrigé |
+| A12 | 12 images `apple-touch-startup-image` (tools/build-splash.mjs, 192 Ko au total, non mises en cache) | corrigé |
+| A14 | Défi : avec la lecture automatique, le chronomètre attend la fin de la lecture (au plus 30 s, `chrono.apresLecture`, `chrono.lectureMax`) ; test 6 bis de tests/defi.js | corrigé |
+| A16 | Au hasard : répartition des fiches sur le tour (`etalerFiches`, V4.1) ; la part des Régions reflète le contenu (865 cartes sur 1 075) et se règle par `sources` dans data/hasard-config.json | comportement voulu, documenté dans le README |
+| A18 | Au hasard : nouveau mélange à chaque ouverture et XP sans plafond, choix de conception de la V4.1 | comportement voulu, documenté dans le README |
+| A20 | Étapes des fiches Personnages et Lieux focalisables (Tab), Entrée ou Espace choisit l'étape de départ de l'écoute, annonce « Départ de l'écoute : étape N sur M » ; tests/audio-continu.js et tests/aria.js | corrigé |
+
+Améliorations sans identifiant : « Écouter tout » lit d'abord l'introduction de la fiche (nom, rôle ou lieu, dates) ; les 178 boutons audio de la Frise sont redessinés par lots (à-coup de 60 à 100 ms supprimé, A11 reste) ; nouvelles suites tests/cross-browser.js, tests/aria.js et tests/relecture.js ; outils de relecture tools/audit-contenu.mjs et tools/relecture.html.

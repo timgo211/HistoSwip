@@ -2,6 +2,18 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V4.3 — Items de MANQUES.md traités (15/12/2026, cache v33)
+
+- MANQUES.md passe de 82 à 36 éléments : 46 sont résolus ou contournés (trace par élément dans AUDIT.md, « V4.3 — Items de MANQUES.md traités ») ; les 36 restants portent une colonne « Traitement tenté ».
+- Divergences : 11 traitées. Corrigées : Mémorial ACTe (architectes, granit noir ; « fragments de quartz » retirés), Opéra Garnier (reprise du chantier en 1872), théâtre antique de Lyon (restauré de 1953 à 1965). Confirmées : Chambord, Sacré-Cœur, Tautavel. Documentées : Fontainebleau, MuCEM, Chartres. Sans consensus : Saint-Sernin, Chenonceau. Nouveau `tools/sources/divergences-v43.mjs`.
+- Carte : premiers préfets de région de Bretagne, Centre-Val de Loire, Pays de la Loire et Corse remplis ; premiers préfets de 1800 d'Ille-et-Vilaine, Loire-Inférieure et Côte-d'Or confirmés ; Nord (Joubert) affiché « partiel ».
+- Accessibilité : étapes des fiches Personnages et Lieux choisies au clavier pour l'écoute continue ; « Écouter tout » lit d'abord l'introduction de la fiche ; logo « Swip » contrasté (4,89:1).
+- Défi : avec la lecture automatique, le chronomètre démarre après la lecture de la question (au plus 30 s).
+- iPhone : 12 écrans de démarrage (`apple-touch-startup-image`).
+- Frise : les boutons audio sont redessinés par lots (à-coup de 60 à 100 ms supprimé).
+- Tests : 3 nouvelles suites, `tests/cross-browser.js` (5 parcours, WebKit et Firefox quand ils sont installés), `tests/aria.js` (arbre d'accessibilité), `tests/relecture.js`.
+- Relecture humaine : `tools/audit-contenu.mjs` (export CSV et JSON des 1 403 contenus) et `tools/relecture.html` (✓ ✗ ?, sauvegarde locale, export JSON). README : protocole de test sur appareil réel.
+
 ## V3.3-suite — Divergences tranchées (15/12/2026, cache v32)
 
 - 12 divergences traitées, chacune vérifiée sur les pages citées : 5 corrections, 2 fiches confirmées, 5 divergences documentées sans changement de texte.
