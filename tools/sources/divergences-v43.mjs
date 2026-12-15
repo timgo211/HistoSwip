@@ -45,6 +45,7 @@ export const sources = {
   "v43-tautavel-musees": S("« Musée de Préhistoire de Tautavel », Musées d'Occitanie (en anglais)", "https://musees-occitanie.fr/en/musee/musee-de-prehistoire-de-tautavel/"),
   // La Rochelle (D26, suite du 15/12 demandée par Tim)
   "v43-gallica-digue": S("« La digue de Richelieu », blog Gallica, Bibliothèque nationale de France, 3 janvier 2023", "https://gallica.bnf.fr/blog/03012023/la-digue-de-richelieu"),
+  "v43-huguet-these": S("Jean-Rémy Huguet, « Dynamique hydro-sédimentaire en milieu portuaire : application au port de plaisance de La Rochelle », thèse de doctorat, La Rochelle Université, 2019, HAL tel-03048354 (p. 8)", "https://theses.hal.science/tel-03048354v1"),
   // Struthof (D20, suite du 15/12 demandée par Tim)
   "v43-cdm-struthof": S("« Site de l'ancien camp de concentration de Natzweiler-Struthof », Chemins de mémoire, ministère des Armées (page en anglais)", "https://www.cheminsdememoire.gouv.fr/fr/node/6701"),
 };
@@ -174,13 +175,14 @@ export const decisions = [
     statut: "résolu (correction appliquée)",
   },
   {
-    id: "D26", sujet: "Siège de La Rochelle : rôle de la digue", ou: ["regions:naq-6"], verdict: "corrigée", signal: true,
+    id: "D26", sujet: "Siège de La Rochelle : rôle de la digue", ou: ["regions:naq-6"], verdict: "corrigée",
     fiche: "« une digue qui ferme le port aux navires anglais » (V3.3-suite)", divergente: "Rôle double : interdire les sorties des bateaux rochelais et empêcher le ravitaillement par les navires anglais.",
     preuves: [
       ["v43-gallica-digue", "« Son rôle était double: interdire toute sortie vers le large aux bateaux rochelais », et empêcher le ravitaillement de la ville par les navires anglais"],
+      ["v43-huguet-these", "« côté mer avec une digue empêchant toute sortie du port » (premier rôle)"],
       ["v33s-larousse-richelieu", "« ouvrage formidable qui interdit l'entrée du port aux vaisseaux anglais » (second rôle seulement)"],
     ],
-    raison: "Sur décision de Tim (15/12/2026), qui a vérifié le double rôle. Le blog Gallica de la BnF, lu le 15/12/2026, donne les deux rôles ; le rôle contre les navires anglais est aussi confirmé par Larousse et Hérodote (V3.3-suite). Le rôle contre les sorties des Rochelais ne repose que sur Gallica parmi les pages lues ici (la thèse HAL citée par Tim n'a pas été retrouvée, elle n'est donc pas citée) : règle de repli, signalée.",
+    raison: "Sur décision de Tim (15/12/2026). Le double rôle est donné par le blog Gallica de la BnF, lu le 15/12/2026. Le rôle contre les sorties est confirmé par la thèse de J.-R. Huguet (La Rochelle Université, 2019, p. 8), lue dans le PDF fourni par Tim ; le rôle contre les navires anglais par Larousse et Hérodote (V3.3-suite). La thèse de T. Gouriou (2012) d'abord citée n'a pas pu être lue (accès refusé par HAL) : elle n'est pas citée.",
     statut: "résolu (correction appliquée)",
   },
   {
