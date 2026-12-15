@@ -23,6 +23,7 @@ import f3 from "./personnages/fiches-3.mjs";
 import portraits from "./personnages/portraits.mjs";
 import legendes from "./personnages/legendes.mjs";
 import * as v31b from "./sources/personnages-lieux-v31b.mjs";
+import * as v33 from "./sources/divergences-v33.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -89,6 +90,13 @@ const out = fiches.map((p, order) => {
   if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
   else fail(p.id, "URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --wiki)");
   p.refs.forEach((label, i) => { sources[`ref${i + 1}`] = { label }; });
+  // Lot V3.3 : sources ajoutées aux étapes corrigées (tools/sources/divergences-v33.mjs) ;
+  // le texte de l'étape doit être exactement le texte corrigé.
+  for (const c of v33.corrections.filter((x) => x.ou === `personnages:${p.id}`)) {
+    const i = Number(c.champ.match(/^etapes\[(\d+)\]\.texte$/)?.[1]);
+    if (!p.etapes[i] || p.etapes[i][1] !== c.apres) fail(p.id, `V3.3 : texte corrigé attendu à l'étape ${i + 1}`);
+    c.sourcesAjoutees.forEach((k) => { if (!v33.sources[k]) fail(p.id, `V3.3 : source inconnue ${k}`); sources[k] = { ...v33.sources[k] }; });
+  }
   // Lot V3.1b : chaque fiche a une décision ; une fiche remplacée perd Wikipédia,
   // chaque étape cite la source académique qui la couvre (les ouvrages restent).
   const rep = v31b.remplacees[p.id];

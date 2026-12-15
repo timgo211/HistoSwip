@@ -12,6 +12,7 @@ const isWp = (u) => /^https:\/\/fr\.wikipedia\.org\//.test(u || "");
 const main = read("data/main.json"), bat = read("data/batailles.json"), frise = read("data/frise.json");
 const pers = read("data/personnages.json"), lieux = read("data/lieux.json"), reg = read("data/regions.json");
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
+const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 
 const acc = main.chapters.flatMap((c) => c.cards);
 const accWp = acc.filter((c) => isWp(main.sources[c.source]?.url)).length;
@@ -46,11 +47,33 @@ const ids = items.map((c) => c[1]);
 if (new Set(ids).size !== ids.length) { console.error("MANQUES.md : identifiant en double"); process.exit(1); }
 const count = (re) => items.filter((c) => c.some((x) => re.test(x))).length;
 const pr = { haute: count(/^haute$/), moyenne: count(/^moyenne$/), basse: count(/^basse$/) };
-const st = { afaire: count(/^à faire$/), encours: count(/^en cours$/), accepte: count(/^accepté tel quel$/) };
-if (pr.haute + pr.moyenne + pr.basse !== items.length || st.afaire + st.encours + st.accepte !== items.length) {
+const st = { afaire: count(/^à faire$/), encours: count(/^en cours$/), accepte: count(/^accepté tel quel( \(pas de consensus\))?$/), resolu: count(/^résolu \((fiche confirmée|correction appliquée)\)$/) };
+if (pr.haute + pr.moyenne + pr.basse !== items.length || st.afaire + st.encours + st.accepte + st.resolu !== items.length) {
   console.error("MANQUES.md : priorité ou statut manquant sur une ligne"); process.exit(1);
 }
 md = md.replace(/^- \*\*.*éléments suivis\*\* :.*$/m, `- **${items.length} éléments suivis** : ${pr.haute} priorité haute, ${pr.moyenne} moyenne, ${pr.basse} basse.`)
-  .replace(/^- Statuts :.*$/m, `- Statuts : ${st.afaire} à faire, ${st.encours} en cours, ${st.accepte} acceptés tels quels.`);
+  .replace(/^- Statuts :.*$/m, `- Statuts : ${st.afaire} à faire, ${st.encours} en cours, ${st.resolu} résolus, ${st.accepte} acceptés tels quels.`);
+for (const d of v33.decisions) {
+  const row = items.find((c) => c[1] === d.id);
+  if (!row || !row.includes(d.statut)) { console.error(`MANQUES.md : ${d.id} doit avoir le statut « ${d.statut} » (tools/sources/divergences-v33.mjs)`); process.exit(1); }
+}
 fs.writeFileSync(fp, md);
+
+// SOURCES.md : bilan du lot V3.3, entre <!-- v33:start --> et <!-- v33:end -->.
+const lien = (k) => `[${v33.sources[k].label}](${v33.sources[k].url})`;
+const V = { "corrigée": "corrigée", "maintenue": "maintenue (fiche confirmée)", "acceptée": "acceptée telle quelle (pas de consensus)" };
+const sb = ["<!-- v33:start -->", "## Lot V3.3 — Divergences tranchées", "",
+  "Généré par `node tools/build-manques.mjs` à partir de `tools/sources/divergences-v33.mjs`. Règle : une fiche n'est corrigée que si 2 sources indépendantes confirment la nouvelle valeur ; elle est maintenue si 2 sources indépendantes la confirment ; sinon elle reste inchangée. `node tools/verif-textes.mjs` vérifie qu'aucun autre texte n'a changé. Pages lues le 15/12/2026.", ""];
+for (const d of v33.decisions) {
+  const corr = v33.corrections.filter((c) => c.decision === d.id);
+  sb.push(`### ${d.id} — ${d.sujet} : ${V[d.verdict]}`, "", `- Concerne : ${d.ou.map((x) => "`" + x + "`").join(", ")}. Fiche : ${d.fiche} Divergence : ${d.divergente}`,
+    ...d.preuves.map(([k, passage]) => `- ${lien(k)} : ${passage}`), `- Décision : ${d.raison}`,
+    ...corr.map((c) => `- Texte corrigé (\`${c.ou}\`) : « ${c.avant} » devient « ${c.apres} »${c.sourcesAjoutees ? ` Sources ajoutées à l'étape : ${c.sourcesAjoutees.map(lien).join(" ; ")}.` : ""}${c.source ? ` Nouvelle source de la carte : ${lien(c.source.apres)}.` : ""}`), "");
+}
+sb.push("<!-- v33:end -->");
+const sp = path.join(root, "SOURCES.md");
+let smd = fs.readFileSync(sp, "utf8");
+const blk = sb.join("\n");
+smd = /<!-- v33:start -->[\s\S]*<!-- v33:end -->/.test(smd) ? smd.replace(/<!-- v33:start -->[\s\S]*<!-- v33:end -->/, blk) : smd.replace("<!-- accueil:start -->", blk + "\n\n<!-- accueil:start -->");
+fs.writeFileSync(sp, smd);
 console.log(`MANQUES.md : ${items.length} éléments (haute ${pr.haute}, moyenne ${pr.moyenne}, basse ${pr.basse}) ; Wikipédia : Accueil ${accWp}/${acc.length}, étapes ${stepsWp}/${steps.length}, Frise ${evWp}/${ev.length}, Personnages ${pWp}/${P.length}, Lieux ${lWp}/${L.length}, Régions ${rcWp.length}/${rc.length}`);

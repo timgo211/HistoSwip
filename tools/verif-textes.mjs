@@ -1,0 +1,41 @@
+// Vérifie qu'aucun texte affiché n'a changé par rapport à une révision git, sauf les
+// corrections tracées dans tools/sources/divergences-v33.mjs (chacune appuyée sur 2 sources).
+// Usage : node tools/verif-textes.mjs [réf]   (réf par défaut : origin/main)
+// Compare toutes les chaînes de data/main.json, regions.json, personnages.json, lieux.json,
+// batailles.json et frise.json, hors champs de source (label, url, source, sources…).
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import * as v33 from "./sources/divergences-v33.mjs";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ref = process.argv[2] || "origin/main";
+const FILES = ["main", "regions", "personnages", "lieux", "batailles", "frise"].map((f) => `data/${f}.json`);
+const SKIP = new Set(["sources", "source", "label", "url", "principale", "_comment", "bibliographie", "portrait", "src", "fiche", "cle"]);
+
+// Aplatit un JSON en { chemin: texte } ; les éléments de tableau qui ont un id sont repérés par cet id.
+function flat(x, p = "", out = {}) {
+  if (typeof x === "string") out[p] = x;
+  else if (Array.isArray(x)) x.forEach((v, i) => flat(v, `${p}[${v && typeof v === "object" && v.id ? v.id : i}]`, out));
+  else if (x && typeof x === "object") for (const [k, v] of Object.entries(x)) if (!SKIP.has(k)) flat(v, p ? `${p}.${k}` : k, out);
+  return out;
+}
+
+const allowed = new Map(v33.corrections.map((c) => [c.avant, c]));
+const decided = new Map(v33.decisions.map((d) => [d.id, d]));
+const changes = [], errors = [];
+for (const f of FILES) {
+  const before = flat(JSON.parse(execFileSync("git", ["show", `${ref}:${f}`], { cwd: root, encoding: "utf8", maxBuffer: 64 << 20 })));
+  const after = flat(JSON.parse(fs.readFileSync(path.join(root, f), "utf8")));
+  for (const k of new Set([...Object.keys(before), ...Object.keys(after)])) {
+    if (before[k] === after[k]) continue;
+    const c = allowed.get(before[k]);
+    const d = c && decided.get(c.decision);
+    const ok = c && c.apres === after[k] && d && d.verdict === "corrigée" && d.preuves.length >= 2;
+    (ok ? changes : errors).push(`${f} ${k}\n    avant : ${before[k] ?? "(absent)"}\n    après : ${after[k] ?? "(absent)"}${ok ? `\n    ${c.decision} : ${d.preuves.length} sources` : ""}`);
+  }
+}
+console.log(`Textes modifiés et tracés (${changes.length}) :\n${changes.map((x) => "  " + x).join("\n") || "  aucun"}`);
+if (errors.length) { console.error(`Textes modifiés SANS correction tracée (${errors.length}) :\n${errors.map((x) => "  " + x).join("\n")}`); process.exit(1); }
+console.log("OK : aucun autre texte modifié.");

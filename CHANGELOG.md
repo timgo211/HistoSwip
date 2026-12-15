@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.3 — Divergences prioritaires (15/12/2026, cache v28)
+
+- 6 divergences traitées selon la règle des 2 sources indépendantes : 2 corrigées, 2 fiches confirmées, 2 sans consensus (textes inchangés).
+- Napoléon (Personnages) : « il se sacre empereur » devient « il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête » ; Larousse et la Fondation Napoléon s'ajoutent aux sources de l'étape.
+- Capitole de Toulouse (Régions, Haute-Garonne) : 1190 est le début des achats de terrains pour la maison commune, et non de la construction ; la carte cite la notice de l'Inventaire général.
+- Mont-Saint-Michel (708) et grotte Cosquer (1985) confirmés ; Struthof et Rance restent tels quels, faute de consensus.
+- Nouveau `tools/sources/divergences-v33.mjs` (décisions et passages, appliqué par les générateurs), `tools/verif-textes.mjs` (aucun texte modifié hors corrections tracées) ; SOURCES.md (« Lot V3.3 »), AUDIT.md et MANQUES.md mis à jour.
+
 ## V3.1c — Sources académiques ciblées des Régions, suivi des manques (15/12/2026, cache v27)
 
 - Régions : 95 cartes ciblées sur 865 (premières cartes de région, chefs-lieux, grands événements, cartes structurantes) comparées à l'Encyclopédie Larousse. 10 cartes couvertes en entier passent sur Larousse ; 85 restent sur Wikipédia, avec la raison pour chacune dans SOURCES.md (« Bilan du lot V3.1c »). Aucun texte modifié. Décisions et passages : `tools/sources/regions-v31c.mjs`, appliqué par `tools/build-regions.mjs`.

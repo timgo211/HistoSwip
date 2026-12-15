@@ -96,6 +96,62 @@ Aucune de ces cases n'a été comblée par approximation. Elles restent vides da
   - Bête du Gévaudan : « entre 80 et 100 décès en trois ans », d'après Hérodote. Aucune source lue n'attribue ce chiffre à Jean-Marc Moriceau. Wikipédia donne « 88 à 124 morts » selon certaines sources : ce sont des morts, pas des attaques non mortelles.
 - **Tranchés par Tim le 14/12/2026** : Clairvaux (1115), traité de Francfort (signé le 10 mai 1871, ratifié le 18 mai), Vienne (juin 1940 ; créée le 4 mars 1790 à partir du Poitou, de la Touraine et du Berry), Var (Toulon puis Draguignan ; insurrection de 1851 vaincue à Aups).
 
+<!-- v33:start -->
+## Lot V3.3 — Divergences tranchées
+
+Généré par `node tools/build-manques.mjs` à partir de `tools/sources/divergences-v33.mjs`. Règle : une fiche n'est corrigée que si 2 sources indépendantes confirment la nouvelle valeur ; elle est maintenue si 2 sources indépendantes la confirment ; sinon elle reste inchangée. `node tools/verif-textes.mjs` vérifie qu'aucun autre texte n'a changé. Pages lues le 15/12/2026.
+
+### D20 — Struthof : nombre de morts : acceptée telle quelle (pas de consensus)
+
+- Concerne : `regions:ges-9`. Fiche : « Environ 17 000 déportés y meurent. » Divergence : Larousse : « On estime que 22 000 déportés y moururent ».
+- [« Le KL-Natzweiler », Centre européen du résistant déporté (struthof.fr)](https://www.struthof.fr/en/le-site/le-kl-natzweiler) : « Around 17,000 prisoners died in the nebulous Natzweiler system, including 3,000 at the main camp. » (confirme la fiche, camp et kommandos)
+- [« Struthof », brochure des hauts lieux de la mémoire nationale, ministère des Armées (DMCA) et ONaCVG, 2024 (PDF)](https://www.cheminsdememoire.gouv.fr/sites/default/files/2024-03/DMCA_2024_HLMN_05_Struthof.pdf) : « 52 000 personnes […] sont déportées au KL-Natzweiler ou dans l'un de ses 70 camps annexes », « dont un tiers d'entre eux y ont disparu à jamais » (environ 17 000 ; même ministère que le CERD : non indépendant)
+- [D. Hartmann et V. Cuvilliers, « Introduction » (dossier pédagogique sur le Struthof), Archives d'Alsace (PDF)](https://archives.alsace.eu/media/mz4idviu/0_introduction.pdf) : « Plus de 22 000 des 55 000 détenus qui y transitent y trouveront, en effet, la mort. » (confirme Larousse)
+- [« Natzweiler-Struthof », Encyclopédie multimédia de la Shoah (USHMM)](https://encyclopedia.ushmm.org/content/fr/article/natzweiler-struthof) : « entre 19 000 et 20 000 personnes trouvèrent la mort dans le réseau de camps » (troisième valeur)
+- Décision : Pas de consensus : le site du mémorial (CERD) et la brochure du ministère des Armées donnent environ 17 000 morts, les Archives d'Alsace et Larousse plus de 22 000, l'USHMM 19 000 à 20 000. Les deux sources favorables à la fiche relèvent du même ministère ; les deux favorables à Larousse sont indépendantes, mais contredites par le mémorial lui-même. Fiche inchangée.
+
+### D1 — Napoléon : formule du sacre : corrigée
+
+- Concerne : `personnages:napoleon`. Fiche : « Le 2 décembre 1804, il se sacre empereur à Notre-Dame. » Divergence : Larousse : « est sacré par le pape Pie VII à Notre-Dame » ; Fondation Napoléon : onctions, puis Napoléon pose lui-même la couronne.
+- [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) : « Le 2 décembre, Napoléon Ier […] est sacré par le pape Pie VII à Notre-Dame. » (sacre par le pape)
+- [« 2 décembre 1804 », Hérodote (herodote.net)](https://www.herodote.net/2_decembre_1804-evenement-18041202.php) : « Pïe VII donne l'onction à Napoléon et Joséphine. » ; « est sacré empereur des Français à Notre-Dame de Paris » (sacre par le pape)
+- [« Déroulement de la journée du Sacre de Napoléon, 11 frimaire an XIII (2 décembre 1804) », Fondation Napoléon (napoleon.org)](https://www.napoleon.org/histoire-des-2-empires/chronologies/deroulement-de-la-journee-du-sacre-de-napoleon-11-frimaire-an-xiii-2-decembre-1804/) : « le couple impérial est conduit devant l'autel pour recevoir les onctions » ; Napoléon « se saisit de la couronne posée sur l'autel et la pose sur sa tête » (couronne posée par lui-même, après l'onction)
+- [Harrison W. Mark, « Sacre de Napoléon Ier », World History Encyclopedia (trad. Babeth Étiève-Cartwright)](https://www.worldhistory.org/trans/fr/2-2251/sacre-de-napoleon-ier/) : Napoléon prit la couronne et « la plaça sur sa propre tête », geste répété à l'avance avec l'accord de Pie VII (couronne posée par lui-même)
+- Décision : Deux sources indépendantes pour chaque fait : sacre par Pie VII (Larousse, Hérodote) ; couronne posée par Napoléon lui-même, après l'onction (Fondation Napoléon, World History Encyclopedia). La formule « il se sacre » est remplacée ; la source d'origine (Wikipédia) est gardée et Larousse et la Fondation Napoléon sont ajoutées à l'étape.
+- Texte corrigé (`personnages:napoleon`) : « Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, il se sacre empereur à Notre-Dame. » devient « Par le coup d'État du 18 brumaire an VIII (9 novembre 1799), il devient Premier consul. Il fait rédiger le Code civil (1804), crée les préfets, les lycées et la Banque de France. Le 2 décembre 1804, à Notre-Dame, il est sacré empereur par le pape Pie VII, puis pose lui-même la couronne sur sa tête. » Sources ajoutées à l'étape : [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) ; [« Déroulement de la journée du Sacre de Napoléon, 11 frimaire an XIII (2 décembre 1804) », Fondation Napoléon (napoleon.org)](https://www.napoleon.org/histoire-des-2-empires/chronologies/deroulement-de-la-journee-du-sacre-de-napoleon-11-frimaire-an-xiii-2-decembre-1804/).
+
+### D23 — Usine marémotrice de la Rance : date : acceptée telle quelle (pas de consensus)
+
+- Concerne : `regions:bre-7`. Fiche : « Inaugurée par le général de Gaulle et mise en service en 1966 » Divergence : Larousse : 1967.
+- [Notice IA35000661, « Usine marémotrice de la Rance », Inventaire général (POP, ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA35000661) : « Le 26 novembre 1966, le général de Gaulle inaugure l'usine. » ; mise en service progressive « autorisée pour la période du 1er novembre 1967 au 31 décembre 1968 »
+- [« Mémoguide La Rance », EDF (PDF)](https://www.edf.fr/sites/groupe/files/2023-08/memoguide%20La%20Rance%20FRA_f_0.pdf) : inaugurée en 1966 par le général de Gaulle (légende : 26 novembre 1966) ; fiche technique : mise en service 1966
+- Décision : L'inauguration par de Gaulle en 1966 est confirmée par 2 sources indépendantes (Inventaire général, EDF). La mise en service ne l'est pas : 1966 pour EDF, mise en service progressive de novembre 1967 à fin 1968 pour l'Inventaire, 1967 pour Larousse. Aucune valeur unique n'est confirmée par 2 sources : fiche inchangée.
+
+### D22 — Grotte Cosquer : découverte de l'entrée : maintenue (fiche confirmée)
+
+- Concerne : `regions:pac-1`. Fiche : « Son entrée, trouvée en 1985 par Henri Cosquer » Divergence : Larousse : « Inventée en 1991 ».
+- [« Lascaux, Chauvet, Cosquer : comment ces découvertes ont changé notre regard sur la préhistoire », ministère de la Culture](https://www.culture.gouv.fr/actualites/Lascaux-Chauvet-Cosquer-comment-ces-decouvertes-ont-change-notre-regard-sur-la-prehistoire) : « En 1985, le plongeur professionnel Henri Cosquer découvre à 37 mètres sous l'eau l'entrée d'une galerie », « mais ne déclare sa découverte que six ans plus tard »
+- [« Henri Cosquer », Parc national des Calanques](https://calanques-parcnational.fr/explorer-comprendre/patrimoine-culturel/les-grands-personnages/henri-cosquer) : « il découvre en 1985, près du cap Morgiou, la célèbre grotte » ; « En 1991, il dévoile sa découverte au monde »
+- [« La grotte Cosquer, 30 années de recherches », DRAC Provence-Alpes-Côte d'Azur](https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/la-direction-regionale-des-affaires-culturelles-drac-provence-alpes-cote-d-azur/service-regional-de-l-archeologie/la-grotte-cosquer-30-annees-de-recherches) : grotte « Déclarée en 1991 » (date de la déclaration, et non de la découverte de l'entrée)
+- Décision : Deux sources indépendantes (ministère de la Culture, Parc national des Calanques) confirment l'entrée trouvée en 1985 ; 1991 (Larousse, DRAC) est la date de la déclaration. Les deux dates sont compatibles : fiche maintenue.
+
+### D27 — Capitole de Toulouse : 1190 : corrigée
+
+- Concerne : `regions:d31-3`. Fiche : « En 1190 débute à Toulouse la construction du futur Capitole. » Divergence : Larousse : la « maison commune » des consuls est érigée « début du xiiie s. ».
+- [Notice IA31133207, « Hôtel de ville appelé Capitole », Inventaire général (POP, ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA31133207) : « les premiers achats immobiliers pour l'établissement d'une maison commune en 1190 » (autres acquisitions en 1194 et 1202)
+- [Document « Explorateurs : le Capitole », Toulouse Métropole (PDF)](https://metropole.toulouse.fr/sites/toulouse-fr/files/2026-09/explorateurs_capitole.pdf) : « 1190 Début d'achat d'immeubles et de terrains pour constituer la maison commune. » ; « C'est en 1190 que débute l'histoire du Capitole »
+- Décision : Deux sources indépendantes (Inventaire général, Ville de Toulouse) datent de 1190 le début des achats d'immeubles et de terrains pour la maison commune, et non le début de la construction (Larousse : édifice érigé au début du XIIIe siècle). Le texte est corrigé sur ce seul point ; la carte cite désormais la notice de l'Inventaire, la page de la Ville est la seconde source.
+- Texte corrigé (`regions:d31-3`) : « En 1190 débute à Toulouse la construction du futur Capitole. » devient « En 1190 débutent à Toulouse les achats d'immeubles et de terrains pour constituer la maison commune, le futur Capitole. » Nouvelle source de la carte : [Notice IA31133207, « Hôtel de ville appelé Capitole », Inventaire général (POP, ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA31133207).
+
+### D10 — Mont-Saint-Michel : apparition à Aubert : maintenue (fiche confirmée)
+
+- Concerne : `regions:nor-1`, `lieux:mont-saint-michel`. Fiche : « Selon la tradition, […] en 708 » Divergence : Larousse : 710.
+- [« Mont-Saint-Michel », Encyclopædia Universalis (accès libre)](https://www.universalis.fr/encyclopedie/mont-saint-michel/) : « en 708, une apparition de l'archange Michel décida l'évêque d'Avranches à construire une église », « consacrée en 709 »
+- [James Wiener, « Le Mont-Saint-Michel », World History Encyclopedia (trad. Babeth Étiève-Cartwright)](https://www.worldhistory.org/trans/fr/1-17318/le-mont-saint-michel/) : « La date de fondation du Mont-Saint-Michel - 708 - provient de chroniques écrites au Mont-Saint-Michel dans les années 1100 »
+- Décision : Deux sources indépendantes (Universalis, World History Encyclopedia) donnent 708 ; la carte et la fiche Lieux précisent déjà « selon la tradition ». Fiches maintenues.
+
+<!-- v33:end -->
+
 <!-- accueil:start -->
 ## Accueil, sources par période
 
@@ -1186,7 +1242,8 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Haute-Garonne (31)** (13 cartes)
 
-- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Quiz : Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ? · Saint Saturnin · Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · Le futur Capitole · La croisade des Albigeois · Quiz : Qui échoue en 1211 dans un premier siège de Toulouse ? · Quiz : Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ? · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ? · Le grand incendie · Quiz : Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ?
+- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Quiz : Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ? · Saint Saturnin · Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · La croisade des Albigeois · Quiz : Qui échoue en 1211 dans un premier siège de Toulouse ? · Quiz : Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ? · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ? · Le grand incendie · Quiz : Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ?
+- [Notice IA31133207, « Hôtel de ville appelé Capitole », Inventaire général (POP, ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA31133207) — Le futur Capitole
 - [« Histoire de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne) — Onze bataillons · Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ?
 
 **Gers (32)** (15 cartes)
@@ -2130,7 +2187,7 @@ Généré par `tools/build-personnages.mjs`. Chaque fiche cite, étape par étap
 - **Robespierre** : [« Maximilien de Robespierre », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Hervé Leuwers, Robespierre, Fayard, 2014.
 - **Olympe de Gouges** : [« Olympe de Gouges », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Olympe_de_Gouges) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Olivier Blanc, Olympe de Gouges, Syros, 1981.
 - **Joséphine de Beauharnais** : [« Joséphine de Beauharnais », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Pierre Branda, Joséphine. Le paradoxe du cygne, Perrin, 2016.
-- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977.
+- **Napoléon Bonaparte** : [« Napoléon Ier », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier) ; [« Napoléon Ier », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Napol%C3%A9on_I_er/134747) ; [« Déroulement de la journée du Sacre de Napoléon, 11 frimaire an XIII (2 décembre 1804) », Fondation Napoléon (napoleon.org)](https://www.napoleon.org/histoire-des-2-empires/chronologies/deroulement-de-la-journee-du-sacre-de-napoleon-11-frimaire-an-xiii-2-decembre-1804/) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Jean Tulard, Napoléon ou le mythe du sauveur, Fayard, 1977.
 - **Victor Hugo** : [« Victor Hugo », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Victor_Hugo) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Jean-Marc Hovasse, Victor Hugo, Fayard, 2001-2008 (2 volumes parus).
 - **Napoléon III** : [« Napoléon III », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Napol%C3%A9on_III) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Éric Anceau, Napoléon III. Un Saint-Simon à cheval, Tallandier, 2008.
 - **Louis Pasteur** : [« Louis Pasteur », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Louis_Pasteur) — *Wikipédia : source secondaire, aucune source académique accessible trouvée*<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : Patrice Debré, Louis Pasteur, Flammarion, 1994.
