@@ -2,6 +2,13 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.1b-suite — Bibliographie séparée, divergences, Lieux de mémoire (14/12/2026, cache v26)
+
+- Personnages et Lieux : les ouvrages cités en fin de fiche, qui n'ont pas été consultés, ne sont plus présentés comme des sources. Ils s'affichent dans un bloc à part, « Pour aller plus loin (bibliographie indicative, non consultée) », sous le bloc « Sources », qui ne liste que les pages lues. README expliqué.
+- Les 18 divergences Larousse ≠ fiche relevées en V3.1b ont été revues sur des sources indépendantes : 0 corrigée (aucune confirmée par 2 sources), 14 maintenues, 4 non tranchées (Vercingétorix, Aliénor d'Aquitaine, Napoléon, Mitterrand), documentées dans AUDIT.md (V3.3).
+- Lieux de mémoire : les 31 fiches comparées aux sites officiels (CMN, musées, châteaux, UNESCO, POP) et à Larousse ou Universalis. Aucune page ne couvre une fiche entière : toutes restent sur Wikipédia, avec la raison et les pages lues dans SOURCES.md ; 14 écarts notés pour la V3.3. Décisions : `tools/sources/lieux-v31b-suite.mjs`, appliqué par `tools/build-lieux.mjs`.
+- Aucun texte de fiche modifié ; Régions non touchées (V3.1c).
+
 ## V3.1b — Sources académiques des Personnages (14/12/2026, cache v25)
 
 - Personnages : les 31 fiches comparées paragraphe par paragraphe aux notices Larousse et, pour les fiches contemporaines, à des pages institutionnelles. La fiche Simone Veil, couverte en entier, cite désormais info.gouv.fr et l'Assemblée nationale ; son événement de la frise suit. Les 30 autres restent sur Wikipédia, avec la raison et les étapes déjà couvertes dans SOURCES.md.

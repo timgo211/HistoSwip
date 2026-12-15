@@ -155,6 +155,7 @@ window.HistoPersonnages = (() => {
       ${block("Sources", `<ol class="tip-list pe-sources">${Object.entries(p.sources).map(([k, s]) =>
         `<li id="pe-src-${k}">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join("")}</ol>
         <p class="tip-note">Portrait : ${c.statut === "svg" ? "médaillon dessiné pour l'app." : `${esc(c.fichier)}, ${esc(c.auteur)}, ${esc(c.licence)}.`}</p>`)}
+      ${p.bibliographie && p.bibliographie.length ? block("Pour aller plus loin (bibliographie indicative, non consultée)", `<ul class="tip-list pe-biblio">${p.bibliographie.map((b) => `<li>${esc(b)}</li>`).join("")}</ul><p class="tip-note">Ouvrages proposés au lecteur : ils n'ont pas été consultés pour rédiger la fiche et ne sont pas des sources.</p>`) : ""}
     </section>`;
     renderLieux(p);
   }

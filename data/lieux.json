@@ -75,8 +75,7 @@
      "titre": "Une grotte ornée du Paléolithique",
      "texte": "Au Paléolithique supérieur, des Homo sapiens peignent et gravent les parois d'une grotte de la vallée de la Vézère, en Périgord. Les figures sont attribuées au début du Magdalénien, il y a environ 17 000 à 21 000 ans.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -90,8 +89,7 @@
      "titre": "Près de 2 000 figures",
      "texte": "Aurochs, chevaux, cerfs, bisons et signes géométriques couvrent les parois. La salle des Taureaux réunit des aurochs de plus de cinq mètres. On compte près de 2 000 représentations, peintes ou gravées.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -105,8 +103,7 @@
      "titre": "Les répliques et l'UNESCO",
      "texte": "Le public découvre Lascaux par ses répliques : Lascaux II (1983), une exposition itinérante, puis Lascaux IV, le Centre international de l'art pariétal, ouvert en 2016. La grotte est inscrite au patrimoine mondial de l'UNESCO depuis 1979, avec les sites de la vallée de la Vézère.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -119,14 +116,12 @@
     "wp": {
      "label": "« Grotte de Lascaux », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
-    },
-    "ref1": {
-     "label": "Norbert Aujoulat, Lascaux. Le geste, l'espace et le temps, Seuil, 2004."
-    },
-    "ref2": {
-     "label": "UNESCO, « Sites préhistoriques et grottes ornées de la vallée de la Vézère », patrimoine mondial, inscription en 1979."
     }
    },
+   "bibliographie": [
+    "Norbert Aujoulat, Lascaux. Le geste, l'espace et le temps, Seuil, 2004.",
+    "UNESCO, « Sites préhistoriques et grottes ornées de la vallée de la Vézère », patrimoine mondial, inscription en 1979."
+   ],
    "regionsLien": "regions-dept-24",
    "batailles": [],
    "personnages": [],
@@ -173,8 +168,7 @@
      "titre": "Des paysans du Néolithique",
      "texte": "Au Néolithique, des communautés d'agriculteurs et d'éleveurs du sud de la Bretagne dressent des pierres levées, les menhirs, et construisent des tombes monumentales. Les plus anciens monuments de Carnac remontent au Ve millénaire av. J.-C.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -188,8 +182,7 @@
      "titre": "Des tombes géantes",
      "texte": "Autour des alignements se trouvent des dolmens et des tumulus. Le tumulus Saint-Michel, colline artificielle de plus de 100 mètres de long, abritait des chambres funéraires et des objets de prestige, comme des haches polies en jade venues des Alpes.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -203,8 +196,7 @@
      "titre": "Un patrimoine mondial",
      "texte": "En 2025, « les mégalithes de Carnac et des rives du Morbihan » sont inscrits sur la liste du patrimoine mondial de l'UNESCO, après une candidature portée pendant plus de dix ans.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -216,14 +208,12 @@
     "wp": {
      "label": "« Alignements de Carnac », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
-    },
-    "ref1": {
-     "label": "Jean-Pierre Mohen, Les Mégalithes, pierres de mémoire, Gallimard, coll. « Découvertes », 1998."
-    },
-    "ref2": {
-     "label": "UNESCO, « Mégalithes de Carnac et des rives du Morbihan », patrimoine mondial, inscription en 2025."
     }
    },
+   "bibliographie": [
+    "Jean-Pierre Mohen, Les Mégalithes, pierres de mémoire, Gallimard, coll. « Découvertes », 1998.",
+    "UNESCO, « Mégalithes de Carnac et des rives du Morbihan », patrimoine mondial, inscription en 2025."
+   ],
    "regionsLien": "regions-dept-56",
    "batailles": [],
    "personnages": [],
@@ -265,24 +255,21 @@
      "titre": "De l'eau pour Nemausus",
      "texte": "Au Ier siècle apr. J.-C., probablement dans sa première moitié, la ville romaine de Nemausus (Nîmes) grandit. Pour l'alimenter en eau, les Romains construisent un aqueduc d'environ 50 kilomètres depuis les sources d'Eure, près d'Uzès.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Franchir le Gardon",
      "texte": "Pour faire passer l'aqueduc au-dessus de la rivière du Gardon, les ingénieurs élèvent un pont à trois rangs d'arches, haut de près de 49 mètres. Les blocs de calcaire, extraits d'une carrière voisine, sont posés sans mortier.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Une pente presque invisible",
      "texte": "L'eau s'écoule par simple gravité. Sur tout le trajet, la pente moyenne n'est que d'environ 25 centimètres par kilomètre. L'aqueduc fonctionne plusieurs siècles, puis cesse d'être utilisé, sans doute au début du VIe siècle.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -296,8 +283,7 @@
      "titre": "Un site du patrimoine mondial",
      "texte": "Classé monument historique dès 1840, le pont du Gard est inscrit au patrimoine mondial de l'UNESCO en 1985. Le site, aménagé pour le public, comprend un musée consacré à l'aqueduc.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -309,14 +295,12 @@
     "wp": {
      "label": "« Pont du Gard », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Pont_du_Gard"
-    },
-    "ref1": {
-     "label": "Guilhem Fabre, Jean-Luc Fiches et Jean-Louis Paillet (dir.), L'Aqueduc de Nîmes et le pont du Gard. Archéologie, géosystème, histoire, CNRS Éditions, 1991."
-    },
-    "ref2": {
-     "label": "UNESCO, « Pont du Gard (aqueduc romain) », patrimoine mondial, inscription en 1985."
     }
    },
+   "bibliographie": [
+    "Guilhem Fabre, Jean-Luc Fiches et Jean-Louis Paillet (dir.), L'Aqueduc de Nîmes et le pont du Gard. Archéologie, géosystème, histoire, CNRS Éditions, 1991.",
+    "UNESCO, « Pont du Gard (aqueduc romain) », patrimoine mondial, inscription en 1985."
+   ],
    "regionsLien": "regions-dept-30",
    "batailles": [],
    "personnages": [],
@@ -358,16 +342,14 @@
      "titre": "Un amphithéâtre pour Nemausus",
      "texte": "Vers 90 apr. J.-C., la riche colonie romaine de Nemausus commence la construction d'un amphithéâtre. L'édifice elliptique mesure environ 133 mètres sur 101.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Jeux et combats",
      "texte": "Sur ses 34 rangs de gradins, plus de 20 000 spectateurs assistent aux combats de gladiateurs, aux chasses d'animaux et aux exécutions publiques, organisés par les notables de la cité.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -400,11 +382,11 @@
     "wp": {
      "label": "« Arènes de Nîmes », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ar%C3%A8nes_de_N%C3%AEmes"
-    },
-    "ref1": {
-     "label": "Pierre Gros, L'Architecture romaine, t. 1 : Les monuments publics, Picard, 1996."
     }
    },
+   "bibliographie": [
+    "Pierre Gros, L'Architecture romaine, t. 1 : Les monuments publics, Picard, 1996."
+   ],
    "regionsLien": "regions-dept-30",
    "batailles": [],
    "personnages": [],
@@ -446,16 +428,14 @@
      "titre": "Lugdunum, capitale des Gaules",
      "texte": "En 43 av. J.-C., Lucius Munatius Plancus fonde la colonie de Lugdunum sur la colline de Fourvière. Sous Auguste, la ville devient la capitale des Trois Gaules.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un théâtre pour la capitale",
      "texte": "Le grand théâtre est construit au début de l'Empire, peut-être sous Auguste. Agrandi à la fin du Ier siècle ou au début du IIe, il peut accueillir jusqu'à 10 000 spectateurs. Un odéon, plus petit, est bâti à côté.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -476,8 +456,7 @@
      "titre": "Au patrimoine mondial",
      "texte": "Le théâtre fait partie du « site historique de Lyon », inscrit au patrimoine mondial de l'UNESCO en 1998.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -488,14 +467,12 @@
     "wp": {
      "label": "« Théâtre antique de Lyon », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_de_Lyon"
-    },
-    "ref1": {
-     "label": "Pierre Gros, L'Architecture romaine, t. 1 : Les monuments publics, Picard, 1996."
-    },
-    "ref2": {
-     "label": "UNESCO, « Site historique de Lyon », patrimoine mondial, inscription en 1998."
     }
    },
+   "bibliographie": [
+    "Pierre Gros, L'Architecture romaine, t. 1 : Les monuments publics, Picard, 1996.",
+    "UNESCO, « Site historique de Lyon », patrimoine mondial, inscription en 1998."
+   ],
    "regionsLien": "regions-dept-69",
    "batailles": [],
    "personnages": [],
@@ -542,16 +519,14 @@
      "titre": "Un oppidum gaulois",
      "texte": "Alésia est un oppidum, une ville fortifiée gauloise du peuple des Mandubiens, sur le plateau du mont Auxois, au-dessus de l'actuelle Alise-Sainte-Reine.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Le siège de 52 av. J.-C.",
      "texte": "À l'été 52 av. J.-C., Vercingétorix s'y retranche. César encercle la place de deux lignes de fortifications, l'une contre les assiégés, l'autre contre l'armée gauloise de secours. Après l'échec de celle-ci, Vercingétorix se rend.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -565,8 +540,7 @@
      "titre": "Napoléon III et les fouilles",
      "texte": "De 1861 à 1865, Napoléon III fait fouiller le site pour son Histoire de Jules César. Il fait ériger en 1865 la statue de Vercingétorix par Aimé Millet. Des fouilles franco-allemandes, de 1991 à 1997, confirment la localisation.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -585,11 +559,11 @@
     "wp": {
      "label": "« Alésia », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Al%C3%A9sia"
-    },
-    "ref1": {
-     "label": "Michel Reddé, Alésia. L'archéologie face à l'imaginaire, Errance, 2003."
     }
    },
+   "bibliographie": [
+    "Michel Reddé, Alésia. L'archéologie face à l'imaginaire, Errance, 2003."
+   ],
    "regionsLien": "regions-dept-21",
    "batailles": [
     {
@@ -658,16 +632,14 @@
      "titre": "Une abbaye fondée au IXe siècle",
      "texte": "Vers 860, le comte Girart de Roussillon fonde une abbaye bénédictine, établie ensuite sur la colline de Vézelay. Au XIe siècle, elle affirme posséder les reliques de Marie-Madeleine.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "La grande église romane",
      "texte": "Les pèlerins affluent : une grande église est construite au XIIe siècle. La nef romane, aux arcs de pierres blanches et brunes alternées, et le tympan sculpté du portail central sont des chefs-d'œuvre de l'art roman.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -688,8 +660,7 @@
      "titre": "Sur le chemin de Compostelle",
      "texte": "Point de départ d'une des quatre grandes routes vers Saint-Jacques-de-Compostelle, « la basilique et la colline de Vézelay » sont inscrites au patrimoine mondial de l'UNESCO dès 1979.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -701,14 +672,12 @@
     "wp": {
      "label": "« Basilique Sainte-Marie-Madeleine de Vézelay », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Basilique_Sainte-Marie-Madeleine_de_V%C3%A9zelay"
-    },
-    "ref1": {
-     "label": "Francis Salet et Jean Adhémar, La Madeleine de Vézelay, Librairie d'Argences, 1948."
-    },
-    "ref2": {
-     "label": "UNESCO, « Basilique et colline de Vézelay », patrimoine mondial, inscription en 1979."
     }
    },
+   "bibliographie": [
+    "Francis Salet et Jean Adhémar, La Madeleine de Vézelay, Librairie d'Argences, 1948.",
+    "UNESCO, « Basilique et colline de Vézelay », patrimoine mondial, inscription en 1979."
+   ],
    "regionsLien": "regions-dept-89",
    "batailles": [],
    "personnages": [
@@ -766,8 +735,7 @@
      "titre": "La fondation de 910",
      "texte": "En 910, le duc Guillaume d'Aquitaine donne la terre de Cluny à des moines bénédictins conduits par Bernon. L'abbaye ne dépend que du pape, ni du duc ni de l'évêque.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -781,8 +749,7 @@
      "titre": "La plus grande église de la chrétienté",
      "texte": "En 1088, l'abbé Hugues lance la construction d'une immense église, Cluny III, consacrée en 1130. Longue de plus de 180 mètres, elle reste la plus grande église chrétienne jusqu'à la reconstruction de Saint-Pierre de Rome.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -808,11 +775,11 @@
     "wp": {
      "label": "« Abbaye de Cluny », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
-    },
-    "ref1": {
-     "label": "Kenneth John Conant, Cluny. Les églises et la maison du chef d'ordre, Mâcon, Protat, 1968."
     }
    },
+   "bibliographie": [
+    "Kenneth John Conant, Cluny. Les églises et la maison du chef d'ordre, Mâcon, Protat, 1968."
+   ],
    "regionsLien": "regions-dept-71",
    "batailles": [],
    "personnages": [],
@@ -861,16 +828,14 @@
      "titre": "L'incendie de 1194",
      "texte": "En 1194, un incendie détruit la cathédrale romane. Seuls la façade occidentale, avec le portail royal, et la crypte sont épargnés. La reconstruction, rapide, s'achève pour l'essentiel vers 1220.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un chef-d'œuvre gothique",
      "texte": "La nouvelle cathédrale utilise les arcs-boutants pour élever de hauts murs percés de baies. Elle conserve environ 2 600 m² de vitraux anciens, dont le célèbre bleu de Chartres, et un labyrinthe dallé.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -884,8 +849,7 @@
      "titre": "Patrimoine mondial",
      "texte": "Inscrite au patrimoine mondial de l'UNESCO en 1979, la cathédrale a été restaurée à partir de 2009 : le nettoyage de l'intérieur, qui a révélé les enduits clairs d'origine, a suscité un débat.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -897,14 +861,12 @@
     "wp": {
      "label": "« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres"
-    },
-    "ref1": {
-     "label": "Émile Mâle, Notre-Dame de Chartres, 1948 (rééd. Flammarion)."
-    },
-    "ref2": {
-     "label": "UNESCO, « Cathédrale de Chartres », patrimoine mondial, inscription en 1979."
     }
    },
+   "bibliographie": [
+    "Émile Mâle, Notre-Dame de Chartres, 1948 (rééd. Flammarion).",
+    "UNESCO, « Cathédrale de Chartres », patrimoine mondial, inscription en 1979."
+   ],
    "regionsLien": "regions-dept-28",
    "batailles": [],
    "personnages": [
@@ -969,16 +931,14 @@
      "titre": "La croisade des Albigeois",
      "texte": "Au XIIe siècle, la Cité appartient aux vicomtes Trencavel. En août 1209, l'armée de la croisade contre les Albigeois l'assiège ; le vicomte Raimond-Roger Trencavel doit se rendre. Carcassonne passe ensuite au roi de France.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Une forteresse de frontière",
      "texte": "Au XIIIe siècle, les rois de France renforcent la Cité d'une double enceinte, face au royaume d'Aragon. Elle perd son rôle militaire après le traité des Pyrénées de 1659, qui éloigne la frontière.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -992,8 +952,7 @@
      "titre": "Patrimoine mondial",
      "texte": "La Cité est inscrite au patrimoine mondial de l'UNESCO en 1997 ; en 2026, son château et ses remparts y entrent aussi avec les forteresses royales capétiennes du Languedoc. C'est l'un des monuments les plus visités de France.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -1004,14 +963,12 @@
     "wp": {
      "label": "« Cité de Carcassonne », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
-    },
-    "ref1": {
-     "label": "Jean-Pierre Panouillé, Carcassonne, le temps des sièges, CNRS Éditions / CNMHS, 1992."
-    },
-    "ref2": {
-     "label": "UNESCO, « Ville fortifiée historique de Carcassonne », patrimoine mondial, inscription en 1997."
     }
    },
+   "bibliographie": [
+    "Jean-Pierre Panouillé, Carcassonne, le temps des sièges, CNRS Éditions / CNMHS, 1992.",
+    "UNESCO, « Ville fortifiée historique de Carcassonne », patrimoine mondial, inscription en 1997."
+   ],
    "regionsLien": "regions-dept-11",
    "batailles": [],
    "personnages": [],
@@ -1058,16 +1015,14 @@
      "titre": "Le sanctuaire d'Aubert",
      "texte": "Selon la tradition, l'archange saint Michel apparaît en 708 à Aubert, évêque d'Avranches, qui fait bâtir un sanctuaire sur le mont Tombe, au milieu de la baie.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "L'abbaye bénédictine",
      "texte": "En 966, des moines bénédictins s'y installent à la demande du duc de Normandie Richard Ier. L'église abbatiale est construite au XIe siècle au sommet du rocher. Au XIIIe siècle, la « Merveille », bâtiment gothique sur trois niveaux, est élevée sur le flanc nord.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1081,16 +1036,14 @@
      "titre": "De la prison au monument",
      "texte": "De la Révolution à 1863, l'abbaye sert de prison. Classée monument historique en 1862, elle est restaurée ; la statue dorée de saint Michel, par Emmanuel Frémiet, est posée sur la flèche en 1897.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Le retour du caractère maritime",
      "texte": "Le Mont et sa baie sont inscrits au patrimoine mondial de l'UNESCO en 1979. Pour lutter contre l'ensablement, la digue-route est remplacée en 2014 par un pont-passerelle.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -1101,14 +1054,12 @@
     "wp": {
      "label": "« Le Mont-Saint-Michel », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel"
-    },
-    "ref1": {
-     "label": "Centre des monuments nationaux, abbaye du Mont-Saint-Michel (présentation historique du monument)."
-    },
-    "ref2": {
-     "label": "UNESCO, « Mont-Saint-Michel et sa baie », patrimoine mondial, inscription en 1979."
     }
    },
+   "bibliographie": [
+    "Centre des monuments nationaux, abbaye du Mont-Saint-Michel (présentation historique du monument).",
+    "UNESCO, « Mont-Saint-Michel et sa baie », patrimoine mondial, inscription en 1979."
+   ],
    "regionsLien": "regions-dept-50",
    "batailles": [],
    "personnages": [],
@@ -1183,8 +1134,7 @@
      "titre": "Patrimoine mondial",
      "texte": "La basilique est inscrite en 1998 au patrimoine mondial de l'UNESCO au titre des « chemins de Saint-Jacques-de-Compostelle en France ».",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     }
    ],
@@ -1196,11 +1146,11 @@
     "wp": {
      "label": "« Basilique Saint-Sernin de Toulouse », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Sernin_de_Toulouse"
-    },
-    "ref1": {
-     "label": "UNESCO, « Chemins de Saint-Jacques-de-Compostelle en France », patrimoine mondial, inscription en 1998."
     }
    },
+   "bibliographie": [
+    "UNESCO, « Chemins de Saint-Jacques-de-Compostelle en France », patrimoine mondial, inscription en 1998."
+   ],
    "regionsLien": "regions-dept-31",
    "batailles": [],
    "personnages": [],
@@ -1254,16 +1204,14 @@
      "titre": "Le château de François II et d'Anne",
      "texte": "À partir de 1466, le duc François II fait reconstruire le château, à la fois forteresse et palais. Sa fille Anne de Bretagne, née à Nantes en 1477, poursuit les travaux ; elle y épouse le roi Louis XII en 1499.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "La Bretagne unie à la France",
      "texte": "Après la mort d'Anne, la Bretagne passe à la Couronne : l'union de la Bretagne et de la France est scellée en 1532 par un édit de François Ier signé au château. Le château devient une résidence royale de passage et une place forte.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1288,11 +1236,11 @@
     "wp": {
      "label": "« Château des ducs de Bretagne », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_ducs_de_Bretagne"
-    },
-    "ref1": {
-     "label": "Jean Kerhervé, L'État breton aux XIVe et XVe siècles. Les ducs, l'argent et les hommes, Maloine, 1987."
     }
    },
+   "bibliographie": [
+    "Jean Kerhervé, L'État breton aux XIVe et XVe siècles. Les ducs, l'argent et les hommes, Maloine, 1987."
+   ],
    "regionsLien": "regions-dept-44",
    "batailles": [],
    "personnages": [
@@ -1356,16 +1304,14 @@
      "titre": "Une colonie génoise",
      "texte": "En 1195, la république de Gênes s'empare de Bonifacio et y installe des colons ligures. La ville, dotée de privilèges, devient la principale place forte génoise du sud de la Corse, entourée de remparts.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Les grands sièges",
      "texte": "En 1420, le roi d'Aragon Alphonse V assiège la ville pendant des mois sans la prendre ; la tradition rattache à ce siège l'escalier taillé dans la falaise dit « du roi d'Aragon ». En 1553, une flotte franco-ottomane prend la ville, rendue à Gênes en 1559.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1391,11 +1337,11 @@
     "wp": {
      "label": "« Bonifacio », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Bonifacio"
-    },
-    "ref1": {
-     "label": "Antoine-Marie Graziani, Histoire de Gênes, Fayard, 2009."
     }
    },
+   "bibliographie": [
+    "Antoine-Marie Graziani, Histoire de Gênes, Fayard, 2009."
+   ],
    "regionsLien": "regions-dept-2A",
    "batailles": [],
    "personnages": [
@@ -1448,16 +1394,14 @@
      "titre": "Le projet de François Ier",
      "texte": "En septembre 1519, quatre ans après Marignan, François Ier lance la construction d'un château de chasse au cœur de la forêt de Boulogne, près de Blois. Le chantier dure tout son règne.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un plan venu d'Italie",
      "texte": "Le donjon central, en croix grecque, est organisé autour d'un escalier à double révolution : deux volées qui s'enroulent sans se croiser. Ce dessin, original en France, est souvent rapproché des idées de Léonard de Vinci.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1478,8 +1422,7 @@
      "titre": "Patrimoine mondial",
      "texte": "Propriété de l'État depuis 1930, Chambord est entouré d'un parc d'environ 5 400 hectares clos par un mur de 32 kilomètres. Il est inscrit au patrimoine mondial de l'UNESCO en 1981, puis intégré au Val de Loire en 2000.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -1491,14 +1434,12 @@
     "wp": {
      "label": "« Château de Chambord », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
-    },
-    "ref1": {
-     "label": "Jean-Pierre Babelon, Châteaux de France au siècle de la Renaissance, Flammarion / Picard, 1989."
-    },
-    "ref2": {
-     "label": "UNESCO, « Val de Loire entre Sully-sur-Loire et Chalonnes », patrimoine mondial, inscription en 2000 (Chambord inscrit en 1981)."
     }
    },
+   "bibliographie": [
+    "Jean-Pierre Babelon, Châteaux de France au siècle de la Renaissance, Flammarion / Picard, 1989.",
+    "UNESCO, « Val de Loire entre Sully-sur-Loire et Chalonnes », patrimoine mondial, inscription en 2000 (Chambord inscrit en 1981)."
+   ],
    "regionsLien": "regions-dept-41",
    "batailles": [
     {
@@ -1563,16 +1504,14 @@
      "titre": "Un château de financier",
      "texte": "En 1513, Thomas Bohier, receveur des finances, achète le domaine. De 1513 à 1521, son épouse Katherine Briçonnet dirige la construction d'un logis Renaissance sur les piles d'un ancien moulin, au bord du Cher.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Au roi, puis à Diane",
      "texte": "En 1535, François Ier saisit le château pour régler les dettes de la famille Bohier envers la Couronne. Henri II l'offre en 1547 à Diane de Poitiers, qui fait construire un pont sur le Cher.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1593,8 +1532,7 @@
      "titre": "Un château privé ouvert au public",
      "texte": "Classé monument historique en 1840, Chenonceau appartient depuis 1913 à la famille Menier. Il fait partie du Val de Loire inscrit au patrimoine mondial de l'UNESCO en 2000.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -1606,14 +1544,12 @@
     "wp": {
      "label": "« Château de Chenonceau », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau"
-    },
-    "ref1": {
-     "label": "Jean-Pierre Babelon, Châteaux de France au siècle de la Renaissance, Flammarion / Picard, 1989."
-    },
-    "ref2": {
-     "label": "UNESCO, « Val de Loire entre Sully-sur-Loire et Chalonnes », patrimoine mondial, inscription en 2000."
     }
    },
+   "bibliographie": [
+    "Jean-Pierre Babelon, Châteaux de France au siècle de la Renaissance, Flammarion / Picard, 1989.",
+    "UNESCO, « Val de Loire entre Sully-sur-Loire et Chalonnes », patrimoine mondial, inscription en 2000."
+   ],
    "regionsLien": "regions-dept-37",
    "batailles": [],
    "personnages": [
@@ -1666,16 +1602,14 @@
      "titre": "Un château de chasse médiéval",
      "texte": "Dès le XIIe siècle, les rois capétiens chassent dans la forêt de Bière et séjournent à Fontainebleau. Louis VII y fait consacrer une chapelle en 1169 par Thomas Becket.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Le palais de François Ier",
      "texte": "À partir de 1528, François Ier reconstruit le château. Il fait venir des artistes italiens, le Rosso et le Primatice, qui décorent la galerie François Ier : c'est la naissance de l'école de Fontainebleau.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1696,8 +1630,7 @@
      "titre": "« La maison des siècles »",
      "texte": "Napoléon le qualifiait de « vraie demeure des rois, la maison des siècles ». Le palais et son parc sont inscrits au patrimoine mondial de l'UNESCO en 1981.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -1708,14 +1641,12 @@
     "wp": {
      "label": "« Château de Fontainebleau », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Fontainebleau"
-    },
-    "ref1": {
-     "label": "Jean-Pierre Babelon, Châteaux de France au siècle de la Renaissance, Flammarion / Picard, 1989."
-    },
-    "ref2": {
-     "label": "UNESCO, « Palais et parc de Fontainebleau », patrimoine mondial, inscription en 1981."
     }
    },
+   "bibliographie": [
+    "Jean-Pierre Babelon, Châteaux de France au siècle de la Renaissance, Flammarion / Picard, 1989.",
+    "UNESCO, « Palais et parc de Fontainebleau », patrimoine mondial, inscription en 1981."
+   ],
    "regionsLien": "regions-dept-77",
    "batailles": [],
    "personnages": [
@@ -1773,16 +1704,14 @@
      "titre": "Le pavillon de Louis XIII",
      "texte": "En 1623, Louis XIII fait bâtir un pavillon de chasse à Versailles, remplacé en 1631 par un petit château de brique et de pierre.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Le grand chantier de Louis XIV",
      "texte": "À partir de 1661, Louis XIV transforme le château avec l'architecte Louis Le Vau, le peintre Charles Le Brun et le jardinier André Le Nôtre. Jules Hardouin-Mansart construit ensuite la galerie des Glaces (1678-1684) et la chapelle royale, achevée en 1710.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1803,8 +1732,7 @@
      "titre": "Musée et patrimoine mondial",
      "texte": "Louis-Philippe transforme le château en musée de l'histoire de France, inauguré en 1837. Le palais et son parc sont inscrits au patrimoine mondial de l'UNESCO en 1979.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -1815,14 +1743,12 @@
     "wp": {
      "label": "« Château de Versailles », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
-    },
-    "ref1": {
-     "label": "Jean-Marie Pérouse de Montclos, Versailles, Mengès, 1991."
-    },
-    "ref2": {
-     "label": "UNESCO, « Palais et parc de Versailles », patrimoine mondial, inscription en 1979."
     }
    },
+   "bibliographie": [
+    "Jean-Marie Pérouse de Montclos, Versailles, Mengès, 1991.",
+    "UNESCO, « Palais et parc de Versailles », patrimoine mondial, inscription en 1979."
+   ],
    "regionsLien": "regions-dept-78",
    "batailles": [],
    "personnages": [
@@ -1884,16 +1810,14 @@
      "titre": "Le château du surintendant",
      "texte": "Nicolas Fouquet, surintendant des Finances de Louis XIV, fait construire de 1658 à 1661 un château près de Melun. Il réunit l'architecte Louis Le Vau, le peintre Charles Le Brun et le jardinier André Le Nôtre.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un ensemble nouveau",
      "texte": "Le château, son grand salon ovale coiffé d'un dôme et ses jardins à la française dessinés par Le Nôtre forment un ensemble d'une unité inédite.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -1925,11 +1849,11 @@
     "wp": {
      "label": "« Château de Vaux-le-Vicomte », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Vaux-le-Vicomte"
-    },
-    "ref1": {
-     "label": "Daniel Dessert, Fouquet, Fayard, 1987."
     }
    },
+   "bibliographie": [
+    "Daniel Dessert, Fouquet, Fayard, 1987."
+   ],
    "regionsLien": "regions-dept-77",
    "batailles": [],
    "personnages": [
@@ -1987,8 +1911,7 @@
      "titre": "Le vœu de Louis XV",
      "texte": "Malade à Metz en 1744, Louis XV fait le vœu de reconstruire l'église de l'abbaye Sainte-Geneviève, patronne de Paris. L'architecte Jacques-Germain Soufflot dessine un édifice néoclassique en croix grecque, surmonté d'un dôme.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2002,8 +1925,7 @@
      "titre": "Le temple des grands hommes",
      "texte": "En avril 1791, l'Assemblée constituante transforme l'église en lieu de sépulture des grands hommes. Mirabeau y entre le premier (il en sera retiré quand on découvre ses liens secrets avec le roi), puis Voltaire en juillet 1791 et Rousseau en 1794.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2028,11 +1950,11 @@
     "wp": {
      "label": "« Panthéon (Paris) », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris)"
-    },
-    "ref1": {
-     "label": "Mona Ozouf, « Le Panthéon. L'École normale des morts », dans Pierre Nora (dir.), Les Lieux de mémoire, t. I : La République, Gallimard, 1984."
     }
    },
+   "bibliographie": [
+    "Mona Ozouf, « Le Panthéon. L'École normale des morts », dans Pierre Nora (dir.), Les Lieux de mémoire, t. I : La République, Gallimard, 1984."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [],
    "personnages": [
@@ -2105,16 +2027,14 @@
      "titre": "La gloire de la Grande Armée",
      "texte": "En février 1806, au lendemain d'Austerlitz, Napoléon décide d'élever un arc de triomphe à la gloire de ses armées. L'architecte Jean-François Chalgrin le place au sommet de la colline de l'Étoile ; la première pierre est posée le 15 août 1806.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un chantier de trente ans",
      "texte": "Les travaux s'arrêtent à la chute de l'Empire. Louis-Philippe les fait reprendre et inaugure l'arc le 29 juillet 1836. Haut d'environ 50 mètres, il est orné de hauts-reliefs, dont Le Départ des volontaires de 1792 de François Rude, dit « La Marseillaise ».",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2146,11 +2066,11 @@
     "wp": {
      "label": "« Arc de triomphe de l'Étoile », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l%27%C3%89toile"
-    },
-    "ref1": {
-     "label": "Isabelle Rouge-Ducos, L'Arc de triomphe de l'Étoile. Panthéon de la France guerrière, Faton, 2008."
     }
    },
+   "bibliographie": [
+    "Isabelle Rouge-Ducos, L'Arc de triomphe de l'Étoile. Panthéon de la France guerrière, Faton, 2008."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [
     {
@@ -2210,16 +2130,14 @@
      "titre": "Une tour pour l'Exposition",
      "texte": "Pour l'Exposition universelle de 1889, centenaire de la Révolution, les ingénieurs Maurice Koechlin et Émile Nouguier, de l'entreprise de Gustave Eiffel, imaginent une tour de 300 mètres. L'architecte Stephen Sauvestre en dessine l'habillage.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un chantier record",
      "texte": "Les travaux durent de janvier 1887 à mars 1889. Environ 18 000 pièces de fer, assemblées par 2,5 millions de rivets, sont montées sur le Champ-de-Mars.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2240,8 +2158,7 @@
      "titre": "Le symbole de Paris",
      "texte": "Classée monument historique en 1964, la tour fait partie des « rives de la Seine » inscrites au patrimoine mondial de l'UNESCO en 1991. C'est l'un des monuments payants les plus visités du monde.",
      "sources": [
-      "wp",
-      "ref2"
+      "wp"
      ]
     }
    ],
@@ -2252,14 +2169,12 @@
     "wp": {
      "label": "« Tour Eiffel », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
-    },
-    "ref1": {
-     "label": "Bertrand Lemoine, La Tour de 300 mètres, Taschen, 2006."
-    },
-    "ref2": {
-     "label": "UNESCO, « Paris, rives de la Seine », patrimoine mondial, inscription en 1991."
     }
    },
+   "bibliographie": [
+    "Bertrand Lemoine, La Tour de 300 mètres, Taschen, 2006.",
+    "UNESCO, « Paris, rives de la Seine », patrimoine mondial, inscription en 1991."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [],
    "personnages": [],
@@ -2301,16 +2216,14 @@
      "titre": "Un opéra pour le Second Empire",
      "texte": "Après l'attentat d'Orsini contre Napoléon III devant l'ancien opéra, en janvier 1858, l'empereur décide de construire une nouvelle salle, dans le Paris remodelé par Haussmann.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Le concours de Charles Garnier",
      "texte": "En 1861, un jeune architecte, Charles Garnier, remporte le concours. La première pierre est posée en 1862. Le chantier est retardé par une nappe d'eau souterraine, contenue dans une cuve, puis interrompu par la guerre de 1870 ; il reprend après l'incendie de l'ancien opéra Le Peletier, en 1873.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2342,11 +2255,11 @@
     "wp": {
      "label": "« Opéra Garnier », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier"
-    },
-    "ref1": {
-     "label": "Gérard Fontaine, Le Palais Garnier, Éditions du Patrimoine, 2000."
     }
    },
+   "bibliographie": [
+    "Gérard Fontaine, Le Palais Garnier, Éditions du Patrimoine, 2000."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [],
    "personnages": [
@@ -2394,8 +2307,7 @@
      "titre": "Le vœu national",
      "texte": "Après la défaite de 1870 contre la Prusse, deux catholiques, Alexandre Legentil et Hubert Rohault de Fleury, font le vœu d'élever une église consacrée au Sacré-Cœur, en signe de pénitence nationale.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2416,8 +2328,7 @@
      "titre": "Une basilique discutée",
      "texte": "Montmartre est aussi le lieu où éclate la Commune, le 18 mars 1871. Pour une partie de la gauche, l'église symbolise la revanche de l'ordre moral sur la Commune ; ses défenseurs y voient d'abord un sanctuaire.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2435,11 +2346,11 @@
     "wp": {
      "label": "« Basilique du Sacré-Cœur de Montmartre », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre"
-    },
-    "ref1": {
-     "label": "François Loyer, « Le Sacré-Cœur de Montmartre », dans Pierre Nora (dir.), Les Lieux de mémoire, t. III : Les France, Gallimard, 1992."
     }
    },
+   "bibliographie": [
+    "François Loyer, « Le Sacré-Cœur de Montmartre », dans Pierre Nora (dir.), Les Lieux de mémoire, t. III : Les France, Gallimard, 1992."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [],
    "personnages": [],
@@ -2481,16 +2392,14 @@
      "titre": "Un industriel du poêle",
      "texte": "Jean-Baptiste André Godin, ouvrier serrurier devenu industriel, fabrique des poêles en fonte. En 1846, il installe son usine à Guise, dans l'Aisne. Il est influencé par les idées de Charles Fourier.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Le Palais social",
      "texte": "À partir de 1859, Godin fait construire en face de l'usine un « Palais social » : des logements autour de cours couvertes de verrières, avec eau courante, éclairage et vide-ordures, rares à l'époque.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2504,8 +2413,7 @@
      "titre": "L'association coopérative",
      "texte": "En 1880, Godin transforme l'entreprise en association coopérative du capital et du travail : les ouvriers deviennent peu à peu propriétaires. La coopérative dure jusqu'en 1968.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2523,11 +2431,11 @@
     "wp": {
      "label": "« Familistère de Guise », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Familist%C3%A8re_de_Guise"
-    },
-    "ref1": {
-     "label": "Thierry Paquot et Marc Bédarida (dir.), Habiter l'utopie. Le Familistère Godin à Guise, Éditions de La Villette, 1982 (rééd. 2004)."
     }
    },
+   "bibliographie": [
+    "Thierry Paquot et Marc Bédarida (dir.), Habiter l'utopie. Le Familistère Godin à Guise, Éditions de La Villette, 1982 (rééd. 2004)."
+   ],
    "regionsLien": "regions-dept-02",
    "batailles": [],
    "personnages": [],
@@ -2569,8 +2477,7 @@
      "titre": "La bataille de 1916",
      "texte": "Du 21 février au 19 décembre 1916, les armées allemande et française s'affrontent autour de Verdun. La bataille fait plus de 300 000 morts et disparus, et environ 700 000 victimes au total.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2609,11 +2516,11 @@
     "wp": {
      "label": "« Mémorial de Verdun », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_Verdun"
-    },
-    "ref1": {
-     "label": "Antoine Prost et Gerd Krumeich, Verdun 1916. Une histoire franco-allemande de la bataille, Tallandier, 2015."
     }
    },
+   "bibliographie": [
+    "Antoine Prost et Gerd Krumeich, Verdun 1916. Une histoire franco-allemande de la bataille, Tallandier, 2015."
+   ],
    "regionsLien": "regions-dept-55",
    "batailles": [
     {
@@ -2678,8 +2585,7 @@
      "titre": "Des archives dans la clandestinité",
      "texte": "En 1943, à Grenoble, Isaac Schneersohn fonde clandestinement le Centre de documentation juive contemporaine (CDJC) pour rassembler les preuves de la persécution des Juifs.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2718,11 +2624,11 @@
     "wp": {
      "label": "« Mémorial de la Shoah », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_la_Shoah"
-    },
-    "ref1": {
-     "label": "Serge Klarsfeld, Le Mémorial de la déportation des Juifs de France, Beate et Serge Klarsfeld, 1978."
     }
    },
+   "bibliographie": [
+    "Serge Klarsfeld, Le Mémorial de la déportation des Juifs de France, Beate et Serge Klarsfeld, 1978."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [],
    "personnages": [
@@ -2777,16 +2683,14 @@
      "titre": "Cinq plages",
      "texte": "Le 6 juin 1944, l'opération Overlord lance environ 150 000 soldats alliés sur cinq plages de Normandie : Utah et Omaha pour les Américains, Gold et Sword pour les Britanniques, Juno pour les Canadiens.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "« Omaha la sanglante »",
      "texte": "À Omaha, les falaises, les défenses allemandes intactes et la mer agitée transforment le débarquement en carnage. Les Américains y perdent plusieurs milliers d'hommes, tués, blessés ou disparus, avant de prendre pied le soir.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2818,11 +2722,11 @@
     "wp": {
      "label": "« Omaha Beach », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Omaha_Beach"
-    },
-    "ref1": {
-     "label": "Olivier Wieviorka, Histoire du débarquement en Normandie, Seuil, 2007."
     }
    },
+   "bibliographie": [
+    "Olivier Wieviorka, Histoire du débarquement en Normandie, Seuil, 2007."
+   ],
    "regionsLien": "regions-dept-14",
    "batailles": [
     {
@@ -2877,16 +2781,14 @@
      "titre": "Le projet d'un président",
      "texte": "En 1969, le président Georges Pompidou décide de créer au cœur de Paris, sur le plateau Beaubourg, un centre consacré à l'art moderne et contemporain, avec une grande bibliothèque publique.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
      "titre": "Un concours international",
      "texte": "En 1971, le jury retient le projet de deux jeunes architectes, l'Italien Renzo Piano et le Britannique Richard Rogers, avec Gianfranco Franchini. Tuyaux, escaliers et structure sont placés à l'extérieur, peints de couleurs vives.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -2918,11 +2820,11 @@
     "wp": {
      "label": "« Centre national d'art et de culture Georges-Pompidou », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Centre_national_d%27art_et_de_culture_Georges-Pompidou"
-    },
-    "ref1": {
-     "label": "Bernadette Dufrêne (dir.), Centre Pompidou. Trente ans d'histoire, Éditions du Centre Pompidou, 2007."
     }
    },
+   "bibliographie": [
+    "Bernadette Dufrêne (dir.), Centre Pompidou. Trente ans d'histoire, Éditions du Centre Pompidou, 2007."
+   ],
    "regionsLien": "regions-dept-75",
    "batailles": [],
    "personnages": [],
@@ -2964,8 +2866,7 @@
      "titre": "L'héritier des Arts et traditions populaires",
      "texte": "Le MuCEM reprend les collections du musée national des Arts et Traditions populaires, fondé à Paris par Georges Henri Rivière, et les ouvre à toute la Méditerranée. C'est le premier musée national installé en région.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -3004,11 +2905,11 @@
     "wp": {
      "label": "« Musée des civilisations de l'Europe et de la Méditerranée », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e"
-    },
-    "ref1": {
-     "label": "Ministère de la Culture, présentation du MuCEM, musée national (service à compétence nationale)."
     }
    },
+   "bibliographie": [
+    "Ministère de la Culture, présentation du MuCEM, musée national (service à compétence nationale)."
+   ],
    "regionsLien": "regions-dept-13",
    "batailles": [],
    "personnages": [],
@@ -3047,8 +2948,7 @@
      "titre": "Une mémoire reconnue par la loi",
      "texte": "La loi Taubira du 21 mai 2001 reconnaît la traite négrière et l'esclavage comme crimes contre l'humanité. Depuis 2006, le 10 mai est la journée nationale des mémoires de la traite, de l'esclavage et de leurs abolitions.",
      "sources": [
-      "wp",
-      "ref1"
+      "wp"
      ]
     },
     {
@@ -3087,11 +2987,11 @@
     "wp": {
      "label": "« Mémorial ACTe », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_ACTe"
-    },
-    "ref1": {
-     "label": "Loi n° 2001-434 du 21 mai 2001 tendant à la reconnaissance de la traite et de l'esclavage en tant que crime contre l'humanité (loi Taubira)."
     }
    },
+   "bibliographie": [
+    "Loi n° 2001-434 du 21 mai 2001 tendant à la reconnaissance de la traite et de l'esclavage en tant que crime contre l'humanité (loi Taubira)."
+   ],
    "regionsLien": "region-gp",
    "batailles": [],
    "personnages": [],

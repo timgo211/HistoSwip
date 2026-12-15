@@ -107,12 +107,70 @@ Règle appliquée : une carte ne change de source que si la nouvelle page contie
 > - **Remplacements à la limite, re-vérifiés à la demande de Tim (14/12)** : rel-3, rel-q2, fra-q2 et emp-q1 sont remis sur Wikipédia. Relecture mot pour mot : Larousse ne date pas l'attentat contre Henri IV (seulement « Le 14 mai, Henri IV décide d'aller rendre visite à Sully ») et n'écrit pas « Paris » ; la notice Carolingiens n'écrit pas « petits-fils de Charlemagne » ; la notice Napoléon Ier ne dit pas que Pie VII « se déplace à Paris ».
 > - **Langue** : la décision de l'Unesco (pre-q1) est citée dans sa version anglaise, la seule lue ; le libellé le précise.
 
+### V3.1b-suite — Bibliographie, divergences des Personnages, Lieux de mémoire (cache `histoswip-v26`)
+
+| Onglet | Analysés | Source remplacée | Restés sur Wikipédia |
+|---|---:|---:|---:|
+| Lieux de mémoire (fiches) | 31 | 0 | 31 |
+| Régions | non touchées (V3.1c) | — | — |
+
+- **A. « Pour aller plus loin »** : les ouvrages non consultés (`refN`) des 31 fiches Personnages et des 31 fiches Lieux ne sont plus des sources d'étape. Ils s'affichent dans un bloc séparé, « Pour aller plus loin (bibliographie indicative, non consultée) », après le bloc « Sources », qui ne liste que les pages lues. Aucune étape n'a perdu sa source : chacune garde au moins une page consultée (le générateur le vérifie).
+- **C. Lieux** : chaque fiche comparée paragraphe par paragraphe à la page officielle du lieu (gestionnaire, CMN, musée, UNESCO, POP) ou à une notice Larousse ou Universalis. Aucune page ne couvre une fiche entière : les 31 fiches restent sur Wikipédia. 8 étapes sont couvertes dans des fiches restées (liste dans SOURCES.md, « Bilan du lot V3.1b-suite ») ; une bascule étape par étape n'a pas été faite.
+
+#### B. Les 18 divergences Larousse ≠ fiche (méthode de Tim : corriger seulement si 2 sources indépendantes confirment Larousse)
+
+Résultat : **0 corrigée**, **14 maintenues** (fiche confirmée par une source indépendante, ou Larousse seule à diverger), **4 non tranchées** (sources partagées). Aucun texte modifié.
+
+| Fiche | Verdict | Justification |
+|---|---|---|
+| L'homme de Cro-Magnon | maintenue | Wikipédia (gravettien, 27 680 ± 270 ans BP pour Cro-Magnon 1) s'appuie en note sur D. Henry-Gambier, Bulletins et Mémoires de la Société d'Anthropologie de Paris, 2002 ; Larousse seule dit « aurignacien ». Article de 2002 non lu (OpenEdition refuse la lecture automatique). |
+| Vercingétorix | non tranchée | Naissance : « vers 72 » pour Larousse et Universalis (« VERCINGÉTORIX (env. 72-46 av. J.-C.) », « Né vers ~ 72 ») ; « vers 82 » pour Wikipédia (date « retenue par convention », naissance « autour de -80 » d'après Goudineau) et World History Encyclopedia (« 82-46 av. J.-C. »). Date estimée, déjà signalée sur la fiche. Gergovie au printemps : Universalis (« au printemps de 52 avant J.-C. ») confirme la fiche. Six ans de captivité : Larousse seule diverge. |
+| Clovis Ier | maintenue | Universalis : « CLOVIS Ier (466 env.-511) » ; Wikipédia : « né vers 466 ». « Coutume germanique » (Larousse) et « coutume franque » (fiche) ne se contredisent pas : les Francs sont un peuple germanique. |
+| Aliénor d'Aquitaine | non tranchée | Wikipédia elle-même donne « le 31 mars ou le 1er avril 1204 » : les deux dates sont citables (avis de Tim). « Seize ans » (Larousse) et « une quinzaine d'années » (fiche) : Larousse seule. |
+| Philippe Auguste | maintenue | Larousse seule donne « Paris 1165 » ; Universalis ne donne pas le lieu. Fiche gardée (règle : une seule source divergente). |
+| Saint Louis | maintenue | Traité de Paris : Larousse donne « 28 mai 1258, ratifié en décembre 1259 », compatible avec « traité de Paris (1259) ». « Peste » (Larousse) ne contredit pas « maladie » ; la fiche signale déjà l'incertitude (dysenterie ou typhus). |
+| Jeanne d'Arc | maintenue | Le rôle militaire exact est déjà signalé comme discuté sur la fiche. Capture : Jean de Luxembourg, du camp bourguignon, la livre ensuite aux Anglais, ce que dit la fiche. |
+| François Ier | maintenue | La notice Larousse « ordonnance de Villers-Cotterêts » (citée en V3.1) dit « français imposé dans les actes judiciaires », comme la fiche ; la notice François Ier dit « actes officiels ». |
+| Jacques Cartier | maintenue | Dictionnaire biographique du Canada (Marcel Trudel), biographi.ca : « the gold ore was nothing but iron pyrites, and the diamonds were quartz » ; « an infusion made from annedda (white cedar) ». Le « cèdre blanc » de Larousse est l'annedda de la fiche. Le mica de Larousse : Larousse seule. |
+| Richelieu | maintenue | Larousse seule (Luçon « de 1608 à 1623 », Dupes « 10 novembre 1630 ») ; Universalis refuse la lecture automatique (robots). À revoir en V3.3 avec une seconde source. |
+| Louis XIV | maintenue | Décision de Tim (V3.1) ; Larousse elle-même donne la naissance (5 septembre 1638) et le début du règne (14 mai 1643), soit quatre ans. |
+| Olympe de Gouges | maintenue | Assemblée nationale (plaquette Olympe de Gouges) : « 14 septembre 1791 : publication de sa brochure « Les Droits de la femme » » ; « 7 mai 1748 : naissance de Marie Gouze à Montauban » ; Wikipédia concorde. Larousse (1792 ; 1748 ou 1755) seule. |
+| Robespierre | maintenue | Larousse seule (« par son grand-père maternel »). |
+| Napoléon Bonaparte | non tranchée | Larousse : « sacré par le pape Pie VII à Notre-Dame » ; Fondation Napoléon : le couple « est conduit devant l'autel pour recevoir les onctions » puis Napoléon « se saisit de la couronne […] et la pose sur sa tête ». La formule de la fiche « il se sacre empereur » mêle sacre (onction par le pape) et couronnement : reformulation à étudier en V3.3. |
+| Victor Hugo | maintenue | Universalis : « À la mi-mars 1831, lorsque paraît […] Notre-Dame de Paris, 1482 » ; Wikipédia concorde. Larousse (« 1831-1832 ») seule. |
+| Louis Pasteur | maintenue | Universalis : « l'expérience publique de vaccination anticharbonneuse menée en 1881 par Pasteur à Pouilly-le-Fort » (moutons) ; Yale Journal of Biology and Medicine, « Summary report of the experiments conducted at Pouilly-le-Fort […] 1881 ». Larousse (1882) seule. |
+| Jean Moulin | maintenue | J.-L. Panicacci, « La Galerie Romanin », Études héraultaises, 2001 : « des œuvres signées Romanin » (le pseudonyme et la galerie existent tous deux) ; Wikipédia concorde. Parachutage : Larousse seule (« le 1er janvier »). |
+| François Mitterrand | non tranchée | Wikipédia : « onze fois ministre sous la IVe République » ; Larousse : « Nommé dix fois ministre » ; Universalis : « Plusieurs fois ministre » ; Élysée : liste partielle. Aucune seconde source ne départage. |
+
+#### V3.3 — Divergences non tranchées
+
+> ⚠️ À TRANCHER (V3.3) : textes inchangés ; une correction demande 2 sources indépendantes.
+> - **Vercingétorix** (Personnages) : Naissance : « vers 72 » pour Larousse et Universalis (« VERCINGÉTORIX (env. 72-46 av. J.-C.) », « Né vers ~ 72 ») ; « vers 82 » pour Wikipédia (date « retenue par convention », naissance « autour de -80 » d'après Goudineau) et World History Encyclopedia (« 82-46 av. J.-C. »). Date estimée, déjà signalée sur la fiche. Gergovie au printemps : Universalis (« au printemps de 52 avant J.-C. ») confirme la fiche. Six ans de captivité : Larousse seule diverge.
+> - **Aliénor d'Aquitaine** (Personnages) : Wikipédia elle-même donne « le 31 mars ou le 1er avril 1204 » : les deux dates sont citables (avis de Tim). « Seize ans » (Larousse) et « une quinzaine d'années » (fiche) : Larousse seule.
+> - **Napoléon Bonaparte** (Personnages) : Larousse : « sacré par le pape Pie VII à Notre-Dame » ; Fondation Napoléon : le couple « est conduit devant l'autel pour recevoir les onctions » puis Napoléon « se saisit de la couronne […] et la pose sur sa tête ». La formule de la fiche « il se sacre empereur » mêle sacre (onction par le pape) et couronnement : reformulation à étudier en V3.3.
+> - **François Mitterrand** (Personnages) : Wikipédia : « onze fois ministre sous la IVe République » ; Larousse : « Nommé dix fois ministre » ; Universalis : « Plusieurs fois ministre » ; Élysée : liste partielle. Aucune seconde source ne départage.
+> - **Mémorial ACTe** (Lieux) : Architectes : « Pascal Berthelot, Mickaël Marton et Jean-Michel Mocka-Célestine » (fiche) ; « Pascal Berthelot, Atelier Doré-Marton, Atelier Marc Mimram » (service éducatif du Mémorial ACTe). Façade : « fragments de quartz » (fiche) ; « boîtes de granit noir » (même page).
+> - **Mémorial de Verdun** (Lieux) : Initiative : « À l'initiative de l'écrivain Maurice Genevoix » (fiche) ; fédération « Ceux de Verdun » et Gustave Durassié, Genevoix à partir de 1959 (site du Mémorial).
+> - **Mémorial de la Shoah** (Lieux) : 1956 : « Mémorial du martyr juif inconnu » (fiche) ; « Inauguration du Tombeau du martyr juif inconnu », le nom de Mémorial venant ensuite (dossier institutionnel du Mémorial).
+> - **Familistère de Guise** (Lieux) : Achèvement : « L'ensemble est achevé en 1884 » (fiche) ; Palais social construit de 1859 à 1879 (Inventaire général) ; à vérifier pour l'ensemble (écoles, théâtre, piscine).
+> - **Mont-Saint-Michel** (Lieux) : Apparition à Aubert : 708 (fiche, « selon la tradition ») ; 710 (Larousse).
+> - **Basilique Saint-Sernin de Toulouse** (Lieux) : Début du chantier roman : « Vers 1080 » (fiche) ; « projetés ou avaient commencé dès 1070 » (Universalis).
+> - **Opéra Garnier** (Lieux) : Reprise du chantier : « il reprend après l'incendie de l'ancien opéra Le Peletier, en 1873 » (fiche) ; reprise en 1872, avant l'incendie d'octobre 1873, qui accélère les travaux (Opéra national de Paris).
+> - **Château de Chambord** (Lieux) : Achèvement : « Louis XIV fait achever les travaux » (fiche) ; construction terminée sous Henri II (Universalis).
+> - **Château de Chenonceau** (Lieux) : Thomas Bohier : « receveur des finances » (fiche) ; « Contrôleur général des Finances » (guide officiel).
+> - **Château de Fontainebleau** (Lieux) : Durée : « pendant sept siècles, de Louis VII à Napoléon III » (fiche) ; « more than eight centuries », « 900 years » (site du château, qui compte depuis les premiers séjours royaux).
+> - **MuCEM** (Lieux) : Bâtiment : « cube de verre enveloppé d'une résille de béton fibré » (fiche) ; « cube minéral » enserré d'une « fine résille de béton » (plaquette du Mucem).
+> - **Théâtre antique de Lyon (Fourvière)** (Lieux) : « entièrement dégagé et restauré à partir de 1933 » (fiche) ; « partially rebuilt during the first half of the twentieth century » (Lugdunum).
+> - **Basilique du Sacré-Cœur** (Lieux) : « La première pierre est posée en 1875 » (fiche) ; « Commencée en 1876 » (diocèse de Paris) ; pose de la pierre et début des travaux peuvent différer.
+> - **Cathédrale de Chartres** (Lieux) : Vitraux : « environ 2 600 m² » (fiche) ; « une surface de plus de 2000 m² » pour 172 vitraux (Larousse) : compatible, chiffre à sourcer.
+
+
 ### V3.1b — Sources académiques des Personnages (cache `histoswip-v25`)
 
 | Onglet | Analysés | Source remplacée | Restés sur Wikipédia |
 |---|---:|---:|---:|
 | Personnages (fiches) | 31 | 1 (Simone Veil) | 30 |
-| Lieux de mémoire | reportés en V3.1b-suite | — | — |
+| Lieux de mémoire | traités en V3.1b-suite (ci-dessus) | — | — |
 | Régions | non touchées (V3.1c) | — | — |
 
 Règle appliquée : une fiche ne change de source que si la nouvelle page contient tous ses faits (résumé et chaque étape). 31 notices Larousse lues paragraphe par paragraphe, plus 6 pages institutionnelles pour les fiches contemporaines (Élysée ×2, Assemblée nationale, info.gouv.fr, ministère de la Culture, musée de la Libération de Paris). Seule la fiche Simone Veil est couverte en entier (info.gouv.fr pour le résumé et les étapes 1 à 4, Assemblée nationale pour l'étape 5). Dans les 30 autres fiches, 9 étapes sont couvertes par Larousse (Charlemagne 2 et 3, Aliénor 2, Saint Louis 1, Richelieu 2, Louis XIV 5, Napoléon 5, Victor Hugo 4, Napoléon III 2) ; ces fiches restent sur Wikipédia, conformément à la règle de la fiche entière. Détail et passages : `tools/sources/personnages-lieux-v31b.mjs` et `SOURCES.md`, « Bilan du lot V3.1b ».
@@ -139,7 +197,7 @@ Règle appliquée : une fiche ne change de source que si la nouvelle page contie
 >   - **François Mitterrand** : Larousse : « Nommé dix fois ministre » (fiche : onze fois).
 > - **Ouvrages de référence non lus** : chaque fiche Personnages cite, à côté de Wikipédia, un ouvrage (`ref1`, ex. « Christian Goudineau, Le Dossier Vercingétorix ») qui n'a pas été lu pour rédiger la fiche. C'est contraire à la consigne « ne jamais citer un ouvrage que tu n'as pas lu ». Rien n'a été retiré dans ce lot (hors périmètre) : à décider (retrait, ou mention « lecture complémentaire »). Les fiches Lieux citent aussi des références sans URL (à examiner en V3.1b-suite).
 > - **Étapes couvertes dans des fiches restées sur Wikipédia** : 9 (liste ci-dessus). Une bascule étape par étape est possible si Tim l'accepte ; elle n'a pas été faite.
-> - **Lieux de mémoire** : non analysés dans cette PR (consigne : limiter aux Personnages si besoin), reportés en V3.1b-suite.
+> - **Lieux de mémoire** : non analysés dans cette PR, traités en V3.1b-suite (ci-dessus). Les ouvrages de référence non lus sont affichés depuis la V3.1b-suite sous « Pour aller plus loin », séparés des sources ; les 18 divergences ont reçu un verdict (section V3.1b-suite).
 
 ## Scores par section
 
@@ -383,6 +441,30 @@ Pas de fuite : le tas et le DOM se stabilisent après le premier tour.
 Seules les rangées de filtres débordent, à toutes les largeurs : elles défilent horizontalement par conception (mineur n° 13).
 
 ## D. Liens et sources
+
+### Mise à jour V3.1b-suite (14/12/2026, cache `histoswip-v26`) : Lieux de mémoire
+
+**692 URL uniques** (661 après V3.1b) : 31 nouvelles pages consultées pour les Lieux (listées dans `SOURCES.md`, « Pages lues »), aucune devenue source de fiche. Toutes ont été ouvertes et lues le 14/12/2026 avec l'outil de lecture web ; elles sont « non testables » par requête directe (proxy de l'environnement : 32 refus sur 32).
+
+| Domaine (nouveaux liens) | Liens |
+|---|---:|
+| www.universalis.fr | 4 (dont 1 déjà présent) |
+| www.monuments-nationaux.fr (CMN) | 2 |
+| www.larousse.fr | 2 |
+| POP et ministère de la Culture (pop, www.pop, www.culture, archeologie, histoiredesarts) | 5 |
+| Gestionnaires et musées (Pont du Gard, Lugdunum, Chenonceau, Fontainebleau, Versailles, Vaux-le-Vicomte, tour Eiffel, Opéra de Paris, Mémorial de Verdun, Mémorial de la Shoah ×2, Centre Pompidou, Mucem) | 13 |
+| Autres (UNESCO, Fondation Napoléon, ABMC, diocèse de Paris, académie de Guadeloupe, visit-corsica) | 6 |
+
+**Sources inaccessibles ou inutilisables (V3.1b-suite)** :
+
+| Source | Problème | Remplacement |
+|---|---|---|
+| archeologie.culture.gouv.fr (Lascaux) | contenu chargé en JavaScript, aucun texte lisible | aucun : fiche sur Wikipédia |
+| histoiredesarts.culture.gouv.fr (château des ducs de Bretagne) | page de ressources sans texte historique | aucun |
+| toureiffel.paris | page d'histoire sans dates ni chiffres | aucun |
+| Universalis (Alésia, Chambord, Cluny, Saint-Sernin) | introduction seule en accès libre | aucun |
+| OpenEdition (article de 2002 sur Cro-Magnon) | page anti-robots (Anubis) | note de Wikipédia, non comptée comme source |
+| Universalis (Richelieu) | lecture automatique refusée (robots.txt) | aucune |
 
 ### Mise à jour V3.1b (14/12/2026, cache `histoswip-v25`) : Personnages
 
