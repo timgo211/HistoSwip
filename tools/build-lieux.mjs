@@ -25,6 +25,7 @@ import photos from "./lieux/photos.mjs";
 import legendes from "./lieux/legendes.mjs";
 import * as v31bs from "./sources/lieux-v31b-suite.mjs";
 import * as v33s from "./sources/divergences-v33-suite.mjs";
+import * as v43 from "./sources/divergences-v43.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -119,13 +120,15 @@ const out = fiches.map((l, order) => {
   });
   // Lot V3.3-suite : étapes corrigées (tools/sources/divergences-v33-suite.mjs). Le texte doit
   // être exactement le texte corrigé ; les sources qui le confirment s'ajoutent à l'étape.
-  for (const c of v33s.corrections.filter((x) => x.ou === `lieux:${l.id}`)) {
+  // Lot V4.3 : même mécanisme (tools/sources/divergences-v43.mjs).
+  const corrSources = { ...v33s.sources, ...v43.sources };
+  for (const c of [...v33s.corrections, ...v43.corrections].filter((x) => x.ou === `lieux:${l.id}`)) {
     const m = c.champ.match(/^etapes\[(\d+)\]\.(titre|texte)$/);
     const e = m && etapes[Number(m[1])];
-    if (!e || e[m[2]] !== c.apres) { fail(l.id, `V3.3-suite : ${c.champ} différent du texte corrigé`); continue; }
+    if (!e || e[m[2]] !== c.apres) { fail(l.id, `${c.decision} : ${c.champ} différent du texte corrigé`); continue; }
     c.sourcesAjoutees.forEach((k) => {
-      if (!v33s.sources[k]) fail(l.id, `V3.3-suite : source inconnue ${k}`);
-      sources[k] = { ...v33s.sources[k] };
+      if (!corrSources[k]) fail(l.id, `${c.decision} : source inconnue ${k}`);
+      sources[k] = { ...corrSources[k] };
       if (!e.sources.includes(k)) e.sources = [...e.sources, k];
     });
   }

@@ -10,6 +10,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import * as v33 from "./sources/divergences-v33.mjs";
 import * as v33s from "./sources/divergences-v33-suite.mjs";
+import * as v43 from "./sources/divergences-v43.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ref = process.argv[2] || "origin/main";
@@ -24,8 +25,8 @@ function flat(x, p = "", out = {}) {
   return out;
 }
 
-const allowed = new Map([...v33.corrections, ...v33s.corrections].map((c) => [c.avant, c]));
-const decided = new Map([...v33.decisions, ...v33s.decisions].map((d) => [d.id, d]));
+const allowed = new Map([...v33.corrections, ...v33s.corrections, ...v43.corrections].map((c) => [c.avant, c]));
+const decided = new Map([...v33.decisions, ...v33s.decisions, ...v43.decisions].map((d) => [d.id, d]));
 const changes = [], errors = [];
 for (const f of FILES) {
   const before = flat(JSON.parse(execFileSync("git", ["show", `${ref}:${f}`], { cwd: root, encoding: "utf8", maxBuffer: 64 << 20 })));
