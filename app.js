@@ -66,7 +66,7 @@
   }
 
   /* ---------- Navigation entre écrans ---------- */
-  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen", "lieux-screen", "lieu-screen", "defi-screen"];
+  const screens = ["home", "feed-screen", "end-screen", "sources-screen", "settings-screen", "map-screen", "regions-screen", "region-screen", "battles-screen", "battle-screen", "frise-screen", "personnages-screen", "personnage-screen", "lieux-screen", "lieu-screen", "defi-screen", "hasard-screen"];
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
   const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise", "personnages-screen": "home", "personnage-screen": "home", "lieux-screen": "home", "lieu-screen": "home" };
   // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
@@ -503,6 +503,8 @@
     if (CLOSE_OF[visible]) { $(CLOSE_OF[visible]).click(); return done(); }
     // Défi (V3.2) : confirmation avant de quitter une partie en cours, ou fermeture de la confirmation
     if (visible === "defi-screen") { window.HistoDefi.escape(); return done(); }
+    // Au hasard (V4.1) : retour à l'Accueil
+    if (visible === "hasard-screen") { window.HistoHasard.escape(); return done(); }
   });
 
   // Rangées de filtres (V2.3) : « has-more » tant qu'il reste du contenu caché à droite.
@@ -632,6 +634,17 @@
     openLien: (lien, back) => openLien(lien, back),
     credit: (xp, streak) => { state.xp += xp; if (streak) touchStreak(); save(); },
     streak: () => currentStreak(),
+  });
+
+  /* ---------- Mode « Au hasard » (logique dans hasard.js), depuis le bouton de l'Accueil ---------- */
+  // Même XP et même série que le reste de l'app : credit() ajoute l'XP et compte la journée.
+  window.HistoHasard.init({
+    show,
+    goHome,
+    chapters: () => CHAPTERS,
+    sources: () => SOURCES,
+    openLien: (lien, back) => openLien(lien, back),
+    credit: (xp, streak) => { state.xp += xp; if (streak) touchStreak(); save(); },
   });
 
   /* ---------- Onglet Carte (logique dans map.js) ---------- */

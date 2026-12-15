@@ -85,6 +85,25 @@ Suites de tests après V2.2 : qa, batailles (212), theme-audio (137), personnage
 > - **CSP** : `style-src` garde `'unsafe-inline'`, nécessaire aux attributs `style` posés par les modules JavaScript (barres de progression des Régions, positions sur la frise, animations des batailles). Les scripts n'acceptent que `'self'`. Une CSP en `<meta>` ne couvre pas `frame-ancestors` (en-tête HTTP impossible sur GitHub Pages).
 > - **Redirections** : seuls les liens et les libellés de source changent. Le texte des cartes garde les anciens noms quand ils sont historiques (ex. « Seine-Inférieure » dans un quiz).
 
+### V4.1 — Mode Au hasard (cache `histoswip-v30`)
+
+Nouveau mode, sans contenu nouveau : un flux sans fin tiré dans les 1 075 éléments de l'app (128 cartes Accueil, 865 cartes Régions, 31 Personnages, 31 Lieux, 20 Batailles). Mesures du 15/12/2026 :
+
+| Contrôle | Résultat |
+|---|---|
+| Suites de tests | 11 sur 11 vertes, dont la nouvelle `tests/hasard.js` (107 contrôles) |
+| axe-core | 0 violation sur 42 écrans (40 + 2 états du mode : carte, quiz répondu) × 2 thèmes ; 788/788 noms accessibles commencent par le texte visible ; `tests/hasard.js` passe aussi axe sur l'Accueil, une carte et un quiz répondu, en clair et en sombre |
+| Lighthouse 13 mobile (3 passages) | Performance 98, Accessibilité 96 (logo seul), Bonnes pratiques 100, SEO 100, CLS 0,0004 à chaque passage. `main` mesuré dans les mêmes conditions : 99 / 96 / 100 / 100, LCP 1,65 s contre 1,80 s (une feuille de style et un script de plus) |
+| Pool | 1 075 éléments, 5 sources, textes identiques aux fichiers de données (contrôle élément par élément) |
+| Mélange | un tour = chaque élément une fois ; 364 changements de source sur 1 074 (≈ 361 attendus au hasard) ; corrélation de rang position / période de l'Accueil 0,075 ; fiches à 25 cartes d'écart au plus ; 91 % des séries de 20 cartes couvrent au moins 3 onglets |
+| Rendu | mélange + 10 premières cartes en 15 à 17 ms (objectif < 100 ms) ; 30 cartes au plus dans la page après 45 cartes parcourues |
+| Session au doigt (20 cartes, gestes tactiles simulés, hasard réel) | 18 Régions, 1 Lieu, 1 Accueil ; 2 quiz répondus (+10 XP) ; « Voir la fiche » sur Vaux-le-Vicomte puis retour sur la même carte ; × : retour à l'Accueil ; +30 XP, série 1 jour, 0 erreur JS |
+| Textes | SOURCES.md inchangé ; aucun fichier `data/*.json` de contenu modifié |
+
+Correctif trouvé pendant la session au doigt : avec `overscroll-behavior: contain` sur la carte, un glissement sur la carte ne faisait pas défiler le flux. La règle est retirée ; le geste tactile est couvert par la session ci-dessus (le test au clavier ne le voyait pas).
+
+Limites notées dans MANQUES.md : A16 (80 % de cartes Régions dans le flux), A17 (batailles sans schéma animé dans le flux), A18 (état du flux en mémoire, XP sans plafond). Non testé : lecteurs d'écran réels, iOS / Safari, Firefox, vrai téléphone (limites générales ci-dessous).
+
 ### V3.2 — Mode Défi (cache `histoswip-v29`)
 
 Nouveau mode de jeu, sans contenu nouveau : 10 questions chronométrées tirées des 531 quiz existants (84 Accueil, 447 Régions). Mesures du 15/12/2026 :

@@ -1,0 +1,58 @@
+/* HistoSwip — mode « Au hasard » (V4.1). Couleurs : uniquement les variables de theme.css
+   (--color-hasard* ajoutées dans les deux thèmes ; le mode sombre suit sans règle propre).
+   Le flux reprend les classes de styles.css (.feed, .slide, .card, .choice, .feedback,
+   .card-source) : même geste de swipe que le flux de l'Accueil. */
+
+/* ---------- Point d'entrée sur l'Accueil : même gabarit que le bouton Défi, teinte sauge ---------- */
+.defi-cta.hasard-cta { background: var(--color-hasard-soft); border-color: var(--color-hasard); }
+.defi-cta.hasard-cta:hover { background: var(--color-surface); }
+
+/* ---------- Écran ---------- */
+#hasard-screen { height: 100dvh; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.hasard-top {
+  display: flex; align-items: center; gap: 10px;
+  padding: calc(10px + var(--safe-top)) 12px 6px 16px;
+}
+.hasard-h { margin: 0; font: 700 20px/1.1 var(--font-title); white-space: nowrap; }
+.hasard-count { flex: 1; text-align: right; font-size: 13px; color: var(--color-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hasard-feed { position: relative; overflow-anchor: none; }
+.hz-loading { color: var(--color-text-2); text-align: center; margin: 40px 16px; }
+
+/* ---------- Carte uniforme ---------- */
+.hasard-card { overflow-y: auto; scrollbar-width: thin; padding-top: 18px; }
+.hasard-card .card-head { align-items: flex-start; }
+.hz-badges { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.hz-badge, .hz-era {
+  display: inline-flex; align-items: center; gap: 5px;
+  font: 500 12px/1 var(--font-mono); letter-spacing: .04em; text-transform: uppercase;
+  padding: 6px 10px; border-radius: 99px; border: 1px solid var(--color-border);
+  color: var(--color-text); white-space: nowrap;
+}
+.hz-badge { background: var(--color-hasard-soft); border-color: transparent; }
+.hz-badge .hz-ico { width: 15px; height: 15px; stroke: var(--color-text); stroke-width: 4; }
+.hz-badge .hz-ico .a { stroke: var(--color-text); }
+.hz-era { background: var(--era, var(--color-bg)); text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
+.hz-where { margin: 10px 0 0; font-size: 13px; line-height: 1.35; color: var(--color-text-3); }
+
+.hz-img {
+  display: block; width: 100%; max-height: 22vh; height: auto; object-fit: cover;
+  margin: 12px 0 12px; border-radius: 12px; border: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+.hz-illu { flex: 1 1 auto; min-height: 64px; max-height: 26vh; display: grid; place-items: center; padding: 8px 0; }
+.hz-illu .ico { width: min(30vw, 120px); height: auto; stroke-width: 2.2; }
+.hz-sub { margin: -4px 0 10px; font-size: 15px; line-height: 1.4; color: var(--color-text-2); }
+.hasard-card .quiz-q { margin-top: 14px; }
+.hz-answer { margin: 0 0 4px; font-weight: 600; }
+.hz-feedback .feedback { padding-left: 12px; border-left: 4px solid var(--color-accent); }
+.hz-feedback .feedback.is-ko { border-left-color: var(--color-error); }
+.hz-actions { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 10px; }
+.hz-actions .btn-primary { width: 100%; }
+.hz-actions .link-btn { padding: 10px 4px; }
+.hasard-card .swipe-hint { margin-top: auto; padding-top: 10px; }
+
+@media (max-height: 700px) {
+  .hz-img { max-height: 16vh; }
+  .hasard-card .card-title { font-size: 22px; }
+  .hasard-card .card-text { font-size: 16px; }
+}

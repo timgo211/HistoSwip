@@ -1,0 +1,8 @@
+{
+  "_comment": "Réglages du mode « Au hasard » (hasard.js). Voir README, section « Au hasard ». Aucun contenu ici : le pool est construit à l'ouverture depuis data/main.json, data/regions.json, data/personnages.json, data/lieux.json et data/batailles.json.",
+  "version": 1,
+  "xp": { "carte": 1, "bonneReponse": 5 },
+  "rendu": { "_comment": "lot : cartes ajoutées d'un coup ; avance : on ajoute un lot quand il reste moins de N cartes devant ; max : cartes au plus dans le DOM.", "lot": 10, "avance": 4, "max": 30 },
+  "sources": ["accueil", "regions", "personnages", "lieux", "batailles"],
+  "etalerFiches": true
+}

@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v29";
+const CACHE = "histoswip-v30";
 const ASSETS = [
   "./",
   "index.html",
@@ -29,6 +29,9 @@ const ASSETS = [
   "defi.js",
   "defi.css",
   "data/defi-config.json",
+  "hasard.js",
+  "hasard.css",
+  "data/hasard-config.json",
   "regions.js",
   "map.js",
   "icons.js",

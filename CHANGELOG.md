@@ -2,6 +2,14 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V4.1 — Mode Au hasard (15/12/2026, cache v30)
+
+- Nouveau mode « Au hasard » : un flux vertical sans fin, tiré dans les 1 075 cartes et fiches de l'app (128 Accueil, 865 Régions, 31 Personnages, 31 Lieux, 20 Batailles), récits et quiz compris. Point d'entrée unique : un bouton vert sauge à icône de dé sur l'Accueil, sous « Défi » et au-dessus d'« Explorer » ; pas de 6e onglet.
+- Pool construit à l'ouverture depuis les fichiers existants, sans copie de contenu ; mélange à chaque lancement, fiches réparties sur tout le tour, remélange une fois le pool épuisé. Au plus 30 cartes dans la page à la fois.
+- Carte uniforme : badge de l'onglet d'origine et époque, contexte, portrait ou photo en petit, date, titre, texte tel quel, source, « Voir la fiche » (retour au flux sur la même carte), « Écouter ». Quiz jouables dans le flux, avec retour et « Suivant ».
+- XP : +1 par carte affichée, +5 par bonne réponse, dans le compteur unique de l'app ; série comptée dès la 1re carte. Compteur discret « N cartes parcourues · +X XP » ; × ou Échap pour quitter.
+- Nouveaux fichiers `hasard.js`, `hasard.css`, `data/hasard-config.json` (en cache hors ligne) ; variables `--color-hasard` et `--color-hasard-soft` dans les deux thèmes ; 11e suite `tests/hasard.js` ; tests/a11y.js et tests/theme-audio.js couvrent le nouvel écran. README : section « Au hasard ». MANQUES.md : A16 à A18, A7 résolu.
+
 ## V3.2 — Mode Défi (15/12/2026, cache v29)
 
 - Nouveau mode Défi : 10 questions chronométrées (15 s), tirées des quiz existants (5 de l'Accueil, 5 des Régions), sans copie de contenu. Point d'entrée unique : un bouton « Défi » sur l'Accueil, sous « Commencer » ; pas de 6e onglet.
