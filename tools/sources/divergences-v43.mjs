@@ -43,6 +43,8 @@ export const sources = {
   // Tautavel (D21)
   "v43-tautavel-prefecture": S("« Tautavel : la Caune de l'Arago, poursuite des recherches », préfecture de la région Occitanie, 20 mai 2022 (PDF)", "https://www.prefectures-regions.gouv.fr/occitanie/content/download/95391/609529/file/20220520_Tautavel_-_La_Caune_de_l_Arago_poursuite_des_recherches.pdf"),
   "v43-tautavel-musees": S("« Musée de Préhistoire de Tautavel », Musées d'Occitanie (en anglais)", "https://musees-occitanie.fr/en/musee/musee-de-prehistoire-de-tautavel/"),
+  // La Rochelle (D26, suite du 15/12 demandée par Tim)
+  "v43-gallica-digue": S("« La digue de Richelieu », blog Gallica, Bibliothèque nationale de France, 3 janvier 2023", "https://gallica.bnf.fr/blog/03012023/la-digue-de-richelieu"),
   // Struthof (D20, suite du 15/12 demandée par Tim)
   "v43-cdm-struthof": S("« Site de l'ancien camp de concentration de Natzweiler-Struthof », Chemins de mémoire, ministère des Armées (page en anglais)", "https://www.cheminsdememoire.gouv.fr/fr/node/6701"),
 };
@@ -172,6 +174,16 @@ export const decisions = [
     statut: "résolu (correction appliquée)",
   },
   {
+    id: "D26", sujet: "Siège de La Rochelle : rôle de la digue", ou: ["regions:naq-6"], verdict: "corrigée", signal: true,
+    fiche: "« une digue qui ferme le port aux navires anglais » (V3.3-suite)", divergente: "Rôle double : interdire les sorties des bateaux rochelais et empêcher le ravitaillement par les navires anglais.",
+    preuves: [
+      ["v43-gallica-digue", "« Son rôle était double: interdire toute sortie vers le large aux bateaux rochelais », et empêcher le ravitaillement de la ville par les navires anglais"],
+      ["v33s-larousse-richelieu", "« ouvrage formidable qui interdit l'entrée du port aux vaisseaux anglais » (second rôle seulement)"],
+    ],
+    raison: "Sur décision de Tim (15/12/2026), qui a vérifié le double rôle. Le blog Gallica de la BnF, lu le 15/12/2026, donne les deux rôles ; le rôle contre les navires anglais est aussi confirmé par Larousse et Hérodote (V3.3-suite). Le rôle contre les sorties des Rochelais ne repose que sur Gallica parmi les pages lues ici (la thèse HAL citée par Tim n'a pas été retrouvée, elle n'est donc pas citée) : règle de repli, signalée.",
+    statut: "résolu (correction appliquée)",
+  },
+  {
     id: "D24", sujet: "Paix de Nimègue : date de la cession de la Franche-Comté", ou: ["regions:bfc-7"], verdict: "maintenue",
     fiche: "« cédée à la France par les traités de Nimègue en 1678 »", divergente: "Larousse : « 1678-1679 » (ensemble des traités).",
     preuves: [
@@ -197,6 +209,9 @@ export const corrections = [
     avant: "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé et restauré à partir de 1933.",
     apres: "Abandonné à la fin de l'Empire, le théâtre sert de carrière de pierres puis disparaît sous la terre au Moyen Âge. Repéré par hasard à la fin du XIXe siècle, il est entièrement dégagé à partir de 1933, puis restauré entre 1953 et 1965.",
     sourcesAjoutees: ["v43-lugdunum"] },
+  { ou: "regions:naq-6", champ: "explanation", decision: "D26",
+    avant: "Le cardinal de Richelieu fait bâtir une digue qui ferme le port aux navires anglais ; à bout de ressources, la ville capitule en 1628.",
+    apres: "Le cardinal de Richelieu fait bâtir une digue pour interdire les sorties des navires rochelais et empêcher le ravitaillement par les navires anglais ; à bout de ressources, la ville capitule en 1628." },
   { ou: "regions:ges-9", champ: "text", decision: "D20",
     avant: "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent.",
     apres: "Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire).",

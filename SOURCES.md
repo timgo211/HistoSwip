@@ -193,6 +193,15 @@ Généré par `node tools/build-manques.mjs` à partir de `tools/sources/diverge
 - Décision : Sur décision de Tim (15/12/2026) : les deux chiffres portent sur le même périmètre (camp et camps annexes) et viennent de deux sources officielles lues ; la carte donne la fourchette et nomme les deux sources plutôt que d'en retenir une. Les Archives d'Alsace et Larousse (plus de 22 000, lus en V3.3) vont dans le sens de la borne haute.
 - Texte corrigé (`regions:ges-9`, text) : « Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Environ 17 000 déportés y meurent. » devient « Ouvert en 1941 dans le Bas-Rhin annexé, le KL Natzweiler-Struthof est le seul camp de concentration établi par les nazis sur le territoire français. Entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire). »
 
+### D26 — Siège de La Rochelle : rôle de la digue : corrigée (résolu (correction appliquée)) ⚠️
+
+- Concerne : `regions:naq-6`. Fiche : « une digue qui ferme le port aux navires anglais » (V3.3-suite) Divergence : Rôle double : interdire les sorties des bateaux rochelais et empêcher le ravitaillement par les navires anglais.
+- [« La digue de Richelieu », blog Gallica, Bibliothèque nationale de France, 3 janvier 2023](https://gallica.bnf.fr/blog/03012023/la-digue-de-richelieu) : « Son rôle était double: interdire toute sortie vers le large aux bateaux rochelais », et empêcher le ravitaillement de la ville par les navires anglais
+- [« Armand Jean du Plessis, cardinal de Richelieu », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/personnage/Armand_Jean_du_Plessis_cardinal_de_Richelieu/140941) : « ouvrage formidable qui interdit l'entrée du port aux vaisseaux anglais » (second rôle seulement)
+- Décision : Sur décision de Tim (15/12/2026), qui a vérifié le double rôle. Le blog Gallica de la BnF, lu le 15/12/2026, donne les deux rôles ; le rôle contre les navires anglais est aussi confirmé par Larousse et Hérodote (V3.3-suite). Le rôle contre les sorties des Rochelais ne repose que sur Gallica parmi les pages lues ici (la thèse HAL citée par Tim n'a pas été retrouvée, elle n'est donc pas citée) : règle de repli, signalée.
+- ⚠️ Correction appuyée sur la règle de repli : une seule source fiable et récente tranche (pas deux sources concordantes).
+- Texte corrigé (`regions:naq-6`, explanation) : « Le cardinal de Richelieu fait bâtir une digue qui ferme le port aux navires anglais ; à bout de ressources, la ville capitule en 1628. » devient « Le cardinal de Richelieu fait bâtir une digue pour interdire les sorties des navires rochelais et empêcher le ravitaillement par les navires anglais ; à bout de ressources, la ville capitule en 1628. »
+
 ### D24 — Paix de Nimègue : date de la cession de la Franche-Comté : maintenue (fiche confirmée) (résolu (fiche confirmée))
 
 - Concerne : `regions:bfc-7`. Fiche : « cédée à la France par les traités de Nimègue en 1678 » Divergence : Larousse : « 1678-1679 » (ensemble des traités).

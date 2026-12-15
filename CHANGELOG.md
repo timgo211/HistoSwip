@@ -5,6 +5,7 @@ Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le d�
 ## V4.3-suite — Corrections de Tim (15/12/2026, cache v34)
 
 - Struthof (Régions) : « entre 17 000 et 22 000 déportés y meurent selon les sources (17 000 pour le Mémorial officiel, 22 000 pour Chemins de mémoire) ». Le contexte de la Frise ne garde que la première phrase (limite de longueur).
+- Siège de La Rochelle (Régions, quiz) : la digue interdit les sorties des navires rochelais et empêche le ravitaillement par les navires anglais (blog Gallica, BnF).
 - Paix de Nimègue (Régions) : 1678 maintenu pour la Franche-Comté ; la source de la carte précise « (traités de 1678-1679) ».
 - Opéra Garnier et théâtre antique de Lyon : recherche d'une deuxième source pour la reprise de 1872 et la restauration de 1953-1965, sans résultat (voir AUDIT.md).
 

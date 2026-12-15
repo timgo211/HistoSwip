@@ -77,7 +77,7 @@ for (const c of v33.corrections.filter((x) => x.ou.startsWith("regions:"))) {
   if (!card || card[c.champ] !== c.apres || card.source !== c.source.apres) v31cErr.push(`V3.3 : carte ${c.ou} différente du texte corrigé ou de sa source`);
 }
 // Lot V3.3-suite : la carte porte le texte corrigé (sa source ne change pas).
-for (const c of v33s.corrections.filter((x) => x.ou.startsWith("regions:"))) {
+for (const c of v33s.corrections.filter((x) => x.ou.startsWith("regions:") && !v43.corrections.some((y) => y.ou === x.ou && y.champ === x.champ))) {
   const card = allCards.get(c.ou.slice(8));
   if (!card || card[c.champ] !== c.apres) v31cErr.push(`V3.3-suite : carte ${c.ou} différente du texte corrigé`);
 }
