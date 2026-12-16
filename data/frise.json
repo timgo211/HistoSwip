@@ -2014,6 +2014,38 @@
    "icone": "person"
   },
   {
+   "id": "ivry",
+   "date": {
+    "annee": 1590,
+    "mois": 3,
+    "jour": 14,
+    "precision": "jour"
+   },
+   "date_affichage": "14 mars 1590",
+   "titre": "Bataille d'Ivry",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-ivry",
+    "regions-dept-27"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Le 14 mars 1590, dans la plaine de Saint-André près d'Ivry, Henri IV écrase l'armée de la Ligue catholique du duc de Mayenne, pourtant plus nombreuse.",
+   "source": {
+    "fiche": "batailles:ivry",
+    "cle": "wp-ivry",
+    "label": "« Bataille d'Ivry », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry"
+   },
+   "icone": "sword",
+   "departement": "Eure (27)",
+   "resultat": "victoire française"
+  },
+  {
    "id": "edit-nantes",
    "date": {
     "annee": 1598,
@@ -2638,6 +2670,32 @@
    "icone": "book"
   },
   {
+   "id": "pe-angelique-du-coudray",
+   "date": {
+    "annee": 1759,
+    "precision": "annee"
+   },
+   "date_affichage": "1759",
+   "titre": "Angélique du Coudray (1712 ou 1714 – 1794)",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-angelique-du-coudray"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Sage-femme parisienne, Angélique du Coudray invente un mannequin d'accouchement et parcourt la France pendant plus de vingt ans, avec un brevet de Louis XV, pour former des milliers de sages-femmes de campagne.",
+   "source": {
+    "fiche": "personnages:angelique-du-coudray",
+    "cle": "wp",
+    "label": "« Angélique du Coudray », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+   },
+   "icone": "person"
+  },
+  {
    "id": "pe-voltaire",
    "date": {
     "annee": 1763,
@@ -2746,6 +2804,35 @@
     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1768)"
    },
    "icone": "carte"
+  },
+  {
+   "id": "chesapeake",
+   "date": {
+    "annee": 1781,
+    "mois": 9,
+    "jour": 5,
+    "precision": "jour"
+   },
+   "date_affichage": "5 septembre 1781",
+   "titre": "Bataille de la baie de Chesapeake",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-chesapeake"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 5 septembre 1781, à l'entrée de la baie de Chesapeake, la flotte du comte de Grasse repousse l'escadre britannique de Graves.",
+   "source": {
+    "fiche": "batailles:chesapeake",
+    "cle": "wp-chesapeake",
+    "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
   },
   {
    "id": "etats-generaux",
@@ -3331,6 +3418,34 @@
    "icone": "scroll"
   },
   {
+   "id": "li-fort-delgres",
+   "date": {
+    "annee": 1802,
+    "mois": 5,
+    "jour": 20,
+    "precision": "jour"
+   },
+   "date_affichage": "20-22 mai 1802",
+   "titre": "Fort Delgrès",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-fort-delgres"
+   ],
+   "region": "gp",
+   "region_nom": "Guadeloupe",
+   "contexte": "À Basse-Terre, l'ancien fort Saint-Charles, bâti à partir de 1649, est le lieu où Louis Delgrès et ses compagnons résistent en mai 1802 aux troupes envoyées par Bonaparte pour rétablir l'esclavage. Il porte son nom depuis 1989.",
+   "source": {
+    "fiche": "lieux:fort-delgres",
+    "cle": "wp",
+    "label": "« Fort Delgrès », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+   },
+   "icone": "tower"
+  },
+  {
    "id": "esclavage-1802",
    "date": {
     "annee": 1802,
@@ -3583,6 +3698,32 @@
    "icone": "carte"
   },
   {
+   "id": "pe-sophie-germain",
+   "date": {
+    "annee": 1816,
+    "precision": "annee"
+   },
+   "date_affichage": "1816",
+   "titre": "Sophie Germain (1776 – 1831)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-sophie-germain"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Autodidacte, Sophie Germain étudie les mathématiques sous un nom d'homme, correspond avec Lagrange et Gauss, et devient la première femme à remporter un prix de l'Académie des sciences, pour ses travaux sur les surfaces vibrantes.",
+   "source": {
+    "fiche": "personnages:sophie-germain",
+    "cle": "wp",
+    "label": "« Sophie Germain », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+   },
+   "icone": "person"
+  },
+  {
    "id": "chemin-de-fer",
    "date": {
     "annee": 1827,
@@ -3687,6 +3828,32 @@
    "icone": "banner"
   },
   {
+   "id": "pe-jeanne-villepreux-power",
+   "date": {
+    "annee": 1832,
+    "precision": "annee"
+   },
+   "date_affichage": "1832",
+   "titre": "Jeanne Villepreux-Power (1794 – 1871)",
+   "epoque": "xixe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-jeanne-villepreux-power"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Fille de cordonnier limousine devenue couturière à Paris, Jeanne Villepreux-Power s'installe en Sicile, où elle invente des cages-aquariums pour observer l'argonaute vivant et prouve qu'il fabrique lui-même sa coquille.",
+   "source": {
+    "fiche": "personnages:jeanne-villepreux-power",
+    "cle": "wp",
+    "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+   },
+   "icone": "person"
+  },
+  {
    "id": "mayotte-1841",
    "date": {
     "annee": 1841,
@@ -3712,6 +3879,35 @@
     "url": "https://www.outre-mer.gouv.fr/territoires/mayotte"
    },
    "icone": "scroll"
+  },
+  {
+   "id": "isly",
+   "date": {
+    "annee": 1844,
+    "mois": 8,
+    "jour": 14,
+    "precision": "jour"
+   },
+   "date_affichage": "14 août 1844",
+   "titre": "Bataille d'Isly",
+   "epoque": "xixe",
+   "onglet_source": [
+    "batailles"
+   ],
+   "lien_fiche": [
+    "bataille-isly"
+   ],
+   "region": null,
+   "region_nom": null,
+   "contexte": "Le 14 août 1844, sur l'oued Isly, près de la frontière algéro-marocaine, l'armée de Bugeaud disperse l'armée marocaine venue soutenir l'émir Abd el-Kader.",
+   "source": {
+    "fiche": "batailles:isly",
+    "cle": "wp-isly",
+    "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)"
+   },
+   "icone": "sword",
+   "resultat": "victoire française"
   },
   {
    "id": "abolition",
@@ -3963,6 +4159,38 @@
    "icone": "helmet"
   },
   {
+   "id": "sedan",
+   "date": {
+    "annee": 1870,
+    "mois": 9,
+    "jour": 1,
+    "precision": "jour"
+   },
+   "date_affichage": "1er septembre 1870",
+   "titre": "Bataille de Sedan",
+   "epoque": "xixe",
+   "onglet_source": [
+    "batailles",
+    "regions"
+   ],
+   "lien_fiche": [
+    "bataille-sedan",
+    "regions-dept-08"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Le 1er septembre 1870, l'armée de Châlons, encerclée autour de Sedan par les armées allemandes de Moltke, est écrasée. Napoléon III capitule le lendemain avec toute son armée ; le 4 septembre, la République est proclamée à Paris.",
+   "source": {
+    "fiche": "batailles:sedan",
+    "cle": "wp-sedan",
+    "label": "« Bataille de Sedan », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan"
+   },
+   "icone": "sword",
+   "departement": "Ardennes (08)",
+   "resultat": "défaite française"
+  },
+  {
    "id": "empire-allemand",
    "date": {
     "annee": 1871,
@@ -4124,6 +4352,34 @@
     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
    },
    "icone": "person"
+  },
+  {
+   "id": "li-habitation-clement",
+   "date": {
+    "annee": 1887,
+    "mois": 4,
+    "jour": 19,
+    "precision": "jour"
+   },
+   "date_affichage": "19 avril 1887",
+   "titre": "Habitation Clément",
+   "epoque": "xixe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-habitation-clement"
+   ],
+   "region": "mq",
+   "region_nom": "Martinique",
+   "contexte": "Au François, en Martinique, l'ancienne habitation sucrière de l'Acajou, où travaillaient des esclaves, devient en 1887 la propriété d'Homère Clément, qui y crée une distillerie de rhum. Sa maison de maître est classée monument historique.",
+   "source": {
+    "fiche": "lieux:habitation-clement",
+    "cle": "wp",
+    "label": "« Habitation Clément », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+   },
+   "icone": "tower"
   },
   {
    "id": "tour-eiffel",
@@ -4961,6 +5217,32 @@
     "url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise"
    },
    "icone": "scroll"
+  },
+  {
+   "id": "pe-marthe-gautier",
+   "date": {
+    "annee": 1958,
+    "precision": "annee"
+   },
+   "date_affichage": "1958",
+   "titre": "Marthe Gautier (1925 – 2022)",
+   "epoque": "xxe",
+   "onglet_source": [
+    "personnages"
+   ],
+   "lien_fiche": [
+    "personnage-marthe-gautier"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Pédiatre formée à Harvard, Marthe Gautier met au point à l'hôpital Trousseau la culture de cellules qui révèle, en 1958, le chromosome en trop de la trisomie 21. Le mérite de la découverte lui a longtemps été refusé.",
+   "source": {
+    "fiche": "personnages:marthe-gautier",
+    "cle": "wp",
+    "label": "« Marthe Gautier », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+   },
+   "icone": "person"
   },
   {
    "id": "pe-de-gaulle",

@@ -790,5 +790,77 @@
   "webp": "assets/images/personnages/personnage-charles-janet.webp",
   "bytes": 2868,
   "quality": 70
+ },
+ "angelique-du-coudray": {
+  "file": "Angélique du Coudray by Le Villain after Lecler.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_du_Coudray_by_Le_Villain_after_Lecler.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ang%C3%A9lique_du_Coudray_by_Le_Villain_after_Lecler.png/500px-Ang%C3%A9lique_du_Coudray_by_Le_Villain_after_Lecler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ang%C3%A9lique_du_Coudray_by_Le_Villain_after_Lecler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "François le Villain / Auguste Toussaint Lecler",
+  "credit": "Biographie des sages-femmes célèbres",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "usageTerms": "Public domain",
+  "date": "1833 date QS:P571,+1833-00-00T00:00:00Z/9",
+  "description": "Portrait of Angélique Marguerite Le Boursier du Coudray (1712-1789), royal midwife in the court of Louis XV of France.)",
+  "objectName": "Mme Ducoudray. Sage-femme jurée du Châtelet de Paris - Biographie des sages-femmes célèbres, anciennes, modernes et contemporaines",
+  "restrictions": "",
+  "width": 300,
+  "height": 354,
+  "wiki": {
+   "title": "Angélique du Coudray",
+   "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+  },
+  "webp": "assets/images/personnages/personnage-angelique-du-coudray.webp",
+  "bytes": 29280,
+  "quality": 36
+ },
+ "sophie-germain": {
+  "file": "Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques,_1896_(Illustration_page_4).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Germain_-_%C5%92uvres_philosophiques%2C_1896_%28Illustration_page_4%29.jpg/500px-Germain_-_%C5%92uvres_philosophiques%2C_1896_%28Illustration_page_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Germain_-_%C5%92uvres_philosophiques%2C_1896_%28Illustration_page_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "s:fr:Auteur:Sophie Germain",
+  "credit": "Bibliothèque nationale de France",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "usageTerms": "Public domain",
+  "date": "1896",
+  "description": "Œuvres_philosophiques",
+  "objectName": "Germain - Œuvres philosophiques, 1896 (Illustration page 4)",
+  "restrictions": "",
+  "width": 300,
+  "height": 295,
+  "wiki": {
+   "title": "Sophie Germain",
+   "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+  },
+  "webp": "assets/images/personnages/personnage-sophie-germain.webp",
+  "bytes": 11282,
+  "quality": 70
+ },
+ "jeanne-villepreux-power": {
+  "file": "Jeanne Villepreux-Power (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeanne_Villepreux-Power_(cropped).jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jeanne_Villepreux-Power_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jeanne_Villepreux-Power_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Eugène Disdéri",
+  "credit": "André Adolphe Eugène Disdéri (1819 - 1889). M. et Mme James Power, et une jeune fille en huit poses, trois de madame, deux de monsieur et trois de la jeune fille . musee-orsay.fr .",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "usageTerms": "Public domain",
+  "date": "1861",
+  "description": "Jeanne Villepreux-Power (?) , photographed in 1861 by André-Adolphe-Eugène Disdéri .mw-parser-output .note{background-position:left 7px top 50%;padding:0.5em 0.5em 0.5em 40px;margin:0.5em 0;overflow:hidden;background-color:var(--background-color-base,#fff);color:var(--color-base,#202122);background-repeat:no-repeat;border:1px solid var(--border-color-base,#ddd)}.mw-parser-output .note-inline{displ",
+  "objectName": "Jeanne Villepreux-Power (cropped)",
+  "restrictions": "",
+  "width": 144,
+  "height": 217,
+  "wiki": {
+   "title": "Jeanne Villepreux-Power",
+   "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+  },
+  "webp": "assets/images/personnages/personnage-jeanne-villepreux-power.webp",
+  "bytes": 4602,
+  "quality": 70
  }
 }

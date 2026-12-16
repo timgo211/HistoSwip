@@ -3346,6 +3346,429 @@
    ],
    "ordre": 33,
    "lot": "V5"
+  },
+  {
+   "id": "angelique-du-coudray",
+   "nom": "Angélique du Coudray",
+   "nomComplet": "Angélique Marguerite Le Boursier du Coudray",
+   "dates": "1712 ou 1714 – 1794",
+   "role": "Sage-femme, formatrice des accoucheuses du royaume",
+   "epoque": "ancien-regime",
+   "types": [
+    "scientifique"
+   ],
+   "resume": "Sage-femme parisienne, Angélique du Coudray invente un mannequin d'accouchement et parcourt la France pendant plus de vingt ans, avec un brevet de Louis XV, pour former des milliers de sages-femmes de campagne.",
+   "frise": {
+    "date": "1759",
+    "affichage": "1759"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-angelique-du-coudray.webp",
+    "largeur": 300,
+    "hauteur": 354,
+    "statut": "local",
+    "fichier": "Angélique du Coudray by Le Villain after Lecler.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_du_Coudray_by_Le_Villain_after_Lecler.png",
+    "auteur": "François Le Villain, d'après Auguste Toussaint Lecler",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "XVIIIe siècle",
+    "alt": "Gravure en noir et blanc d'une femme d'âge mûr, coiffe de dentelle, ruban noir au cou et manteau bordé de fourrure",
+    "legende": "Portrait d'Angélique du Coudray, gravure, François Le Villain, d'après Auguste Toussaint Lecler, XVIIIe siècle (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Sage-femme à Paris",
+     "texte": "Angélique Marguerite Le Boursier du Coudray naît vers 1712 ou 1714, probablement à Paris. Formée auprès d'une sage-femme parisienne, elle est reçue sage-femme en 1739, puis devient sage-femme jurée en 1740.",
+     "sources": [
+      "wp",
+      "shewrote"
+     ]
+    },
+    {
+     "titre": "La « machine »",
+     "texte": "En 1751, elle part enseigner en Auvergne aux femmes qui font les accouchements dans les campagnes. Pour rendre ses cours concrets, elle invente un mannequin grandeur nature de tissu et de bois, qui reproduit le bassin d'une femme et un enfant articulé. L'Académie de chirurgie l'approuve en 1756.",
+     "sources": [
+      "wp",
+      "jstor",
+      "adtl"
+     ]
+    },
+    {
+     "titre": "Un manuel illustré",
+     "texte": "En 1759, elle publie l'Abrégé de l'art des accouchements, son manuel de cours. La deuxième édition, en 1777, est illustrée de 26 gravures en couleurs ; l'ouvrage connaît cinq éditions.",
+     "sources": [
+      "wp",
+      "shewrote",
+      "jstor"
+     ]
+    },
+    {
+     "titre": "La sage-femme du roi",
+     "texte": "En 1767, un brevet de Louis XV l'autorise à tenir des cours publics dans tout le royaume. De 1759 à 1783, elle enseigne dans une cinquantaine de villes et forme environ 5 000 élèves selon les Archives d'Indre-et-Loire ; à partir de 1783, sa nièce Marguerite Coutanceau la remplace.",
+     "sources": [
+      "adtl",
+      "wp"
+     ]
+    },
+    {
+     "titre": "Bordeaux",
+     "texte": "Installée à Bordeaux chez sa nièce, elle perd sous la Révolution la pension accordée par Louis XV. Elle y meurt en 1794, dans le dénuement.",
+     "sources": [
+      "wp",
+      "shewrote",
+      "jstor"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Année de naissance : 1714 selon Wikipédia (27 août 1714), « 1712 ? » selon la base Shewrote ; JSTOR Daily lui donne 36 ans en 1751. La fiche donne « 1712 ou 1714 ».",
+    "Année de mort : 1794 selon Wikipédia, Shewrote et JSTOR Daily ; 1789 selon le fichier d'autorité allemand repris par le CERL. La fiche retient 1794.",
+    "Nombre d'élèves : environ 5 000 selon les Archives d'Indre-et-Loire ; plus de 10 000 selon JSTOR Daily, en comptant les démonstrateurs formés par elle."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Angélique du Coudray », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+    },
+    "adtl": {
+     "label": "Anne Debal-Morche, « Des cours de formation à l'accouchement au 18e siècle : les cours d'accouchement de Madame du Coudray », Archives départementales d'Indre-et-Loire",
+     "url": "https://archives.touraine.fr/document/les-cours-d-accouchement-de-madame-du-coudray"
+    },
+    "shewrote": {
+     "label": "« Le Boursier du Coudray, Angélique Marguerite », base Shewrote (université Radboud de Nimègue)",
+     "url": "https://shewrote.rich.ru.nl/persons/a609a8b1-4b70-4fda-9525-175adeac752b"
+    },
+    "jstor": {
+     "label": "Olivia Campbell, « How a French Midwife Solved a Public Health Crisis », JSTOR Daily, 25 mars 2020",
+     "url": "https://daily.jstor.org/how-a-french-midwife-solved-a-public-health-crisis"
+    }
+   },
+   "bibliographie": [
+    "Nina Rattner Gelbart, The King's Midwife: A History and Mystery of Madame du Coudray, University of California Press, 1998 (citée par JSTOR Daily) : non consultée."
+   ],
+   "principale": "wp",
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-63",
+     "label": "Puy-de-Dôme (premiers cours en Auvergne)"
+    },
+    {
+     "lien": "regions-dept-33",
+     "label": "Gironde (Bordeaux)"
+    }
+   ],
+   "ordre": 34,
+   "lot": "V5-suite"
+  },
+  {
+   "id": "sophie-germain",
+   "nom": "Sophie Germain",
+   "nomComplet": "Marie-Sophie Germain",
+   "dates": "1776 – 1831",
+   "role": "Mathématicienne et philosophe",
+   "epoque": "xixe",
+   "types": [
+    "scientifique"
+   ],
+   "resume": "Autodidacte, Sophie Germain étudie les mathématiques sous un nom d'homme, correspond avec Lagrange et Gauss, et devient la première femme à remporter un prix de l'Académie des sciences, pour ses travaux sur les surfaces vibrantes.",
+   "frise": {
+    "date": "1816",
+    "affichage": "1816"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-sophie-germain.webp",
+    "largeur": 300,
+    "hauteur": 295,
+    "statut": "local",
+    "fichier": "Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques,_1896_(Illustration_page_4).jpg",
+    "auteur": "illustration non signée de ses Œuvres philosophiques (BnF)",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1896",
+    "alt": "Dessin au trait, dans un médaillon, du buste d'une jeune femme aux cheveux attachés, regard tourné vers la droite",
+    "legende": "Buste de Sophie Germain, illustration non signée de ses Œuvres philosophiques (BnF), 1896 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "Une enfance parisienne",
+     "texte": "Marie-Sophie Germain naît à Paris en 1776, rue Saint-Denis, dans une famille de marchands aisés. Pendant la Révolution, elle reste à la maison et apprend seule les mathématiques dans les livres de son père, malgré l'opposition de sa famille.",
+     "sources": [
+      "wp",
+      "larousse"
+     ]
+    },
+    {
+     "titre": "Monsieur Le Blanc",
+     "texte": "Les femmes ne sont pas admises à l'École polytechnique. À partir de 1794, elle s'en procure les cours et envoie ses travaux à Lagrange sous le nom d'un ancien élève, Antoine Auguste Le Blanc.",
+     "sources": [
+      "wp",
+      "uparis"
+     ]
+    },
+    {
+     "titre": "La correspondance avec Gauss",
+     "texte": "En 1804, toujours sous le nom de Le Blanc, elle écrit au mathématicien allemand Carl Friedrich Gauss sur la théorie des nombres. En 1807, Gauss découvre son identité et lui exprime son admiration.",
+     "sources": [
+      "wp",
+      "uparis"
+     ]
+    },
+    {
+     "titre": "Le prix de l'Académie",
+     "texte": "Après deux mémoires refusés, son troisième mémoire sur la vibration des surfaces élastiques remporte le prix des sciences mathématiques de l'Académie des sciences, décerné en 1816 : elle est la première femme à l'obtenir.",
+     "sources": [
+      "wp",
+      "larousse",
+      "uparis"
+     ]
+    },
+    {
+     "titre": "Le théorème de Fermat",
+     "texte": "Elle travaille aussi sur le dernier théorème de Fermat et obtient un résultat partiel, connu sous le nom de théorème de Sophie Germain. Elle meurt à Paris en 1831 et repose au cimetière du Père-Lachaise.",
+     "sources": [
+      "wp",
+      "larousse"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Année du prix : « grand prix des sciences mathématiques en 1815 » selon l'introduction de Wikipédia (concours de 1815) ; décerné en 1816 selon le Larousse et l'Université Paris Cité. La fiche dit « décerné en 1816 ».",
+    "Le nom d'emprunt « Le Blanc » : Wikipédia signale que certains historiens ont retrouvé un élève Antoine Augustin Leblanc à l'École polytechnique de 1794 à 1797.",
+    "« Première femme à obtenir le prix » : affirmation de Wikipédia, non reprise par le Larousse."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Sophie Germain », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+    },
+    "larousse": {
+     "label": "« Sophie Germain », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Sophie_Germain/121228"
+    },
+    "uparis": {
+     "label": "« [Femmes oubliées de l'histoire] Sophie Germain », Université Paris Cité",
+     "url": "https://u-paris.fr/femmes-oubliees-de-lhistoire-sophie-germain/"
+    }
+   },
+   "bibliographie": [],
+   "principale": "wp",
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-75",
+     "label": "Paris"
+    }
+   ],
+   "ordre": 35,
+   "lot": "V5-suite"
+  },
+  {
+   "id": "jeanne-villepreux-power",
+   "nom": "Jeanne Villepreux-Power",
+   "nomComplet": "Jeanne Villepreux-Power",
+   "dates": "1794 – 1871",
+   "role": "Naturaliste, pionnière de la biologie marine",
+   "epoque": "xixe",
+   "types": [
+    "scientifique"
+   ],
+   "resume": "Fille de cordonnier limousine devenue couturière à Paris, Jeanne Villepreux-Power s'installe en Sicile, où elle invente des cages-aquariums pour observer l'argonaute vivant et prouve qu'il fabrique lui-même sa coquille.",
+   "frise": {
+    "date": "1832",
+    "affichage": "1832"
+   },
+   "portrait": {
+    "src": "assets/images/personnages/personnage-jeanne-villepreux-power.webp",
+    "largeur": 144,
+    "hauteur": 217,
+    "statut": "local",
+    "fichier": "Jeanne Villepreux-Power (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeanne_Villepreux-Power_(cropped).jpg",
+    "auteur": "André-Adolphe-Eugène Disdéri",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "date": "1861",
+    "alt": "Photographie ancienne sépia d'une femme de profil, cheveux sombres retenus en arrière, robe et châle de dentelle noire",
+    "legende": "Jeanne Villepreux-Power (identification incertaine selon Commons), André-Adolphe-Eugène Disdéri, 1861 (Public domain)"
+   },
+   "etapes": [
+    {
+     "titre": "De Juillac à Paris",
+     "texte": "Jeanne Villepreux naît en 1794 à Juillac, en Corrèze, fille d'un cordonnier. À dix-huit ans, elle part à pied pour Paris, où elle devient couturière et brodeuse ; elle travaille à la robe de mariage d'une princesse de la famille royale.",
+     "sources": [
+      "wp",
+      "malac",
+      "oumnh"
+     ]
+    },
+    {
+     "titre": "La Sicile",
+     "texte": "Elle épouse le négociant James Power et s'installe à Messine, en Sicile. Elle étudie l'histoire naturelle de l'île et rassemble des coquillages, des fossiles et des minéraux, que lui apportent notamment les pêcheurs.",
+     "sources": [
+      "wp",
+      "oumnh"
+     ]
+    },
+    {
+     "titre": "Les cages à la Power",
+     "texte": "À partir de 1832, pour observer des argonautes vivants, elle construit trois types de « cages », en mer et dans son cabinet : ce sont les ancêtres des aquariums. Le naturaliste anglais Richard Owen la saluera comme une pionnière de l'aquariophilie.",
+     "sources": [
+      "wp",
+      "malac"
+     ]
+    },
+    {
+     "titre": "Le secret de l'argonaute",
+     "texte": "Ses observations montrent que l'argonaute fabrique lui-même sa coquille et ne l'emprunte pas à un autre animal. Première femme membre de l'Académie des sciences de Catane, elle correspond avec de nombreuses sociétés savantes.",
+     "sources": [
+      "wp",
+      "oumnh"
+     ]
+    },
+    {
+     "titre": "Le naufrage",
+     "texte": "Une grande partie de ses collections, de ses notes et de ses dessins disparaît dans un naufrage. Installée ensuite à Paris, elle cesse ses expériences. En 1871, elle fuit le siège de Paris pour Juillac, où elle meurt.",
+     "sources": [
+      "wp",
+      "malac",
+      "oumnh"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Année du naufrage : 1838 selon Wikipédia (le Bramley, sur les côtes de Bretagne) ; 1843 selon le muséum d'Oxford. La fiche ne la donne pas.",
+    "Date de naissance : 4 vendémiaire an III (25 septembre 1794) selon Wikipédia ; les deux autres sources donnent seulement 1794. Date de mort : 25 janvier 1871 selon Wikipédia.",
+    "Portrait : la photographie de Disdéri (1861) est décrite sur Wikimedia Commons comme « Jeanne Villepreux-Power (?) » ; l'identification n'est pas certaine.",
+    "La robe de mariage : celle de Marie-Caroline de Bourbon-Siciles, duchesse de Berry, selon Wikipédia ; « une princesse Bourbon » selon la Malacological Society."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+    },
+    "oumnh": {
+     "label": "« Jeannette Villepreux-Power », Oxford University Museum of Natural History",
+     "url": "https://oumnh.ox.ac.uk/node/572111"
+    },
+    "malac": {
+     "label": "Claude Arnal, notice sur Jeanne Villepreux-Power, bulletin de la Malacological Society of London",
+     "url": "https://malacsoc.org.uk/malacological_bulletin/BULL34/JEANNE.htm"
+    }
+   },
+   "bibliographie": [],
+   "principale": "wp",
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-19",
+     "label": "Corrèze (Juillac)"
+    }
+   ],
+   "ordre": 36,
+   "lot": "V5-suite"
+  },
+  {
+   "id": "marthe-gautier",
+   "nom": "Marthe Gautier",
+   "nomComplet": "Marthe Gautier",
+   "dates": "1925 – 2022",
+   "role": "Médecin, pédiatre et chercheuse",
+   "epoque": "xxe",
+   "types": [
+    "scientifique"
+   ],
+   "resume": "Pédiatre formée à Harvard, Marthe Gautier met au point à l'hôpital Trousseau la culture de cellules qui révèle, en 1958, le chromosome en trop de la trisomie 21. Le mérite de la découverte lui a longtemps été refusé.",
+   "frise": {
+    "date": "1958",
+    "affichage": "1958"
+   },
+   "portrait": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Médaillon aux initiales de Marthe Gautier : aucune photographie libre retenue",
+    "legende": "Médaillon : aucune image sous licence libre retenue"
+   },
+   "etapes": [
+    {
+     "titre": "Une vocation de pédiatre",
+     "texte": "Marthe Gautier naît le 10 septembre 1925 à Montenils, en Seine-et-Marne, dans une famille d'agriculteurs. Reçue à l'internat des hôpitaux de Paris, elle soutient en 1955 une thèse de cardiologie pédiatrique sous la direction de Robert Debré.",
+     "sources": [
+      "wp",
+      "cnrs"
+     ]
+    },
+    {
+     "titre": "Une année à Harvard",
+     "texte": "Boursière, elle passe l'année 1955-1956 à Harvard pour se former en cardiologie de l'enfant. En parallèle, elle apprend les techniques de culture cellulaire dans un laboratoire.",
+     "sources": [
+      "wp",
+      "cnrs"
+     ]
+    },
+    {
+     "titre": "Le laboratoire de Trousseau",
+     "texte": "En 1956, elle rejoint à l'hôpital Trousseau le service de Raymond Turpin, qui soupçonne une origine chromosomique à la trisomie. Aucun laboratoire français ne pratique alors la culture cellulaire : elle en monte un, avec peu de moyens, le premier laboratoire de cytogénétique de France selon CNRS News.",
+     "sources": [
+      "wp",
+      "cnrs"
+     ]
+    },
+    {
+     "titre": "Le chromosome en trop",
+     "texte": "En 1958, elle compte 46 chromosomes dans les cellules d'enfants non atteints et 47 chez un enfant trisomique. L'article publié en janvier 1959 place Jérôme Lejeune, qui avait photographié ses lames, en premier auteur ; son propre nom y est mal orthographié.",
+     "sources": [
+      "wp",
+      "cnrs",
+      "paris"
+     ]
+    },
+    {
+     "titre": "Une reconnaissance tardive",
+     "texte": "Elle poursuit sa carrière en cardiologie et en hépatologie de l'enfant, comme directrice de recherche à l'Inserm. En 2014, le comité d'éthique de l'Inserm rappelle son rôle décisif dans la découverte. Elle meurt le 30 avril 2022, à 96 ans.",
+     "sources": [
+      "wp",
+      "handicap",
+      "paris"
+     ]
+    }
+   ],
+   "incertitudes": [
+    "Dates : naissance le 10 septembre 1925 (Wikipédia ; l'année 1925 est confirmée par Handicap.fr, la Ville de Paris et CNRS News) ; mort le 30 avril 2022 (Wikipédia et Handicap.fr avec l'AFP). Lieux de naissance et de mort (Montenils, Meaux) : Wikipédia seule.",
+    "Part de chacun dans la découverte : contestée par la Fondation Jérôme-Lejeune (droits de réponse publiés sur la page de la Ville de Paris) ; la fiche reprend l'avis du comité d'éthique de l'Inserm (2014), cité par Wikipédia et Handicap.fr.",
+    "Date de son arrivée à Trousseau : 1956 selon Wikipédia, 1957 selon la Ville de Paris."
+   ],
+   "sources": {
+    "wp": {
+     "label": "« Marthe Gautier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+    },
+    "handicap": {
+     "label": "« Marthe Gautier, découvreuse de la trisomie 21, est décédée », Handicap.fr avec l'AFP, 3 mai 2022",
+     "url": "https://informations.handicap.fr/a-marthe-gautier-decouvreuse-trisomie-21-est-decedee-32823.php"
+    },
+    "cnrs": {
+     "label": "Léa Galanopoulo, « A supernumerary discoverer », CNRS News",
+     "url": "https://news.cnrs.fr/node/2263"
+    },
+    "paris": {
+     "label": "« Marthe Gautier », Ville de Paris",
+     "url": "https://www.paris.fr/pages/marthe-gautier-31691"
+    }
+   },
+   "bibliographie": [],
+   "principale": "wp",
+   "batailles": [],
+   "liens": [
+    {
+     "lien": "regions-dept-77",
+     "label": "Seine-et-Marne (Montenils)"
+    }
+   ],
+   "ordre": 37,
+   "lot": "V5-suite"
   }
  ]
 }

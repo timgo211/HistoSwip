@@ -48,7 +48,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   }
 
   // 3. Carte globale : un marqueur par bataille, préréglages, zoom
-  const NB = 24; // lots 1 à 3 (20) + lot V5 (4)
+  const NB = 28; // lots 1 à 3 (20) + lot V5 (4) + lot V5-suite (4)
   ok(D.battles.length === NB, `${NB} batailles dans les données (lots 1 à 3 et V5)`);
   ok((await p.$$('#bat-markers .bat-mk')).length === NB, `${NB} marqueurs sur la carte globale`);
   ok(await p.evaluate(() => getComputedStyle(document.querySelector('.bat-pulse')).animationName === 'bat-pulse'), 'niveau A : le marqueur pulse');
@@ -116,8 +116,8 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await p.textContent('#bat-name')) === 'Bataille de Castillon' && (await p.textContent('[data-goregion]')).includes('Gironde'), 'Nouvelle-Aquitaine → fiche Castillon (Gironde)');
   await p.click('#close-battle'); await p.waitForTimeout(400);
   ok((await p.textContent('#region-h')) === 'Nouvelle-Aquitaine', 'retour fiche Castillon → Nouvelle-Aquitaine');
-  ok((await regBattles('nor')).join() === 'normandie', 'Normandie : Débarquement');
-  ok((await regBattles('ges')).sort().join() === 'rocroi,valmy,verdun', 'Grand Est : Rocroi, Valmy, Verdun');
+  ok((await regBattles('nor')).sort().join() === 'ivry,normandie', 'Normandie : Ivry, Débarquement');
+  ok((await regBattles('ges')).sort().join() === 'rocroi,sedan,valmy,verdun', 'Grand Est : Rocroi, Valmy, Sedan, Verdun');
   await p.click('[data-battle-open=verdun]'); await p.waitForTimeout(700);
   ok((await p.textContent('#bat-name')) === 'Bataille de Verdun' && (await p.textContent('[data-goregion]')).includes('Meuse'), 'Grand Est → fiche Verdun (Meuse)');
   await p.click('#close-battle'); await p.waitForTimeout(400);
@@ -153,21 +153,21 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   ok((await count()) === 5, '… combiné avec Victoire : 5 (Gergovie, Valmy, Héliopolis, Austerlitz, Iéna)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=type][data-fval=hors-europe]'); await p.waitForTimeout(200);
-  ok((await count()) === 3, 'Hors Europe : 3 (Héliopolis, Bir Hakeim, Diên Biên Phu)');
+  ok((await count()) === 5, 'Hors Europe : 5 (Chesapeake, Héliopolis, Isly, Bir Hakeim, Diên Biên Phu)');
   await p.click('[data-fkey=epoque][data-fval=antiquite]'); await p.waitForTimeout(200);
   ok((await count()) === 0 && await p.isVisible('#bat-empty'), 'Hors Europe + Antiquité : aucun résultat, message affiché');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=type][data-fval=coloniale]'); await p.waitForTimeout(200);
-  ok((await count()) === 1, 'Coloniale : 1 (Diên Biên Phu)');
+  ok((await count()) === 2, 'Coloniale : 2 (Isly, Diên Biên Phu)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=epoque][data-fval=xixe]'); await p.waitForTimeout(200);
-  ok((await count()) === 1, 'XIXe : 1 (Solférino)');
+  ok((await count()) === 3, 'XIXe : 3 (Isly, Solférino, Sedan)');
   await p.click('#bat-filter-reset'); await p.waitForTimeout(200);
   await p.click('[data-fkey=result][data-fval=defaite]'); await p.waitForTimeout(200);
-  ok((await count()) === 6, 'Défaite : 6 (Alésia, Crécy, Azincourt, Trafalgar, Waterloo, Diên Biên Phu)');
+  ok((await count()) === 7, 'Défaite : 7 (Alésia, Crécy, Azincourt, Trafalgar, Waterloo, Sedan, Diên Biên Phu)');
   await p.click('#bat-filter-reset');
   await p.click('[data-fkey=type][data-fval=navale]'); await p.waitForTimeout(200);
-  ok((await count()) === 1, 'Navale : 1 (Trafalgar)');
+  ok((await count()) === 2, 'Navale : 2 (Chesapeake, Trafalgar)');
   await p.click('#bat-filter-reset');
   await p.click('[data-fkey=result][data-fval=indecise]'); await p.waitForTimeout(200);
   ok((await count()) === 2, 'Indécise : 2 (Verdun, Somme)');
@@ -177,7 +177,7 @@ const visible = (p) => p.evaluate(() => [...document.querySelectorAll('.screen')
   await p.click('#bat-filter-reset');
   await p.click('#bat-views [data-view=liste]'); await p.waitForTimeout(300);
   const names = await p.$$eval('#bat-list .chapter-name', (x) => x.map((n) => n.textContent));
-  const expected = ['Siège de Gergovie', "Siège d'Alésia", 'Bataille de Bouvines', 'Bataille de Crécy', "Bataille d'Azincourt", "Bataille d'Anthon", 'Bataille de Castillon', "Bataille d'Agnadel", 'Bataille de Marignan', 'Bataille de Rocroi', 'Bataille de Denain', 'Bataille de Fontenoy', 'Bataille de Valmy', "Bataille d'Héliopolis", 'Bataille de Trafalgar', "Bataille d'Austerlitz", "Bataille d'Iéna", 'Bataille de Waterloo', 'Bataille de Solférino', 'Bataille de Verdun', 'Bataille de la Somme', 'Bataille de Bir Hakeim', 'Débarquement de Normandie', 'Bataille de Diên Biên Phu'];
+  const expected = ['Siège de Gergovie', "Siège d'Alésia", 'Bataille de Bouvines', 'Bataille de Crécy', "Bataille d'Azincourt", "Bataille d'Anthon", 'Bataille de Castillon', "Bataille d'Agnadel", 'Bataille de Marignan', "Bataille d'Ivry", 'Bataille de Rocroi', 'Bataille de Denain', 'Bataille de Fontenoy', 'Bataille de la baie de Chesapeake', 'Bataille de Valmy', "Bataille d'Héliopolis", 'Bataille de Trafalgar', "Bataille d'Austerlitz", "Bataille d'Iéna", 'Bataille de Waterloo', "Bataille d'Isly", 'Bataille de Solférino', 'Bataille de Sedan', 'Bataille de Verdun', 'Bataille de la Somme', 'Bataille de Bir Hakeim', 'Débarquement de Normandie', 'Bataille de Diên Biên Phu'];
   ok(names.join('|') === expected.join('|'), 'liste chronologique (Gergovie avant Alésia, Trafalgar avant Austerlitz) : ' + names.join(', '));
   ok((await p.$$('#bat-list .bat-thumb svg')).length === NB, `${NB} vignettes`);
   ok((await p.textContent('[data-open=bouvines] .chapter-pct')).trim() === '100 %', 'progression Bouvines : 100 %');

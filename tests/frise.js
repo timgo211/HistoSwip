@@ -208,8 +208,8 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     await p.click('[data-fr-f=onglets][data-val=batailles]'); await p.waitForTimeout(150);
     ok(await n() === expect((e) => ['xxe', 'xixe'].includes(e.epoque) && e.onglet_source.includes('batailles')), `+ onglet Batailles : ${await n()} (les groupes se combinent)`);
     await p.selectOption('#fr-f-region', 'ges'); await p.waitForTimeout(150);
-    ok(await n() === expect((e) => ['xxe', 'xixe'].includes(e.epoque) && e.onglet_source.includes('batailles') && e.region === 'ges'), `+ région Grand Est : ${await n()} (Verdun)`);
-    ok((await p.$$eval('.fr-item', (l) => l.map((x) => x.id))).join() === 'fr-verdun', 'résultat : Verdun seul');
+    ok(await n() === expect((e) => ['xxe', 'xixe'].includes(e.epoque) && e.onglet_source.includes('batailles') && e.region === 'ges'), `+ région Grand Est : ${await n()} (Sedan, Verdun)`);
+    ok((await p.$$eval('.fr-item', (l) => l.map((x) => x.id))).join() === 'fr-sedan,fr-verdun', 'résultat : Sedan et Verdun');
     ok(/Réinitialiser \(4\)/.test(await p.textContent('#fr-reset')), 'bouton Réinitialiser avec le nombre de filtres actifs');
     await p.selectOption('#fr-f-region', 'cor'); await p.waitForTimeout(150);
     ok(await n() === 0 && await p.isVisible('#fr-empty'), 'aucun résultat : message « Aucun événement… »');

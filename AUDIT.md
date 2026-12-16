@@ -912,3 +912,37 @@ Lot V5 : 4 batailles (Crécy, Anthon, Agnadel, Héliopolis), 3 personnages (Ren�
 - Charles Janet : photo de studio (vers 1925) versée sur Commons sous CC BY-SA 4.0 par un contributeur ; licence déclarée par celui-ci, crédit complet dans SOURCES.md.
 - Fiches de bataille sans quiz propre : le format existant n'en a pas (récit en 5 étapes, schéma, fiche) ; le Défi ne tire donc pas les batailles.
 - Frise : 178 → 186 événements (4 batailles, 3 personnages ajoutés automatiquement comme les 31 autres, le mémorial de Montluc). La consigne estimait 183 sans compter les personnages.
+
+## V5-suite — Enrichissement ciblé, suite (15/12/2026, cache v36)
+
+Lot V5-suite : 4 batailles (Ivry, Chesapeake, Isly, Sedan), 4 personnages (Angélique du Coudray, Sophie Germain, Jeanne Villepreux-Power, Marthe Gautier), 2 lieux (fort Delgrès, habitation Clément). Sources et décisions : `tools/v5/batailles-v5-suite.mjs`, `tools/personnages/fiches-4.mjs`, `tools/lieux/fiches-3.mjs`. Aucun texte existant modifié (`node tools/verif-textes.mjs`).
+
+### Dates et effectifs vérifiés sur deux sources
+
+| Contenu | Point | Sources lues | Résultat |
+|---|---|---|---|
+| Chesapeake | 5 septembre 1781 | Wikipédia, Cols bleus (Marine nationale) | concordant |
+| Chesapeake | 24 contre 19 vaisseaux | Wikipédia, Cols bleus | concordant |
+| Chesapeake | pertes | Wikipédia (texte : 300 tués britanniques ; encadré : 90 morts), Cols bleus (90 morts, 246 blessés ; 220 Français contre 230 pour Wikipédia) | les deux affichés |
+| Ivry | 14 mars 1590 | Wikipédia, Larousse, préfecture de l'Eure, Herodote.net | concordant ; le 14 mai de l'article Cairn cité dans la demande n'a pas pu être lu |
+| Ivry | effectifs | Wikipédia et préfecture de l'Eure (8 000 + 3 000 contre 12 000 + 4 000) ; Herodote.net (« trois fois plus nombreuses ») | les deux affichés |
+| Ivry | siège de Paris | Wikipédia : Paris assiégé « depuis près d'un an » avant Ivry ; Larousse : blocus à partir du 7 mai 1590 | la fiche suit le Larousse, écart signalé |
+| Sedan | 1er septembre 1870, capitulation le 2 | Wikipédia, Larousse | concordant |
+| Sedan | effectifs | 120 000 Français (les deux) ; 200 000 Allemands (Wikipédia) ou environ 240 000 (Larousse) ; canons 560 ou 400 | les deux affichés |
+| Sedan | prisonniers | 104 000 (Wikipédia) ou 83 000 (Larousse) | les deux affichés |
+| Isly | 14 août 1844 | encadré de Wikipédia, Herodote.net, article sur le traité de Tanger | concordant ; le texte de Wikipédia parle d'une marche « dans la nuit du 15 au 16 août », signalé |
+| Isly | effectifs | 10 000 ou 11 000 Français ; 45 000 Marocains (Wikipédia) ou 60 000 cavaliers (Herodote.net) | les deux affichés |
+| Isly | traité de Tanger, 10 septembre 1844 | Wikipédia, K. J. Perkins (Encyclopedia of the Modern Middle East and North Africa) | concordant |
+| Angélique du Coudray | naissance | Wikipédia : 1714 ; Shewrote : « 1712 ? » | « 1712 ou 1714 » |
+| Angélique du Coudray | mort | 1794 (Wikipédia, Shewrote, JSTOR Daily) ; 1789 (fichier d'autorité allemand, CERL) | 1794 retenu, écart signalé |
+| Sophie Germain | prix de l'Académie | 1815 (Wikipédia, concours) ; décerné en 1816 (Larousse, Université Paris Cité) | « décerné en 1816 » |
+| Jeanne Villepreux-Power | naufrage | 1838 (Wikipédia) ; 1843 (muséum d'Oxford) | année non donnée dans la fiche, écart signalé |
+| Marthe Gautier | 10 septembre 1925 - 30 avril 2022 | Wikipédia ; Handicap.fr avec l'AFP (30 avril 2022, 96 ans) ; Ville de Paris et CNRS News (1925 - 2022) | concordant |
+| Fort Delgrès | classement MH 21 novembre 1977 | Wikipédia, notice Mérimée | concordant |
+| Habitation Clément | classement MH 9 août 1996 | notice Mérimée, Fondation Clément | concordant ; l'inscription de 1991 citée par Wikipédia est annulée selon Mérimée |
+
+### Points signalés
+
+- Frise : 186 → 196 (4 batailles, 4 personnages, fort Delgrès, habitation Clément), sous le plafond de 200.
+- Pages non lisibles d'ici : Cairn, HAL, Universalis (Bugeaud, Sedan), Digithèque MJP (texte du traité de Tanger).
+- Sources en anglais citées : Encyclopedia of the Modern Middle East and North Africa (traité de Tanger), JSTOR Daily (Angélique du Coudray), muséum d'Oxford et Malacological Society (Jeanne Villepreux-Power), CNRS News (Marthe Gautier).

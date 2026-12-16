@@ -1,13 +1,13 @@
 {
  "_comment": "Généré par tools/audit-contenu.mjs : ne pas modifier à la main.",
  "genere": "2026-12-15",
- "total": 1443,
+ "total": 1493,
  "parOnglet": {
   "Accueil": 128,
   "Régions": 865,
-  "Batailles": 120,
-  "Personnages": 170,
-  "Lieux": 160
+  "Batailles": 140,
+  "Personnages": 190,
+  "Lieux": 170
  },
  "avecPassage": 79,
  "contenus": [
@@ -20546,6 +20546,456 @@
    "note": ""
   },
   {
+   "id": "bataille:chesapeake:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille de la baie de Chesapeake",
+   "titre": "De Grasse quitte les Antilles",
+   "date": "5 septembre 1781",
+   "texte": "À l'été 1781, l'amiral de Grasse est à Saint-Domingue avec 24 vaisseaux de ligne. À la demande de Rochambeau, il fait route vers la Chesapeake, où Cornwallis s'est retranché à Yorktown avec 8 000 soldats britanniques. Arrivé fin août, il débarque ses troupes et bloque la baie.",
+   "sources": [
+    {
+     "cle": "wp-chesapeake",
+     "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras"
+  },
+  {
+   "id": "bataille:chesapeake:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille de la baie de Chesapeake",
+   "titre": "L'escadre de Graves",
+   "date": "5 septembre 1781",
+   "texte": "Le matin du 5 septembre, l'escadre britannique de Graves et Hood se présente à l'entrée de la baie. Surpris au mouillage, de Grasse rassemble ses vaisseaux en hâte et sort à sa rencontre, laissant quelques navires garder la baie.",
+   "sources": [
+    {
+     "cle": "wp-chesapeake",
+     "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake"
+    },
+    {
+     "cle": "cb-chesapeake",
+     "label": "Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras"
+  },
+  {
+   "id": "bataille:chesapeake:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille de la baie de Chesapeake",
+   "titre": "Le duel d'artillerie",
+   "date": "5 septembre 1781",
+   "texte": "Le combat s'engage entre les têtes et les centres des deux lignes. La canonnade dure plusieurs heures ; le tir français endommage gravement l'avant-garde britannique.",
+   "sources": [
+    {
+     "cle": "wp-chesapeake",
+     "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake"
+    },
+    {
+     "cle": "cb-chesapeake",
+     "label": "Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras"
+  },
+  {
+   "id": "bataille:chesapeake:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille de la baie de Chesapeake",
+   "titre": "Graves rompt le combat",
+   "date": "5 septembre 1781",
+   "texte": "Au coucher du soleil, Graves cesse le combat. Le vaisseau Terrible, trop endommagé, est sabordé dans la nuit. Les deux flottes s'observent quelques jours, puis Graves regagne New York.",
+   "sources": [
+    {
+     "cle": "wp-chesapeake",
+     "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake"
+    },
+    {
+     "cle": "cb-chesapeake",
+     "label": "Alexandre Sheldon-Duplaix, « La bataille de la Chesapeake », Cols bleus n° 3099 (Marine nationale), p. 46-47, mis en ligne par Chemins de mémoire (ministère des Armées)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-11/Chesapeake.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras"
+  },
+  {
+   "id": "bataille:chesapeake:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille de la baie de Chesapeake",
+   "titre": "Yorktown capitule",
+   "date": "5 septembre 1781",
+   "texte": "De retour dans la baie, de Grasse y trouve l'escadre de Barras venue de Newport. Assiégé par Washington, Rochambeau et La Fayette, Cornwallis capitule à Yorktown le 19 octobre 1781 : l'indépendance des États-Unis est en vue.",
+   "sources": [
+    {
+     "cle": "wp-chesapeake",
+     "label": "« Bataille de la baie de Chesapeake », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_baie_de_Chesapeake"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Cols bleus (Marine nationale) : date, forces, surprise au mouillage, duel d'artillerie et fin du combat au coucher du soleil, sans le départ de Saint-Domingue, Yorktown assiégé ni l'arrivée de Barras"
+  },
+  {
+   "id": "bataille:ivry:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Ivry",
+   "titre": "Un roi contesté",
+   "date": "14 mars 1590",
+   "texte": "Henri IV, protestant, est roi depuis 1589, mais la Ligue catholique refuse de le reconnaître. Vainqueur du duc de Mayenne à Arques en septembre 1589, il assiège Dreux, place ligueuse. Mayenne, renforcé de troupes espagnoles, vient la secourir.",
+   "sources": [
+    {
+     "cle": "wp-ivry",
+     "label": "« Bataille d'Ivry », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry"
+    },
+    {
+     "cle": "larousse-henri4",
+     "label": "« Henri IV », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:ivry:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Ivry",
+   "titre": "Face à face dans la plaine",
+   "date": "14 mars 1590",
+   "texte": "Henri IV lève le siège et déploie son armée dans la plaine de Saint-André, entre Nonancourt et Ivry. Mayenne arrive trop tard pour combattre le jour même. À l'aube du 14 mars, les deux armées sont face à face ; celle de la Ligue est rangée en croissant.",
+   "sources": [
+    {
+     "cle": "wp-ivry",
+     "label": "« Bataille d'Ivry », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry"
+    },
+    {
+     "cle": "eure-ivry",
+     "label": "Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)",
+     "url": "https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:ivry:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Ivry",
+   "titre": "Le choc des cavaleries",
+   "date": "14 mars 1590",
+   "texte": "Les six canons royaux ouvrent le feu, puis les cavaleries s'affrontent. Les reîtres de la Ligue bousculent les chevau-légers du roi et l'aile d'Aumont, mais Montpensier et Biron rétablissent la situation.",
+   "sources": [
+    {
+     "cle": "wp-ivry",
+     "label": "« Bataille d'Ivry », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry"
+    },
+    {
+     "cle": "eure-ivry",
+     "label": "Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)",
+     "url": "https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:ivry:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Ivry",
+   "titre": "Le panache du roi",
+   "date": "14 mars 1590",
+   "texte": "Henri IV charge les lanciers d'Egmont, venus des Pays-Bas. Dans la mêlée, on le croit mort ou prisonnier ; il rallie ses hommes et repart à l'attaque. Egmont est tué, Mayenne et ses lieutenants s'enfuient.",
+   "sources": [
+    {
+     "cle": "wp-ivry",
+     "label": "« Bataille d'Ivry », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry"
+    },
+    {
+     "cle": "eure-ivry",
+     "label": "Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)",
+     "url": "https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:ivry:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Ivry",
+   "titre": "Vers Paris",
+   "date": "14 mars 1590",
+   "texte": "L'armée de la Ligue est complètement défaite : elle perd environ 6 000 soldats et les lansquenets sont massacrés ; seuls les Suisses obtiennent la vie sauve. Henri IV entreprend le blocus de Paris le 7 mai 1590.",
+   "sources": [
+    {
+     "cle": "wp-ivry",
+     "label": "« Bataille d'Ivry », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ivry"
+    },
+    {
+     "cle": "larousse-henri4",
+     "label": "« Henri IV », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_IV/123595"
+    },
+    {
+     "cle": "eure-ivry",
+     "label": "Cathy Emma, « Obélisque d'Ivry la Bataille à Épieds », fiche Connaissance n° 04, préfecture de l'Eure (mise à jour du 4 janvier 2019)",
+     "url": "https://www.eure.gouv.fr/index.php/contenu/telechargement/45118/288066/file/ESSENTIEL_CONNAISSANCE_04%20Historique%20de%20l'Ob%C3%A9lisque%20d'Ivry%20la%20Bataille%20%C3%A0%20Epieds.pdf"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:sedan:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Sedan",
+   "titre": "L'armée de Châlons vers Metz",
+   "date": "1er septembre 1870",
+   "texte": "En août 1870, l'armée de Bazaine est enfermée dans Metz. Mac-Mahon reçoit l'ordre d'aller la secourir avec l'armée de Châlons. Renseigné, Moltke lance ses armées à sa poursuite. Battu à Beaumont le 30 août, Mac-Mahon se replie sur Sedan.",
+   "sources": [
+    {
+     "cle": "wp-sedan",
+     "label": "« Bataille de Sedan », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan"
+    },
+    {
+     "cle": "larousse-sedan",
+     "label": "« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:sedan:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Sedan",
+   "titre": "Bazeilles",
+   "date": "1er septembre 1870",
+   "texte": "Le 1er septembre avant l'aube, les Bavarois attaquent Bazeilles, défendue par les troupes de marine. Mac-Mahon, blessé au début de la matinée, remet le commandement à Ducrot, qui ordonne la retraite vers Mézières. Le général de Wimpffen, muni d'une lettre du ministre, prend alors le commandement et annule l'ordre.",
+   "sources": [
+    {
+     "cle": "wp-sedan",
+     "label": "« Bataille de Sedan », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan"
+    },
+    {
+     "cle": "larousse-sedan",
+     "label": "« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:sedan:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Sedan",
+   "titre": "L'encerclement",
+   "date": "1er septembre 1870",
+   "texte": "L'armée du prince héritier de Prusse franchit la Meuse à Donchery et remonte par l'ouest, celle du prince de Saxe par l'est. Vers deux heures de l'après-midi, elles font leur jonction sur le plateau d'Illy : l'armée française est encerclée.",
+   "sources": [
+    {
+     "cle": "wp-sedan",
+     "label": "« Bataille de Sedan », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan"
+    },
+    {
+     "cle": "larousse-sedan",
+     "label": "« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:sedan:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Sedan",
+   "titre": "Le drapeau blanc",
+   "date": "1er septembre 1870",
+   "texte": "Les chasseurs d'Afrique du général Margueritte chargent pour tenter une percée, sans succès. L'armée reflue en désordre dans Sedan, sous les obus. Napoléon III fait hisser le drapeau blanc et écrit au roi de Prusse pour lui remettre son épée.",
+   "sources": [
+    {
+     "cle": "wp-sedan",
+     "label": "« Bataille de Sedan », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan"
+    },
+    {
+     "cle": "larousse-sedan",
+     "label": "« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:sedan:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille de Sedan",
+   "titre": "La chute de l'Empire",
+   "date": "1er septembre 1870",
+   "texte": "La capitulation est signée le 2 septembre au château de Bellevue. Les soldats prisonniers sont parqués sur la presqu'île d'Iges, puis emmenés en Allemagne. Le 4 septembre 1870, la déchéance de l'empereur est proclamée à Paris et la République instaurée.",
+   "sources": [
+    {
+     "cle": "wp-sedan",
+     "label": "« Bataille de Sedan », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sedan"
+    },
+    {
+     "cle": "larousse-sedan",
+     "label": "« bataille de Sedan (1er septembre 1870) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/bataille_de_Sedan/143737"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "bataille:isly:1",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Isly",
+   "titre": "Abd el-Kader au Maroc",
+   "date": "14 août 1844",
+   "texte": "Pendant la conquête de l'Algérie, l'émir Abd el-Kader, chassé par les troupes de Bugeaud, trouve refuge au Maroc, dont le sultan le soutient. Une armée marocaine se rassemble près d'Oujda. Le 6 août 1844, la marine française du prince de Joinville bombarde Tanger.",
+   "sources": [
+    {
+     "cle": "wp-isly",
+     "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)"
+    },
+    {
+     "cle": "wp-tanger",
+     "label": "« Traité de Tanger (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tanger_(1844)"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins"
+  },
+  {
+   "id": "bataille:isly:2",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Isly",
+   "titre": "Le losange de Bugeaud",
+   "date": "14 août 1844",
+   "texte": "Bugeaud marche sur le camp marocain avec environ 11 000 hommes. Face à une armée faite surtout de cavaliers, il forme son infanterie en un grand losange de petits carrés, la cavalerie au centre, l'artillerie à la pointe.",
+   "sources": [
+    {
+     "cle": "wp-isly",
+     "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)"
+    },
+    {
+     "cle": "herodote-isly",
+     "label": "André Larané, « 14 août 1844 - Bataille d'Isly et soumission de l'Algérie », Herodote.net",
+     "url": "https://www.herodote.net/14_aout_1844-evenement-18440814.php"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins"
+  },
+  {
+   "id": "bataille:isly:3",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Isly",
+   "titre": "La charge marocaine",
+   "date": "14 août 1844",
+   "texte": "Au point du jour, la cavalerie marocaine charge en masse. Elle ne parvient pas à percer les lignes de tirailleurs et se trouve coupée en deux par les carrés qui avancent.",
+   "sources": [
+    {
+     "cle": "wp-isly",
+     "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins"
+  },
+  {
+   "id": "bataille:isly:4",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Isly",
+   "titre": "La prise du camp",
+   "date": "14 août 1844",
+   "texte": "La cavalerie française sort du losange et disperse les cavaliers marocains. Les spahis du colonel Yusuf s'emparent du camp, dont les onze canons n'ont tiré qu'une fois. L'armée marocaine se retire vers Taza.",
+   "sources": [
+    {
+     "cle": "wp-isly",
+     "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins"
+  },
+  {
+   "id": "bataille:isly:5",
+   "onglet": "Batailles",
+   "fiche": "Bataille d'Isly",
+   "titre": "Le traité de Tanger",
+   "date": "14 août 1844",
+   "texte": "Le lendemain, la marine française bombarde Mogador. Le 10 septembre 1844, par le traité de Tanger, le sultan s'engage à considérer Abd el-Kader comme hors la loi et à ne plus lui porter assistance. Bugeaud est fait duc d'Isly.",
+   "sources": [
+    {
+     "cle": "wp-tanger",
+     "label": "« Traité de Tanger (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tanger_(1844)"
+    },
+    {
+     "cle": "emmena-tanger",
+     "label": "Kenneth J. Perkins, « Tangier, Treaty of », Encyclopedia of the Modern Middle East and North Africa (Encyclopedia.com)",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tangier-treaty"
+    },
+    {
+     "cle": "wp-isly",
+     "label": "« Bataille d'Isly (1844) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Isly_(1844)"
+    }
+   ],
+   "statut": "plusieurs sources (dont académique)",
+   "passage": "",
+   "note": "Étapes restées sur Wikipédia : Lot V5-suite. Herodote.net : date, lieu, 11 000 Français contre 60 000 cavaliers, sans le contexte d'Abd el-Kader, la charge, ni la prise du camp ; le traité de Tanger est couvert par K. J. Perkins"
+  },
+  {
    "id": "personnage:cro-magnon:1",
    "onglet": "Personnages",
    "fiche": "L'homme de Cro-Magnon",
@@ -23696,6 +24146,506 @@
    "note": ""
   },
   {
+   "id": "personnage:angelique-du-coudray:1",
+   "onglet": "Personnages",
+   "fiche": "Angélique du Coudray",
+   "titre": "Sage-femme à Paris",
+   "date": "",
+   "texte": "Angélique Marguerite Le Boursier du Coudray naît vers 1712 ou 1714, probablement à Paris. Formée auprès d'une sage-femme parisienne, elle est reçue sage-femme en 1739, puis devient sage-femme jurée en 1740.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Angélique du Coudray », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+    },
+    {
+     "cle": "shewrote",
+     "label": "« Le Boursier du Coudray, Angélique Marguerite », base Shewrote (université Radboud de Nimègue)",
+     "url": "https://shewrote.rich.ru.nl/persons/a609a8b1-4b70-4fda-9525-175adeac752b"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:angelique-du-coudray:2",
+   "onglet": "Personnages",
+   "fiche": "Angélique du Coudray",
+   "titre": "La « machine »",
+   "date": "",
+   "texte": "En 1751, elle part enseigner en Auvergne aux femmes qui font les accouchements dans les campagnes. Pour rendre ses cours concrets, elle invente un mannequin grandeur nature de tissu et de bois, qui reproduit le bassin d'une femme et un enfant articulé. L'Académie de chirurgie l'approuve en 1756.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Angélique du Coudray », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+    },
+    {
+     "cle": "jstor",
+     "label": "Olivia Campbell, « How a French Midwife Solved a Public Health Crisis », JSTOR Daily, 25 mars 2020",
+     "url": "https://daily.jstor.org/how-a-french-midwife-solved-a-public-health-crisis"
+    },
+    {
+     "cle": "adtl",
+     "label": "Anne Debal-Morche, « Des cours de formation à l'accouchement au 18e siècle : les cours d'accouchement de Madame du Coudray », Archives départementales d'Indre-et-Loire",
+     "url": "https://archives.touraine.fr/document/les-cours-d-accouchement-de-madame-du-coudray"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:angelique-du-coudray:3",
+   "onglet": "Personnages",
+   "fiche": "Angélique du Coudray",
+   "titre": "Un manuel illustré",
+   "date": "",
+   "texte": "En 1759, elle publie l'Abrégé de l'art des accouchements, son manuel de cours. La deuxième édition, en 1777, est illustrée de 26 gravures en couleurs ; l'ouvrage connaît cinq éditions.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Angélique du Coudray », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+    },
+    {
+     "cle": "shewrote",
+     "label": "« Le Boursier du Coudray, Angélique Marguerite », base Shewrote (université Radboud de Nimègue)",
+     "url": "https://shewrote.rich.ru.nl/persons/a609a8b1-4b70-4fda-9525-175adeac752b"
+    },
+    {
+     "cle": "jstor",
+     "label": "Olivia Campbell, « How a French Midwife Solved a Public Health Crisis », JSTOR Daily, 25 mars 2020",
+     "url": "https://daily.jstor.org/how-a-french-midwife-solved-a-public-health-crisis"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:angelique-du-coudray:4",
+   "onglet": "Personnages",
+   "fiche": "Angélique du Coudray",
+   "titre": "La sage-femme du roi",
+   "date": "",
+   "texte": "En 1767, un brevet de Louis XV l'autorise à tenir des cours publics dans tout le royaume. De 1759 à 1783, elle enseigne dans une cinquantaine de villes et forme environ 5 000 élèves selon les Archives d'Indre-et-Loire ; à partir de 1783, sa nièce Marguerite Coutanceau la remplace.",
+   "sources": [
+    {
+     "cle": "adtl",
+     "label": "Anne Debal-Morche, « Des cours de formation à l'accouchement au 18e siècle : les cours d'accouchement de Madame du Coudray », Archives départementales d'Indre-et-Loire",
+     "url": "https://archives.touraine.fr/document/les-cours-d-accouchement-de-madame-du-coudray"
+    },
+    {
+     "cle": "wp",
+     "label": "« Angélique du Coudray », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:angelique-du-coudray:5",
+   "onglet": "Personnages",
+   "fiche": "Angélique du Coudray",
+   "titre": "Bordeaux",
+   "date": "",
+   "texte": "Installée à Bordeaux chez sa nièce, elle perd sous la Révolution la pension accordée par Louis XV. Elle y meurt en 1794, dans le dénuement.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Angélique du Coudray », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_du_Coudray"
+    },
+    {
+     "cle": "shewrote",
+     "label": "« Le Boursier du Coudray, Angélique Marguerite », base Shewrote (université Radboud de Nimègue)",
+     "url": "https://shewrote.rich.ru.nl/persons/a609a8b1-4b70-4fda-9525-175adeac752b"
+    },
+    {
+     "cle": "jstor",
+     "label": "Olivia Campbell, « How a French Midwife Solved a Public Health Crisis », JSTOR Daily, 25 mars 2020",
+     "url": "https://daily.jstor.org/how-a-french-midwife-solved-a-public-health-crisis"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-germain:1",
+   "onglet": "Personnages",
+   "fiche": "Sophie Germain",
+   "titre": "Une enfance parisienne",
+   "date": "",
+   "texte": "Marie-Sophie Germain naît à Paris en 1776, rue Saint-Denis, dans une famille de marchands aisés. Pendant la Révolution, elle reste à la maison et apprend seule les mathématiques dans les livres de son père, malgré l'opposition de sa famille.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Sophie Germain », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+    },
+    {
+     "cle": "larousse",
+     "label": "« Sophie Germain », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Sophie_Germain/121228"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-germain:2",
+   "onglet": "Personnages",
+   "fiche": "Sophie Germain",
+   "titre": "Monsieur Le Blanc",
+   "date": "",
+   "texte": "Les femmes ne sont pas admises à l'École polytechnique. À partir de 1794, elle s'en procure les cours et envoie ses travaux à Lagrange sous le nom d'un ancien élève, Antoine Auguste Le Blanc.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Sophie Germain », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+    },
+    {
+     "cle": "uparis",
+     "label": "« [Femmes oubliées de l'histoire] Sophie Germain », Université Paris Cité",
+     "url": "https://u-paris.fr/femmes-oubliees-de-lhistoire-sophie-germain/"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-germain:3",
+   "onglet": "Personnages",
+   "fiche": "Sophie Germain",
+   "titre": "La correspondance avec Gauss",
+   "date": "",
+   "texte": "En 1804, toujours sous le nom de Le Blanc, elle écrit au mathématicien allemand Carl Friedrich Gauss sur la théorie des nombres. En 1807, Gauss découvre son identité et lui exprime son admiration.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Sophie Germain », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+    },
+    {
+     "cle": "uparis",
+     "label": "« [Femmes oubliées de l'histoire] Sophie Germain », Université Paris Cité",
+     "url": "https://u-paris.fr/femmes-oubliees-de-lhistoire-sophie-germain/"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-germain:4",
+   "onglet": "Personnages",
+   "fiche": "Sophie Germain",
+   "titre": "Le prix de l'Académie",
+   "date": "",
+   "texte": "Après deux mémoires refusés, son troisième mémoire sur la vibration des surfaces élastiques remporte le prix des sciences mathématiques de l'Académie des sciences, décerné en 1816 : elle est la première femme à l'obtenir.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Sophie Germain », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+    },
+    {
+     "cle": "larousse",
+     "label": "« Sophie Germain », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Sophie_Germain/121228"
+    },
+    {
+     "cle": "uparis",
+     "label": "« [Femmes oubliées de l'histoire] Sophie Germain », Université Paris Cité",
+     "url": "https://u-paris.fr/femmes-oubliees-de-lhistoire-sophie-germain/"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:sophie-germain:5",
+   "onglet": "Personnages",
+   "fiche": "Sophie Germain",
+   "titre": "Le théorème de Fermat",
+   "date": "",
+   "texte": "Elle travaille aussi sur le dernier théorème de Fermat et obtient un résultat partiel, connu sous le nom de théorème de Sophie Germain. Elle meurt à Paris en 1831 et repose au cimetière du Père-Lachaise.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Sophie Germain », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+    },
+    {
+     "cle": "larousse",
+     "label": "« Sophie Germain », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Sophie_Germain/121228"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:jeanne-villepreux-power:1",
+   "onglet": "Personnages",
+   "fiche": "Jeanne Villepreux-Power",
+   "titre": "De Juillac à Paris",
+   "date": "",
+   "texte": "Jeanne Villepreux naît en 1794 à Juillac, en Corrèze, fille d'un cordonnier. À dix-huit ans, elle part à pied pour Paris, où elle devient couturière et brodeuse ; elle travaille à la robe de mariage d'une princesse de la famille royale.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+    },
+    {
+     "cle": "malac",
+     "label": "Claude Arnal, notice sur Jeanne Villepreux-Power, bulletin de la Malacological Society of London",
+     "url": "https://malacsoc.org.uk/malacological_bulletin/BULL34/JEANNE.htm"
+    },
+    {
+     "cle": "oumnh",
+     "label": "« Jeannette Villepreux-Power », Oxford University Museum of Natural History",
+     "url": "https://oumnh.ox.ac.uk/node/572111"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:jeanne-villepreux-power:2",
+   "onglet": "Personnages",
+   "fiche": "Jeanne Villepreux-Power",
+   "titre": "La Sicile",
+   "date": "",
+   "texte": "Elle épouse le négociant James Power et s'installe à Messine, en Sicile. Elle étudie l'histoire naturelle de l'île et rassemble des coquillages, des fossiles et des minéraux, que lui apportent notamment les pêcheurs.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+    },
+    {
+     "cle": "oumnh",
+     "label": "« Jeannette Villepreux-Power », Oxford University Museum of Natural History",
+     "url": "https://oumnh.ox.ac.uk/node/572111"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:jeanne-villepreux-power:3",
+   "onglet": "Personnages",
+   "fiche": "Jeanne Villepreux-Power",
+   "titre": "Les cages à la Power",
+   "date": "",
+   "texte": "À partir de 1832, pour observer des argonautes vivants, elle construit trois types de « cages », en mer et dans son cabinet : ce sont les ancêtres des aquariums. Le naturaliste anglais Richard Owen la saluera comme une pionnière de l'aquariophilie.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+    },
+    {
+     "cle": "malac",
+     "label": "Claude Arnal, notice sur Jeanne Villepreux-Power, bulletin de la Malacological Society of London",
+     "url": "https://malacsoc.org.uk/malacological_bulletin/BULL34/JEANNE.htm"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:jeanne-villepreux-power:4",
+   "onglet": "Personnages",
+   "fiche": "Jeanne Villepreux-Power",
+   "titre": "Le secret de l'argonaute",
+   "date": "",
+   "texte": "Ses observations montrent que l'argonaute fabrique lui-même sa coquille et ne l'emprunte pas à un autre animal. Première femme membre de l'Académie des sciences de Catane, elle correspond avec de nombreuses sociétés savantes.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+    },
+    {
+     "cle": "oumnh",
+     "label": "« Jeannette Villepreux-Power », Oxford University Museum of Natural History",
+     "url": "https://oumnh.ox.ac.uk/node/572111"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:jeanne-villepreux-power:5",
+   "onglet": "Personnages",
+   "fiche": "Jeanne Villepreux-Power",
+   "titre": "Le naufrage",
+   "date": "",
+   "texte": "Une grande partie de ses collections, de ses notes et de ses dessins disparaît dans un naufrage. Installée ensuite à Paris, elle cesse ses expériences. En 1871, elle fuit le siège de Paris pour Juillac, où elle meurt.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Jeanne Villepreux-Power », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+    },
+    {
+     "cle": "malac",
+     "label": "Claude Arnal, notice sur Jeanne Villepreux-Power, bulletin de la Malacological Society of London",
+     "url": "https://malacsoc.org.uk/malacological_bulletin/BULL34/JEANNE.htm"
+    },
+    {
+     "cle": "oumnh",
+     "label": "« Jeannette Villepreux-Power », Oxford University Museum of Natural History",
+     "url": "https://oumnh.ox.ac.uk/node/572111"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:marthe-gautier:1",
+   "onglet": "Personnages",
+   "fiche": "Marthe Gautier",
+   "titre": "Une vocation de pédiatre",
+   "date": "",
+   "texte": "Marthe Gautier naît le 10 septembre 1925 à Montenils, en Seine-et-Marne, dans une famille d'agriculteurs. Reçue à l'internat des hôpitaux de Paris, elle soutient en 1955 une thèse de cardiologie pédiatrique sous la direction de Robert Debré.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Marthe Gautier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+    },
+    {
+     "cle": "cnrs",
+     "label": "Léa Galanopoulo, « A supernumerary discoverer », CNRS News",
+     "url": "https://news.cnrs.fr/node/2263"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:marthe-gautier:2",
+   "onglet": "Personnages",
+   "fiche": "Marthe Gautier",
+   "titre": "Une année à Harvard",
+   "date": "",
+   "texte": "Boursière, elle passe l'année 1955-1956 à Harvard pour se former en cardiologie de l'enfant. En parallèle, elle apprend les techniques de culture cellulaire dans un laboratoire.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Marthe Gautier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+    },
+    {
+     "cle": "cnrs",
+     "label": "Léa Galanopoulo, « A supernumerary discoverer », CNRS News",
+     "url": "https://news.cnrs.fr/node/2263"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:marthe-gautier:3",
+   "onglet": "Personnages",
+   "fiche": "Marthe Gautier",
+   "titre": "Le laboratoire de Trousseau",
+   "date": "",
+   "texte": "En 1956, elle rejoint à l'hôpital Trousseau le service de Raymond Turpin, qui soupçonne une origine chromosomique à la trisomie. Aucun laboratoire français ne pratique alors la culture cellulaire : elle en monte un, avec peu de moyens, le premier laboratoire de cytogénétique de France selon CNRS News.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Marthe Gautier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+    },
+    {
+     "cle": "cnrs",
+     "label": "Léa Galanopoulo, « A supernumerary discoverer », CNRS News",
+     "url": "https://news.cnrs.fr/node/2263"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:marthe-gautier:4",
+   "onglet": "Personnages",
+   "fiche": "Marthe Gautier",
+   "titre": "Le chromosome en trop",
+   "date": "",
+   "texte": "En 1958, elle compte 46 chromosomes dans les cellules d'enfants non atteints et 47 chez un enfant trisomique. L'article publié en janvier 1959 place Jérôme Lejeune, qui avait photographié ses lames, en premier auteur ; son propre nom y est mal orthographié.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Marthe Gautier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+    },
+    {
+     "cle": "cnrs",
+     "label": "Léa Galanopoulo, « A supernumerary discoverer », CNRS News",
+     "url": "https://news.cnrs.fr/node/2263"
+    },
+    {
+     "cle": "paris",
+     "label": "« Marthe Gautier », Ville de Paris",
+     "url": "https://www.paris.fr/pages/marthe-gautier-31691"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "personnage:marthe-gautier:5",
+   "onglet": "Personnages",
+   "fiche": "Marthe Gautier",
+   "titre": "Une reconnaissance tardive",
+   "date": "",
+   "texte": "Elle poursuit sa carrière en cardiologie et en hépatologie de l'enfant, comme directrice de recherche à l'Inserm. En 2014, le comité d'éthique de l'Inserm rappelle son rôle décisif dans la découverte. Elle meurt le 30 avril 2022, à 96 ans.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Marthe Gautier », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Marthe_Gautier"
+    },
+    {
+     "cle": "handicap",
+     "label": "« Marthe Gautier, découvreuse de la trisomie 21, est décédée », Handicap.fr avec l'AFP, 3 mai 2022",
+     "url": "https://informations.handicap.fr/a-marthe-gautier-decouvreuse-trisomie-21-est-decedee-32823.php"
+    },
+    {
+     "cle": "paris",
+     "label": "« Marthe Gautier », Ville de Paris",
+     "url": "https://www.paris.fr/pages/marthe-gautier-31691"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
    "id": "lieu:lascaux:1",
    "onglet": "Lieux",
    "fiche": "Grotte de Lascaux",
@@ -26654,6 +27604,246 @@
      "cle": "dpma",
      "label": "« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)",
      "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:fort-delgres:1",
+   "onglet": "Lieux",
+   "fiche": "Fort Delgrès",
+   "titre": "Le donjon de Houël",
+   "date": "",
+   "texte": "Après 1649, Charles Houël, gouverneur et seigneur de la Guadeloupe, fait bâtir un donjon sur une hauteur qui domine Basse-Terre, capitale de l'île. Agrandi au XVIIIe siècle, il devient une véritable forteresse.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Fort Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+    },
+    {
+     "cle": "pop",
+     "label": "« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100904"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:fort-delgres:2",
+   "onglet": "Lieux",
+   "fiche": "Fort Delgrès",
+   "titre": "Convoité par les Anglais",
+   "date": "",
+   "texte": "En 1691, les Anglais le bombardent pendant 35 jours, puis se retirent à l'arrivée de renforts de Martinique. En 1759, les Français doivent l'évacuer ; les Anglais l'occupent jusqu'en 1763, puis de nouveau en 1794.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Fort Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+    },
+    {
+     "cle": "pop",
+     "label": "« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100904"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:fort-delgres:3",
+   "onglet": "Lieux",
+   "fiche": "Fort Delgrès",
+   "titre": "La résistance de Delgrès",
+   "date": "",
+   "texte": "En mai 1802, le général Richepance débarque pour rétablir l'esclavage. Le 10 mai, l'officier Louis Delgrès fait afficher à Basse-Terre sa proclamation « À l'univers entier ». Il se retranche dans le fort Saint-Charles, qu'il abandonne le 22 mai.",
+   "sources": [
+    {
+     "cle": "wpdelgres",
+     "label": "« Louis Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Delgr%C3%A8s"
+    },
+    {
+     "cle": "herodote",
+     "label": "« 10 mai 1802 - Le dernier cri de l'innocence et du désespoir », Herodote.net",
+     "url": "https://www.herodote.net/10_mai_1802-evenement-18020510.php"
+    },
+    {
+     "cle": "wp",
+     "label": "« Fort Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+    },
+    {
+     "cle": "pop",
+     "label": "« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100904"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:fort-delgres:4",
+   "onglet": "Lieux",
+   "fiche": "Fort Delgrès",
+   "titre": "Matouba",
+   "date": "",
+   "texte": "Réfugiés au pied de la Soufrière, à Matouba, Delgrès et ses compagnons se font sauter le 28 mai 1802 plutôt que de se rendre. L'esclavage est rétabli en Guadeloupe ; en 1803, le fort est rebaptisé fort Richepance.",
+   "sources": [
+    {
+     "cle": "wpdelgres",
+     "label": "« Louis Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Delgr%C3%A8s"
+    },
+    {
+     "cle": "herodote",
+     "label": "« 10 mai 1802 - Le dernier cri de l'innocence et du désespoir », Herodote.net",
+     "url": "https://www.herodote.net/10_mai_1802-evenement-18020510.php"
+    },
+    {
+     "cle": "pop",
+     "label": "« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100904"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:fort-delgres:5",
+   "onglet": "Lieux",
+   "fiche": "Fort Delgrès",
+   "titre": "Un monument historique",
+   "date": "",
+   "texte": "Cédé par l'État au département en 1975, le fort est classé monument historique le 21 novembre 1977. Le conseil général lui donne en 1989 le nom de fort Delgrès, en hommage au héros de la résistance au rétablissement de l'esclavage.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Fort Delgrès », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Fort_Delgr%C3%A8s"
+    },
+    {
+     "cle": "pop",
+     "label": "« Fort Saint-Charles puis Fort Mathilde puis Fort Richepance, actuellement Fort Delgrès », notice Mérimée IA97100904, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100904"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:habitation-clement:1",
+   "onglet": "Lieux",
+   "fiche": "Habitation Clément",
+   "titre": "Une habitation sucrière",
+   "date": "",
+   "texte": "Dès 1770, plusieurs petites habitations, avec maison du maître, village d'esclaves et plantations de canne, occupent le site. L'habitation de l'Acajou couvre 46 hectares en 1798, où travaillent 30 esclaves ; ils sont 81 en 1836.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Habitation Clément », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:habitation-clement:2",
+   "onglet": "Lieux",
+   "fiche": "Habitation Clément",
+   "titre": "La maison de maître",
+   "date": "",
+   "texte": "La maison de maître actuelle, de style antillais traditionnel, est construite dans les années 1820-1840. Elle sera réparée après un cyclone, en 1891.",
+   "sources": [
+    {
+     "cle": "pop",
+     "label": "« Habitation Clément ou Domaine de l'Acajou », notice Mérimée PA00105971, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105971"
+    },
+    {
+     "cle": "wp",
+     "label": "« Habitation Clément », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:habitation-clement:3",
+   "onglet": "Lieux",
+   "fiche": "Habitation Clément",
+   "titre": "L'abolition",
+   "date": "",
+   "texte": "L'esclavage est aboli en 1848. La propriétaire, Françoise Maillet, reçoit une indemnité pour l'affranchissement de ses esclaves, puis fait venir des travailleurs engagés de l'Inde. Endettée, l'habitation est saisie en 1886.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Habitation Clément », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+    }
+   ],
+   "statut": "Wikipédia seule",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:habitation-clement:4",
+   "onglet": "Lieux",
+   "fiche": "Habitation Clément",
+   "titre": "Homère Clément",
+   "date": "",
+   "texte": "Le 19 avril 1887, Homère Clément, l'un des premiers médecins de couleur de la Martinique, achète le domaine aux enchères. En 1917, il y construit une distillerie : le rhum Clément devient célèbre. Sa famille y vit jusqu'en 1986.",
+   "sources": [
+    {
+     "cle": "wp",
+     "label": "« Habitation Clément », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
+    },
+    {
+     "cle": "fondation",
+     "label": "« L'Habitation Clément », Fondation Clément",
+     "url": "https://fondation-clement.org/en/know-us-better/the-habitation-clement"
+    }
+   ],
+   "statut": "source non encyclopédique ou mixte",
+   "passage": "",
+   "note": ""
+  },
+  {
+   "id": "lieu:habitation-clement:5",
+   "onglet": "Lieux",
+   "fiche": "Habitation Clément",
+   "titre": "Un lieu de patrimoine",
+   "date": "",
+   "texte": "Racheté en 1986 par le groupe Bernard Hayot, le domaine s'ouvre au public. La maison de maître et ses dépendances sont classées monument historique le 9 août 1996. Restaurée à partir de 2003, l'habitation reçoit le label Maison des Illustres en 2011.",
+   "sources": [
+    {
+     "cle": "pop",
+     "label": "« Habitation Clément ou Domaine de l'Acajou », notice Mérimée PA00105971, Plateforme ouverte du patrimoine (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105971"
+    },
+    {
+     "cle": "fondation",
+     "label": "« L'Habitation Clément », Fondation Clément",
+     "url": "https://fondation-clement.org/en/know-us-better/the-habitation-clement"
+    },
+    {
+     "cle": "wp",
+     "label": "« Habitation Clément », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment"
     }
    ],
    "statut": "source non encyclopédique ou mixte",

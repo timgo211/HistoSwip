@@ -41,4 +41,8 @@ export default [
   // médaillon SVG, comme le prévoit la règle des portraits.
   { id: "sophie-de-sapinaud", wiki: null, aucune: "Aucun portrait ni gravure de Sophie de Sapinaud trouvé sur Wikimedia Commons." },
   { id: "charles-janet", wiki: "Charles Janet" },
+  { id: "angelique-du-coudray", wiki: "Angélique du Coudray" },
+  { id: "sophie-germain", wiki: "Sophie Germain" },
+  { id: "jeanne-villepreux-power", wiki: "Jeanne Villepreux-Power" },
+  { id: "marthe-gautier", wiki: "Marthe Gautier", aucune: "Aucune photographie libre sur Wikimedia Commons ; le seul portrait (Marthe Gautier.jpg) est un dessin de 2022 sous CC BY-SA, ni photographie ni portrait du domaine public : écarté selon la règle du lot V5 (photo, sinon portrait du domaine public, sinon médaillon SVG)." },
 ];
