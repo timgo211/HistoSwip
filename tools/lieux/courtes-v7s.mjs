@@ -154,10 +154,13 @@ export default [
     id: "viaduc-garabit", nom: "Viaduc de Garabit", commune: "Ruynes-en-Margeride", dept: "15", epoque: "xixe", type: "xixe", pop: "PA00093539",
     cartes: ["regions-d15-13"],
     construction: {
-      categorie: "batiment", valeur: "À partir de 1880",
-      divergence: "Wikipédia : chantier de janvier 1880 à septembre 1884, mise en service en 1888 ; POP : arc central posé en 1884, achèvement en 1888, mise en service en 1889",
+      // Lot V7-ter : valeur harmonisée sur 2 sources (Wikipédia, Structurae), POP en divergence
+      // (tools/sources/corrections-v7-ter.mjs, V7T-2).
+      categorie: "batiment", valeur: "Construit de 1880 à 1884, mis en service en 1888",
+      divergence: "POP : arc central posé en 1884, travaux achevés en 1888, mise en service à partir de 1889",
       sources: [
         WP("« Le chantier de construction, ouvert en janvier 1880, se termine en septembre 1884 et sa mise en service est effectuée en 1888 »."),
+        S("« Viaduc de Garabit », Structurae (base internationale des ouvrages d'art)", "https://structurae.net/fr/ouvrages/viaduc-de-garabit", "Début des travaux en janvier 1880, achèvement le 17 septembre 1884, mise en service en 1888 (ligne complète ouverte le 10 novembre 1888)."),
         POP("PA00093539", "Viaduc de Garabit", "Années : 1880 ; 1888 ; arc central achevé en 1884, viaduc achevé en 1888, mis en service en 1889."),
       ],
     },
@@ -167,10 +170,12 @@ export default [
     cartes: ["regions-d46-9"],
     construction: {
       categorie: "batiment", valeur: "Commencé en 1308",
-      divergence: "achevé en 1378 (Wikipédia) ou vers 1380 (Tourisme Occitanie)",
+      // Lot V7-ter : notice POP vérifiée (campagne principale au XVIe siècle), ajoutée et citée (V7T-3).
+      divergence: "achevé en 1378 (Wikipédia) ou vers 1380 (Tourisme Occitanie) ; la notice POP place la campagne principale de construction au XVIe siècle",
       sources: [
         WP("« la première pierre fut posée le 17 juin 1308 » ; « Il fut achevé en 1378 »."),
         S("« Le pont Valentré, Cahors », Tourisme Occitanie (comité régional du tourisme)", "https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/le-pont-valentre-cahors_TFOPCUMIP046V509P97/", "Construit « à partir de 1308 » ; « Achevé vers 1380 »."),
+        POP("PA00095027", "Pont Valentré", "« Siècle de campagne principale de construction : 16e siècle » ; classé MH par la liste de 1840."),
       ],
     },
   },
@@ -261,7 +266,8 @@ export default [
 
 // Bâtiments de la liste de Tim sans fiche courte dans ce lot.
 // - deja : ils ont déjà une fiche Lieux complète (aucune fiche courte en double) ;
-// - reportes : reportés au lot V7-ter (limite de 20 retenue par Tim), avec la carte qui les cite.
+// - reportes : reportés au lot V7-ter (limite de 20 retenue par Tim), avec la carte qui les cite ;
+//   tous ajoutés en fiches courtes au lot V7-ter (tools/lieux/courtes-v7t.mjs).
 export const deja = ["cluny", "vezelay", "chartres", "chambord", "tour-eiffel", "versailles", "mont-saint-michel", "carcassonne"];
 export const reportes = [
   { nom: "Monastère royal de Brou", cartes: ["regions-d01-3"] },

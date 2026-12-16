@@ -49,3 +49,5 @@
 .li-pop a { color: var(--color-text); }
 /* Lot V7-suite : sources de la ligne de dates (sur le fond de l'époque : texte plein et souligné) */
 .pe-life .pe-ref { color: var(--color-text); text-decoration: underline; text-underline-offset: 2px; }
+/* Lot V7-ter : schéma (fiche sans photo) sans bandes claires autour du dessin */
+.li-fig .li-schema { background: var(--era, var(--color-border)); }

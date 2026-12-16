@@ -16,6 +16,7 @@ const v31d = await import(pathToFileURL(path.join(root, "tools/sources/regions-v
 const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 const v33s = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33-suite.mjs")));
 const v43 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v43.mjs")));
+const v7t = await import(pathToFileURL(path.join(root, "tools/sources/corrections-v7-ter.mjs")));
 const map = read("data/map.json");
 const geo = read("data/map-geo.json");
 
@@ -104,6 +105,12 @@ for (const c of v33s.corrections.filter((x) => x.ou.startsWith("regions:") && !v
 for (const c of v43.corrections.filter((x) => x.ou.startsWith("regions:"))) {
   const card = allCards.get(c.ou.slice(8));
   if (!card || card[c.champ] !== c.apres) v31cErr.push(`V4.3 : carte ${c.ou} différente du texte corrigé`);
+}
+// Lot V7-ter : carte corrigée sur 2 sources (tools/sources/corrections-v7-ter.mjs).
+for (const c of v7t.corrections.filter((x) => x.ou.startsWith("regions:"))) {
+  const card = allCards.get(c.ou.slice(8));
+  const d = v7t.decisions.find((x) => x.id === c.decision);
+  if (!card || card[c.champ] !== c.apres || !d || d.verdict !== "corrigée" || d.preuves.length < 2) v31cErr.push(`V7-ter : carte ${c.ou} différente du texte corrigé ou correction sans 2 sources`);
 }
 if (v31cErr.length) { console.error(v31cErr.join("\n")); process.exit(1); }
 

@@ -1156,3 +1156,48 @@ Demandé par Tim après validation de la V7 : (A) régler les 6 écarts entre la
 - `tools/verif-textes.mjs` : 6 lignes de dates modifiées, toutes tracées (`dates-v7-suite.mjs`) ; 20 fiches courtes comptées comme ajouts ; aucun autre texte modifié.
 - Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0,0004 au plus.
 - Captures : avant/après des 6 fiches modifiées, 4 fiches courtes en entier et la grille, en clair et en sombre (dossier `v7-suite` des fichiers du projet).
+
+## V7-ter — Lieux : 12 fiches courtes, carte d'Orange, Garabit et pont Valentré (16/12/2026, cache v44)
+
+Demandé par Tim après validation de la V7-suite : (A) corriger la date de la carte Régions du théâtre d'Orange si 2 sources confirment ; (B) ajouter en fiches courtes les 12 bâtiments reportés ; (C) harmoniser la mise en service du viaduc de Garabit et vérifier la notice POP du pont Valentré.
+
+### A. Carte pac-3, théâtre antique d'Orange
+
+- Avant : « Ier siècle av. J.-C. ». Après : **« Ier siècle apr. J.-C. »**.
+- Sources : France.fr (« édifié sous l'empereur Auguste au Ier siècle de notre ère ») et World History Encyclopedia, Mark Cartwright, 2016 (« Construit au Ier siècle de notre ère »). Wikipédia, source de la carte, ne donne que le règne d'Auguste ; aucune source lue ne dit « av. J.-C. ».
+- « Début du Ier siècle » n'est pas retenu : World History Encyclopedia écrit aussi « à la fin du Ier siècle de notre ère ». Le texte de la carte et sa source ne changent pas. Contrôles : `tools/build-regions.mjs`, `tools/verif-textes.mjs` (`tools/sources/corrections-v7-ter.mjs`, V7T-1).
+
+### B. 12 fiches courtes
+
+| Fiche | Valeur affichée | Sources | Note |
+|---|---|---|---|
+| Monastère royal de Brou | À partir de 1506 | Wikipédia ; POP PA00116318 | ⚖️ église 1513-1532 (Wikipédia) ou 1506-1512 (POP) |
+| Abbaye Saint-Géraud d'Aurillac | Église reconstruite au XVIIe et au XIXe siècle | Wikipédia ; POP PA00093448 | fondée avant 885, détruite en 1569 (Wikipédia) |
+| Cité de la gastronomie (Dijon) | Inaugurée le 6 mai 2022 | Wikipédia ; Banque des Territoires | classée « contemporain » : les deux sources datent l'ouverture ; première pierre en 2019 (Wikipédia seule) |
+| Abbaye de Tournus | Église abbatiale des XIe et XIIe siècles | Wikipédia ; POP PA00113488 | fondée en 875, chœurs consacrés en 1019 et 1120 |
+| Château de Valençay | Reconstruit au XVIe, agrandi au XVIIe siècle | Wikipédia ; POP PA00097475 | ⚖️ vers 1540 (Wikipédia) ou 1520 et 1550 (POP) |
+| Citadelle de Bastia | À partir des années 1380 | Wikipédia ; POP PA00099158 | — |
+| Palais des Gouverneurs (Bastia) | Autour du fort de 1380, agrandi aux XVe et XVIe siècles | Wikipédia (palais et citadelle) ; POP PA00099158 | 1448 selon l'article de la citadelle |
+| Abbaye de Clairvaux | XIIe – XVIIIe siècle | Wikipédia ; POP PA00078313 | fondée en 1115, reconstruite à partir de 1708 |
+| Abbaye de Saint-Maur (démolie) | Fondée au milieu du VIIe siècle, démolie pour l'essentiel en 1751 | Wikipédia ; DRAC Île-de-France ; POP PA00079900 | destruction autorisée en 1749 (POP) |
+| Abbaye de Royaumont | XIIIe siècle (fondée en 1228) | Wikipédia ; POP PA00079987 | achevée en 1235 (Wikipédia) |
+| Abbaye de Gellone | XIe – XIIe siècle (dédicace en 1076) | Wikipédia ; POP PA00103690 | ⚖️ reconstruction après 1030 (Wikipédia) ou après 1066 (POP) |
+| Mémorial des libres et citoyens (Cayenne) | Inauguré le 10 juin 2017 | Fondation pour la mémoire de l'esclavage ; FranceArchives | pas d'article Wikipédia ; aucune photo libre trouvée (la recherche Commons était saturée, catégories lues sans résultat) : schéma SVG |
+
+- Photos : 11 fichiers Commons sous licence libre (CC0, CC BY, CC BY-SA), WEBP 400 px ≤ 40 Ko.
+- Le mémorial de Cayenne est rattaché à la Guyane (pas de département dans regions.json) : « Voir dans Régions » ouvre l'écran de la Guyane, comme pour le Mémorial ACTe.
+- **MANQUES.md, A22 : résolu** (les 12 bâtiments reportés ont leur fiche courte) ; la ligne sort du fichier.
+
+### C. Viaduc de Garabit et pont Valentré
+
+- **Garabit** : Wikipédia et Structurae s'accordent (chantier de 1880 à 1884, mise en service en 1888, comme la carte d15-13). Valeur affichée : « Construit de 1880 à 1884, mis en service en 1888 » ; POP (travaux achevés en 1888, mise en service à partir de 1889) reste en divergence. Structurae ajoutée aux sources.
+- **Pont Valentré** : la notice POP PA00095027 indique bien « 16e siècle » comme siècle de la campagne principale de construction, sans mention de restauration : c'est un vrai désaccord avec Wikipédia et Tourisme Occitanie (1308 – vers 1378-1380). La notice est ajoutée aux sources et citée dans la divergence ; SOURCES.md le documente (bilan V7-ter).
+- MANQUES.md, D29 : mis à jour (Garabit harmonisé, POP du pont Valentré documentée, 3 divergences V7-ter ajoutées).
+
+### Vérifications
+
+- 15 suites vertes. `tests/lieux.js` : 121 contrôles (10 nouveaux : 32 fiches courtes dont 12 V7-ter, Cité de la gastronomie et Cayenne en lieux contemporains, démolition de Saint-Maur et ses 2 cartes, Cayenne rattaché à la Guyane sans Wikipédia, Garabit et pont Valentré, carte pac-3, fiche de Cayenne et lien vers la Guyane, fiche de Saint-Maur).
+- axe-core : 0 violation sérieuse ou critique sur **80 écrans** × 2 thèmes (4 ajoutés : Brou, Cité de la gastronomie, Saint-Maur, Cayenne).
+- `tools/verif-textes.mjs` : 4 textes modifiés, tous tracés (`corrections-v7-ter.mjs` : carte pac-3, 2 champs de Garabit, divergence du pont Valentré) ; 12 fiches courtes comptées comme ajouts ; aucun autre texte modifié. Export de relecture (`tools/relecture/`) régénéré pour la carte pac-3.
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0.
+- Captures : carte pac-3 avant/après, fiches de Brou, de la Cité de la gastronomie, de Saint-Maur, de Cayenne et du viaduc de Garabit, en clair et en sombre (dossier `v7-ter` des fichiers du projet).

@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V7-ter — Lieux de mémoire : 12 fiches courtes de plus et 3 dates revues (16/12/2026, cache v44)
+
+- **12 fiches courtes** ajoutées, les bâtiments reportés de la V7-suite : monastère de Brou, abbayes d'Aurillac, de Tournus, de Clairvaux, de Saint-Maur-des-Fossés (démolie en 1751), de Royaumont et de Gellone, Cité de la gastronomie de Dijon, château de Valençay, citadelle et palais des Gouverneurs de Bastia, mémorial des libres et citoyens de Cayenne. La grille passe à 66 lieux (34 fiches + 32 fiches courtes). Le mémorial de Cayenne, sans photo libre, a un schéma et renvoie à l'écran de la Guyane. Données : `tools/lieux/courtes-v7t.mjs`.
+- **Carte du théâtre d'Orange** (Régions, pac-3) : « Ier siècle av. J.-C. » devient « Ier siècle apr. J.-C. » (France.fr et World History Encyclopedia).
+- **Viaduc de Garabit** : « Construit de 1880 à 1884, mis en service en 1888 » (Wikipédia et Structurae), POP en divergence. **Pont Valentré** : la notice POP (XVIe siècle) est citée et documentée. Décisions : `tools/sources/corrections-v7-ter.mjs`.
+
 ## V7-suite — Lieux de mémoire : dates corrigées et 20 fiches courtes (16/12/2026, cache v43)
 
 - **6 lignes de dates** revues sous le nom des fiches : Chartres (1194 – vers 1225), Vaux-le-Vicomte (1656 – 1661), Opéra Garnier (1862 – 1875) et Mémorial de la Shoah (30 octobre 1956) corrigés sur 2 sources indépendantes ; citadelle de Bonifacio (1187 selon Wikipédia, 1195 selon le CNES) et Panthéon (1757 ou 1764 ; 1789-1790) affichent les deux valeurs, chacune avec sa source. Les numéros des sources s'affichent après la ligne. Décisions : `tools/sources/dates-v7-suite.mjs`.

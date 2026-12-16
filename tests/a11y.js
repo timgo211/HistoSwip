@@ -104,6 +104,8 @@ const ALL_SCREENS = [
   ...['chambord', 'tour-eiffel', 'chartres', 'mucem'].map((id) => [`V7 · Lieu ${id}`, async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, `[data-li=${id}]`); await W(p, 600); }]),
   // Lot V7-suite : 2 fiches à deux valeurs de dates, 4 fiches courtes.
   ...['pantheon', 'bonifacio', 'notre-dame-paris', 'palais-papes', 'viaduc-garabit', 'memorial-abolition-nantes'].map((id) => [`V7-suite · Lieu ${id}`, async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, `[data-li=${id}]`); await W(p, 600); }]),
+  // Lot V7-ter : 4 fiches courtes (dont le mémorial de Cayenne, sans photo).
+  ...['monastere-brou', 'cite-gastronomie-dijon', 'abbaye-saint-maur', 'memorial-cayenne'].map((id) => [`V7-ter · Lieu ${id}`, async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, `[data-li=${id}]`); await W(p, 600); }]),
 ];
 // Synthèse vocale simulée (le Chromium des tests n'a aucune voix) : pour les écrans « en lecture ».
 const FAKE_TTS = () => {

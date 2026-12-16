@@ -4655,12 +4655,13 @@
    "construction": {
     "categorie": "batiment",
     "libelle": "Construction",
-    "valeur": "À partir de 1880",
+    "valeur": "Construit de 1880 à 1884, mis en service en 1888",
     "sources": [
      "wp",
-     "c1"
+     "c1",
+     "c2"
     ],
-    "divergence": "Wikipédia : chantier de janvier 1880 à septembre 1884, mise en service en 1888 ; POP : arc central posé en 1884, achèvement en 1888, mise en service en 1889"
+    "divergence": "POP : arc central posé en 1884, travaux achevés en 1888, mise en service à partir de 1889"
    },
    "photo": {
     "src": "assets/images/lieux/lieu-viaduc-garabit.webp",
@@ -4682,6 +4683,10 @@
      "url": "https://fr.wikipedia.org/wiki/Viaduc_de_Garabit"
     },
     "c1": {
+     "label": "« Viaduc de Garabit », Structurae (base internationale des ouvrages d'art)",
+     "url": "https://structurae.net/fr/ouvrages/viaduc-de-garabit"
+    },
+    "c2": {
      "label": "Notice Mérimée PA00093539, « Viaduc de Garabit », POP, ministère de la Culture",
      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093539"
     }
@@ -4721,9 +4726,10 @@
     "valeur": "Commencé en 1308",
     "sources": [
      "wp",
-     "c1"
+     "c1",
+     "c2"
     ],
-    "divergence": "achevé en 1378 (Wikipédia) ou vers 1380 (Tourisme Occitanie)"
+    "divergence": "achevé en 1378 (Wikipédia) ou vers 1380 (Tourisme Occitanie) ; la notice POP place la campagne principale de construction au XVIe siècle"
    },
    "photo": {
     "src": "assets/images/lieux/lieu-pont-valentre.webp",
@@ -4747,6 +4753,10 @@
     "c1": {
      "label": "« Le pont Valentré, Cahors », Tourisme Occitanie (comité régional du tourisme)",
      "url": "https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/le-pont-valentre-cahors_TFOPCUMIP046V509P97/"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00095027, « Pont Valentré », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00095027"
     }
    },
    "regionsLien": "regions-dept-46",
@@ -5199,6 +5209,757 @@
     }
    ],
    "lot": "V7-suite"
+  },
+  {
+   "id": "monastere-brou",
+   "nom": "Monastère royal de Brou",
+   "commune": "Bourg-en-Bresse",
+   "dept": {
+    "code": "01",
+    "nom": "Ain"
+   },
+   "region": {
+    "id": "ara",
+    "nom": "Auvergne-Rhône-Alpes"
+   },
+   "epoque": "ancien-regime",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir de 1506 (début du XVIe siècle)",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : bâtiments monastiques de 1506 à 1512, église de 1513 à 1532 (consacrée le 22 mars 1532) ; POP : église et trois cloîtres de 1506 à 1512"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-monastere-brou.webp",
+    "largeur": 400,
+    "hauteur": 250,
+    "statut": "local",
+    "fichier": "Monastère royal de Brou (église) (1).JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Monast%C3%A8re_royal_de_Brou_(%C3%A9glise)_(1).JPG",
+    "auteur": "Benoît Prieur",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2014-06-29 15:14:38",
+    "alt": "Église gothique flamboyante de Brou en pierre blanche, avec un toit de tuiles vernissées à motifs colorés.",
+    "legende": "L'église du monastère de Brou, Benoît Prieur, 2014 (CC0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Monastère royal de Brou », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_royal_de_Brou"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00116318, « Ancienne abbaye de Brou », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00116318"
+    }
+   },
+   "regionsLien": "regions-dept-01",
+   "cartes": [
+    {
+     "lien": "regions-d01-3",
+     "titre": "L'église de Brou",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00116318",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00116318"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "abbaye-aurillac",
+   "nom": "Abbaye Saint-Géraud d'Aurillac",
+   "commune": "Aurillac",
+   "dept": {
+    "code": "15",
+    "nom": "Cantal"
+   },
+   "region": {
+    "id": "ara",
+    "nom": "Auvergne-Rhône-Alpes"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Église abbatiale reconstruite au XVIIe et au XIXe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : abbaye fondée avant 885 par Géraud d'Aurillac, détruite par les calvinistes en 1569, reconstruction achevée en 1643 ; POP : parties du XIIe siècle, façade et clocher de 1868"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-aurillac.webp",
+    "largeur": 379,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Saint Gerald abbey church of Aurillac 23.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Gerald_abbey_church_of_Aurillac_23.jpg",
+    "auteur": "Krzysztof Golik",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-09-20 16:02:44",
+    "alt": "Clocher pointu et toit de l'abbatiale Saint-Géraud au milieu des maisons d'Aurillac, devant des collines vertes.",
+    "legende": "L'abbatiale Saint-Géraud dans Aurillac, Krzysztof Golik, 2018 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye Saint-Géraud d'Aurillac », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-G%C3%A9raud_d%27Aurillac"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00093448, « Abbatiale Saint-Géraud », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093448"
+    }
+   },
+   "regionsLien": "regions-dept-15",
+   "cartes": [
+    {
+     "lien": "regions-d15-1",
+     "titre": "Un élève d'Aurillac",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00093448",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093448"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "cite-gastronomie-dijon",
+   "nom": "Cité internationale de la gastronomie et du vin",
+   "commune": "Dijon",
+   "dept": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   },
+   "region": {
+    "id": "bfc",
+    "nom": "Bourgogne-Franche-Comté"
+   },
+   "epoque": "xxe",
+   "type": "moderne",
+   "courte": true,
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inaugurée le 6 mai 2022",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : première pierre le 4 juillet 2019, sur le site de l'ancien hôpital général"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-cite-gastronomie-dijon.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Parvis de la Cité internationale de la gastronomie et du vin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Parvis_de_la_Cit%C3%A9_internationale_de_la_gastronomie_et_du_vin.jpg",
+    "auteur": "Loic maing",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2023-04-08 14:54:24",
+    "alt": "Bâtiments modernes de la Cité de la gastronomie à Dijon : façade vitrée encadrée de métal brun, sur un grand parvis.",
+    "legende": "Le parvis de la Cité, Loic maing, 2023 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Cité internationale de la gastronomie et du vin », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_internationale_de_la_gastronomie_et_du_vin"
+    },
+    "c1": {
+     "label": "« La Cité internationale de la gastronomie et du vin de Dijon ouvre le 6 mai 2022 », Banque des Territoires (Caisse des dépôts)",
+     "url": "https://www.banquedesterritoires.fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-ouvre-le-6-mai-2022"
+    }
+   },
+   "regionsLien": "regions-dept-21",
+   "cartes": [
+    {
+     "lien": "regions-d21-5",
+     "titre": "La Cité de la gastronomie",
+     "onglet": "Régions"
+    }
+   ],
+   "lot": "V7-ter"
+  },
+  {
+   "id": "abbaye-tournus",
+   "nom": "Abbaye Saint-Philibert de Tournus",
+   "commune": "Tournus",
+   "dept": {
+    "code": "71",
+    "nom": "Saône-et-Loire"
+   },
+   "region": {
+    "id": "bfc",
+    "nom": "Bourgogne-Franche-Comté"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Église abbatiale des XIe et XIIe siècles",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : moines installés en 875, chœur consacré en 1019 puis nouveau chœur en 1120 ; POP : bâtiments du cloître du XIIIe siècle"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-tournus.webp",
+    "largeur": 192,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Tournus - Église Saint-Philibert - 05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tournus_-_%C3%89glise_Saint-Philibert_-_05.jpg",
+    "auteur": "Benjamin Smith",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2025-08-02",
+    "alt": "Abbatiale Saint-Philibert de Tournus : façade romane crénelée en pierre et clocher de brique rose à baies géminées.",
+    "legende": "Le clocher et la façade de Saint-Philibert, Benjamin Smith, 2025 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye Saint-Philibert de Tournus », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Philibert_de_Tournus"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00113488, « Ancienne abbaye Saint-Philibert », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00113488"
+    }
+   },
+   "regionsLien": "regions-dept-71",
+   "cartes": [
+    {
+     "lien": "regions-d71-3",
+     "titre": "L'abbaye de Tournus",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00113488",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00113488"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "chateau-valencay",
+   "nom": "Château de Valençay",
+   "commune": "Valençay",
+   "dept": {
+    "code": "36",
+    "nom": "Indre"
+   },
+   "region": {
+    "id": "cvl",
+    "nom": "Centre-Val de Loire"
+   },
+   "epoque": "ancien-regime",
+   "type": "chateau",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Reconstruit au XVIe siècle, agrandi au XVIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : grands travaux vers 1540 puis de 1640 à 1650 ; POP : campagnes de 1520 et 1550, puis 1705, 1785, 1811 et 1836"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-chateau-valencay.webp",
+    "largeur": 400,
+    "hauteur": 265,
+    "statut": "local",
+    "fichier": "Château de Valancay Août 2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Valancay_Ao%C3%BBt_2020.jpg",
+    "auteur": "Troubat Clémentine",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2020-08-16",
+    "alt": "Château de Valençay : longue façade Renaissance, grosse tour ronde à dôme et jardin à la française aux buis taillés.",
+    "legende": "Le château et ses jardins, Troubat Clémentine, 2020 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Château de Valençay », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Valen%C3%A7ay"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00097475, « Domaine du château de Valençay », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00097475"
+    }
+   },
+   "regionsLien": "regions-dept-36",
+   "cartes": [
+    {
+     "lien": "regions-d36-1",
+     "titre": "Talleyrand à Valençay",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00097475",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00097475"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "citadelle-bastia",
+   "nom": "Citadelle de Bastia",
+   "commune": "Bastia",
+   "dept": {
+    "code": "2B",
+    "nom": "Haute-Corse"
+   },
+   "region": {
+    "id": "cor",
+    "nom": "Corse"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir des années 1380",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "POP : remparts et palais élevés un siècle plus tard, campanile ajouté en 1530"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-citadelle-bastia.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Corse-04517-bastia-entrée vieux port.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Corse-04517-bastia-entr%C3%A9e_vieux_port.jpg",
+    "auteur": "Pinpin",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "date": "2007",
+    "alt": "La citadelle de Bastia et ses maisons au bord de la mer, vues depuis l'eau, avec les montagnes au fond.",
+    "legende": "La citadelle vue de la mer, Pinpin, 2007 (CC BY 2.5)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Citadelle de Bastia », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Bastia"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00099158, « Enceinte fortifiée dite citadelle et palais du Gouverneur », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099158"
+    }
+   },
+   "regionsLien": "regions-dept-2B",
+   "cartes": [
+    {
+     "lien": "regions-d2B-1",
+     "titre": "La citadelle de Bastia",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00099158",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099158"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "palais-gouverneurs-bastia",
+   "nom": "Palais des Gouverneurs de Bastia",
+   "commune": "Bastia",
+   "dept": {
+    "code": "2B",
+    "nom": "Haute-Corse"
+   },
+   "region": {
+    "id": "cor",
+    "nom": "Corse"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Autour du fort de 1380, agrandi aux XVe et XVIe siècles",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Wikipédia (article de la citadelle) : bâtiment actuel construit à partir de 1448, achevé au premier quart du XVIe siècle ; POP : campanile ajouté en 1530"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-palais-gouverneurs-bastia.webp",
+    "largeur": 400,
+    "hauteur": 216,
+    "statut": "local",
+    "fichier": "Palais Gouverneur - Bastia (FR2B) - 2021-09-12 - 5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Gouverneur_-_Bastia_(FR2B)_-_2021-09-12_-_5.jpg",
+    "auteur": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-09-12 16:04:28",
+    "alt": "Façade ocre du palais des Gouverneurs de Bastia, murs épais percés de petites fenêtres et surmontés d'un clocheton.",
+    "legende": "La façade et son campanile, Chabe01, 2021 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Palais des Gouverneurs (Bastia) », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Palais_des_Gouverneurs_(Bastia)"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00099158, « Enceinte fortifiée dite citadelle et palais du Gouverneur », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099158"
+    },
+    "c2": {
+     "label": "« Citadelle de Bastia », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Bastia"
+    }
+   },
+   "regionsLien": "regions-dept-2B",
+   "cartes": [
+    {
+     "lien": "regions-d2B-3",
+     "titre": "Le palais des Gouverneurs",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00099158",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00099158"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "abbaye-clairvaux",
+   "nom": "Abbaye de Clairvaux",
+   "commune": "Ville-sous-la-Ferté",
+   "dept": {
+    "code": "10",
+    "nom": "Aube"
+   },
+   "region": {
+    "id": "ges",
+    "nom": "Grand Est"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIIe – XVIIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : fondée en 1115, déplacée à partir de 1135, reconstruite en style classique à partir de 1708, prison depuis 1808"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-clairvaux.webp",
+    "largeur": 400,
+    "hauteur": 266,
+    "statut": "local",
+    "fichier": "Abbaye de Clairvaux (6).JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Abbaye_de_Clairvaux_(6).JPG",
+    "auteur": "Prosopee",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "date": "2011-01-15 00:52:46",
+    "alt": "Bâtiment classique de l'abbaye de Clairvaux, porche en arc sous un fronton et toit d'ardoise surmonté d'un lanternon.",
+    "legende": "Un bâtiment classique de l'abbaye, Prosopee, 2011 (CC BY 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye de Clairvaux », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Clairvaux"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00078313, « Ancienne abbaye de Clairvaux », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00078313"
+    }
+   },
+   "regionsLien": "regions-dept-10",
+   "cartes": [
+    {
+     "lien": "regions-d10-7",
+     "titre": "La fondation de Clairvaux",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00078313",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00078313"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "abbaye-saint-maur",
+   "nom": "Abbaye de Saint-Maur-des-Fossés (démolie)",
+   "commune": "Saint-Maur-des-Fossés",
+   "dept": {
+    "code": "94",
+    "nom": "Val-de-Marne"
+   },
+   "region": {
+    "id": "idf",
+    "nom": "Île-de-France"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Fondée au milieu du VIIe siècle, démolie pour l'essentiel en 1751",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Wikipédia : fondée en 639, bâtiments vendus en 1751 au prince de Condé et démolis ; POP : église abbatiale des XIIe-XIIIe siècles, destruction autorisée en 1749 par l'archevêque de Paris ; quelques vestiges subsistent (parc de l'Abbaye)"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-saint-maur.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "St Maur - Tour d'enceinte de l'ancienne abbaye.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Maur_-_Tour_d%27enceinte_de_l%27ancienne_abbaye.jpg",
+    "auteur": "Didier B Sam67fr",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "date": "2007-06-16",
+    "alt": "Tour ronde en pierre et pan de mur, vestiges de l'enceinte de l'abbaye de Saint-Maur, dans un parc arboré.",
+    "legende": "Tour d'enceinte de l'ancienne abbaye, Didier B Sam67fr, 2007 (CC BY 2.5)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye de Saint-Maur », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Maur"
+    },
+    "c1": {
+     "label": "« Le monastère médiéval et le château de la Renaissance », DRAC Île-de-France, ministère de la Culture",
+     "url": "https://www.culture.gouv.fr/regions/drac-ile-de-france/actualites/expos-et-festivals-a-la-une/Les-vestiges-mis-au-jour-a-Saint-Maur-des-Fosses-Ecuries-ou-grange-aux-dimes"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00079900, « Abbaye de Saint-Maur (ancienne) », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00079900"
+    }
+   },
+   "regionsLien": "regions-dept-94",
+   "cartes": [
+    {
+     "lien": "regions-d94-7",
+     "titre": "L'abbaye des Fossés",
+     "onglet": "Régions"
+    },
+    {
+     "lien": "regions-d94-10",
+     "titre": "La fin de l'abbaye",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00079900",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00079900"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "abbaye-royaumont",
+   "nom": "Abbaye de Royaumont",
+   "commune": "Asnières-sur-Oise",
+   "dept": {
+    "code": "95",
+    "nom": "Val-d'Oise"
+   },
+   "region": {
+    "id": "idf",
+    "nom": "Île-de-France"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIIIe siècle (fondée en 1228)",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : construction achevée le 19 octobre 1235 ; POP : palais abbatial de 1785 à 1789"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-royaumont.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Abbaye de Royaumont - Canal et bâtiment des moines 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Abbaye_de_Royaumont_-_Canal_et_b%C3%A2timent_des_moines_01.jpg",
+    "auteur": "Clicsouris",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2010-06",
+    "alt": "Canal bordé d'arbres menant au long bâtiment des moines de l'abbaye de Royaumont, en pierre claire.",
+    "legende": "Le canal et le bâtiment des moines, Clicsouris, 2010 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye de Royaumont », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Royaumont"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00079987, « Abbaye de Royaumont », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00079987"
+    }
+   },
+   "regionsLien": "regions-dept-95",
+   "cartes": [
+    {
+     "lien": "regions-d95-1",
+     "titre": "L'abbaye de Royaumont",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00079987",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00079987"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "abbaye-gellone",
+   "nom": "Abbaye de Gellone (Saint-Guilhem-le-Désert)",
+   "commune": "Saint-Guilhem-le-Désert",
+   "dept": {
+    "code": "34",
+    "nom": "Hérault"
+   },
+   "region": {
+    "id": "occ",
+    "nom": "Occitanie"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIe – XIIe siècle (église dédicacée en 1076)",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "reconstruction commencée après 1030 (Wikipédia) ou après l'incendie de 1066 (POP) ; rien ne subsiste de l'abbaye fondée en 804"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-gellone.webp",
+    "largeur": 400,
+    "hauteur": 266,
+    "statut": "local",
+    "fichier": "Extérieur de l'Abbaye de Gellone à Saint guilhem le désert.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ext%C3%A9rieur_de_l%27Abbaye_de_Gellone_%C3%A0_Saint_guilhem_le_d%C3%A9sert.jpg",
+    "auteur": "Wikinicoj",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-09-12 15:25:09",
+    "alt": "Chevet roman de l'abbaye de Gellone en pierre dorée, absides arrondies, devant les falaises du cirque de Saint-Guilhem.",
+    "legende": "Le chevet de l'abbatiale, Wikinicoj, 2013 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye de Gellone », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Gellone"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00103690, « Ancienne abbaye de Gellone », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00103690"
+    }
+   },
+   "regionsLien": "regions-dept-34",
+   "cartes": [
+    {
+     "lien": "regions-d34-1",
+     "titre": "Saint-Guilhem-le-Désert",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00103690",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00103690"
+   },
+   "lot": "V7-ter"
+  },
+  {
+   "id": "memorial-cayenne",
+   "nom": "Mémorial des libres et citoyens en 1848 (Cayenne)",
+   "commune": "Cayenne (jardin botanique)",
+   "region": {
+    "id": "gf",
+    "nom": "Guyane"
+   },
+   "epoque": "xxe",
+   "type": "memoire",
+   "courte": true,
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré le 10 juin 2017",
+    "sources": [
+     "c1",
+     "c2"
+    ],
+    "precision": "Fondation pour la mémoire de l'esclavage : 42 totems de lave émaillée portant les noms des « nouveaux libres » de 1848"
+   },
+   "photo": {
+    "src": null,
+    "statut": "svg",
+    "alt": "Schéma d'un édifice, dessiné pour l'app : aucune photo libre du mémorial de Cayenne n'a été trouvée.",
+    "legende": "Mémorial des libres et citoyens en 1848 : schéma, aucune photo sous licence libre retenue"
+   },
+   "sources": {
+    "c1": {
+     "label": "« Le mémorial des libres et citoyens en 1848 », Fondation pour la mémoire de l'esclavage",
+     "url": "https://memoire-esclavage.org/le-memorial-des-libres-et-citoyens-en-1848"
+    },
+    "c2": {
+     "label": "« Libres et citoyens en 1848. Liste des « nouveaux libres » du Mémorial guyanais du Jardin botanique de Cayenne », FranceArchives",
+     "url": "https://francearchives.gouv.fr/fr/article/426727032"
+    }
+   },
+   "regionsLien": "region-gf",
+   "cartes": [
+    {
+     "lien": "regions-gf-4",
+     "titre": "Le mémorial de Cayenne",
+     "onglet": "Régions"
+    }
+   ],
+   "lot": "V7-ter"
   }
  ]
 }
