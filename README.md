@@ -253,7 +253,7 @@ Choix des images : photo ou portrait réel d'abord (après 1820 environ) ; sinon
 
 1. **Accès** : sur l'Accueil, section **Explorer**, tuile **Lieux de mémoire** (2 taps depuis n'importe quel onglet ; un 3e ouvre la fiche). La barre du bas reste à 5 onglets.
 2. **Grille** : vignettes en paysage (photo, nom, commune et département, époque), 2 colonnes sur téléphone, 3 au-delà de 520 px, photos en chargement différé. Filtres **Époque** (7), **Type** (site préhistorique, monument antique, édifice médiéval, château, monument royal, édifice révolutionnaire ou impérial, monument du XIXe siècle, lieu de mémoire, musée ou monument moderne) et **Région** (menu déroulant), combinables ; **recherche** par nom ou commune, sans tenir compte des accents. Gardés pendant la session.
-3. **Fiche** : photo avec légende et crédit, commune, département et région, dates, type ; récit numéroté (chaque étape renvoie à ses sources) ; 🔊 Écouter lit le nom puis toutes les étapes (jamais les sources) ; liens **Régions** (« Voir dans Régions » ouvre la série du département, ou l'écran de la région pour l'outre-mer), **Batailles**, **Personnages** ; points débattus ; sources.
+3. **Fiche** : photo avec légende et crédit, commune, département et région, dates, **Construction / Période / Inauguration** (lot V7, avec ses sources et, si elles divergent, les deux valeurs), type ; récit numéroté (chaque étape renvoie à ses sources) ; 🔊 Écouter lit le nom puis toutes les étapes (jamais les sources) ; liens **Régions** (« Voir dans Régions » ouvre la série du département, ou l'écran de la région pour l'outre-mer), **Batailles**, **Personnages** ; points débattus ; sources.
 4. **Liens retour** : la fiche d'une bataille affiche ses lieux (Alésia, Verdun, Normandie), la fiche d'un personnage aussi (Louis XIV → Versailles, Vaux-le-Vicomte, Fontainebleau, Chambord). Le bouton retour ramène toujours à la fiche de départ.
 
 ### Données (`data/lieux.json`)
@@ -262,7 +262,8 @@ Généré par `node tools/build-lieux.mjs` à partir de :
 - `tools/lieux/fiches-1.mjs` et `fiches-2.mjs` : le contenu (un objet par lieu) ;
 - `tools/lieux/photos.mjs` : l'article de Wikipédia (fr) de chaque lieu et, si besoin, le fichier Commons choisi à la place de l'image principale ;
 - `tools/lieux/wiki.json`, `commons.json`, `credits.json` : URL des articles, métadonnées et crédits des photos, écrits par `tools/fetch-portraits.mjs --lieux` ;
-- `tools/lieux/legendes.mjs` : titre court et texte alternatif de chaque photo (et l'auteur quand Commons ne le donne pas proprement).
+- `tools/lieux/legendes.mjs` : titre court et texte alternatif de chaque photo (et l'auteur quand Commons ne le donne pas proprement) ;
+- `tools/sources/construction-v7.mjs` (lot V7) : pour chaque lieu, sa catégorie (`batiment` → « Construction », `site` → « Période », `contemporain` → « Inauguration »), la `valeur` sur laquelle les sources s'accordent, une `precision` attribuée à une seule source, une `divergence` qui cite chaque valeur avec sa source, et au moins 2 sources avec le passage lu. Le script refuse un lieu sans entrée ou une entrée à moins de 2 sources distinctes ; les sources s'ajoutent en fin de liste (les numéros des étapes ne bougent pas).
 
 Le script refuse un identifiant en double, une époque, un type, un département ou une région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une bataille, un personnage ou une fiche liée introuvables, une photo sans texte alternatif, et une région de métropole sans lieu. Il régénère la section « Lieux de mémoire » de `SOURCES.md` (crédits photographiques et sources) et la liste des photos dans `sw.js`. Ne modifiez pas `lieux.json` à la main. Comme pour les Personnages, les références de `refs` sont affichées sous « Pour aller plus loin (bibliographie indicative, non consultée) », séparées des sources.
 
@@ -270,7 +271,9 @@ Le script refuse un identifiant en double, une époque, un type, un département
 {
   "id": "alesia", "nom": "Site d'Alésia", "commune": "Alise-Sainte-Reine",
   "dept": { "code": "21", "nom": "Côte-d'Or" }, "region": { "id": "bfc", "nom": "Bourgogne-Franche-Comté" },
-  "epoque": "antiquite", "type": "antique", "dates": "Siège de 52 av. J.-C.", "resume": "…",
+  "epoque": "antiquite", "type": "antique", "dates": "Siège de 52 av. J.-C.",
+  "construction": { "categorie": "site", "libelle": "Période", "valeur": "Oppidum gaulois …", "precision": "…", "sources": ["c1", "c2"] }, // lot V7
+  "resume": "…",
   "photo": { "src": "assets/images/lieux/lieu-alesia.webp", "statut": "local",   // local, externe (URL Wikimedia) ou svg (schéma)
              "fichier": "…", "page": "https://commons.wikimedia.org/wiki/File:…", "auteur": "Myrabella", "licence": "CC BY-SA 4.0", "alt": "…", "legende": "…" },
   "etapes": [{ "titre": "Un oppidum gaulois", "texte": "…", "sources": ["wp"] }],
@@ -286,7 +289,7 @@ Le script refuse un identifiant en double, une époque, un type, un département
 
 ### Ajouter un lieu
 
-1. Ajoutez sa fiche dans `tools/lieux/fiches-*.mjs` (copiez une fiche existante) : `dept` (code de `regions.json`) ou `region` (outre-mer), `epoque`, `type`, 4 à 6 étapes avec leurs clés de sources (`wp` = son article de Wikipédia ; `ref1`… = les références de `refs`, retirées des sources à la génération : elles vont dans « Pour aller plus loin »), points débattus, batailles, personnages et fiches liées.
+1. Ajoutez sa fiche dans `tools/lieux/fiches-*.mjs` (copiez une fiche existante) et son entrée dans `tools/sources/construction-v7.mjs` (2 sources lues) : `dept` (code de `regions.json`) ou `region` (outre-mer), `epoque`, `type`, 4 à 6 étapes avec leurs clés de sources (`wp` = son article de Wikipédia ; `ref1`… = les références de `refs`, retirées des sources à la génération : elles vont dans « Pour aller plus loin »), points débattus, batailles, personnages et fiches liées.
 2. Ajoutez `{ id, wiki: "<titre de l'article fr>" }` dans `tools/lieux/photos.mjs` (avec `fichier: "<nom du fichier Commons>"` pour imposer une autre image), et son titre court et texte alternatif dans `tools/lieux/legendes.mjs`.
 3. Sur une machine qui accède à wikipedia.org et wikimedia.org : `npm install --no-save sharp`, puis `node tools/fetch-portraits.mjs --lieux --wiki` et `node tools/fetch-portraits.mjs --lieux <id>` (télécharge l'image, la réduit à 400 px de large et 40 Ko au plus en WEBP, note auteur, licence et URL ; les licences non libres sont refusées). Wikimedia limite le débit : le script attend et réessaie.
 4. `node tools/build-lieux.mjs` (augmentez `VOLUME` dans le script), puis augmentez `CACHE` dans `sw.js`.

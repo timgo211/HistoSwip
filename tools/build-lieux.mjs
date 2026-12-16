@@ -27,6 +27,7 @@ import legendes from "./lieux/legendes.mjs";
 import * as v31bs from "./sources/lieux-v31b-suite.mjs";
 import * as v33s from "./sources/divergences-v33-suite.mjs";
 import * as v43 from "./sources/divergences-v43.mjs";
+import construction, { LIBELLES as LIB_CONSTRUCTION } from "./sources/construction-v7.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -154,6 +155,33 @@ const out = fiches.map((l, order) => {
     etapes.forEach((e) => { e.sources = rep.map((s, i) => `src${i + 1}`); });
   }
 
+  // Lot V7 : construction (bâtiment), période (site) ou inauguration (lieu contemporain),
+  // affichée dans l'en-tête ; 2 sources au moins (tools/sources/construction-v7.mjs). Les sources
+  // s'ajoutent à la fin de la liste de la fiche (les numéros des étapes ne changent pas) ;
+  // une source déjà citée par la fiche (même URL) garde son numéro.
+  const cv = construction[l.id];
+  let constr = null;
+  if (!cv) fail(l.id, "aucune date de construction, période ou inauguration (tools/sources/construction-v7.mjs)");
+  else {
+    if (!LIB_CONSTRUCTION[cv.categorie]) fail(l.id, `catégorie V7 inconnue ${cv.categorie}`);
+    if (!cv.valeur) fail(l.id, "valeur V7 absente");
+    if ((cv.sources || []).length < 2) fail(l.id, "date V7 appuyée sur moins de 2 sources");
+    let n = 0;
+    const cles = (cv.sources || []).map((s) => {
+      const src = s.wp ? (w && w.url ? { label: `« ${w.title} », Wikipédia (fr)`, url: w.url } : null) : { label: s.label, url: s.url };
+      if (!src || !src.url) { fail(l.id, "source V7 sans URL"); return null; }
+      if (!s.passage) fail(l.id, `source V7 sans passage lu : ${src.label}`);
+      const deja = Object.keys(sources).find((k) => sources[k].url === src.url);
+      if (deja) return deja;
+      const k = `c${++n}`;
+      sources[k] = src;
+      return k;
+    }).filter(Boolean);
+    if (new Set(cles).size < 2) fail(l.id, "date V7 : 2 sources distinctes exigées");
+    constr = { categorie: cv.categorie, libelle: LIB_CONSTRUCTION[cv.categorie], valeur: cv.valeur, sources: cles,
+      ...(cv.precision ? { precision: cv.precision } : {}), ...(cv.divergence ? { divergence: cv.divergence } : {}) };
+  }
+
   const batailles = l.batailles.map(([id, role]) => {
     const b = bat.battles.find((x) => x.id === id);
     if (!b) { fail(l.id, `bataille introuvable ${id}`); return null; }
@@ -188,7 +216,7 @@ const out = fiches.map((l, order) => {
   return {
     id: l.id, nom: l.nom, commune: l.commune, dept, region: { id: region.id, nom: region.name },
     ...(deptsLies.length ? { deptsLies } : {}),
-    epoque: l.epoque, type: l.type, dates: l.dates, resume: l.resume,
+    epoque: l.epoque, type: l.type, dates: l.dates, ...(constr ? { construction: constr } : {}), resume: l.resume,
     photo, etapes, incertitudes: l.incertitudes, sources, bibliographie,
     regionsLien, batailles, personnages, liens, ordre: order,
     ...(l.lot ? { lot: l.lot } : {}), ...(l.frise ? { frise: { date: l.frise[0], affichage: l.frise[1] } } : {}),
@@ -207,6 +235,7 @@ out.forEach((l) => {
   delete c.titre;
 });
 
+Object.keys(construction).filter((id) => !out.some((l) => l.id === id)).forEach((id) => errors.push(`${id} : entrée V7 sans lieu (tools/sources/construction-v7.mjs)`));
 if (out.length !== VOLUME) errors.push(`volume : ${out.length} fiches (${VOLUME} attendues)`);
 const regionsCouvertes = new Set(out.map((l) => l.region.id));
 const metro = regions.regions.filter((r) => r.depts.length).map((r) => r.id);
@@ -246,7 +275,18 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${l.sources.wp && !l.lot ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${l.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${l.bibliographie.join(" ; ")}` : ""}`),
   ...bilanV31bs(),
   ...bilanV5(),
+  ...bilanV7(),
   "<!-- lieux:end -->"];
+function bilanV7() {
+  const lien = (l, k) => { const s = l.sources[k]; return `[${s.label}](${s.url})`; };
+  const nb = (c) => out.filter((l) => l.construction && l.construction.categorie === c).length;
+  return ["", "### Bilan du lot V7 (dates de construction, 16/12/2026)", "",
+    "Chaque fiche affiche dans son en-tête une ligne « Construction » (bâtiment ou édifice), « Période » (site naturel ou archéologique) ou « Inauguration » (lieu contemporain), appuyée sur 2 sources indépendantes au moins. La valeur affichée est ce que les sources disent toutes ; un détail donné par une seule source lui est attribué ; quand les sources divergent, les deux valeurs sont affichées avec leur source. Aucun texte existant n'a été modifié. Passages lus et décisions : `tools/sources/construction-v7.mjs` (Wikipédia par l'API MediaWiki, autres pages par WebFetch, le 16/12/2026).", "",
+    `| Catégorie | Lieux |`, "|---|---|",
+    `| Bâtiment / édifice (Construction) | ${nb("batiment")} |`, `| Site naturel ou archéologique (Période) | ${nb("site")} |`, `| Lieu de mémoire contemporain (Inauguration) | ${nb("contemporain")} |`, "",
+    "| Lieu | Catégorie | Valeur affichée | Divergence | Sources |", "|---|---|---|---|---|",
+    ...out.map((l) => { const c = l.construction; return `| ${esc(l.nom)} | ${c.libelle} | ${esc(c.valeur)}${c.precision ? ` (${esc(c.precision)})` : ""} | ${c.divergence ? esc(c.divergence) : "—"} | ${c.sources.map((k) => lien(l, k)).join(" ; ")} |`; })];
+}
 function bilanV5() {
   const v5 = out.filter((l) => l.lot);
   if (!v5.length) return [];

@@ -55,6 +55,16 @@
    "epoque": "prehistoire",
    "type": "prehistorique",
    "dates": "Il y a environ 17 000 à 21 000 ans",
+   "construction": {
+    "categorie": "site",
+    "libelle": "Période",
+    "valeur": "Ornée il y a environ 21 000 ans (Paléolithique supérieur)",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : Magdalénien ancien, vers 21 000 ans ; ministère de la Culture : entre 21 500 et 21 000 ans (programme LAsCO), après une première estimation d'environ 23 000 ans"
+   },
    "resume": "Découverte en 1940 en Dordogne, la grotte de Lascaux conserve près de 2 000 figures peintes et gravées par des Homo sapiens du Paléolithique supérieur. Fermée au public depuis 1963, elle se visite à travers ses répliques.",
    "photo": {
     "src": "assets/images/lieux/lieu-lascaux.webp",
@@ -116,6 +126,10 @@
     "wp": {
      "label": "« Grotte de Lascaux », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+    },
+    "c1": {
+     "label": "« Dating the figures of Lascaux », ministère de la Culture (archeologie.culture.gouv.fr)",
+     "url": "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux"
     }
    },
    "bibliographie": [
@@ -148,6 +162,16 @@
    "epoque": "prehistoire",
    "type": "prehistorique",
    "dates": "Vers 4500 à 3000 av. J.-C.",
+   "construction": {
+    "categorie": "site",
+    "libelle": "Période",
+    "valeur": "Érigés au Néolithique, vers 4500 av. J.-C.",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "le ministère de la Culture situe l'ensemble des mégalithes du Morbihan entre 6 800 et 4 300 ans avant le présent"
+   },
    "resume": "Près de 3 000 menhirs alignés sur quatre kilomètres : les alignements de Carnac, dressés au Néolithique, forment l'un des plus grands ensembles mégalithiques du monde.",
    "photo": {
     "src": "assets/images/lieux/lieu-carnac.webp",
@@ -208,6 +232,10 @@
     "wp": {
      "label": "« Alignements de Carnac », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
+    },
+    "c1": {
+     "label": "« 6,500 years ago : the megaliths of Morbihan », ministère de la Culture (archeologie.culture.gouv.fr)",
+     "url": "https://archeologie.culture.gouv.fr/en/megalithes-morbihan"
     }
    },
    "bibliographie": [
@@ -235,6 +263,16 @@
    "epoque": "antiquite",
    "type": "antique",
    "dates": "Ier siècle apr. J.-C.",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Ier siècle apr. J.-C.",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : entre 40 et 50 apr. J.-C."
+   },
    "resume": "Pont-aqueduc à trois niveaux haut de près de 49 mètres, le pont du Gard portait l'eau d'Uzès jusqu'à Nîmes. C'est le pont-aqueduc romain le plus haut conservé.",
    "photo": {
     "src": "assets/images/lieux/lieu-pont-du-gard.webp",
@@ -295,6 +333,10 @@
     "wp": {
      "label": "« Pont du Gard », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Pont_du_Gard"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00103291, « Pont du Gard et aqueduc romain de Nîmes », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00103291"
     }
    },
    "bibliographie": [
@@ -322,6 +364,17 @@
    "epoque": "antiquite",
    "type": "antique",
    "dates": "Fin du Ier siècle apr. J.-C.",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Fin du Ier siècle apr. J.-C.",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Wikipédia : début des travaux vers 90 apr. J.-C. ; la notice Mérimée indique seulement « Haut-Empire »"
+   },
    "resume": "Construit vers la fin du Ier siècle, l'amphithéâtre de Nîmes accueillait plus de 20 000 spectateurs. Transformé en village fortifié au Moyen Âge, il est l'un des amphithéâtres romains les mieux conservés.",
    "photo": {
     "src": "assets/images/lieux/lieu-arenes-nimes.webp",
@@ -382,6 +435,14 @@
     "wp": {
      "label": "« Arènes de Nîmes », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ar%C3%A8nes_de_N%C3%AEmes"
+    },
+    "c1": {
+     "label": "« Laissez-vous conter les Arènes », Ville de Nîmes, direction des affaires culturelles (PDF)",
+     "url": "https://www.arretetonchar.fr/wp-content/uploads/2024/10/Nimes-30-Dossier-Laissez-vous-conter-les-Arenes.pdf"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00103091, « Amphithéâtre ou Arènes », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00103091"
     }
    },
    "bibliographie": [
@@ -408,6 +469,16 @@
    "epoque": "antiquite",
    "type": "antique",
    "dates": "Début de l'Empire, agrandi vers 100 apr. J.-C.",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Sous Auguste (début de l'Empire), agrandi au début du IIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : construit « peut-être sous Auguste », agrandi « à la fin du Ier siècle ou au début du IIe siècle » ; Office du tourisme de Lyon : construit en 15 av. J.-C., agrandi en 120 sous Hadrien"
+   },
    "resume": "Sur la colline de Fourvière, le grand théâtre de Lugdunum, capitale des Gaules, pouvait accueillir 10 000 spectateurs. Dégagé à partir de 1933, il accueille chaque été le festival des Nuits de Fourvière.",
    "photo": {
     "src": "assets/images/lieux/lieu-fourviere.webp",
@@ -472,6 +543,10 @@
     "v43-lugdunum": {
      "label": "Dossier « Les théâtres antiques de Fourvière », Lugdunum, musée et théâtres romains (Métropole de Lyon, PDF)",
      "url": "https://lugdunum.grandlyon.com/content/download/528/3680?version=8"
+    },
+    "c1": {
+     "label": "« Lugdunum, théâtres romains de Lyon », Office du tourisme de Lyon (visiterlyon.com)",
+     "url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/antique/lugdunum-theatres-romains-de-lyon"
     }
    },
    "bibliographie": [
@@ -504,6 +579,16 @@
    "epoque": "antiquite",
    "type": "antique",
    "dates": "Siège de 52 av. J.-C.",
+   "construction": {
+    "categorie": "site",
+    "libelle": "Période",
+    "valeur": "Oppidum gaulois à la fin de l'âge du fer (Ier siècle av. J.-C.), puis ville gallo-romaine",
+    "sources": [
+     "c1",
+     "c2"
+    ],
+    "precision": "la DRAC Bourgogne date l'occupation stable de l'oppidum du début du Ier siècle av. J.-C. et suit la ville romaine jusqu'au IIIe siècle"
+   },
    "resume": "Sur le mont Auxois, en Côte-d'Or, César assiège Vercingétorix en 52 av. J.-C. Fouillé sous Napoléon III puis dans les années 1990, le site accueille aujourd'hui le MuséoParc Alésia.",
    "photo": {
     "src": "assets/images/lieux/lieu-alesia.webp",
@@ -564,6 +649,14 @@
     "wp": {
      "label": "« Alésia », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Al%C3%A9sia"
+    },
+    "c1": {
+     "label": "« Alésia », Encyclopædia Universalis (accès libre)",
+     "url": "https://www.universalis.fr/encyclopedie/alesia/"
+    },
+    "c2": {
+     "label": "« Sanctuaire d'Apollon Moritasgus et autres lieux de culte à Alésia », Archéologie en Bourgogne n° 27, DRAC Bourgogne (PDF, 2012)",
+     "url": "https://www.culture.gouv.fr/fr/content/download/333620/pdf_file/Brochure%20arch%C3%A9ologie%20DRAC%20BFC_Alesia%20n%C2%B027pdf.pdf"
     }
    },
    "bibliographie": [
@@ -617,6 +710,17 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "IXe – XIIe siècle",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1120 – vers 1150 (nef et avant-nef romanes), chœur gothique plus tardif",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "divergence": "chœur gothique : 1185 – 1190 selon Wikipédia, XIIIe siècle selon Universalis"
+   },
    "resume": "Sur sa colline de Bourgogne, la basilique Sainte-Marie-Madeleine, chef-d'œuvre de l'art roman, attirait les pèlerins venus vénérer Marie-Madeleine. Saint Bernard y prêcha la deuxième croisade en 1146.",
    "photo": {
     "src": "assets/images/lieux/lieu-vezelay.webp",
@@ -677,6 +781,14 @@
     "wp": {
      "label": "« Basilique Sainte-Marie-Madeleine de Vézelay », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Basilique_Sainte-Marie-Madeleine_de_V%C3%A9zelay"
+    },
+    "c1": {
+     "label": "« Vézelay », Encyclopædia Universalis (accès libre)",
+     "url": "https://www.universalis.fr/encyclopedie/vezelay/"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00113932, « Église de la Madeleine », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00113932"
     }
    },
    "bibliographie": [
@@ -720,6 +832,16 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "Fondée en 910, grande église de 1088 à 1130",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Grande église (Cluny III) : 1088 – 1130",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "abbaye fondée en 909 ou 910"
+   },
    "resume": "Fondée en 910, l'abbaye de Cluny fut la tête d'un immense réseau de monastères. Sa grande église resta la plus vaste de la chrétienté jusqu'au XVIe siècle, avant d'être presque entièrement détruite après la Révolution.",
    "photo": {
     "src": "assets/images/lieux/lieu-cluny.webp",
@@ -780,6 +902,10 @@
     "wp": {
      "label": "« Abbaye de Cluny », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
+    },
+    "c1": {
+     "label": "« Abbayes de Cluny (repères chronologiques) », Encyclopædia Universalis (accès libre)",
+     "url": "https://www.universalis.fr/encyclopedie/abbayes-de-cluny-reperes-chronologiques/"
     }
    },
    "bibliographie": [
@@ -806,6 +932,15 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "1194 – vers 1220, consacrée en 1260",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1194 – vers 1225 (gros œuvre), consacrée en 1260",
+    "sources": [
+     "wp",
+     "c1"
+    ]
+   },
    "resume": "Reconstruite en quelques décennies après l'incendie de 1194, la cathédrale Notre-Dame de Chartres a conservé l'essentiel de ses vitraux du XIIIe siècle. C'est un sommet de l'art gothique.",
    "photo": {
     "src": "assets/images/lieux/lieu-chartres.webp",
@@ -866,6 +1001,10 @@
     "wp": {
      "label": "« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres"
+    },
+    "c1": {
+     "label": "« cathédrale Notre-Dame de Chartres », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/cath%C3%A9drale_Notre-Dame_de_Chartres/181638"
     }
    },
    "bibliographie": [
@@ -909,6 +1048,16 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "IIIe – XIIIe siècle, restaurée à partir de 1853",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Enceintes de l'Antiquité tardive au Moyen Âge, restaurées au XIXe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : premiers remparts à partir du IIIe siècle, seconde enceinte sous Louis IX (XIIIe siècle) ; notice Mérimée : campagnes principales aux Ve, XIe et XIIe siècles"
+   },
    "resume": "Double enceinte de trois kilomètres et 52 tours : la Cité de Carcassonne est une forteresse médiévale, prise pendant la croisade des Albigeois, puis sauvée de la démolition et restaurée par Viollet-le-Duc.",
    "photo": {
     "src": "assets/images/lieux/lieu-carcassonne.webp",
@@ -968,6 +1117,10 @@
     "wp": {
      "label": "« Cité de Carcassonne », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00102588, « Cité de Carcassonne », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00102588"
     }
    },
    "bibliographie": [
@@ -1000,6 +1153,17 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "VIIIe – XVIe siècle",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIe – XVIe siècle (abbaye bénédictine depuis 966)",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Larousse : la Merveille est bâtie de 1203 à 1228, le chœur reconstruit de 1446 à 1521"
+   },
    "resume": "Abbaye bâtie sur un îlot rocheux au milieu d'une baie aux grandes marées, le Mont-Saint-Michel fut un grand pèlerinage, une forteresse jamais prise par les Anglais, puis une prison.",
    "photo": {
     "src": "assets/images/lieux/lieu-mont-saint-michel.webp",
@@ -1059,6 +1223,14 @@
     "wp": {
      "label": "« Le Mont-Saint-Michel », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel"
+    },
+    "c1": {
+     "label": "« Le Mont-Saint-Michel (50116) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/ville/Le_Mont-Saint-Michel_50116/133946"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00110460, « Abbaye et dépendances », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00110460"
     }
    },
    "bibliographie": [
@@ -1091,6 +1263,16 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "Vers 1080 – XIIe siècle",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Chantier lancé vers 1080, consacrée en 1096",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "fin des travaux : fin du XIIIe siècle selon Wikipédia ; la notice Mérimée retient les XIe et XIIe siècles (et des travaux au XIXe siècle)"
+   },
    "resume": "Bâtie sur le tombeau de saint Saturnin, premier évêque de Toulouse, la basilique Saint-Sernin est l'une des plus grandes églises romanes conservées en Europe. C'était une étape du pèlerinage vers Compostelle.",
    "photo": {
     "src": "assets/images/lieux/lieu-saint-sernin.webp",
@@ -1151,6 +1333,10 @@
     "wp": {
      "label": "« Basilique Saint-Sernin de Toulouse », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Sernin_de_Toulouse"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00094524, « Église Saint-Sernin », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00094524"
     }
    },
    "bibliographie": [
@@ -1182,6 +1368,16 @@
    "epoque": "moyen-age",
    "type": "chateau",
    "dates": "XIIIe siècle, reconstruit à partir de 1466",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Reconstruit aux XVe et XVIe siècles sur un château du XIIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : du XIIIe siècle (travaux de 1207) au XVIIIe siècle ; notice Mérimée : campagnes principales aux XVe et XVIe siècles"
+   },
    "resume": "Résidence des derniers ducs de Bretagne, reconstruit par François II puis Anne de Bretagne, le château de Nantes a vu l'union de la Bretagne à la France et la signature de l'édit de Nantes. Il abrite le musée d'histoire de la ville.",
    "photo": {
     "src": "assets/images/lieux/lieu-chateau-ducs-bretagne.webp",
@@ -1241,6 +1437,10 @@
     "wp": {
      "label": "« Château des ducs de Bretagne », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_ducs_de_Bretagne"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00108657, « Château des ducs de Bretagne », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00108657"
     }
    },
    "bibliographie": [
@@ -1282,6 +1482,16 @@
    "epoque": "moyen-age",
    "type": "medieval",
    "dates": "Génoise à partir de 1195, française depuis 1768",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir de 830, agrandie et modifiée ensuite",
+    "sources": [
+     "c1",
+     "c2"
+    ],
+    "precision": "Wikipédia : fortifications pisanes puis génoises à partir de la fin du XIIe siècle"
+   },
    "resume": "Perchée sur des falaises de calcaire face à la Sardaigne, la citadelle de Bonifacio fut pendant près de six siècles une place forte génoise. Elle ne devient française qu'avec la Corse, en 1768.",
    "photo": {
     "src": "assets/images/lieux/lieu-bonifacio.webp",
@@ -1342,6 +1552,14 @@
     "wp": {
      "label": "« Bonifacio », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Bonifacio"
+    },
+    "c1": {
+     "label": "« Citadelle de Bonifacio », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Bonifacio"
+    },
+    "c2": {
+     "label": "« Bonifacio Citadel », Chemins de mémoire, ministère des Armées",
+     "url": "https://www.cheminsdememoire.gouv.fr/en/node/2975"
     }
    },
    "bibliographie": [
@@ -1379,6 +1597,17 @@
    "epoque": "ancien-regime",
    "type": "chateau",
    "dates": "1519 – 1547 (gros œuvre), achevé sous Louis XIV",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir de 1519, achevé sous Louis XIV",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "divergence": "fin du grand chantier : 1547 (mort de François Ier) selon Wikipédia ; sous Henri II selon Universalis"
+   },
    "resume": "Voulu par François Ier dès 1519, Chambord est le plus vaste château de la Renaissance française, célèbre pour son escalier à double révolution et son immense domaine clos.",
    "photo": {
     "src": "assets/images/lieux/lieu-chambord.webp",
@@ -1439,6 +1668,14 @@
     "wp": {
      "label": "« Château de Chambord », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+    },
+    "c1": {
+     "label": "« Chambord », Encyclopædia Universalis (accès libre)",
+     "url": "https://www.universalis.fr/encyclopedie/chambord/"
+    },
+    "c2": {
+     "label": "« Château de Chambord », notice des lieux emblématiques, ministère de l'Europe et des Affaires étrangères (PDF)",
+     "url": "https://www.diplomatie.gouv.fr/files/files/le-ministere/lieux-emblematiques/9_notice_chambord_chateau_complete.pdf"
     }
    },
    "bibliographie": [
@@ -1489,6 +1726,16 @@
    "epoque": "ancien-regime",
    "type": "chateau",
    "dates": "1513 – 1521, galerie sur le Cher en 1576-1577",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1513 – 1521",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : pont sur le Cher construit de 1556 à 1559"
+   },
    "resume": "Bâti à partir de 1513 et prolongé par une galerie enjambant le Cher, Chenonceau est surnommé le « château des Dames » : Katherine Briçonnet, Diane de Poitiers, Catherine de Médicis et Louise Dupin l'ont façonné.",
    "photo": {
     "src": "assets/images/lieux/lieu-chenonceau.webp",
@@ -1549,6 +1796,10 @@
     "wp": {
      "label": "« Château de Chenonceau », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00097654, « Domaine de Chenonceau », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00097654"
     }
    },
    "bibliographie": [
@@ -1587,6 +1838,16 @@
    "epoque": "ancien-regime",
    "type": "chateau",
    "dates": "XIIe – XIXe siècle, grands travaux à partir de 1528",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Surtout au XVIe siècle, remanié jusqu'au XIXe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : du XIIe au XIXe siècle (premières traces au XIIe siècle) ; notice Mérimée : campagne principale au XVIe siècle, secondaires aux XVIIIe et XIXe siècles"
+   },
    "resume": "Habité par les souverains pendant sept siècles, de Louis VII à Napoléon III, Fontainebleau a été transformé par François Ier en palais de la Renaissance. Napoléon y fit ses adieux à la Garde en 1814.",
    "photo": {
     "src": "assets/images/lieux/lieu-fontainebleau.webp",
@@ -1646,6 +1907,10 @@
     "wp": {
      "label": "« Château de Fontainebleau », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Fontainebleau"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00086975, « Domaine de Fontainebleau », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086975"
     }
    },
    "bibliographie": [
@@ -1689,6 +1954,17 @@
    "epoque": "ancien-regime",
    "type": "royal",
    "dates": "1661 – 1710 (règne de Louis XIV)",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XVIIe siècle – 1710 (chapelle royale)",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "divergence": "premier château de Louis XIII : 1623 selon Wikipédia, 1624 – 1634 selon Larousse"
+   },
    "resume": "D'un pavillon de chasse de Louis XIII, Louis XIV fait le palais de la monarchie absolue, où la cour s'installe en 1682. Versailles reste un lieu majeur de l'histoire de France, de 1789 au traité de 1919.",
    "photo": {
     "src": "assets/images/lieux/lieu-versailles.webp",
@@ -1748,6 +2024,14 @@
     "wp": {
      "label": "« Château de Versailles », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+    },
+    "c1": {
+     "label": "« château de Versailles », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Versailles/148666"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00087673, « Domaine national de Versailles », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00087673"
     }
    },
    "bibliographie": [
@@ -1795,6 +2079,17 @@
    "epoque": "ancien-regime",
    "type": "chateau",
    "dates": "1658 – 1661",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1656 – 1661",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Universalis : château bâti de 1656 à 1660, décors jusqu'en 1661"
+   },
    "resume": "Construit pour le surintendant Nicolas Fouquet par Le Vau, Le Brun et Le Nôtre, Vaux-le-Vicomte inspira Versailles. La fête somptueuse du 17 août 1661 précéda de peu l'arrestation de son propriétaire.",
    "photo": {
     "src": "assets/images/lieux/lieu-vaux-le-vicomte.webp",
@@ -1854,6 +2149,14 @@
     "wp": {
      "label": "« Château de Vaux-le-Vicomte », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Vaux-le-Vicomte"
+    },
+    "c1": {
+     "label": "« Château de Vaux-le-Vicomte (repères chronologiques) », Encyclopædia Universalis (accès libre)",
+     "url": "https://www.universalis.fr/encyclopedie/vaux-le-vicomte-reperes-chronologiques/"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00087074, « Château de Vaux-le-Vicomte », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00087074"
     }
    },
    "bibliographie": [
@@ -1896,6 +2199,16 @@
    "epoque": "revolution-empire",
    "type": "revolutionnaire",
    "dates": "1758 – 1790, Panthéon depuis 1791",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Première pierre en 1764, achevé vers 1790",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : chantier ouvert en 1757, achevé en 1790 ; Fondation Napoléon : édifié de 1764 à 1789"
+   },
    "resume": "Église Sainte-Geneviève voulue par Louis XV, transformée en 1791 par la Révolution en temple des grands hommes, le Panthéon accueille ceux que la Nation veut honorer : « Aux grands hommes la patrie reconnaissante ».",
    "photo": {
     "src": "assets/images/lieux/lieu-pantheon.webp",
@@ -1955,6 +2268,10 @@
     "wp": {
      "label": "« Panthéon (Paris) », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris)"
+    },
+    "c1": {
+     "label": "« Panthéon, Paris », Fondation Napoléon (napoleon.org)",
+     "url": "https://www.napoleon.org/magazine/lieux/pantheon-paris"
     }
    },
    "bibliographie": [
@@ -2012,6 +2329,17 @@
    "epoque": "revolution-empire",
    "type": "revolutionnaire",
    "dates": "1806 – 1836",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1806 – 1836",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Fondation Napoléon : première pierre le 15 août 1806, inauguration le 29 juillet 1836"
+   },
    "resume": "Décidé par Napoléon après Austerlitz pour glorifier ses armées, achevé sous Louis-Philippe, l'Arc de triomphe abrite depuis 1921 la tombe du Soldat inconnu et sa flamme, ravivée chaque soir.",
    "photo": {
     "src": "assets/images/lieux/lieu-arc-de-triomphe.webp",
@@ -2071,6 +2399,14 @@
     "wp": {
      "label": "« Arc de triomphe de l'Étoile », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l%27%C3%89toile"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00088804, « Arc de Triomphe de l'Etoile », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00088804"
+    },
+    "c2": {
+     "label": "« Arc de triomphe de l'Étoile, Paris », Fondation Napoléon (napoleon.org)",
+     "url": "https://www.napoleon.org/magazine/lieux/arc-de-triomphe-de-letoile-paris/"
     }
    },
    "bibliographie": [
@@ -2115,6 +2451,17 @@
    "epoque": "xixe",
    "type": "xixe",
    "dates": "1887 – 1889",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1887 – 1889",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "Larousse : fondations commencées le 28 janvier 1887, montage achevé le 31 mars 1889"
+   },
    "resume": "Construite en deux ans pour l'Exposition universelle de 1889, la « tour de 300 mètres » de Gustave Eiffel resta le plus haut monument du monde pendant quarante ans. Contestée à sa naissance, elle est devenue le symbole de Paris.",
    "photo": {
     "src": "assets/images/lieux/lieu-tour-eiffel.webp",
@@ -2174,6 +2521,14 @@
     "wp": {
      "label": "« Tour Eiffel », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+    },
+    "c1": {
+     "label": "« tour Eiffel », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/divers/wd/117769"
+    },
+    "c2": {
+     "label": "Notice Mérimée PA00088801, « Tour Eiffel », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00088801"
     }
    },
    "bibliographie": [
@@ -2201,6 +2556,16 @@
    "epoque": "xixe",
    "type": "xixe",
    "dates": "1861 – 1875",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1862 – 1875",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : travaux commencés dès 1861, première pierre le 5 mai 1862, inauguration le 5 janvier 1875"
+   },
    "resume": "Commandé sous Napoléon III et inauguré en 1875, le palais Garnier est le monument emblématique du Second Empire. Son architecte, Charles Garnier, avait 35 ans quand il remporta le concours.",
    "photo": {
     "src": "assets/images/lieux/lieu-opera-garnier.webp",
@@ -2270,6 +2635,10 @@
     "v43-garnier-orsay": {
      "label": "« L'Opéra de Charles Garnier », parcours, musée d'Orsay",
      "url": "https://www.musee-orsay.fr/fr/ressources/parcours-lopera-de-charles-garnier-80"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00089004, « Théâtre national de l'Opéra, dit opéra Garnier », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00089004"
     }
    },
    "bibliographie": [
@@ -2302,6 +2671,16 @@
    "epoque": "xixe",
    "type": "xixe",
    "dates": "1875 – 1923, consacrée en 1919",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Fin du XIXe siècle – début du XXe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : première pierre en 1875, bâtiment achevé en 1923 ; notice Mérimée : 1874 – 1919"
+   },
    "resume": "Élevée au sommet de Montmartre après la défaite de 1870, la basilique du Sacré-Cœur est née d'un « vœu national » catholique. Sa construction, longue et coûteuse, a toujours été politiquement discutée.",
    "photo": {
     "src": "assets/images/lieux/lieu-sacre-coeur.webp",
@@ -2361,6 +2740,10 @@
     "wp": {
      "label": "« Basilique du Sacré-Cœur de Montmartre », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA75180004, « Basilique du Sacré-Coeur, ses annexes et le square Louise-Michel », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA75180004"
     }
    },
    "bibliographie": [
@@ -2387,6 +2770,16 @@
    "epoque": "xixe",
    "type": "xixe",
    "dates": "1859 – 1884",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Seconde moitié du XIXe siècle, jusqu'en 1883-1884",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "début : 1858 selon Wikipédia, 1849 selon la notice Mérimée"
+   },
    "resume": "À Guise, l'industriel Jean-Baptiste André Godin construit pour ses ouvriers un « palais social » doté d'écoles, d'un théâtre et d'une piscine. Gérée en coopérative jusqu'en 1968, la cité est aujourd'hui un musée.",
    "photo": {
     "src": "assets/images/lieux/lieu-familistere-guise.webp",
@@ -2446,6 +2839,10 @@
     "wp": {
      "label": "« Familistère de Guise », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Familist%C3%A8re_de_Guise"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00115695, « Familistère Godin », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00115695"
     }
    },
    "bibliographie": [
@@ -2472,6 +2869,15 @@
    "epoque": "xxe",
    "type": "memoire",
    "dates": "Bataille de 1916, mémorial inauguré en 1967",
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré le 17 septembre 1967, rouvert le 21 février 2016",
+    "sources": [
+     "wp",
+     "v33s-memorial-verdun"
+    ]
+   },
    "resume": "Construit sur l'emplacement d'un village détruit pendant la bataille de 1916, le Mémorial de Verdun raconte la vie et la mort des soldats français et allemands. Il fait face à l'ossuaire de Douaumont.",
    "photo": {
     "src": "assets/images/lieux/lieu-verdun.webp",
@@ -2590,6 +2996,17 @@
    "epoque": "xxe",
    "type": "memoire",
    "dates": "1956, devenu Mémorial de la Shoah en 2005",
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré en janvier 2005",
+    "sources": [
+     "wp",
+     "c1",
+     "c2"
+    ],
+    "precision": "le 25 janvier 2005, date du discours d'inauguration de Jacques Chirac (Élysée)"
+   },
    "resume": "Au cœur du Marais, le Mémorial de la Shoah réunit un lieu de recueillement, le mur des Noms des 76 000 Juifs déportés de France, et un centre d'archives créé dès 1943 dans la clandestinité.",
    "photo": {
     "src": "assets/images/lieux/lieu-memorial-shoah.webp",
@@ -2659,6 +3076,14 @@
     "v33s-mds-dossier": {
      "label": "Dossier de presse du Mémorial de la Shoah (PDF)",
      "url": "https://www.memorialdelashoah.org/wp-content/uploads/2016/05/dossier-presse-memorial-vf.pdf"
+    },
+    "c1": {
+     "label": "Déclaration de M. Jacques Chirac sur le devoir de mémoire concernant la Shoah, Paris, 25 janvier 2005, Élysée",
+     "url": "https://www.elysee.fr/jacques-chirac/2005/01/25/declaration-de-m-jacques-chirac-president-de-la-republique-sur-le-devoir-de-memoire-concernant-la-shoah-a-paris-le-25-janvier-2005"
+    },
+    "c2": {
+     "label": "« The history of the Shoah Memorial », Mémorial de la Shoah",
+     "url": "https://www.memorialdelashoah.org/?p=3112"
     }
    },
    "bibliographie": [
@@ -2698,6 +3123,15 @@
    "epoque": "xxe",
    "type": "memoire",
    "dates": "6 juin 1944",
+   "construction": {
+    "categorie": "site",
+    "libelle": "Période",
+    "valeur": "Plage naturelle, lieu du débarquement du 6 juin 1944",
+    "sources": [
+     "wp",
+     "c1"
+    ]
+   },
    "resume": "Le 6 juin 1944, les Alliés débarquent sur cinq plages de Normandie. Omaha Beach, où les Américains subissent les plus lourdes pertes, est devenue l'un des grands lieux de mémoire de la Seconde Guerre mondiale.",
    "photo": {
     "src": "assets/images/lieux/lieu-debarquement.webp",
@@ -2757,6 +3191,10 @@
     "wp": {
      "label": "« Omaha Beach », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Omaha_Beach"
+    },
+    "c1": {
+     "label": "« The beaches of the Normandy landings », Chemins de mémoire, ministère des Armées",
+     "url": "https://www.cheminsdememoire.gouv.fr/en/beaches-normandy-landings"
     }
    },
    "bibliographie": [
@@ -2796,6 +3234,15 @@
    "epoque": "xxe",
    "type": "moderne",
    "dates": "1971 – 1977",
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré le 31 janvier 1977",
+    "sources": [
+     "wp",
+     "c1"
+    ]
+   },
    "resume": "Voulu par le président Georges Pompidou, dessiné par Renzo Piano et Richard Rogers, le Centre Pompidou a bouleversé l'architecture des musées en 1977. Il abrite le Musée national d'art moderne.",
    "photo": {
     "src": "assets/images/lieux/lieu-centre-pompidou.webp",
@@ -2855,6 +3302,10 @@
     "wp": {
      "label": "« Centre national d'art et de culture Georges-Pompidou », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Centre_national_d%27art_et_de_culture_Georges-Pompidou"
+    },
+    "c1": {
+     "label": "Allocution de M. Valéry Giscard d'Estaing à l'inauguration du Centre Georges-Pompidou, 31 janvier 1977, Élysée",
+     "url": "https://www.elysee.fr/valery-giscard-d-estaing/1977/01/31/allocution-prononcee-par-m-valery-giscard-destaing-a-loccasion-de-linauguration-du-centre-national-dart-et-de-culture-georges-pompidou-lundi-31-janvier-1977"
     }
    },
    "bibliographie": [
@@ -2881,6 +3332,16 @@
    "epoque": "xxe",
    "type": "moderne",
    "dates": "Ouvert en 2013",
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré en juin 2013",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : inauguré le 7 juin 2013 ; Élysée : discours d'inauguration de François Hollande le 4 juin 2013"
+   },
    "resume": "Ouvert en 2013 à l'entrée du Vieux-Port de Marseille, le musée des Civilisations de l'Europe et de la Méditerranée relie un bâtiment contemporain de Rudy Ricciotti au fort Saint-Jean par une passerelle.",
    "photo": {
     "src": "assets/images/lieux/lieu-mucem.webp",
@@ -2940,6 +3401,10 @@
     "wp": {
      "label": "« Musée des civilisations de l'Europe et de la Méditerranée », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e"
+    },
+    "c1": {
+     "label": "Déclaration de M. François Hollande sur l'inauguration du MuCEM, Marseille, 4 juin 2013, Élysée",
+     "url": "https://www.elysee.fr/francois-hollande/2013/06/04/declaration-de-m-francois-hollande-president-de-la-republique-sur-linauguration-du-musee-des-civilisations-de-leurope-et-de-la-mediterranee-et-sur-marseille-a-marseille-le-4-juin-2013"
     }
    },
    "bibliographie": [
@@ -2963,6 +3428,16 @@
    "epoque": "xxe",
    "type": "memoire",
    "dates": "Inauguré en 2015",
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré le 10 mai 2015",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : expositions ouvertes au public le 7 juillet 2015"
+   },
    "resume": "À Pointe-à-Pitre, le Mémorial ACTe est un centre caribéen consacré à la mémoire de la traite et de l'esclavage. Il est bâti sur le site de l'ancienne habitation Darboussier.",
    "photo": {
     "src": "assets/images/lieux/lieu-memorial-acte.webp",
@@ -3037,6 +3512,10 @@
     "v43-acte-wallpaper": {
      "label": "« In memory: Guadeloupe's new Mémorial ACTe remembers the slave trade », Wallpaper* (en anglais)",
      "url": "https://wallpaper.com/architecture/in-memory-guadeloupes-new-mmorial-acte-remembers-the-slave-trade"
+    },
+    "c1": {
+     "label": "Déclaration de M. François Hollande sur le Mémorial ACTe, Pointe-à-Pitre, 10 mai 2015, Élysée",
+     "url": "https://www.elysee.fr/francois-hollande/2015/05/10/declaration-de-m-francois-hollande-president-de-la-republique-sur-le-memorial-acte-le-premier-centre-caribeen-dexpression-et-de-memoire-de-la-traite-et-de-lesclavage-a-pointe-a-pitre-le-10-mai-2015"
     }
    },
    "bibliographie": [
@@ -3072,6 +3551,15 @@
    "epoque": "xxe",
    "type": "memoire",
    "dates": "Prison construite en 1921, mémorial depuis 2010",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1921",
+    "sources": [
+     "wp",
+     "c1"
+    ]
+   },
    "resume": "À Lyon, la prison militaire de Montluc, ouverte en 1921, devient en 1943 une prison allemande : près de 10 000 résistants, Juifs et otages y sont internés jusqu'en août 1944, dont Jean Moulin. C'est un mémorial national depuis 2010.",
    "photo": {
     "src": "assets/images/lieux/lieu-montluc.webp",
@@ -3148,6 +3636,10 @@
     "dpma": {
      "label": "« La prison de Montluc. Résistance et répression », brochure Sur les chemins de la mémoire, ministère des Armées (DPMA)",
      "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/DPMA_04_MONTLUC.pdf"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA69000040, « Prison Montluc », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA69000040"
     }
    },
    "bibliographie": [],
@@ -3180,6 +3672,16 @@
    "epoque": "ancien-regime",
    "type": "memoire",
    "dates": "Construit à partir de 1649, classé monument historique en 1977",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Milieu du XVIIe siècle – 1780",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "premier ouvrage : 1649 selon Wikipédia, 1650 selon la notice Mérimée"
+   },
    "resume": "À Basse-Terre, l'ancien fort Saint-Charles, bâti à partir de 1649, est le lieu où Louis Delgrès et ses compagnons résistent en mai 1802 aux troupes envoyées par Bonaparte pour rétablir l'esclavage. Il porte son nom depuis 1989.",
    "photo": {
     "src": "assets/images/lieux/lieu-fort-delgres.webp",
@@ -3261,6 +3763,10 @@
     "wpdelgres": {
      "label": "« Louis Delgrès », Wikipédia (fr)",
      "url": "https://fr.wikipedia.org/wiki/Louis_Delgr%C3%A8s"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00105850, « Fort Saint-Charles, Fort Richepance ou Fort Delgrès », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00105850"
     }
    },
    "bibliographie": [],
@@ -3296,6 +3802,16 @@
    "epoque": "xixe",
    "type": "xixe",
    "dates": "Maison de maître des années 1820-1840, classée monument historique en 1996",
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Fin du XVIIIe siècle – XIXe siècle",
+    "sources": [
+     "wp",
+     "pop"
+    ],
+    "precision": "la notice Mérimée date la maison actuelle des années 1820-1840"
+   },
    "resume": "Au François, en Martinique, l'ancienne habitation sucrière de l'Acajou, où travaillaient des esclaves, devient en 1887 la propriété d'Homère Clément, qui y crée une distillerie de rhum. Sa maison de maître est classée monument historique.",
    "photo": {
     "src": "assets/images/lieux/lieu-habitation-clement.webp",

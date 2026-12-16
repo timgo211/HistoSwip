@@ -1,10 +1,10 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 16/12/2026, lot V6)**
+**Résumé (mis à jour le 16/12/2026, lot V7)**
 
-- **37 éléments restants** : 3 priorité haute, 13 moyenne, 21 basse.
-- Statuts : 9 à faire par Tim, 25 hors de portée, 3 acceptés tels quels (pas de consensus).
+- **38 éléments restants** : 3 priorité haute, 13 moyenne, 22 basse.
+- Statuts : 9 à faire par Tim, 25 hors de portée, 4 acceptés tels quels (pas de consensus).
 - Le lot V4.3 a traité les 82 éléments suivis jusqu'ici : 46 sont résolus ou contournés et sortent de ce fichier (détail par élément : AUDIT.md, « V4.3 — Items de MANQUES.md traités ») ; ceux qui restent ci-dessous n'ont pas pu l'être, chacun avec ce qui a été tenté.
 - Plus gros poste restant : les cartes et fiches sourcées par Wikipédia seule (section 4). Le pilote V3.1d (16/12/2026) a montré qu'une recherche carte par carte dans les sources locales ne couvre que 9,7 % des cartes Régions : extension abandonnée (section 7).
 - Ce qui ne dépend que de Tim : tests sur appareils réels et lecteurs d'écran (protocole : README, « Tests sur appareil réel »), relecture par un historien (outils : README, « Relecture humaine »), bascule étape par étape.
@@ -28,6 +28,7 @@ Une carte ou une fiche n'est corrigée que si les sources lues tranchent (règle
 |---|---|---|---|---|---|
 | D11 | Saint-Sernin de Toulouse : début du chantier roman vers 1070 ou vers 1080. | Lieux | basse | accepté tel quel (pas de consensus) | V4.3 : 3 pages lues ; paroisse et Universalis : 1070 (« projetés ou avaient commencé ») ; Toulouse Métropole : 1080. Documenté dans SOURCES.md (bilan V4.3). |
 | D14 | Chenonceau : fonction de Thomas Bohier (« receveur des finances » dans la fiche ; « contrôleur général des Finances » dans le guide du château ; « général des finances » de Normandie sur Wikipédia en anglais). | Lieux | basse | accepté tel quel (pas de consensus) | V4.3 : guide de visite et Wikipédia lus ; OpenEdition (Presses universitaires de Rennes) bloqué par une protection anti-robots. À trancher par un historien (tools/relecture.html). |
+| D28 | Lot V7, dates de construction, d'occupation ou d'inauguration : les 2 sources lues divergent pour 14 lieux (Lascaux, théâtre de Fourvière, Vézelay, Carcassonne, Saint-Sernin, château des ducs de Bretagne, Chambord, Fontainebleau, Versailles, Panthéon, Sacré-Cœur, Familistère de Guise, MuCEM, Fort Delgrès). La fiche affiche ce que les sources disent toutes, puis « Les sources diffèrent : … » avec chaque valeur et sa source. | Lieux | basse | accepté tel quel (pas de consensus) | V7, 16/12/2026 : Wikipédia (API) et POP / Mérimée pour chaque bâtiment, plus Larousse, Universalis, Élysée, sites des gestionnaires ou ministère de la Culture quand POP ne donnait que le siècle ; aucune troisième source ne tranche. Passages lus : tools/sources/construction-v7.mjs ; tableau : SOURCES.md, « Bilan du lot V7 ». |
 
 ## 3. Sources inaccessibles
 

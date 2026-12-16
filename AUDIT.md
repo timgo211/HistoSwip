@@ -1050,3 +1050,72 @@ Demandé par Tim après validation de V6 : points 1 (« sauter à une époque »
 - `tools/verif-textes.mjs` : 0 texte modifié. `SOURCES.md` : seule la phrase de méthode change (« 300 au plus »).
 - Captures avant/après (liste, vue compacte, recherche, sauts, clair et sombre) : dossier `v6-suite` des fichiers du projet.
 - Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0,0004.
+
+## V7 — Lieux de mémoire : dates de construction (16/12/2026, cache v42)
+
+Demandé par Tim : pour chacun des 34 Lieux, une date de construction (bâtiment), une période d'occupation (site naturel ou archéologique) ou une date d'inauguration (lieu contemporain), visible dans l'en-tête de la fiche et appuyée sur 2 sources indépendantes. Aucun texte existant n'est modifié.
+
+### Méthode
+
+- Wikipédia (fr) lu par l'API MediaWiki (infobox et texte), puis une seconde source lue par WebFetch : la notice Mérimée (POP) pour chaque bâtiment protégé, et, quand POP ne donne que le siècle, Larousse, Universalis, le ministère de la Culture, les discours de l'Élysée (inaugurations), la Fondation Napoléon, Chemins de mémoire ou le site du gestionnaire.
+- La valeur affichée est ce que les sources disent toutes. Un détail donné par une seule source est affiché comme « Précision », attribué à cette source. Quand les sources se contredisent, la fiche affiche « Les sources diffèrent » avec chaque valeur et sa source (même règle que les batailles et les personnages).
+- Passages lus, source par source : `tools/sources/construction-v7.mjs`. `tools/build-lieux.mjs` refuse un lieu sans entrée ou une date à moins de 2 sources distinctes.
+
+### Dates par lieu
+
+| Lieu | Catégorie | Valeur affichée | Sources | Divergence affichée |
+|---|---|---|---|---|
+| Grotte de Lascaux | Période | Ornée il y a environ 21 000 ans | Wikipédia ; ministère de la Culture (archeologie.culture.gouv.fr) | 21 000 (Wikipédia) ; 21 500-21 000, après une estimation de 23 000 (ministère) |
+| Alignements de Carnac | Période | Érigés au Néolithique, vers 4500 av. J.-C. | Wikipédia ; ministère de la Culture | — |
+| Site d'Alésia | Période | Oppidum gaulois (Ier siècle av. J.-C.), puis ville gallo-romaine | Universalis ; DRAC Bourgogne | — |
+| Plages du Débarquement | Période | Plage naturelle, débarquement du 6 juin 1944 | Wikipédia ; Chemins de mémoire | — |
+| Pont du Gard | Construction | Ier siècle apr. J.-C. | Wikipédia ; POP PA00103291 | — |
+| Arènes de Nîmes | Construction | Fin du Ier siècle apr. J.-C. | Wikipédia ; Ville de Nîmes ; POP PA00103091 | — |
+| Théâtre antique de Lyon | Construction | Sous Auguste, agrandi au début du IIe siècle | Wikipédia ; Office du tourisme de Lyon | 15 av. J.-C. et 120 (Office du tourisme) |
+| Basilique de Vézelay | Construction | 1120 – vers 1150, chœur gothique plus tardif | Wikipédia ; Universalis ; POP PA00113932 | chœur : 1185-1190 / XIIIe siècle |
+| Abbaye de Cluny | Construction | Cluny III : 1088 – 1130 | Wikipédia ; Universalis | — |
+| Cathédrale de Chartres | Construction | 1194 – vers 1225, consacrée en 1260 | Wikipédia ; Larousse | — |
+| Cité de Carcassonne | Construction | Antiquité tardive – Moyen Âge, restaurée au XIXe siècle | Wikipédia ; POP PA00102588 | IIIe-XIIIe / Ve, XIe, XIIe siècles |
+| Mont-Saint-Michel | Construction | XIe – XVIe siècle (abbaye depuis 966) | Wikipédia ; Larousse ; POP PA00110460 | — |
+| Saint-Sernin de Toulouse | Construction | Chantier vers 1080, consacrée en 1096 | Wikipédia ; POP PA00094524 | fin : XIIIe / XIIe siècle |
+| Château des ducs de Bretagne | Construction | XVe – XVIe siècle sur un château du XIIIe | Wikipédia ; POP PA00108657 | XIIIe-XVIIIe / XVe-XVIe |
+| Citadelle de Bonifacio | Construction | À partir de 830 | Wikipédia (article de la citadelle) ; Chemins de mémoire | — |
+| Château de Chambord | Construction | À partir de 1519, achevé sous Louis XIV | Wikipédia ; Universalis ; ministère des Affaires étrangères | fin du chantier : 1547 / sous Henri II |
+| Château de Chenonceau | Construction | 1513 – 1521 | Wikipédia ; POP PA00097654 | — |
+| Château de Fontainebleau | Construction | Surtout XVIe, remanié jusqu'au XIXe | Wikipédia ; POP PA00086975 | XIIe-XIXe / XVIe (+ XVIIIe-XIXe) |
+| Château de Versailles | Construction | XVIIe siècle – 1710 | Wikipédia ; Larousse ; POP PA00087673 | Louis XIII : 1623 / 1624-1634 |
+| Vaux-le-Vicomte | Construction | 1656 – 1661 | Wikipédia ; Universalis ; POP PA00087074 | — |
+| Panthéon | Construction | Première pierre 1764, achevé vers 1790 | Wikipédia ; Fondation Napoléon | 1757-1790 / 1764-1789 |
+| Arc de triomphe | Construction | 1806 – 1836 | Wikipédia ; POP PA00088804 ; Fondation Napoléon | — |
+| Tour Eiffel | Construction | 1887 – 1889 | Wikipédia ; Larousse ; POP PA00088801 | — (POP : 1888 ; 1889) |
+| Opéra Garnier | Construction | 1862 – 1875 | Wikipédia ; POP PA00089004 | — |
+| Sacré-Cœur | Construction | Fin XIXe – début XXe siècle | Wikipédia ; POP PA75180004 | 1875-1923 / 1874-1919 |
+| Familistère de Guise | Construction | Seconde moitié du XIXe, jusqu'en 1883-1884 | Wikipédia ; POP PA00115695 | début : 1858 / 1849 |
+| Prison de Montluc | Construction | 1921 | Wikipédia ; POP PA69000040 | — |
+| Fort Delgrès | Construction | Milieu du XVIIe siècle – 1780 | Wikipédia ; POP PA00105850 | 1649 / 1650 |
+| Habitation Clément | Construction | Fin XVIIIe – XIXe siècle | Wikipédia ; POP PA00105971 | — |
+| Mémorial de Verdun | Inauguration | 17 septembre 1967, rouvert le 21 février 2016 | Wikipédia ; Mémorial de Verdun | — |
+| Mémorial de la Shoah | Inauguration | Janvier 2005 (25 janvier selon l'Élysée) | Wikipédia ; Élysée ; Mémorial de la Shoah | — |
+| Centre Pompidou | Inauguration | 31 janvier 1977 | Wikipédia ; Élysée | — |
+| MuCEM | Inauguration | Juin 2013 | Wikipédia ; Élysée | 7 juin (Wikipédia) / 4 juin (Élysée) |
+| Mémorial ACTe | Inauguration | 10 mai 2015 | Wikipédia ; Élysée | — |
+
+### Écarts entre la ligne de dates existante et les sources V7 (non corrigés)
+
+La ligne de dates sous le nom (champ `dates`, antérieur au lot) n'a pas été touchée. Les écarts suivants sont signalés pour une décision de Tim :
+
+- **Chartres** : « 1194 – vers 1220 » ; Wikipédia et Larousse donnent 1225 pour la fin du gros œuvre (2 sources concordantes).
+- **Vaux-le-Vicomte** : « 1658 – 1661 » ; Wikipédia et Universalis font commencer le château en 1656 (2 sources concordantes).
+- **Panthéon** : « 1758 – 1790 » ; Wikipédia donne 1757 (chantier) et 1764 (première pierre), la Fondation Napoléon 1764-1789.
+- **Opéra Garnier** : « 1861 – 1875 » ; première pierre en 1862 (Wikipédia et POP), Wikipédia situant le début des travaux en 1861.
+- **Citadelle de Bonifacio** : « Génoise à partir de 1195 » ; Wikipédia (article de la citadelle) date la prise génoise de 1187 et indique qu'en 1195 les Pisans reprennent la ville.
+- **Mémorial de la Shoah** : « 1956 » ; le site du Mémorial date le Mémorial du martyr juif inconnu du 30 octobre 1956, Wikipédia de 1957.
+- **Tim avait cité** « Mémorial de la Shoah : inauguré le 27 janvier 2005 » et « MuCEM : inauguré le 7 juin 2013 » : les sources lues donnent janvier 2005 (25 janvier selon l'Élysée) et le 4 ou le 7 juin 2013 ; la fiche affiche ce que disent les sources.
+
+### Vérifications
+
+- 15 suites vertes. `tests/lieux.js` : 87 contrôles (7 nouveaux : une ligne par fiche, 2 sources distinctes, 25/4/5 par catégorie, sources des étapes inchangées, en-tête Période d'Alésia et son renvoi, divergence de Versailles, inauguration de Verdun).
+- axe-core : 0 violation sérieuse ou critique sur **70 écrans** × 2 thèmes (4 fiches ajoutées : Chambord, Tour Eiffel, Chartres, MuCEM).
+- `tools/verif-textes.mjs` : 0 texte modifié ; 131 textes ajoutés au champ `construction`, dans les 34 fiches (comptés à part).
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0,0004.
+- Captures avant/après (Versailles, Chambord, Chartres, Tour Eiffel ; clair et sombre) : dossier `v7` des fichiers du projet. Notre-Dame de Paris, citée dans la demande, n'est pas un des 34 Lieux : la cathédrale Notre-Dame de Chartres la remplace.
