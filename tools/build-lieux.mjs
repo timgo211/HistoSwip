@@ -286,5 +286,12 @@ sw = sw.replace(/( *)\/\/ lieux:start[^\n]*\n[\s\S]*?( *)\/\/ lieux:end/, (m, a,
 sw = sw.replace(/( *)\/\/ externes-lieux:start\n[\s\S]*?( *)\/\/ externes-lieux:end/, (m, a, b2) => `${a}// externes-lieux:start\n${list("externe", a)}${list("externe", a) ? "\n" : ""}${b2}// externes-lieux:end`);
 fs.writeFileSync(swp, sw);
 
+// Accueil : nombre affiché sur la tuile « Explorer » (id explore-lieux-sub), calculé depuis les données.
+const ip = path.join(root, "index.html");
+const html = fs.readFileSync(ip, "utf8");
+const html2 = html.replace(/(<small id="explore-lieux-sub">)\d+ lieux/, `$1${out.length} lieux`);
+if (html2 === html && !html.includes(`<small id="explore-lieux-sub">${out.length} lieux`)) { console.error("index.html : tuile explore-lieux-sub introuvable"); process.exit(1); }
+fs.writeFileSync(ip, html2);
+
 const nEp = out.reduce((m, l) => { m[l.epoque] = (m[l.epoque] || 0) + 1; return m; }, {});
 console.log(`${out.length} lieux · photos ${JSON.stringify(st)} · époques ${JSON.stringify(nEp)} · ${regionsCouvertes.size} régions`);
