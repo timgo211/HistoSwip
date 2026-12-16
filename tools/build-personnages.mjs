@@ -258,5 +258,12 @@ sw = sw.replace(/( *)\/\/ personnages:start[^\n]*\n[\s\S]*?( *)\/\/ personnages:
 sw = sw.replace(/( *)\/\/ externes:start\n[\s\S]*?( *)\/\/ externes:end/, (m, a, b2) => `${a}// externes:start\n${list("externe", a)}${list("externe", a) ? "\n" : ""}${b2}// externes:end`);
 fs.writeFileSync(swp, sw);
 
+// Accueil : nombre affiché sur la tuile « Explorer » (id explore-pe-sub), calculé depuis les données.
+const ip = path.join(root, "index.html");
+const html = fs.readFileSync(ip, "utf8");
+const html2 = html.replace(/(<small id="explore-pe-sub">)\d+ fiches/, `$1${out.length} fiches`);
+if (html2 === html && !html.includes(`<small id="explore-pe-sub">${out.length} fiches`)) { console.error("index.html : tuile explore-pe-sub introuvable"); process.exit(1); }
+fs.writeFileSync(ip, html2);
+
 const nEp = out.reduce((m, p) => { m[p.epoque] = (m[p.epoque] || 0) + 1; return m; }, {});
 console.log(`${out.length} fiches · portraits ${JSON.stringify(st)} · époques ${JSON.stringify(nEp)}`);

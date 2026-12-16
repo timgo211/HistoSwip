@@ -2,6 +2,11 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## Accueil : nombres des tuiles Explorer (16/12/2026, cache v38)
+
+- Les tuiles « Personnages » et « Lieux de mémoire » de l'Accueil affichent 38 fiches et 34 lieux (elles indiquaient encore 31). Ces nombres sont désormais écrits par `tools/build-personnages.mjs` et `tools/build-lieux.mjs` à partir des données, et contrôlés par `tests/lieux.js`.
+- Cache v38 : v37 est réservé au lot V3.1d (sources des Régions), mené en parallèle.
+
 ## V5-suite — Enrichissement ciblé, suite (15/12/2026, cache v36)
 
 - Batailles (24 → 28) : Ivry (14 mars 1590, guerres de Religion), Chesapeake (5 septembre 1781, navale), Isly (14 août 1844, coloniale), Sedan (1er septembre 1870), avec schémas animés ; Ivry (Eure) et Sedan (Ardennes) renvoient à Régions.
