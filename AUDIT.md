@@ -1193,3 +1193,11 @@ Demandé par Tim après validation de la V7-suite : (A) corriger la date de la c
 - **Garabit** : Wikipédia et Structurae s'accordent (chantier de 1880 à 1884, mise en service en 1888, comme la carte d15-13). Valeur affichée : « Construit de 1880 à 1884, mis en service en 1888 » ; POP (travaux achevés en 1888, mise en service à partir de 1889) reste en divergence. Structurae ajoutée aux sources.
 - **Pont Valentré** : la notice POP PA00095027 indique bien « 16e siècle » comme siècle de la campagne principale de construction, sans mention de restauration : c'est un vrai désaccord avec Wikipédia et Tourisme Occitanie (1308 – vers 1378-1380). La notice est ajoutée aux sources et citée dans la divergence ; SOURCES.md le documente (bilan V7-ter).
 - MANQUES.md, D29 : mis à jour (Garabit harmonisé, POP du pont Valentré documentée, 3 divergences V7-ter ajoutées).
+
+### Vérifications
+
+- 15 suites vertes. `tests/lieux.js` : 121 contrôles (10 nouveaux : 32 fiches courtes dont 12 V7-ter, Cité de la gastronomie et Cayenne en lieux contemporains, démolition de Saint-Maur et ses 2 cartes, Cayenne rattaché à la Guyane sans Wikipédia, Garabit et pont Valentré, carte pac-3, fiche de Cayenne et lien vers la Guyane, fiche de Saint-Maur).
+- axe-core : 0 violation sérieuse ou critique sur **80 écrans** × 2 thèmes (4 ajoutés : Brou, Cité de la gastronomie, Saint-Maur, Cayenne).
+- `tools/verif-textes.mjs` : 4 textes modifiés, tous tracés (`corrections-v7-ter.mjs` : carte pac-3, 2 champs de Garabit, divergence du pont Valentré) ; 12 fiches courtes comptées comme ajouts ; aucun autre texte modifié. Export de relecture (`tools/relecture/`) régénéré pour la carte pac-3.
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0.
+- Captures : carte pac-3 avant/après, fiches de Brou, de la Cité de la gastronomie, de Saint-Maur, de Cayenne et du viaduc de Garabit, en clair et en sombre (dossier `v7-ter` des fichiers du projet).
