@@ -1,7 +1,7 @@
 // Tests d'accessibilité du lot V2.2 (WCAG niveau A).
 // Usage : python3 -m http.server 8000, puis node tests/a11y.js
 // Prérequis : axe-core installé (npm i -g axe-core, ou AXE_PATH=/chemin/axe.min.js).
-// Couvre : axe-core sur 35 écrans (5 par section) + 8 fiches du lot V5 + 10 du lot V5-suite + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) en clair et en sombre ; nom accessible
+// Couvre : axe-core sur 35 écrans (5 par section) + 8 fiches du lot V5 + 10 du lot V5-suite + 5 états du Défi (V3.2) + 2 du mode Au hasard (V4.1) + 4 fiches en écoute continue (V4.2) + 4 fiches Lieux du lot V7 en clair et en sombre ; nom accessible
 // qui commence par le texte visible ; un seul <main> et un seul <h1> par écran, titres
 // sans saut de niveau ; Échap (fiches, infobulle, filtres) avec retour du focus ; carte
 // des batailles sans contrôle imbriqué ; mineurs n° 2 à 6 de l'audit.
@@ -100,6 +100,8 @@ const ALL_SCREENS = [
   ['Écoute · Austerlitz en pause', async (p) => { await p.evaluate(() => HistoBatailles.openBattle('austerlitz')); await W(p, 900); await click(p, '[data-ecoute=bataille] .ecoute-btn'); await W(p, 1800); await click(p, '[data-ecoute=bataille] .ecoute-btn'); await W(p, 200); }, { tts: true }],
   ['Écoute · Napoléon en lecture', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=napoleon]'); await W(p, 600); await click(p, '[data-ecoute=personnage] .ecoute-btn'); await W(p, 900); }, { tts: true }],
   ['Écoute · Versailles en lecture', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=versailles]'); await W(p, 600); await click(p, '[data-ecoute=lieu] .ecoute-btn'); await W(p, 900); }, { tts: true }],
+  // Lot V7 : en-tête Construction / Période / Inauguration (avec et sans divergence).
+  ...['chambord', 'tour-eiffel', 'chartres', 'mucem'].map((id) => [`V7 · Lieu ${id}`, async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, `[data-li=${id}]`); await W(p, 600); }]),
 ];
 // Synthèse vocale simulée (le Chromium des tests n'a aucune voix) : pour les écrans « en lecture ».
 const FAKE_TTS = () => {

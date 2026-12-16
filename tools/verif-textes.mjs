@@ -27,7 +27,7 @@ function flat(x, p = "", out = {}) {
 
 const allowed = new Map([...v33.corrections, ...v33s.corrections, ...v43.corrections].map((c) => [c.avant, c]));
 const decided = new Map([...v33.decisions, ...v33s.decisions, ...v43.decisions].map((d) => [d.id, d]));
-const changes = [], errors = [], ajouts = [];
+const changes = [], errors = [], ajouts = [], ajoutsV7 = [];
 // Lots V5 : un contenu entièrement nouveau (élément de tableau repéré par un id absent de la
 // révision de référence) n'est pas une modification : il est compté à part, comme ajout.
 const itemOf = (k) => (k.match(/^[^\[]*\[[^\]]+\]/) || [null])[0];
@@ -38,6 +38,9 @@ for (const f of FILES) {
   for (const k of new Set([...Object.keys(before), ...Object.keys(after)])) {
     if (before[k] === after[k]) continue;
     if (before[k] === undefined && itemOf(k) && !itemsBefore.has(itemOf(k))) { ajouts.push(itemOf(k)); continue; }
+    // Lot V7 : champ `construction` ajouté aux fiches Lieux (tools/sources/construction-v7.mjs).
+    // Seul l'ajout est permis : un texte V7 déjà présent dans la référence et modifié reste une erreur.
+    if (f === "data/lieux.json" && before[k] === undefined && /^lieux\[[^\]]+\]\.construction\./.test(k)) { ajoutsV7.push(k); continue; }
     const c = allowed.get(before[k]);
     const d = c && decided.get(c.decision);
     const ok = c && (c.apres === after[k] || (f === "data/frise.json" && c.frise === after[k])) && d && d.verdict === "corrigée" && d.preuves.length >= 2;
@@ -46,6 +49,7 @@ for (const f of FILES) {
 }
 const nouveaux = [...new Set(ajouts)];
 console.log(`Contenus ajoutés (${nouveaux.length}) : ${nouveaux.join(", ") || "aucun"}`);
+console.log(`Lot V7 : textes ajoutés au champ construction des Lieux (${ajoutsV7.length}), dans ${new Set(ajoutsV7.map(itemOf)).size} fiches`);
 console.log(`Textes modifiés et tracés (${changes.length}) :\n${changes.map((x) => "  " + x).join("\n") || "  aucun"}`);
 if (errors.length) { console.error(`Textes modifiés SANS correction tracée (${errors.length}) :\n${errors.map((x) => "  " + x).join("\n")}`); process.exit(1); }
 console.log("OK : aucun autre texte modifié.");

@@ -35,6 +35,13 @@ ok(L.every((l) => l.etapes.length >= 4 && l.etapes.length <= 6), 'chaque fiche a
 ok(L.every((l) => l.etapes.every((s) => s.sources.length && s.sources.every((k) => l.sources[k]))), 'chaque étape cite au moins une source existante');
 ok(L.every((l) => l.sources.wp && /^https:\/\/fr\.wikipedia\.org\/wiki\//.test(l.sources.wp.url)), 'chaque fiche cite son article de Wikipédia (fr)');
 ok(L.every((l) => l.incertitudes.length > 0), 'chaque fiche signale au moins un point incertain ou débattu');
+// Lot V7 : construction (bâtiment), période (site) ou inauguration (contemporain), 2 sources au moins.
+const LIB = { batiment: 'Construction', site: 'Période', contemporain: 'Inauguration' };
+ok(L.every((l) => l.construction && LIB[l.construction.categorie] === l.construction.libelle && l.construction.valeur), 'V7 : chaque fiche a une ligne Construction, Période ou Inauguration');
+ok(L.every((l) => new Set(l.construction.sources).size >= 2 && l.construction.sources.every((k) => l.sources[k] && l.sources[k].url)), 'V7 : chaque date s\'appuie sur 2 sources distinctes, listées dans les sources de la fiche');
+const nCat = (c) => L.filter((l) => l.construction.categorie === c).length;
+ok(nCat('batiment') === 25 && nCat('site') === 4 && nCat('contemporain') === 5, `V7 : 25 bâtiments, 4 sites, 5 lieux contemporains (${nCat('batiment')}/${nCat('site')}/${nCat('contemporain')})`);
+ok(L.every((l) => l.etapes.every((e) => e.sources.every((k) => !/^c\d+$/.test(k)))), 'V7 : les sources ajoutées ne changent pas les sources des étapes');
 ok(L.every((l) => /^(regions-dept-|region-)/.test(l.regionsLien)), 'chaque lieu a son lien « Voir dans Régions »');
 ok(L.every((l) => l.photo.statut === 'svg' || (l.photo.page && l.photo.licence && l.photo.auteur)), 'chaque photo a un auteur, une licence et sa page Commons');
 ok(L.every((l) => l.photo.statut === 'svg' || /^(public domain|pd|cc0|cc[ -]by)/i.test(l.photo.licence)), 'licences libres uniquement (domaine public, CC0, CC BY, CC BY-SA)');
@@ -134,6 +141,9 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   ok((await p.$$eval('#li-story .pe-step', (x) => x.length)) === al.etapes.length, `récit : ${al.etapes.length} étapes`);
   ok(await p.$$eval('#li-story .pe-step', (x) => x.every((s) => s.querySelector('.pe-ref'))), 'chaque étape affiche ses sources');
   ok(await p.isVisible('.li-fig figcaption'), 'légende et crédit sous la photo');
+  ok(/Période/.test(await p.textContent('.li-built-k')) && (await p.textContent('.li-built-v')) === al.construction.valeur, 'V7 : en-tête « Période » et sa valeur (Alésia)');
+  ok((await p.$$eval('.li-built .pe-ref', (x) => x.length)) === al.construction.sources.length, 'V7 : la ligne Période affiche ses sources');
+  ok(await p.$eval('.li-built .pe-ref', (a) => !!document.querySelector(a.getAttribute('href'))), 'V7 : le renvoi de source mène à la liste des sources');
   ok(/Côte-d'Or \(21\)/.test(await p.textContent('.li-loc')), 'localisation : Côte-d\'Or (21)');
   await p.click('#li-story .audio-btn'); await p.waitForTimeout(300);
   for (let i = 0; i < 40; i++) await p.evaluate(() => window.__tts.finish());
@@ -153,6 +163,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#close-lieu'); await p.waitForTimeout(400);
   await p.click('[data-li=versailles]'); await p.waitForTimeout(600);
   ok(await p.isVisible('[data-li-lien="regions-dept-78"]'), 'Versailles → bouton « Voir dans Régions » (Yvelines)');
+  ok(/Construction/.test(await p.textContent('.li-built-k')) && /Les sources diffèrent/.test(await p.textContent('.li-built')), 'V7 : Versailles affiche « Construction » et la divergence des sources');
   await p.click('[data-li-perso=louis-xiv]'); await p.waitForTimeout(700);
   ok((await visible(p)) === 'personnage-screen' && /Louis XIV/.test(await p.textContent('#pe-name')), 'Versailles → fiche Louis XIV');
   ok(await p.isVisible('[data-pe-lieu=versailles]'), 'Louis XIV → lien retour vers Versailles');
@@ -163,6 +174,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#close-lieu'); await p.waitForTimeout(400);
   await p.click('[data-li=verdun]'); await p.waitForTimeout(600);
   ok(await p.isVisible('[data-li-lien="regions-dept-55"]') && await p.isVisible('[data-li-battle=verdun]'), 'Verdun → Régions/Meuse + Batailles/Verdun');
+  ok(/Inauguration/.test(await p.textContent('.li-built-k')) && /17 septembre 1967/.test(await p.textContent('.li-built-v')), 'V7 : Verdun affiche « Inauguration » (17 septembre 1967)');
   ok(!(await p.$('#lieu-screen [data-pe-frise], #lieu-screen [data-li-frise]')), 'fiche lieu : aucun lien vers la frise (option a)');
   await p.click('[data-li-battle=verdun]'); await p.waitForTimeout(1200);
   ok(/Verdun/.test(await p.textContent('#bat-name')), 'Verdun → fiche de la bataille de Verdun');

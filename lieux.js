@@ -117,6 +117,17 @@ window.HistoLieux = (() => {
     }).join(" ");
   }
   const linkBtn = (attr, val, title, sub) => `<button type="button" class="pe-link" ${attr}="${esc(val)}"><b>${esc(title)}</b><small>${esc(sub)}</small></button>`;
+  // Lot V7 : construction, période ou inauguration, avec ses sources (numéros de la liste
+  // « Sources ») ; si les sources divergent, les deux valeurs sont affichées.
+  function builtHtml(l) {
+    const c = l.construction;
+    if (!c) return "";
+    return `<div class="li-built">
+          <p class="li-built-main"><span class="li-built-k">${esc(c.libelle)}</span> <span class="li-built-v">${esc(c.valeur)}</span> <span class="li-built-src">${srcRefs(l, c.sources)}</span></p>
+          ${c.precision ? `<p class="li-built-note">Précision : ${esc(c.precision)}.</p>` : ""}
+          ${c.divergence ? `<p class="li-built-note"><span aria-hidden="true">⚖️ </span>Les sources diffèrent : ${esc(c.divergence)}.</p>` : ""}
+        </div>`;
+  }
   function renderFiche(l) {
     const c = l.photo;
     const credit = c.statut === "svg"
@@ -133,6 +144,7 @@ window.HistoLieux = (() => {
         <h1 id="li-name" tabindex="-1">${esc(l.nom)}</h1>
         <p class="li-loc">📍 ${esc(l.commune)}, ${esc(where(l))}, ${esc(l.region.nom)}</p>
         <p class="pe-life">${esc(l.dates)}</p>
+        ${builtHtml(l)}
         <p class="pe-tags"><span class="pe-tag">${esc(typeLabel(l.type))}</span></p>
       </div>`;
 

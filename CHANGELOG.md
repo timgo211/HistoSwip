@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V7 — Lieux de mémoire : dates de construction (16/12/2026, cache v42)
+
+- Chaque fiche Lieu affiche dans son en-tête, sous les dates, une ligne **Construction** (25 bâtiments et édifices), **Période** (4 sites naturels ou archéologiques : Lascaux, Carnac, Alésia, Omaha Beach) ou **Inauguration** (5 lieux contemporains : Mémorial de Verdun, Mémorial de la Shoah, Centre Pompidou, MuCEM, Mémorial ACTe), avec ses renvois de sources.
+- Chaque date s'appuie sur 2 sources indépendantes au moins : Wikipédia et la notice Mérimée (POP) pour les bâtiments, complétées par Larousse, Universalis, les discours de l'Élysée, le ministère de la Culture ou le site du gestionnaire. Quand les sources divergent (14 lieux), la fiche affiche les deux valeurs avec leur source.
+- Aucun texte existant n'est modifié (`tools/verif-textes.mjs` compte les ajouts V7 à part). Décisions et passages lus : `tools/sources/construction-v7.mjs` ; tableau : SOURCES.md, « Bilan du lot V7 » ; AUDIT.md, « V7 » ; MANQUES.md, D28.
+
 ## V6-suite — Frise : recherche et saut à une époque (16/12/2026, cache v41)
 
 - **Recherche par mot-clé** en tête des filtres de la Frise : titre et contexte, sans tenir compte des accents ni des majuscules, combinable avec les autres filtres, comptée dans « Réinitialiser », gardée pendant la session. Filtrage à la frappe en 13 ms (56 ms avec le processeur bridé ×4 ; 23 ms au pire à 300 événements factices).
