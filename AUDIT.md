@@ -968,3 +968,62 @@ Test d'une stratégie « archives + villes + monuments » avant de décider d'é
 
 Sources inaccessibles ou sans résultat : insee.fr (erreur), une notice POP (PA00099066, erreur), sites des préfectures de la Côte-d'Or et de la Seine-Maritime (accueil sans le chef-lieu), pages d'histoire des archives départementales introuvables par la recherche pour 6 départements (Archives d'Alsace lisibles mais sans les faits), loi du 15 mai 1975 non trouvée sur Légifrance ; Persée et OpenEdition écartés (consigne).
 
+
+## V6 — Frise 2.0 : plafond de 300 événements (16/12/2026, cache v40)
+
+Plafond relevé de 200 à 300 dans `tools/build-frise.mjs` (constantes `PLANCHER = 100, PLAFOND = 300`). Refus vérifié des deux côtés : avec un plafond abaissé à 195, puis un plancher relevé à 197, le script refuse les 196 événements (« volume hors cible ») ; avec 100-300, `data/frise.json` et `SOURCES.md` sont régénérés à l'identique. `tools/verif-textes.mjs` : 0 texte modifié.
+
+### Protocole de mesure
+
+- Frise factice de 300 événements : les 196 réels plus 104 copies (identifiant suffixé `-fx`, rangées à côté de l'original), servie à la place de `data/frise.json` par `page.route` ; jamais écrite sur disque. Pixel 7 émulé, Chromium sans interface, processeur bridé ×6, service worker désactivé.
+- Défilement de la vue Liste : 4 s à 14 px par image (comme `tests/frise.js`) ; défilement rapide : 40 px par image (≈ 2 400 px/s). Vue compacte : 24 px par image, zooms 1 et 4. Rendu initial : du toucher de l'onglet Frise à la première image peinte avec la liste (chargement du JSON compris). Filtre : une époque puis Réinitialiser. Tas JS après ramasse-miettes.
+- Chiffre retenu : médiane des passages. **Le bruit de la machine est fort** : d'une série à l'autre, le 95e centile d'une même version varie de 44 à 54 images/s. La comparaison qui fait foi est donc la **mesure alternée** (un passage de l'ancienne version, un passage de la nouvelle, 10 fois), qui donne la même charge aux deux.
+- Plancher de la machine : une page de 400 paragraphes simples donne 60 images/s en médiane et **56 au 95e centile** dans les mêmes conditions.
+
+### Avant (main, cache v39) et après (V6 final), 300 événements, mesure alternée sur 10 passages
+
+| Mesure | Avant | Après |
+|---|---:|---:|
+| Liste : images/s, médiane | 59,9 | 60,2 |
+| Liste : images/s, 95e centile | 46,7 | 43,5 |
+| Rendu initial | 318 ms | 280 ms |
+| Filtre puis Réinitialiser | 234 ms | 160 ms |
+| Nœuds DOM (vue Liste) | 8 518 | 5 188 |
+| Tas JS (vue Liste) | 1,9 Mo | 1,9 Mo |
+| Passage à la vue compacte | 301 ms | 259 ms |
+| Vue compacte, zoom 1 : médiane / 95e centile | 60,2 / 50,3 | 60,2 / 46,7 |
+| Vue compacte, zoom 4 : médiane / 95e centile | 60,2 / 51,5 | 60,2 / 50,0 |
+| Tas JS (vue compacte) | 2,7 Mo | 2,7 Mo |
+
+Le code de la vue compacte est **identique** avant et après : son écart (50,3 → 46,7) mesure le bruit qui reste même en mesure alternée, du même ordre que celui de la liste (46,7 → 43,5). Une première série alternée, prise avec l'option « époques hors écran non rendues » (retirée ensuite, voir Décision), donnait 48,5 → 48,1 au 95e centile, filtre 198 → 138 ms.
+
+### Séries séparées (9 passages chacune, même machine, à des moments différents)
+
+| Mesure | Avant 196 | Après 196 | Avant 300 | Après 300 |
+|---|---:|---:|---:|---:|
+| Liste : médiane / 95e centile (images/s) | 59,9 / 51,3 | 60,2 / 53,8 | 59,9 / 47,2 | 59,9 / 54,3 |
+| Rendu initial | 232 ms | 202 ms | 292 ms | 224 ms |
+| Filtre puis Réinitialiser | 136 ms | 98 ms | 218 ms | 121 ms |
+| Nœuds DOM | 5 807 | 3 675 | 8 518 | 5 188 |
+| Défilement rapide : médiane / 95e centile | — | — | 59,9 / 38,9 | 59,5 / 43,1 à 44,4 |
+
+Le gain du 95e centile vu dans ces séries (47 → 54) n'est **pas confirmé** par la mesure alternée : c'est du bruit. Les gains sur le filtre (−30 à −45 %), le nombre de nœuds (−37 à −39 %) et, dans une moindre mesure, le rendu initial se retrouvent dans toutes les séries.
+
+### Décision
+
+1. À 300 événements, la médiane tient (60 images/s ≥ 55) mais le 95e centile tombe à 47-49 images/s, sous le seuil de 50 : **le critère n'est pas rempli, la virtualisation renforcée est codée** (rendu à la demande, README « Accessibilité et performances ») : cartes légères complétées par `IntersectionObserver` à moins de 1 000 px de l'écran, allégées au-delà ; un bouton 🔊 inséré ne relance plus la mise à jour de tous les boutons (`audio.js`).
+2. Après coup, le 95e centile ne s'améliore pas en mesure alternée (écart dans le bruit, de −3 à 0 image/s). Variantes essayées sans gain mesurable : sans ombre des cartes, ombre courte, en-têtes d'époque non collants, sans la ligne verticale, `content-visibility` par époque seule ou par carte seule. La trace du navigateur montre des images lentes dominées par la peinture et la composition (sans GPU) et par le test d'intersection : les quelques images à 20-25 ms ne viennent pas du nombre de cartes dans la page.
+3. `content-visibility: auto` sur chaque époque, essayé puis **retiré** : sans gain en mesure alternée, il faussait la position de défilement (hauteur estimée des époques jamais affichées, écart de 168 px à 9 000 px de défilement) et aurait fait sauter la page vers le haut sur Safari, qui ne compense pas ces écarts. Les mesures « Après » ci-dessus ont été prises avec cette option ; sans elle, la capture de la vue Liste est identique au pixel près à celle d'avant (voir Vérifications).
+4. Le rendu à la demande est gardé : il ne coûte rien à l'écran (même hauteur, mêmes textes, même ordre de tabulation, 0 violation axe) et allège nettement les filtres et la page. Le 95e centile réel est à mesurer sur un téléphone (MANQUES A11).
+
+### Vue compacte à 300 points
+
+Chaque événement garde un créneau de largeur fixe et les étiquettes alternent sur 4 rangées : la densité par écran ne dépend pas du nombre d'événements. À 300, la frise s'allonge (8 160 px au zoom 1, soit 20 écrans de téléphone, contre 13 ; 28 752 px au zoom 4, 70 écrans contre 47). Contrôle des boîtes d'étiquette : **0 chevauchement aux 4 zooms**, à 196 et à 300. Au zoom 1, la moitié des étiquettes sont tronquées à 3 lignes, comme à 196 (situation inchangée). Aucune modification proposée pour l'instant ; voir le rapport du lot pour les pistes (saut par époque).
+
+### Vérifications
+
+- 15 suites vertes ; `tests/frise.js` passe de 86 à 106 contrôles (plafond 100-300 dans le script, cartes légères, même hauteur légère/complète, aria-controls, focus clavier, Tab vers 🔊, retour « ← Frise » sur un événement lointain, liste filtrée complète, 300 événements avec défilement, 0 chevauchement dans la vue compacte).
+- axe-core : 0 violation sérieuse ou critique sur 64 écrans × 2 thèmes (aucun écran nouveau : l'apparence de la Frise ne change pas).
+- Capture de la vue Liste à 9 000 px de défilement, avant et après, en clair et en sombre : identiques au pixel près. Pas de captures avant/après jointes, puisque rien ne change à l'écran.
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0 à 0,0004.
+- `SOURCES.md` inchangé (sa phrase de méthode « 200 au plus » n'a pas été modifiée, pour respecter « SOURCES.md inchangé » : à mettre à jour au prochain lot de contenu).

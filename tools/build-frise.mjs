@@ -7,7 +7,7 @@
 // fiche ; la sélection ne fournit que la date de tri, la date affichée (celle de la fiche)
 // et, si besoin, un titre court. Le script refuse : un identifiant en double, une fiche
 // introuvable, un titre de plus de 60 caractères, un contexte vide, une source absente,
-// plus de 200 événements ou moins de 100.
+// plus de 300 événements ou moins de 100 (plafond relevé de 200 à 300 au lot V6).
 // Personnages (lot 3) : chaque fiche de data/personnages.json ajoute un événement « pe-<id> »
 // à la date choisie dans la fiche (champ frise) ; titre = nom et dates, contexte = résumé.
 import fs from "node:fs";
@@ -23,6 +23,9 @@ const bat = read("data/batailles.json");
 const map = read("data/map.json");
 const pers = read("data/personnages.json");
 const lieux = read("data/lieux.json");
+
+// Plafond (lot V6) : 300 au plus, 100 au moins. Contrainte de génération, pas un objectif à remplir.
+const PLANCHER = 100, PLAFOND = 300;
 
 const EPOQUES = [
   { id: "prehistoire", label: "Préhistoire", from: -50000, to: -801 },
@@ -207,7 +210,7 @@ ecartes.forEach(([, list]) => list.forEach(([ref]) => {
 
 events.sort((a, b) => a.sort - b.sort || a.order - b.order);
 const out = events.map((e) => e.ev);
-if (out.length < 100 || out.length > 200) errors.push(`volume hors cible : ${out.length} événements (100 à 200)`);
+if (out.length < PLANCHER || out.length > PLAFOND) errors.push(`volume hors cible : ${out.length} événements (${PLANCHER} à ${PLAFOND})`);
 
 if (errors.length) {
   console.error("Erreurs :\n - " + errors.join("\n - "));
