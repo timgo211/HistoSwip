@@ -12,6 +12,7 @@ const dir = path.join(root, "tools/regions");
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const main = read("data/main.json");
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
+const v31d = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31d.mjs")));
 const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 const v33s = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33-suite.mjs")));
 const v43 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v43.mjs")));
@@ -72,6 +73,24 @@ for (const id of cibles) {
 }
 for (const id of [...Object.keys(v31c.remplacees), ...Object.keys(v31c.conservees)])
   if (!cibles.includes(id)) v31cErr.push(`V3.1c : décision pour une carte non ciblée ${id}`);
+// Lot V3.1d-pilote : toutes les cartes Wikipédia des 13 départements pilotes doivent avoir une décision.
+const isWpKey = (k) => /^https:\/\/fr\.wikipedia\.org\//.test((sources[k] || main.sources[k] || {}).url || "");
+const v31dCibles = v31d.departements.flatMap((d) => (deptCards[d.code] || []).filter((c) => isWpKey(c.source)).map((c) => c.id));
+const v31dAvant = {};
+for (const id of v31dCibles) {
+  const c = allCards.get(id);
+  const rep = v31d.remplacees[id], kept = v31d.conservees[id];
+  if (!rep && !kept) v31cErr.push(`V3.1d : aucune décision pour ${id} (tools/sources/regions-v31d.mjs)`);
+  if (rep && kept) v31cErr.push(`V3.1d : ${id} à la fois remplacée et conservée`);
+  v31dAvant[id] = c.source;
+  if (rep) {
+    const [key, passage] = rep;
+    if (!v31d.sources[key] || !passage) v31cErr.push(`V3.1d : source ou passage manquant pour ${id}`);
+    else { sources[key] = { label: v31d.sources[key].label, url: v31d.sources[key].url }; c.source = key; }
+  }
+}
+for (const id of [...Object.keys(v31d.remplacees), ...Object.keys(v31d.conservees)])
+  if (!v31dCibles.includes(id)) v31cErr.push(`V3.1d : décision pour une carte non ciblée ${id}`);
 for (const c of v33.corrections.filter((x) => x.ou.startsWith("regions:"))) {
   const card = allCards.get(c.ou.slice(8));
   if (!card || card[c.champ] !== c.apres || card.source !== c.source.apres) v31cErr.push(`V3.3 : carte ${c.ou} différente du texte corrigé ou de sa source`);
@@ -161,7 +180,7 @@ const list = (cards) => {
   }
   return [...by].map(([k, uses]) => `- [${used[k].label}](${used[k].url}) — ${uses.join(" · ")}`);
 };
-md.push(...bilanV31c(), "");
+md.push(...bilanV31c(), "", ...bilanV31d(), "");
 for (const g of out.groups) {
   for (const r of regions.filter((x) => x.group === g.id)) {
     const total = r.cards.length + r.depts.reduce((n, d) => n + d.cards.length, 0);
@@ -213,5 +232,39 @@ function bilanV31c() {
   for (const [c, w] of nonCibles) { const r = w.split(",")[0]; parRegion.set(r, (parRegion.get(r) || 0) + 1); }
   out.push("**Cartes non analysées (lot V3.1d)**", "",
     `${nonCibles.length} cartes, dont ${nonCibles.filter(([c]) => /^https:\/\/fr\.wikipedia\.org\//.test((sources[c.source] || usedMain[c.source]).url)).length} sourcées par Wikipédia (les autres citent déjà une source institutionnelle, surtout en outre-mer) : ${byGroup("metropole").length} en métropole (${byGroup("metropole").filter(([c, w]) => !w.includes(",")).length} cartes de région, ${byGroup("metropole").filter(([c, w]) => w.includes(",")).length} cartes de département) et ${byGroup("drom").length} en outre-mer. Par région : ${[...parRegion].map(([r, n]) => `${r} ${n}`).join(", ")}.`);
+  return out;
+}
+
+// « Bilan du lot V3.1d-pilote » (dans le bloc Régions de SOURCES.md).
+function bilanV31d() {
+  const titre = (c) => (c.type === "recit" ? c.title : "Quiz : " + c.question);
+  const lien = (k) => { const s = sources[k] || usedMain[k]; return `[${s.label}](${s.url})`; };
+  const pct = (a, b) => (b ? `${(Math.round((a / b) * 1000) / 10).toString().replace(".", ",")} %` : "—");
+  const nRep = Object.keys(v31d.remplacees).length, nCib = v31dCibles.length;
+  const out = [
+    "### Bilan du lot V3.1d-pilote (archives, villes, monuments)", "",
+    "Pilote sur 13 départements, un par région métropolitaine. Même règle qu'en V3.1c : une carte ne change de source que si la nouvelle page contient tous ses faits ; aucun texte modifié. Décisions et passages cités : `tools/sources/regions-v31d.mjs`. Pages lues par WebFetch le 16/12/2026.", "",
+    `**${nCib} cartes Wikipédia analysées** (les ${v31d.departements.reduce((n, d) => n + (deptCards[d.code] || []).length, 0) - nCib} autres cartes de ces départements citaient déjà une source institutionnelle et n'ont pas été touchées) : ${nRep} remplacées, ${nCib - nRep} restées sur Wikipédia. **Taux de couverture : ${pct(nRep, nCib)}** (seuil de poursuite : 15 % ; sous 10 % : abandon, voir MANQUES.md « V3.1d (abandonné) »).`, "",
+    "| Département | Cartes analysées | Cartes remplacées | Cartes restées Wikipédia | Taux |", "|---|---|---|---|---|",
+  ];
+  for (const d of v31d.departements) {
+    const ids = (deptCards[d.code] || []).map((c) => c.id).filter((id) => v31dCibles.includes(id));
+    const r = ids.filter((id) => v31d.remplacees[id]).length;
+    out.push(`| ${deptName(d.code)} (${d.code}) | ${ids.length} | ${r} | ${ids.length - r} | ${pct(r, ids.length)} |`);
+  }
+  out.push(`| **Total** | **${nCib}** | **${nRep}** | **${nCib - nRep}** | **${pct(nRep, nCib)}** |`, "");
+  const parFam = {};
+  for (const [, [k]] of Object.entries(v31d.remplacees)) parFam[v31d.sources[k].famille] = (parFam[v31d.sources[k].famille] || 0) + 1;
+  out.push("**Sources utilisées** : " + Object.entries(v31d.familles).map(([f, l]) => `${l} : ${parFam[f] || 0}`).join(" ; ") + ".", "");
+  out.push("**Cartes remplacées**", "",
+    ...Object.entries(v31d.remplacees).map(([id, [k, passage]]) => `- \`${id}\` (${deptName(id.slice(1).split("-")[0])}) — ${titre(allCards.get(id))} : ${lien(k)} ; avant : ${lien(v31dAvant[id])}. Passages : ${passage}`), "",
+    "**Cartes restées sur Wikipédia** (ce qui manque dans les pages lues)", "");
+  for (const d of v31d.departements) {
+    const ids = (deptCards[d.code] || []).map((c) => c.id).filter((id) => v31d.conservees[id]);
+    if (ids.length) out.push(`*${deptName(d.code)} (${d.code})*`, "", ...ids.map((id) => `- \`${id}\` — ${titre(allCards.get(id))} : ${v31d.conservees[id]}`), "");
+  }
+  out.push("**Écarts relevés** (aucun texte modifié ; voir AUDIT.md, « V3.1d-pilote »)", "",
+    ...v31d.divergences.map((x) => `- \`${x.carte}\` — ${x.sujet} : carte « ${x.carte_dit} » ; ${x.source}`), "",
+    "**Sources inaccessibles ou sans résultat**", "", ...v31d.inaccessibles.map((x) => `- ${x}`));
   return out;
 }

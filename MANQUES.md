@@ -1,12 +1,12 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 15/12/2026, lot V4.3, cache v33)**
+**Résumé (mis à jour le 16/12/2026, lot V3.1d-pilote)**
 
-- **36 éléments restants** : 3 priorité haute, 13 moyenne, 20 basse.
-- Statuts : 8 à faire par Tim, 25 hors de portée, 3 acceptés tels quels (pas de consensus).
+- **37 éléments restants** : 3 priorité haute, 13 moyenne, 21 basse.
+- Statuts : 8 à faire par Tim, 26 hors de portée, 3 acceptés tels quels (pas de consensus).
 - Le lot V4.3 a traité les 82 éléments suivis jusqu'ici : 46 sont résolus ou contournés et sortent de ce fichier (détail par élément : AUDIT.md, « V4.3 — Items de MANQUES.md traités ») ; ceux qui restent ci-dessous n'ont pas pu l'être, chacun avec ce qui a été tenté.
-- Plus gros poste restant : les cartes et fiches sourcées par Wikipédia seule (section 4), que seule une recherche de sources carte par carte (V3.1d) peut réduire.
+- Plus gros poste restant : les cartes et fiches sourcées par Wikipédia seule (section 4). Le pilote V3.1d (16/12/2026) a montré qu'une recherche carte par carte dans les sources locales ne couvre que 9,7 % des cartes Régions : extension abandonnée (section 7).
 - Ce qui ne dépend que de Tim : tests sur appareils réels et lecteurs d'écran (protocole : README, « Tests sur appareil réel »), relecture par un historien (outils : README, « Relecture humaine »), bascule étape par étape.
 <!-- resume:end -->
 
@@ -51,11 +51,12 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 |---|---|---|---|---|---|
 | W1 | Accueil : 72 cartes sur 128 sourcées par Wikipédia seule (raison pour chacune : SOURCES.md, bilan V3.1). | Accueil | moyenne | hors de portée | Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv. |
 | W2 | Batailles : 39 étapes sur 140 (28 batailles) sourcées par Wikipédia seule (SOURCES.md, bilan V3.1). | Batailles | moyenne | hors de portée | Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv. |
-| W3 | Frise : 156 événements sur 196 reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche. | Frise | basse | hors de portée | Suit W1, W2, W4 à W7 : aucun traitement propre à la Frise. |
+| W3 | Frise : 155 événements sur 196 reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche. | Frise | basse | hors de portée | Suit W1, W2, W4 à W8 : aucun traitement propre à la Frise. |
 | W4 | Personnages : 30 fiches sur 31 restées sur Wikipédia (SOURCES.md, bilan V3.1b). Les 7 fiches ajoutées par les lots V5 ne sont pas comptées : elles citent au moins une source consultée autre que Wikipédia. | Personnages | moyenne | hors de portée | Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv. |
 | W5 | Lieux de mémoire : 31 fiches sur 31 restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite). Les 3 fiches ajoutées par les lots V5 ne sont pas comptées : elles citent au moins une source consultée autre que Wikipédia. | Lieux | moyenne | hors de portée | Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv. V4.3 : 11 fiches comparées de nouveau pour les divergences, Lascaux comparée à la page de la DRAC (S5). |
 | W6 | Régions, cartes ciblées par la V3.1c : 84 sur 95 restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »). | Régions | moyenne | hors de portée | Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv. |
-| W7 | Régions, cartes non analysées : 725 sur 865 restées sur Wikipédia (voir A5). | Régions | moyenne | hors de portée | Jamais analysées : voir A5 (V3.1d). |
+| W7 | Régions, cartes non analysées : 636 sur 865 restées sur Wikipédia (voir A5). | Régions | moyenne | hors de portée | Jamais analysées carte par carte : le pilote V3.1d (W8) n'a couvert que 9,7 % des cartes testées, sous le seuil de 10 % ; extension abandonnée (section 7). |
+| W8 | Régions, pilote V3.1d (13 départements) : 84 cartes sur 93 restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1d-pilote »). | Régions | basse | hors de portée | V3.1d-pilote, 16/12/2026 : sites de villes, POP / Mérimée, archives, sites institutionnels et Larousse lus département par département ; ce qui manque pour chaque carte est dans tools/sources/regions-v31d.mjs. |
 <!-- wp:end -->
 
 ## 5. Points incertains
@@ -73,7 +74,7 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A2 | Lecteurs d'écran : VoiceOver (iOS) et TalkBack (Android). | tous | haute | à faire par Tim | tests/aria.js vérifie l'arbre d'accessibilité de Chromium (rôles, noms, états, 14 écrans) ; protocole VoiceOver et TalkBack dans le README. |
 | A3 | Android réel : installation, hors ligne, voix française, photos des Lieux. | tous | moyenne | à faire par Tim | Protocole pas à pas dans le README (section 1 et 2). |
 | A4 | Relecture complète par un historien. | tous | haute | à faire par Tim | tools/audit-contenu.mjs exporte les 1 403 contenus (CSV, JSON) ; tools/relecture.html permet de les juger ✓ / ✗ / ? à côté de leur source, export JSON. |
-| A5 | V3.1d : sources académiques des cartes Régions non analysées (voir W7). | Régions | moyenne | hors de portée | Une recherche carte par carte (environ 725 cartes, 100 pages lues par heure au plus) dépasse ce lot ; la liste exacte est dans tools/relecture/contenus.csv (statut « Wikipédia seule »). |
+| A5 | V3.1d : sources académiques des cartes Régions non analysées (voir W7). | Régions | moyenne | hors de portée | V3.1d-pilote (16/12/2026) : stratégie « archives + villes + monuments » testée sur 93 cartes de 13 départements, 9 remplacées (9,7 %), sous le seuil de 10 % fixé par Tim : extension abandonnée (section 7). La liste exacte reste dans tools/relecture/contenus.csv (statut « Wikipédia seule »). |
 | A6 | Bascule étape par étape des fiches partiellement couvertes (9 étapes Personnages, 8 étapes Lieux). | Personnages, Lieux | basse | à faire par Tim | Les passages qui couvrent ces étapes sont exportés dans tools/relecture/contenus.csv (statut « étape couverte ») : décision de Tim. |
 | A8 | Notifications de série (rappel quotidien). | Accueil | basse | hors de portée | Sans serveur, une PWA ne peut pas programmer de rappel fiable : l'API Notification Triggers a été abandonnée par Chrome, et iOS n'autorise que le Web Push (serveur requis). |
 | A9 | Départements à couverture mince : 78 départements sur 96 n'ont que 6 ou 7 cartes. | Régions | basse | hors de portée | Étoffer demande d'écrire et de sourcer de nouvelles cartes (règle des sources de Tim) : hors du périmètre d'un lot de corrections. |
@@ -83,3 +84,14 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A17 | Au hasard : les batailles s'affichent en résumé, sans leur schéma animé. | Au hasard, Batailles | basse | hors de portée | Le schéma est visible dans la fiche (« Voir la fiche ») ; l'animer dans le flux alourdirait la fenêtre de 30 cartes. |
 | A19 | Écoute continue : la reprise au mot près dépend de l'événement `boundary` de la voix. | Batailles, Personnages, Lieux | basse | hors de portée | Limite de la synthèse vocale de l'appareil ; sinon reprise au début de la phrase (README, « Écoute continue »). |
 | A21 | Écoute continue sur un vrai téléphone (vraie voix, enchaînement, pause). | Batailles, Personnages, Lieux | moyenne | à faire par Tim | Testée avec une synthèse simulée (tests/audio-continu.js) ; protocole « Voix » dans le README. |
+
+## 7. V3.1d (abandonné)
+
+Lot pilote du 16/12/2026 (cache v37 ou suivant). Objectif : savoir si les sources locales (sites de villes, POP / Mérimée, archives départementales, sites institutionnels, Larousse en dernier recours) couvrent plus de 15 % des cartes Régions encore sourcées par Wikipédia, avant d'étendre la recherche aux 716 cartes restantes.
+
+- **Périmètre** : 13 départements, un par région (Rhône, Côte-d'Or, Ille-et-Vilaine, Loiret, Corse-du-Sud, Bas-Rhin, Nord, Paris, Seine-Maritime, Gironde, Haute-Garonne, Loire-Atlantique, Bouches-du-Rhône) ; 98 cartes, dont 93 sourcées par Wikipédia et analysées.
+- **Résultat** : 9 cartes remplacées, 84 restées sur Wikipédia. **Taux de couverture : 9,7 %**, sous le seuil de 10 % fixé par Tim : la recherche n'est pas étendue (pas de lot V3.1e).
+- **Pourquoi** : les pages locales racontent l'histoire à grands traits ; les cartes, tirées des articles Wikipédia, donnent presque toujours un détail de plus (jour exact, chiffre, nom propre) que ces pages n'ont pas. Les archives départementales n'ont pas de pages d'histoire lisibles trouvées par la recherche ; les notices POP n'ont souvent qu'un siècle de construction.
+- **5 écarts relevés** (cartes inchangées, à trancher avec 2 sources si un lot de divergences est ouvert) : maison Bonaparte donnée en 1923 ou 1924 (`d2A-1`) ; escalier du roi d'Aragon, 187 ou 189 marches (`d2A-3`) ; reconstruction de Saint-Malo à partir de 1947 ou 1948 (`d35-6`) ; chef-lieu du Nord à Lille en 1803 ou 1804 (`d59-5`) ; états de Bourgogne au palais de Dijon en 1679 ou 1674 (`d21-13`).
+- **Détail carte par carte** : SOURCES.md, « Bilan du lot V3.1d-pilote » ; décisions et passages : `tools/sources/regions-v31d.mjs` ; rapport : AUDIT.md, « V3.1d-pilote ».
+- **Pistes si Tim veut reprendre** : viser les départements où le pilote a trouvé des pages utiles (Paris avec le musée Carnavalet, les villes de la métropole lyonnaise), ou accepter un texte de carte réécrit pour suivre une source lue (aujourd'hui interdit par la règle des sources).

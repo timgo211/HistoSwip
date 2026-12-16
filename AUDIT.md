@@ -946,3 +946,25 @@ Lot V5-suite : 4 batailles (Ivry, Chesapeake, Isly, Sedan), 4 personnages (Angé
 - Frise : 186 → 196 (4 batailles, 4 personnages, fort Delgrès, habitation Clément), sous le plafond de 200.
 - Pages non lisibles d'ici : Cairn, HAL, Universalis (Bugeaud, Sedan), Digithèque MJP (texte du traité de Tanger).
 - Sources en anglais citées : Encyclopedia of the Modern Middle East and North Africa (traité de Tanger), JSTOR Daily (Angélique du Coudray), muséum d'Oxford et Malacological Society (Jeanne Villepreux-Power), CNRS News (Marthe Gautier).
+
+## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v37)
+
+Test d'une stratégie « archives + villes + monuments » avant de décider d'étendre la recherche de sources aux cartes Régions encore sur Wikipédia. Décisions et passages : `tools/sources/regions-v31d.mjs` ; détail carte par carte : SOURCES.md, « Bilan du lot V3.1d-pilote ». Aucun texte modifié (`node tools/verif-textes.mjs`).
+
+- **Départements** : la liste proposée par Tim est gardée (un par région). Aucun n'avait été entièrement analysé en V3.1c : seules 5 cartes de ces départements l'avaient été (d21-8, d2A-1, d59-1, d33-1, d31-3), et 4 d'entre elles sont réexaminées ici avec les nouvelles sources.
+- **Cartes** : 98 dans les 13 départements, dont 93 sourcées par Wikipédia et analysées ; les 5 autres (Élysée, Musée de la Résistance en ligne, notice Mérimée du Capitole) ne sont pas touchées.
+- **Taux de couverture : 9 / 93 = 9,7 %.** Décision selon les critères de Tim (< 10 %) : **abandon de l'extension**, documenté dans MANQUES.md, section 7 « V3.1d (abandonné) ».
+- **Par famille de sources** : sites de villes et métropoles 3 (Toulouse Métropole, musée Carnavalet de la Ville de Paris, Ville de Bron), POP / Mérimée 1 (Notre-Dame de Paris), archives 1 (FranceArchives, peste de 1720), autres sites institutionnels 1 (Banque des Territoires), Larousse 3 (préfectures de la Côte-d'Or et de la Seine-Maritime, édit de Nantes).
+- **Deux sources** : chaque carte remplacée garde les mêmes faits dans la nouvelle page et dans la page Wikipédia d'origine ; aucune correction de texte n'a été faite. Équivalences admises et écrites dans le passage : « chef-lieu de département » pour « préfecture », « comté de Toulouse » pour « domaine toulousain ».
+- **Cartes limites non retenues** : maison Bonaparte (le donateur n'est qu'implicite chez la Fondation Napoléon, et la notice POP donne 1924), raid de Dieppe (Anciens Combattants Canada ne dit pas en toutes lettres que la 2e Division a débarqué), feux de Gironde (« deux incendies », pas « de nombreux feux »), saint Saturnin (« vers l'an 250 »).
+
+| Carte | Point | Carte | Page lue | Suite |
+|---|---|---|---|---|
+| d2A-1 | Don de la maison Bonaparte à l'État | 1923 | Fondation Napoléon : 1923 ; notice POP MDI051 : 1924 | à trancher (2 sources) |
+| d2A-3 | Marches de l'escalier du roi d'Aragon | 187 | Agence du tourisme de la Corse : 189 | à trancher |
+| d35-6 | Reconstruction de Saint-Malo | 1947-1960 | Inventaire du patrimoine (Région Bretagne) : 1948-1960 | à trancher |
+| d59-5 | Chef-lieu du Nord à Lille | 1803 | Larousse « Lille » : 1804 | à trancher |
+| d21-13 | États de Bourgogne au palais de Dijon | 1679 | Larousse « Dijon » : 1674 | à trancher |
+
+Sources inaccessibles ou sans résultat : insee.fr (erreur), une notice POP (PA00099066, erreur), sites des préfectures de la Côte-d'Or et de la Seine-Maritime (accueil sans le chef-lieu), pages d'histoire des archives départementales introuvables par la recherche pour 6 départements (Archives d'Alsace lisibles mais sans les faits), loi du 15 mai 1975 non trouvée sur Légifrance ; Persée et OpenEdition écartés (consigne).
+

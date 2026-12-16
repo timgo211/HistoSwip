@@ -15,6 +15,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as acc from "./sources/accueil-v31.mjs";
 import * as reg from "./sources/regions-v31c.mjs";
+import * as reg31d from "./sources/regions-v31d.mjs";
 import * as bat from "./sources/batailles-v31.mjs";
 import * as pl from "./sources/personnages-lieux-v31b.mjs";
 import * as li from "./sources/lieux-v31b-suite.mjs";
@@ -61,9 +62,10 @@ for (const r of REG.regions) {
   const lots = [[r.name, r.cards], ...(r.depts || []).map((d) => [`${d.name} (${d.code})`, d.cards || []])];
   for (const [where, cards] of lots) for (const c of cards) {
     const s = src(REG.sources, [c.source]);
-    const rep = reg.remplacees[c.id];
+    const rep = reg.remplacees[c.id] || reg31d.remplacees[c.id];
+    const kept = reg.conservees[c.id] || reg31d.conservees[c.id];
     add({ id: c.id, onglet: "Régions", fiche: `${r.name} · ${where}`, titre: c.title || c.question, date: c.date, texte: texteCarte(c), sources: s,
-      passage: rep ? rep[1] : "", note: reg.conservees[c.id] ? `Restée sur Wikipédia : ${reg.conservees[c.id]}` : "", statut: statutDe(s, rep && rep[1]) });
+      passage: rep ? rep[1] : "", note: kept ? `Restée sur Wikipédia : ${kept}` : "", statut: statutDe(s, rep && rep[1]) });
   }
 }
 

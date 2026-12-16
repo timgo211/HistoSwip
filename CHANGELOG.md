@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v37)
+
+- Pilote sur 13 départements (un par région) : 93 cartes sourcées par Wikipédia analysées dans les sites de villes, POP / Mérimée, archives, sites institutionnels et Larousse.
+- 9 cartes changent de source (texte inchangé) : Bron (rattachement de 1852), préfectures de la Côte-d'Or et de la Seine-Maritime, Cité de la gastronomie de Dijon, Notre-Dame de Paris (notice Mérimée), résidence de François Ier (musée Carnavalet), comté de Toulouse en 1271, édit de Nantes, peste de Marseille (FranceArchives). La Frise suit pour la peste de 1720.
+- Taux de couverture 9,7 % : sous le seuil de 10 %, l'extension aux autres cartes est abandonnée (MANQUES.md, section 7). 5 écarts de dates ou de chiffres relevés dans AUDIT.md, sans correction.
+
 ## V5-suite — Enrichissement ciblé, suite (15/12/2026, cache v36)
 
 - Batailles (24 → 28) : Ivry (14 mars 1590, guerres de Religion), Chesapeake (5 septembre 1781, navale), Isly (14 août 1844, coloniale), Sedan (1er septembre 1870), avec schémas animés ; Ivry (Eure) et Sedan (Ardennes) renvoient à Régions.

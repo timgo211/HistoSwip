@@ -892,7 +892,186 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Cartes non analysées (lot V3.1d)**
 
-770 cartes, dont 725 sourcées par Wikipédia (les autres citent déjà une source institutionnelle, surtout en outre-mer) : 730 en métropole (40 cartes de région, 690 cartes de département) et 40 en outre-mer. Par région : Auvergne-Rhône-Alpes 104, Bourgogne-Franche-Comté 58, Bretagne 30, Centre-Val de Loire 39, Corse 17, Grand Est 64, Hauts-de-France 36, Île-de-France 61, Normandie 38, Nouvelle-Aquitaine 80, Occitanie 117, Pays de la Loire 36, Provence-Alpes-Côte d'Azur 50, Guadeloupe 10, Martinique 10, Guyane 7, La Réunion 7, Mayotte 6.
+770 cartes, dont 716 sourcées par Wikipédia (les autres citent déjà une source institutionnelle, surtout en outre-mer) : 730 en métropole (40 cartes de région, 690 cartes de département) et 40 en outre-mer. Par région : Auvergne-Rhône-Alpes 104, Bourgogne-Franche-Comté 58, Bretagne 30, Centre-Val de Loire 39, Corse 17, Grand Est 64, Hauts-de-France 36, Île-de-France 61, Normandie 38, Nouvelle-Aquitaine 80, Occitanie 117, Pays de la Loire 36, Provence-Alpes-Côte d'Azur 50, Guadeloupe 10, Martinique 10, Guyane 7, La Réunion 7, Mayotte 6.
+
+### Bilan du lot V3.1d-pilote (archives, villes, monuments)
+
+Pilote sur 13 départements, un par région métropolitaine. Même règle qu'en V3.1c : une carte ne change de source que si la nouvelle page contient tous ses faits ; aucun texte modifié. Décisions et passages cités : `tools/sources/regions-v31d.mjs`. Pages lues par WebFetch le 16/12/2026.
+
+**93 cartes Wikipédia analysées** (les 5 autres cartes de ces départements citaient déjà une source institutionnelle et n'ont pas été touchées) : 9 remplacées, 84 restées sur Wikipédia. **Taux de couverture : 9,7 %** (seuil de poursuite : 15 % ; sous 10 % : abandon, voir MANQUES.md « V3.1d (abandonné) »).
+
+| Département | Cartes analysées | Cartes remplacées | Cartes restées Wikipédia | Taux |
+|---|---|---|---|---|
+| Rhône (69) | 6 | 1 | 5 | 16,7 % |
+| Côte-d'Or (21) | 14 | 2 | 12 | 14,3 % |
+| Ille-et-Vilaine (35) | 6 | 0 | 6 | 0 % |
+| Loiret (45) | 6 | 0 | 6 | 0 % |
+| Corse-du-Sud (2A) | 7 | 0 | 7 | 0 % |
+| Bas-Rhin (67) | 7 | 0 | 7 | 0 % |
+| Nord (59) | 6 | 0 | 6 | 0 % |
+| Paris (75) | 8 | 2 | 6 | 25 % |
+| Seine-Maritime (76) | 6 | 1 | 5 | 16,7 % |
+| Gironde (33) | 6 | 0 | 6 | 0 % |
+| Haute-Garonne (31) | 12 | 1 | 11 | 8,3 % |
+| Loire-Atlantique (44) | 6 | 1 | 5 | 16,7 % |
+| Bouches-du-Rhône (13) | 3 | 1 | 2 | 33,3 % |
+| **Total** | **93** | **9** | **84** | **9,7 %** |
+
+**Sources utilisées** : Sites de villes et métropoles : 3 ; POP / Mérimée : 1 ; Archives (départementales, FranceArchives) : 1 ; Autres sites institutionnels : 1 ; Larousse : 3.
+
+**Cartes remplacées**
+
+- `d69-4` (Rhône) — Villeurbanne rejoint le Rhône : [Page « Histoire » du journal municipal de Bron (avril 2023), Ville de Bron](https://www.ville-bron.fr/sites/default/files/2023-04/BJR-AVRIL-2023_page-histoire-web.pdf) ; avant : [« Histoire du Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne). Passages : « le 24 mars 1852, Bron change à nouveau de mains » ; « La décision, cette fois, fut prise par l'empereur Napoléon III » ; « il détacha Villeurbanne, Vaulx-en-Velin, Vénissieux et Bron du département de l'Isère » pour les « rattacher au département du Rhône »
+- `d21-2` (Côte-d'Or) — Quiz : Quelle ville est la préfecture de la Côte-d'Or ? : [« Côte-d'Or (21) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/departement/C%C3%B4te-dOr_21/114845) ; avant : [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or). Passages : « Chef-lieu de département : Dijon » (chef-lieu de département = siège de la préfecture)
+- `d21-5` (Côte-d'Or) — La Cité de la gastronomie : [« La Cité internationale de la gastronomie et du vin de Dijon ouvre le 6 mai 2022 », Banque des Territoires (Caisse des dépôts)](https://www.banquedesterritoires.fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-ouvre-le-6-mai-2022) ; avant : [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or). Passages : « La Cité internationale de la gastronomie et du vin de Dijon (CIGV) ouvre ses portes le 6 mai 2022 »
+- `d75-4` (Paris) — Quiz : Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ? : [« Cathédrale Notre-Dame », notice Mérimée PA00086250, POP (ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/PA00086250) ; avant : [« Histoire de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Paris). Passages : « Sa construction est due à l'évêque de Paris Maurice de Sully, qui pose la première pierre en 1163 » (le Larousse, « Maurice de Sully », met la date au conditionnel : V3.1c, idf-4)
+- `d75-7` (Paris) — Quiz : Quel roi fixe officiellement sa résidence à Paris en 1528 ? : [« Dossier Paris, du Moyen Âge à la Renaissance », musée Carnavalet – Histoire de Paris (Ville de Paris)](https://www.carnavalet.paris.fr/sites/default/files/2023-03/paris_du_moyen_age_a_la_renaissance.pdf) ; avant : [« Histoire de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Paris). Passages : « FRANÇOIS IER FAIT DE PARIS LA CAPITALE OFFICIELLE DU ROYAUME » ; « la résidence ordinaire de la monarchie y est déclarée en mars 1528 (au Louvre) » (la même phrase poursuit sur les commissaires doublés par François Ier)
+- `d76-6` (Seine-Maritime) — Quiz : Quelle est la préfecture de la Seine-Maritime ? : [« Seine-Maritime (76) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/departement/Seine-Maritime/143808) ; avant : [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Maritime). Passages : « Chef-lieu de département : Rouen » (chef-lieu de département = siège de la préfecture)
+- `d31-4` (Haute-Garonne) — Quiz : Quand le domaine toulousain est-il intégré au domaine royal ? : [« Histoire de Toulouse », Toulouse Métropole (Espace Patrimoine)](https://metropole.toulouse.fr/sortir/patrimoine/explorer-2000-ans-dhistoire/histoire-de-toulouse) ; avant : [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse). Passages : après le traité de Meaux (1229) et « la soumission du comté de Toulouse » : « En 1271, il est définitivement intégré au domaine royal après le décès sans héritier d'Alphonse de Poitiers, frère du roi, et de son épouse Jeanne de Toulouse »
+- `d44-2` (Loire-Atlantique) — Quiz : Quel roi promulgue à Nantes, en 1598, l'édit qui porte le nom de la ville ? : [« Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/wd/134719) ; avant : [« Histoire de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Nantes). Passages : « À la fin de la guerre, le duc remet la ville à Henri IV, qui promulgue, le 13 avril 1598, le fameux édit accordant aux protestants la liberté de pratiquer leur religion »
+- `d13-1` (Bouches-du-Rhône) — La peste de Marseille : [« La Provence malade de la peste : la grande épidémie de 1720 », FranceArchives (Archives de France)](https://francearchives.gouv.fr/article/219900602) ; avant : [« Peste de Marseille (1720) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)). Passages : « Le 25 mai 1720, arrive à Marseille, premier port du royaume, un navire en provenance du Levant, Le Grand-Saint-Antoine » ; « l'arrivée dans la rade du bateau infecté » ; « le terrible fléau de la peste va ravager la Provence et le Languedoc entre 1720 et 1722 »
+
+**Cartes restées sur Wikipédia** (ce qui manque dans les pages lues)
+
+*Rhône (69)*
+
+- `d69-1` — Rhône-et-Loire : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée) ; FranceArchives cite Rhône-et-Loire (« la Loire issue du département Rhône-et-Loire ») sans les dates 1790-1793
+- `d69-2` — Quiz : À quelle date la Convention décide-t-elle la partition de Rhône-et-Loire ? : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée) ; partition et 19 novembre 1793 absents de FranceArchives
+- `d69-3` — Quiz : En quelles années les ouvriers lyonnais se soulèvent-ils lors de la révolte des Canuts ? : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée)
+- `d69-5` — Quiz : Combien de communes de l'Isère sont rattachées au Rhône en 1967 ? : proposition de loi du Sénat (5 avril 1966) : scénarios de 6 communes de l'Ain et 5, 28 ou 134 de l'Isère, pas le rattachement de 1967 ni 23 communes
+- `d69-6` — L'occupation autrichienne : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée)
+
+*Côte-d'Or (21)*
+
+- `d21-7` — L'État bourguignon : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires)
+- `d21-8` — Le palais des ducs à Dijon : notice Mérimée PA00112113 (« Hôtel des Ducs de Bourgogne (ancien) ») : seulement « 15e siècle ; 16e siècle » ; Larousse Dijon : tour de Bar, sans 1365 ni tour Neuve (V3.1c : Larousse sans date)
+- `d21-10` — Quiz : Quelle prisonnière les troupes bourguignonnes capturent-elles en 1430 ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires)
+- `d21-9` — Quiz : Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ? : Larousse Dijon : « tour dite "de Bar" » ; René d'Anjou et 1435 absents
+- `d21-11` — Quiz : Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ? : Larousse Dijon et notices Mérimée : tour Philippe le Bon et 1460 absents
+- `d21-12` — Quiz : Où meurt Charles le Téméraire, dernier duc Valois de Bourgogne, en 1477 ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires)
+- `d21-1` — Une côte sur les cartes : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires) ; Larousse Côte-d'Or : 1584 et la « côte » sur les cartes absents
+- `d21-13` — Les états de Bourgogne au palais : Larousse Dijon : « Le Logis du roi et les états de Bourgogne s'installèrent en 1674 dans l'ancien palais ducal » (carte : 1679) ; musée de 1787 absent
+- `d21-3` — L'occupation autrichienne : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires) ; Larousse Côte-d'Or : occupation de 1815-1818 absente
+- `d21-14` — Quiz : Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ? : Larousse Dijon : le palais « abrite aujourd'hui le musée des Beaux-Arts et l'hôtel de ville » ; acquisition de 1831 absente
+- `d21-4` — Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? : Larousse Côte-d'Or : Montbard chef-lieu d'arrondissement présent ; suppression de deux arrondissements le 10 septembre 1926 absente
+- `d21-6` — Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ? : Larousse Côte-d'Or : Liernais et zone euro absents ; aucune page de l'IGN trouvée par la recherche
+
+*Ille-et-Vilaine (35)*
+
+- `d35-1` — Le siège de Fougères : aucune page institutionnelle sur le siège de 1488 trouvée par la recherche (Wikipédia et Hérodote seulement)
+- `d35-2` — Quiz : À quelle bataille participe ensuite la garnison de Fougères, en 1488 ? : aucune page institutionnelle sur le siège de 1488 trouvée par la recherche
+- `d35-3` — La cité des corsaires : office de tourisme : « guerre de course » jusqu'en 1815, Duguay-Trouin (Rio, 1711) et Surcouf présents ; autorisation de harceler les marines ennemies absente ; Inventaire : « cité corsaire » seulement
+- `d35-4` — Quiz : Où se trouve le tombeau de Chateaubriand, né à Saint-Malo ? : office de tourisme : « Tombeau de François-René de Chateaubriand » et « Ilot du Grand Bé » listés séparément ; tombeau sur le Grand Bé, vœu et marée basse absents
+- `d35-5` — Saint-Malo dévastée : Inventaire Bretagne : « La ville-close de Saint-Malo est presque entièrement détruite en 1944 », ville qui « brûle déjà depuis 4 jours » ; bombardements américains absents ; office de tourisme : « détruisent l'Intra-Muros à 80 % »
+- `d35-6` — Quiz : Sur quelle période Saint-Malo est-elle reconstruite ? : Inventaire Bretagne : « reconstruite à "l'identique" dans les années 1948-1960 » (carte : 1947-1960, treize ans)
+
+*Loiret (45)*
+
+- `d45-1` — Charles le Chauve sacré à Orléans : Mairie d'Orléans, « Orléans au fil des siècles » (2022) : « En 848, le roi Charles le Chauve est élu puis sacré à Orléans » ; 6 juin et l'évêque Agius absents
+- `d45-2` — Quiz : Quel fils d'Hugues Capet est sacré à Orléans le 25 décembre 987 ? : Mairie d'Orléans : sacre de Robert le Pieux, fils d'Hugues Capet, en 987 ; 25 décembre absent
+- `d45-3` — Le dernier sacre d'Orléans : Mairie d'Orléans : sacre de Louis VI en 1108 ; 3 août et « dernier roi sacré à Orléans » absents
+- `d45-4` — Quiz : Quel mariage un concile réuni à Beaugency annule-t-il en 1152 ? : Mairie d'Orléans : Beaugency, 1152 et Aliénor absents
+- `d45-5` — L'université d'Orléans : Mairie d'Orléans : 1306, Clément V et Philippe le Bel transforment les écoles en université ; bulle du 27 janvier absente ; université d'Orléans : « Founded in 1306 by Pope Clement V », sans bulle ni date
+- `d45-6` — Quiz : Qui Jeanne d'Arc bat-elle à Patay, le 18 juin 1429 ? : Mairie d'Orléans : Patay et Talbot absents
+
+*Corse-du-Sud (2A)*
+
+- `d2A-1` — La maison natale de Napoléon : Fondation Napoléon : maison « où Napoléon vit le jour », « devenue propriété du prince Victor-Napoléon », « donnée à l'Etat en 1923 » (donateur implicite) ; notice POP MDI051 : le prince Victor-Napoléon la donne à l'État en 1924 (divergence, non retenue)
+- `d2A-2` — Quiz : En quelle année la maison Bonaparte devient-elle un musée national ? : Fondation Napoléon : « transformée en musée national en 1967 » ; rattachement à Malmaison absent ; POP MDI051 : musée dépendant de Malmaison, 1967 absent
+- `d2A-3` — L'escalier du roi d'Aragon : Agence du tourisme de la Corse : « 189 marches » (carte : 187), légende du creusement en une nuit par les troupes du roi d'Aragon en 1420
+- `d2A-4` — Quiz : À quoi servait réellement l'escalier du roi d'Aragon ? : Agence du tourisme de la Corse : accès au « puits Saint-Barthélemy, puits d'eau douce » ; moines franciscains absents
+- `d2A-5` — Les statues-menhirs de Filitosa : aucune page institutionnelle sur Roger Grosjean et Filitosa lue (recherche non aboutie)
+- `d2A-6` — Quiz : Combien compte-t-on environ de statues-menhirs en Corse ? : aucune page institutionnelle donnant 96 statues-menhirs et 14 menhirs-stèles trouvée
+- `d2A-7` — Quiz : Depuis quand la Corse est-elle divisée en Corse-du-Sud et Haute-Corse ? : vie-publique.fr : « Création des deux départements de Corse-du-Sud et de Haute-Corse par la loi du 15 mai 1975 » ; collectivites-locales.gouv.fr : division le 15 mai 1975 ; FranceArchives : division « en 1976 » ; 1er janvier 1976 absent ; texte de la loi non trouvé sur Légifrance
+
+*Bas-Rhin (67)*
+
+- `d67-1` — De la Basse-Alsace au Bas-Rhin : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort)) ; Basse-Alsace absente
+- `d67-2` — Quiz : En 1806, quelle part des Bas-Rhinois est germanophone ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort))
+- `d67-3` — Le comté de Sarrewerden : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort))
+- `d67-4` — Quiz : Combien de communes le traité de Paris de 1815 enlève-t-il au Bas-Rhin ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort))
+- `d67-5` — Le Bas-Rhin allemand : Digithèque MJP : texte du traité de Francfort (10 mai 1871) sans mention du Bas-Rhin ; Archives d'Alsace : « annexion par l'Allemagne en 1871 » sans le traité
+- `d67-6` — Quiz : Quels départements le régime nazi annexe-t-il de fait entre 1940 et 1944 ? : Archives d'Alsace : « Annexion de fait (1940-1944) » comme titre de fonds seulement ; Moselle et Haut-Rhin absents
+- `d67-7` — Quiz : Signé le 10 mai 1871, le traité de Francfort est ratifié par l'Assemblée nationale à Versailles. Quand ? : Digithèque MJP : article 18 du traité (ratification par l'Assemblée nationale) ; 18 mai 1871 et Versailles absents
+
+*Nord (59)*
+
+- `d59-1` — Louis XIV prend Lille : Larousse Lille : Louis XIV prend Lille en personne en 1667 ; 35 000 hommes et 27 août absents
+- `d59-2` — Quiz : Quel ingénieur fait bâtir la citadelle de Lille après la conquête de 1667 ? : Larousse Lille : Vauban, « reine des citadelles », « réduit Saint-Sauveur » ; fort Saint-Sauveur et zone inondable au sud-ouest absents ; parc de la Citadelle : système d'inondation sans orientation
+- `d59-3` — Définitivement française : Larousse Lille : le traité d'Utrecht rend la ville à Louis XIV ; « la région » et l'incorporation progressive absentes
+- `d59-4` — Quiz : Quelle armée assiège Lille en 1792, sans parvenir à la prendre ? : Larousse Lille : 34 000 Autrichiens assiègent Lille du 26 septembre au 8 octobre 1792 ; « ont bien mérité de la patrie » absent
+- `d59-5` — Quiz : Quelle ville perd en 1803 le chef-lieu du Nord au profit de Lille ? : Larousse Lille : Lille remplace Douai comme chef-lieu en 1804 (carte : 1803)
+- `d59-6` — Les sous-préfectures bougent : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Lille, parc de la Citadelle (Ville de Lille))
+
+*Paris (75)*
+
+- `d75-1` — Paris, capitale de Clovis : Larousse « histoire de Paris » : Clovis « fait de Paris sa capitale » ; 486, Syagrius et 508 absents ; Carnavalet : « sans doute après 508 » (résidence principale)
+- `d75-2` — Quiz : En quelle année les Vikings atteignent-ils Paris pour la première fois ? : Larousse « histoire de Paris » et Carnavalet : 845 et 911 absents
+- `d75-3` — L'évêque Gozlin défend la ville : Larousse « histoire de Paris » : Gozlin et la résistance aux Normands (885-886) ; réparation de la muraille gallo-romaine absente
+- `d75-5` — Le Livre des métiers : Larousse « histoire de Paris » : Étienne Boileau, prévôt, codifie les règlements des métiers (Livre des métiers, 1268) ; « première ville d'Europe après Constantinople » se rapporte au XVe siècle
+- `d75-6` — Quiz : Quelle épidémie décime la population parisienne en 1348 ? : Larousse « histoire de Paris » et Carnavalet : peste de 1348 absente
+- `d75-8` — La bataille de Lutèce : Larousse « histoire de Paris » : « entre 58 et 51 av. J.-C. » seulement ; Labienus et Camulogène absents
+
+*Seine-Maritime (76)*
+
+- `d76-1` — La Seine-Inférieure : Larousse Seine-Maritime et FranceArchives : 4 mars 1790 absent
+- `d76-2` — Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? : Larousse : « Le département a porté jusqu'en 1955 le nom de Seine-Inférieure » ; FranceArchives : « 1955 : la Seine-Inférieure devient la Seine-Maritime » ; 18 janvier absent
+- `d76-3` — L'occupation britannique : Larousse Seine-Maritime : occupation britannique de 1815-1818 absente
+- `d76-4` — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? : Anciens Combattants Canada : attaque « le matin du 19 août 1942 », débarquements de flanc prévus « à l'aurore », troupes de la 2e Division d'infanterie canadienne entraînées à l'île de Wight ; débarquement de cette division à Dieppe implicite
+- `d76-5` — L'opération Jubilee : Anciens Combattants Canada : nom de code Jubilee ; côte normande et « échec » absents (« un lourd tribut ») ; Défense nationale du Canada : idem
+
+*Gironde (33)*
+
+- `d33-1` — Capitale d'Aquitaine Seconde : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde)) ; V3.1c : Larousse Bordeaux « métropole de l'Aquitaine Seconde » non retenu
+- `d33-2` — Quiz : Quelle période couvre l'Aquitaine des rois d'Angleterre ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde))
+- `d33-3` — La chute des Girondins : Larousse « Girondins » : « les Girondins succombent à l'assaut des sans-culottes parisiens le 2 juin 1793 » (carte : vaincus par les Montagnards)
+- `d33-4` — Quiz : Quel nom porte la Gironde de novembre 1793 à avril 1795 ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde)) ; aucune page des Archives de la Gironde sur le Bec-d'Ambès trouvée
+- `d33-5` — Quiz : Dans quelle situation est placée la Gironde après le coup d'État du 2 décembre 1851 ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde))
+- `d33-6` — Les feux de 2022 : préfecture de la Gironde (RETEX, octobre 2022) : le 12 juillet 2022, « deux incendies » à Landiras et La Teste-de-Buch ; « de nombreux feux » absent
+
+*Haute-Garonne (31)*
+
+- `d31-7` — Quiz : Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ? : Toulouse Métropole : 106 av. J.-C., Cépion et « or de Toulouse » absents
+- `d31-8` — Saint Saturnin : Toulouse Métropole : Saturnin, premier évêque, « meurt en martyr à Toulouse vers l'an 250 » (carte : en 250)
+- `d31-1` — Un empereur proclamé à Toulouse : Toulouse Métropole « Histoire de Toulouse » : 455 et Avitus absents
+- `d31-2` — Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? : Toulouse Métropole : 721 et Eudes absents
+- `d31-9` — La croisade des Albigeois : Toulouse Métropole : Innocent III appelle en 1209 à la croisade contre les Albigeois ; meurtre de Pierre de Castelnau absent
+- `d31-10` — Quiz : Qui échoue en 1211 dans un premier siège de Toulouse ? : Toulouse Métropole : Simon de Montfort meurt à Toulouse en 1218 ; siège de 1211 absent
+- `d31-11` — Quiz : Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ? : Toulouse Métropole : l'Inquisition « œuvre à la lutte contre l'hérésie » ; Grégoire IX et 1233-1234 absents
+- `d31-12` — Le grand incendie : Toulouse Métropole : « En 1463, le grand incendie » détruit le cœur commerçant ; 22 mai et deux tiers de la cité absents
+- `d31-6` — Onze bataillons : Toulouse Métropole : bataillons de volontaires absents
+- `d31-5` — Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ? : Toulouse Métropole : Val d'Aran absent
+- `d31-13` — Quiz : Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ? : Toulouse Métropole : crue de 1875 absente
+
+*Loire-Atlantique (44)*
+
+- `d44-1` — Condevicnum, ville des Namnètes : Larousse Nantes : Namnètes et « Condevicnum ou Condevincum » présents ; Ptolémée absent
+- `d44-3` — Un département conservateur : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Nantes, Nantes Métropole « Les incontournables du patrimoine »)
+- `d44-4` — Quiz : Vers quelle ville le chef-lieu d'arrondissement de Savenay est-il transféré en 1868 ? : Larousse Nantes : Saint-Nazaire chef-lieu d'arrondissement ; transfert de 1868 absent
+- `d44-5` — Le vœu breton : Larousse Nantes et Nantes Métropole : vœu de 1972 absent
+- `d44-6` — Quiz : Quelle part des habitants se dit favorable au rattachement à la Bretagne dans un sondage de 1999 ? : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Nantes, Nantes Métropole « Les incontournables du patrimoine »)
+
+*Bouches-du-Rhône (13)*
+
+- `d13-2` — Quiz : Combien de morts la peste de 1720 fait-elle à Marseille ? : FranceArchives : 1 000 morts par jour au pic, « plus de 120 000 victimes » en 1722 ; 30 000-40 000 morts, 80 000-90 000 habitants et 90 000-120 000 en Provence absents
+- `d13-3` — Quiz : Quel évêque de Marseille se distingue en secourant les malades de la peste de 1720 ? : FranceArchives : « Mgr Belsunce, l'évêque de Marseille, parcourt inlassablement les rues encombrées de cadavres » ; secours aux malades absent (le dévouement concerne l'apothicaire Antoine Pomme)
+
+**Écarts relevés** (aucun texte modifié ; voir AUDIT.md, « V3.1d-pilote »)
+
+- `d2A-1` — Maison Bonaparte : don à l'État : carte « 1923 » ; 1923 (Fondation Napoléon) ; 1924 (notice POP MDI051, Maisons des Illustres)
+- `d2A-3` — Escalier du roi d'Aragon : nombre de marches : carte « 187 » ; « 189 marches » (Agence du tourisme de la Corse)
+- `d35-6` — Saint-Malo : début de la reconstruction : carte « 1947 » ; « dans les années 1948-1960 » (Inventaire du patrimoine, Région Bretagne)
+- `d59-5` — Nord : chef-lieu transféré de Douai à Lille : carte « 1803 » ; 1804 (Larousse, « Lille »)
+- `d21-13` — Dijon : installation des états de Bourgogne au palais : carte « 1679 » ; 1674 (Larousse, « Dijon »)
+
+**Sources inaccessibles ou sans résultat**
+
+- insee.fr (fiche du Code officiel géographique de la Côte-d'Or) : erreur du site à la lecture
+- pop.culture.gouv.fr, notice PA00099066 (Ajaccio) : erreur du site à la lecture (les autres notices POP lues sans difficulté)
+- cote-dor.gouv.fr et seine-maritime.gouv.fr : pages d'accueil lisibles mais sans adresse ni mention du chef-lieu
+- Archives départementales du Rhône, de la Côte-d'Or, de la Gironde, du Nord, de la Loire-Atlantique, des Bouches-du-Rhône : aucune page d'histoire du département trouvée par la recherche (résultats renvoyant surtout à Persée, OpenEdition ou Geneawiki, exclus) ; Archives d'Alsace : PDF lisibles mais sans les faits des cartes
+- Légifrance : texte de la loi n° 75-356 du 15 mai 1975 non trouvé par la recherche
+- Persée, OpenEdition (Archéologie médiévale, Annales de Bretagne) : apparus dans les résultats, non utilisés (bloqués, consigne)
 
 ### Auvergne-Rhône-Alpes — 113 cartes
 
@@ -960,7 +1139,8 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Rhône (69)** (6 cartes)
 
-- [« Histoire du Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne) — Rhône-et-Loire · Quiz : À quelle date la Convention décide-t-elle la partition de Rhône-et-Loire ? · Quiz : En quelles années les ouvriers lyonnais se soulèvent-ils lors de la révolte des Canuts ? · Villeurbanne rejoint le Rhône · Quiz : Combien de communes de l'Isère sont rattachées au Rhône en 1967 ? · L'occupation autrichienne
+- [« Histoire du Rhône », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne) — Rhône-et-Loire · Quiz : À quelle date la Convention décide-t-elle la partition de Rhône-et-Loire ? · Quiz : En quelles années les ouvriers lyonnais se soulèvent-ils lors de la révolte des Canuts ? · Quiz : Combien de communes de l'Isère sont rattachées au Rhône en 1967 ? · L'occupation autrichienne
+- [Page « Histoire » du journal municipal de Bron (avril 2023), Ville de Bron](https://www.ville-bron.fr/sites/default/files/2023-04/BJR-AVRIL-2023_page-histoire-web.pdf) — Villeurbanne rejoint le Rhône
 
 **Savoie (73)** (6 cartes)
 
@@ -990,7 +1170,9 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 - [« État bourguignon », Wikipédia (fr)](https://fr.wikipedia.org/wiki/%C3%89tat_bourguignon) — L'État bourguignon · Quiz : Quelle prisonnière les troupes bourguignonnes capturent-elles en 1430 ? · Quiz : Où meurt Charles le Téméraire, dernier duc Valois de Bourgogne, en 1477 ?
 - [« Palais des ducs et des États de Bourgogne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne) — Le palais des ducs à Dijon · Quiz : Quel prince, prisonnier en 1435, donne ensuite son nom à la tour de Bar du palais de Dijon ? · Quiz : Quel duc fait construire vers 1460 la tour du palais de Dijon qui porte son nom ? · Les états de Bourgogne au palais · Quiz : Que la ville de Dijon installe-t-elle en 1831 dans les bâtiments de l'ancien palais ducal ?
-- [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or) — Une côte sur les cartes · Quiz : Quelle ville est la préfecture de la Côte-d'Or ? · L'occupation autrichienne · Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? · Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ? · La Cité de la gastronomie
+- [« Côte-d'Or », Wikipédia (fr)](https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or) — Une côte sur les cartes · L'occupation autrichienne · Quiz : Au bénéfice de quelle ville deux arrondissements sont-ils supprimés le 10 septembre 1926 ? · Quiz : Près de quelle commune de Côte-d'Or se situe en 2010 le centre géographique de la zone euro ?
+- [« Côte-d'Or (21) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/departement/C%C3%B4te-dOr_21/114845) — Quiz : Quelle ville est la préfecture de la Côte-d'Or ?
+- [« La Cité internationale de la gastronomie et du vin de Dijon ouvre le 6 mai 2022 », Banque des Territoires (Caisse des dépôts)](https://www.banquedesterritoires.fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-ouvre-le-6-mai-2022) — La Cité de la gastronomie
 
 **Doubs (25)** (6 cartes)
 
@@ -1249,7 +1431,9 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Paris (75)** (8 cartes)
 
-- [« Histoire de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Paris) — Paris, capitale de Clovis · Quiz : En quelle année les Vikings atteignent-ils Paris pour la première fois ? · L'évêque Gozlin défend la ville · Quiz : Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ? · Le Livre des métiers · Quiz : Quelle épidémie décime la population parisienne en 1348 ? · Quiz : Quel roi fixe officiellement sa résidence à Paris en 1528 ?
+- [« Histoire de Paris », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Paris) — Paris, capitale de Clovis · Quiz : En quelle année les Vikings atteignent-ils Paris pour la première fois ? · L'évêque Gozlin défend la ville · Le Livre des métiers · Quiz : Quelle épidémie décime la population parisienne en 1348 ?
+- [« Cathédrale Notre-Dame », notice Mérimée PA00086250, POP (ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/PA00086250) — Quiz : Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ?
+- [« Dossier Paris, du Moyen Âge à la Renaissance », musée Carnavalet – Histoire de Paris (Ville de Paris)](https://www.carnavalet.paris.fr/sites/default/files/2023-03/paris_du_moyen_age_a_la_renaissance.pdf) — Quiz : Quel roi fixe officiellement sa résidence à Paris en 1528 ?
 - [« Bataille de Lutèce (52 av. J.-C.) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Bataille_de_Lut%C3%A8ce_(52_av._J.-C.)) — La bataille de Lutèce
 
 **Seine-et-Marne (77)** (6 cartes)
@@ -1326,8 +1510,9 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Seine-Maritime (76)** (6 cartes)
 
-- [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Maritime) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique · Quiz : Quelle est la préfecture de la Seine-Maritime ?
+- [« Seine-Maritime », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Seine-Maritime) — La Seine-Inférieure · Quiz : Quel nom la Seine-Maritime portait-elle avant le 18 janvier 1955 ? · L'occupation britannique
 - [« Raid de Dieppe », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Raid_de_Dieppe) — Quiz : Quelle division mène le raid de Dieppe du 19 août 1942 ? · L'opération Jubilee
+- [« Seine-Maritime (76) », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/departement/Seine-Maritime/143808) — Quiz : Quelle est la préfecture de la Seine-Maritime ?
 
 ### Nouvelle-Aquitaine — 87 cartes
 
@@ -1433,8 +1618,9 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Haute-Garonne (31)** (13 cartes)
 
-- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Quiz : Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ? · Saint Saturnin · Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · La croisade des Albigeois · Quiz : Qui échoue en 1211 dans un premier siège de Toulouse ? · Quiz : Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ? · Quiz : Quand le domaine toulousain est-il intégré au domaine royal ? · Le grand incendie · Quiz : Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ?
+- [« Histoire de Toulouse », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Toulouse) — Quiz : Quel général romain prend Toulouse par traîtrise et la pille, en 106 av. J.-C. ? · Saint Saturnin · Un empereur proclamé à Toulouse · Quiz : Quel duc repousse l'armée arabe lors du siège de Toulouse en 721 ? · La croisade des Albigeois · Quiz : Qui échoue en 1211 dans un premier siège de Toulouse ? · Quiz : Quel pape installe les tribunaux de l'Inquisition à Toulouse en 1233-1234 ? · Le grand incendie · Quiz : Combien de morts fait la crue de la Garonne et de l'Ariège en 1875 ?
 - [Notice IA31133207, « Hôtel de ville appelé Capitole », Inventaire général (POP, ministère de la Culture)](https://pop.culture.gouv.fr/notice/merimee/IA31133207) — Le futur Capitole
+- [« Histoire de Toulouse », Toulouse Métropole (Espace Patrimoine)](https://metropole.toulouse.fr/sortir/patrimoine/explorer-2000-ans-dhistoire/histoire-de-toulouse) — Quiz : Quand le domaine toulousain est-il intégré au domaine royal ?
 - [« Histoire de la Haute-Garonne », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Garonne) — Onze bataillons · Quiz : Quel territoire espagnol est rattaché à la Haute-Garonne de 1812 à 1814 ?
 
 **Gers (32)** (15 cartes)
@@ -1501,7 +1687,8 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Loire-Atlantique (44)** (6 cartes)
 
-- [« Histoire de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Nantes) — Condevicnum, ville des Namnètes · Quiz : Quel roi promulgue à Nantes, en 1598, l'édit qui porte le nom de la ville ?
+- [« Histoire de Nantes », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_Nantes) — Condevicnum, ville des Namnètes
+- [« Nantes », Encyclopédie Larousse](https://www.larousse.fr/encyclopedie/ville/wd/134719) — Quiz : Quel roi promulgue à Nantes, en 1598, l'édit qui porte le nom de la ville ?
 - [« Histoire de la Loire-Atlantique », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Histoire_de_la_Loire-Atlantique) — Un département conservateur · Quiz : Vers quelle ville le chef-lieu d'arrondissement de Savenay est-il transféré en 1868 ? · Le vœu breton · Quiz : Quelle part des habitants se dit favorable au rattachement à la Bretagne dans un sondage de 1999 ?
 
 **Maine-et-Loire (49)** (6 cartes)
@@ -1556,7 +1743,8 @@ Règle : une carte ne change de source que si la nouvelle page contient tous ses
 
 **Bouches-du-Rhône (13)** (7 cartes)
 
-- [« Peste de Marseille (1720) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)) — La peste de Marseille · Quiz : Combien de morts la peste de 1720 fait-elle à Marseille ? · Quiz : Quel évêque de Marseille se distingue en secourant les malades de la peste de 1720 ?
+- [« La Provence malade de la peste : la grande épidémie de 1720 », FranceArchives (Archives de France)](https://francearchives.gouv.fr/article/219900602) — La peste de Marseille
+- [« Peste de Marseille (1720) », Wikipédia (fr)](https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)) — Quiz : Combien de morts la peste de 1720 fait-elle à Marseille ? · Quiz : Quel évêque de Marseille se distingue en secourant les malades de la peste de 1720 ?
 - [« La Marseillaise by Rouget de Lisle », présidence de la République (elysee.fr)](https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle) — Les volontaires marseillais · Quiz : Quel était le titre d'origine de La Marseillaise ?
 - [« Répression du maquis de Sainte-Anne, 12 juin 1944 », Musée de la Résistance en ligne](https://museedelaresistanceenligne.org/media7676-Rpression-du-maquis-de-Sainte-Anne-12-juin-1944) — Le maquis de Sainte-Anne · Quiz : Quel bilan le sous-préfet donne-t-il de la répression dans la chaîne des Côtes en juin 1944 ?
 
