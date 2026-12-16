@@ -14,7 +14,8 @@
 //  - mode sombre, prefers-reduced-motion, barre à 5 onglets à 320 px, hors ligne ;
 //  - fluidité du défilement avec le processeur bridé ×6 (mesure indicative en headless) ;
 //  - V6 : rendu à la demande (cartes légères complétées à l'approche de l'écran), avec 196 puis
-//    300 événements (frise factice servie par page.route, jamais écrite sur disque).
+//    300 événements (frise factice servie par page.route, jamais écrite sur disque) ;
+//  - V6-suite : recherche par mot-clé (sans accents, titre et contexte, < 100 ms) et saut à une époque.
 const { chromium, devices } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -443,6 +444,85 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
       ok(ov[0] === 300 && ov[1] === 0, `vue compacte à 300 points, zoom ${z + 1}/4 : aucune étiquette ne se chevauche`);
     }
     ok(p.errs.length === 0, `300 événements : aucune erreur JS ${p.errs.join(' ')}`);
+    await ctx.close();
+  }
+
+  /* ===== 9. V6-suite : recherche par mot-clé et saut à une époque ===== */
+  {
+    const norm = (x) => String(x).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const want = (q) => EV.filter((e) => norm(`${e.titre} ${e.contexte}`).includes(norm(q)));
+    const { ctx, p } = await newPage(b);
+    await openFrise(p);
+    const n = () => p.$$eval('#fr-list .fr-item', (l) => l.length);
+    ok(await p.$eval('label[for=fr-q]', (l) => l.textContent.trim().length > 10) && await p.getAttribute('#fr-q', 'type') === 'search', 'recherche : champ de type search avec une étiquette');
+    await p.fill('#fr-q', 'Révolution'); await p.waitForTimeout(150);
+    const r1 = await p.$$eval('#fr-list .fr-item', (l) => l.map((x) => x.id.slice(3)).join());
+    await p.fill('#fr-q', 'revolution'); await p.waitForTimeout(150);
+    const r2 = await p.$$eval('#fr-list .fr-item', (l) => l.map((x) => x.id.slice(3)).join());
+    ok(r1 === r2 && r1 === want('revolution').map((e) => e.id).join() && r1.length > 0, `recherche sans accents ni casse : « Révolution » = « revolution » (${want('revolution').length} événements)`);
+    ok(await p.textContent('#fr-count') === `${want('revolution').length} événement${want('revolution').length > 1 ? 's' : ''} sur ${EV.length}` && await p.textContent('#fr-reset') === 'Réinitialiser (1)', 'recherche : compteur à jour, comptée dans « Réinitialiser (1) »');
+    const ctxOnly = EV.find((e) => !norm(e.titre).includes('canut') && norm(e.contexte).includes('tisseur'));
+    await p.fill('#fr-q', 'tisseurs'); await p.waitForTimeout(150);
+    ok((await n()) === want('tisseurs').length && (!ctxOnly || await p.$(`#fr-${ctxOnly.id}`)), `recherche aussi dans le contexte (« tisseurs » : ${await n()})`);
+    await p.fill('#fr-q', 'bataille'); await p.click('[data-fr-f=epoques][data-val=xxe]'); await p.waitForTimeout(150);
+    ok((await n()) === want('bataille').filter((e) => e.epoque === 'xxe').length && await p.textContent('#fr-reset') === 'Réinitialiser (2)', `recherche combinée à une époque (« bataille » + XXe : ${await n()})`);
+    await p.fill('#fr-q', 'zzzqqq'); await p.waitForTimeout(150);
+    ok((await n()) === 0 && await p.isVisible('#fr-empty'), 'recherche sans résultat : message « Aucun événement ne correspond »');
+    await p.focus('#fr-q'); await p.keyboard.press('Escape'); await p.waitForTimeout(150);
+    ok(await p.inputValue('#fr-q') === '' && await visible(p) === 'frise-screen', 'Échap dans le champ : vide la recherche, reste sur la frise');
+    await p.fill('#fr-q', 'louis'); await p.waitForTimeout(150);
+    await p.reload(); await p.waitForTimeout(900); await openFrise(p);
+    ok(await p.inputValue('#fr-q') === 'louis' && (await n()) === want('louis').filter((e) => e.epoque === 'xxe').length, 'recherche gardée pendant la session (retour sur la frise)');
+    await p.click('#fr-reset'); await p.waitForTimeout(150);
+    ok(await p.inputValue('#fr-q') === '' && (await n()) === EV.length, 'Réinitialiser vide aussi la recherche');
+    // Temps de filtrage : de la frappe à l'image affichée
+    const timeIt = () => p.evaluate(() => new Promise((res) => { const i = document.querySelector('#fr-q'); const t = performance.now(); i.value = 'roi'; i.dispatchEvent(new Event('input', { bubbles: true })); requestAnimationFrame(() => requestAnimationFrame(() => { const d = performance.now() - t; i.value = ''; i.dispatchEvent(new Event('input', { bubbles: true })); res(d); })); }));
+    const t1 = []; for (let k = 0; k < 5; k++) { t1.push(await timeIt()); await p.waitForTimeout(200); }
+    const cdp = await ctx.newCDPSession(p); await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+    const t4 = []; for (let k = 0; k < 5; k++) { t4.push(await timeIt()); await p.waitForTimeout(300); }
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+    const med = (a) => [...a].sort((x, y) => x - y)[2];
+    console.log(`INFO recherche (« roi ») : ${med(t1).toFixed(0)} ms, ${med(t4).toFixed(0)} ms avec le CPU bridé ×4 (médiane de 5, de la frappe à l'image affichée)`);
+    ok(med(t1) < 100, `recherche instantanée : ${med(t1).toFixed(0)} ms de la frappe à l'image affichée (< 100 ms)`);
+    // Saut à une époque : vue Liste
+    const jb = await p.$$eval('[data-fr-jump]', (l) => l.map((x) => [x.textContent, x.getAttribute('aria-label'), x.disabled]));
+    ok(jb.length === 7 && jb.every(([t, l, d]) => l.startsWith(t) && !d) && await p.getAttribute('.fr-jump', 'aria-label') === 'Aller à une époque', '7 boutons « Aller à » dans un repère de navigation, nom accessible qui commence par le texte visible');
+    await p.click('[data-fr-jump=xixe]'); await p.waitForTimeout(400);
+    const pos = await p.evaluate(() => ({ top: document.querySelector('#fr-h-xixe').closest('.fr-era').getBoundingClientRect().top, focus: document.activeElement.id }));
+    ok(Math.abs(pos.top) <= 2 && pos.focus === 'fr-h-xixe' && (await n()) === EV.length, `Aller à XIXe : la liste défile jusqu'au bloc (${pos.top.toFixed(0)} px du haut), focus sur son titre, rien n'est filtré`);
+    await p.focus('[data-fr-jump=prehistoire]'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
+    ok(await p.evaluate(() => Math.abs(document.querySelector('#fr-h-prehistoire').closest('.fr-era').getBoundingClientRect().top) <= 2 && document.activeElement.id === 'fr-h-prehistoire'), 'au clavier (Entrée) : saut vers la Préhistoire');
+    await p.click('[data-fr-jump=xxe]'); await p.waitForTimeout(400);
+    ok(await p.evaluate(() => { const r = document.querySelector('#fr-h-xxe').getBoundingClientRect(); return r.top >= -2 && r.top < innerHeight / 2 && document.activeElement.id === 'fr-h-xxe'; }), 'Aller à XXe-XXIe (dernière époque) : son titre est en haut de l\'écran');
+    await p.evaluate(() => scrollTo(0, 0));
+    await p.fill('#fr-q', 'revolution'); await p.waitForTimeout(150);
+    const eras = new Set(want('revolution').map((e) => e.epoque));
+    ok(await p.$$eval('[data-fr-jump]', (l, eras) => l.every((x) => x.disabled === !eras.includes(x.dataset.frJump)), [...eras]), `après une recherche, seules les époques présentes restent actives (${[...eras].join(', ')})`);
+    await p.click('#fr-reset'); await p.waitForTimeout(150);
+    // Vue compacte
+    await p.click('#fr-views [data-view=compacte]'); await p.waitForTimeout(300);
+    await p.click('[data-fr-jump=xixe]'); await p.waitForTimeout(900);
+    const cp = await p.evaluate(() => { const pt = document.activeElement; const w = document.querySelector('#fr-track-wrap').getBoundingClientRect(); const r = pt.getBoundingClientRect();
+      const first = document.querySelector('#fr-track .fr-pt.era-xixe'); return { first: pt === first, inView: r.left >= w.left - 1 && r.left < w.right, aria: document.querySelector('[data-fr-jump=xixe]').getAttribute('aria-label') }; });
+    ok(cp.first && cp.inView && /frise horizontale/.test(cp.aria), 'vue compacte : Aller à XIXe fait défiler la frise horizontale jusqu\'au premier événement du XIXe, qui reçoit le focus');
+    ok(p.errs.length === 0, `V6-suite : aucune erreur JS ${p.errs.join(' ')}`);
+    await ctx.close();
+  }
+  {
+    // Recherche à 300 événements (copies factices, servies par page.route)
+    const big = JSON.parse(JSON.stringify(F)); const extra = [];
+    for (let i = 0; extra.length < 300 - EV.length; i++) { const e = JSON.parse(JSON.stringify(EV[(i * 7) % EV.length])); e.id += '-fx' + i; extra.push(e); }
+    const pos = new Map(EV.map((e, i) => [e.id, i]));
+    big.evenements = [...EV, ...extra].sort((a, c) => pos.get(a.id.replace(/-fx\d+$/, '')) - pos.get(c.id.replace(/-fx\d+$/, '')));
+    const { ctx, p } = await newPage(b, { serviceWorkers: 'block' });
+    await ctx.route('**/data/frise.json', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(big) }));
+    await p.reload(); await p.waitForTimeout(900); await openFrise(p);
+    const timeIt = (q) => p.evaluate((q) => new Promise((res) => { const i = document.querySelector('#fr-q'); const t = performance.now(); i.value = q; i.dispatchEvent(new Event('input', { bubbles: true })); requestAnimationFrame(() => requestAnimationFrame(() => res(performance.now() - t))); }), q);
+    const ts = []; for (const q of ['r', 'ro', 'roi', 'ro', 'r', '']) { ts.push(await timeIt(q)); await p.waitForTimeout(150); }
+    const worst = Math.max(...ts);
+    console.log(`INFO recherche à 300 événements : ${ts.map((x) => x.toFixed(0)).join(' / ')} ms (frappe de « roi » puis effacement)`);
+    ok(worst < 100, `recherche à 300 événements : ${worst.toFixed(0)} ms au pire, de la frappe à l'image (< 100 ms)`);
+    ok(p.errs.length === 0, `V6-suite à 300 : aucune erreur JS ${p.errs.join(' ')}`);
     await ctx.close();
   }
 

@@ -1027,3 +1027,26 @@ Chaque événement garde un créneau de largeur fixe et les étiquettes alternen
 - Capture de la vue Liste à 9 000 px de défilement, avant et après, en clair et en sombre : identiques au pixel près. Pas de captures avant/après jointes, puisque rien ne change à l'écran.
 - Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0 à 0,0004.
 - `SOURCES.md` inchangé (sa phrase de méthode « 200 au plus » n'a pas été modifiée, pour respecter « SOURCES.md inchangé » : à mettre à jour au prochain lot de contenu).
+
+## V6-suite — Frise : recherche et saut à une époque (16/12/2026, cache v41)
+
+Demandé par Tim après validation de V6 : points 1 (« sauter à une époque ») et 2 (« recherche par mot-clé ») du rapport V6 ; le filtre par siècle est écarté.
+
+### Mise en page retenue
+
+- **Recherche** : un champ en tête du groupe « Filtres de la frise », au-dessus des rangées Époque et Onglet source, avec le même style que la recherche des Lieux et des Personnages (`.pe-search`). Le champ est un filtre comme les autres : il est combiné aux époques, aux onglets et à la région, compté dans « Réinitialiser (n) », vidé par Réinitialiser ou par Échap, gardé pendant la session. Il cherche dans le titre et le contexte, sans accents ni majuscules (texte normalisé une fois par événement).
+- **Aller à une époque** : une rangée défilable « Aller à » sous le compteur, dans un repère `nav` « Aller à une époque », visible dans les deux vues. Les boutons ont un style distinct des filtres (contour, pastille de couleur d'époque) pour ne pas être pris pour des filtres. Une époque absente de la liste filtrée est désactivée.
+- Vue Liste : le bloc de l'époque est amené en haut de l'écran (saut immédiat, recalé sur quelques images puisque les cartes hors écran ont une hauteur estimée), puis son titre `h2` reçoit le focus (`tabindex="-1"`). Vue compacte : défilement horizontal (doux, sauf `prefers-reduced-motion`) jusqu'au premier événement de l'époque, qui reçoit le focus.
+
+### Mesures
+
+- Recherche (« roi »), de la frappe à l'image affichée, médiane de 5 : **13 ms**, **56 ms** avec le processeur bridé ×4 (196 événements). À 300 événements factices, frappe de « r », « ro », « roi » puis effacement : 10 à 23 ms. Objectif < 100 ms atteint.
+- Saut : le bloc de l'époque arrive à moins de 2 px du haut de l'écran (contrôlé pour le XIXe et la Préhistoire, au clic et au clavier).
+
+### Vérifications
+
+- 15 suites vertes. `tests/frise.js` : 125 contrôles (19 nouveaux : recherche sans accents, dans le contexte, combinée, sans résultat, Échap, session, Réinitialiser, temps à 196 et 300 événements, 7 boutons, saut au clic et au clavier, dernière époque, époques désactivées, vue compacte).
+- axe-core : 0 violation sérieuse ou critique sur **66 écrans** × 2 thèmes (2 écrans ajoutés : « Frise · recherche », « Frise · aller au XIXe »). `tests/theme-audio.js` audite aussi le contraste AA de la frise avec une recherche active, en clair et en sombre.
+- `tools/verif-textes.mjs` : 0 texte modifié. `SOURCES.md` : seule la phrase de méthode change (« 300 au plus »).
+- Captures avant/après (liste, vue compacte, recherche, sauts, clair et sombre) : dossier `v6-suite` des fichiers du projet.
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0,0004.

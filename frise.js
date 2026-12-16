@@ -21,7 +21,7 @@ window.HistoFrise = (() => {
   let returnTo = null;   // { id, y } pour revenir au bon endroit après une fiche
 
   function loadUi() {
-    const def = { epoques: [], onglets: [], region: "", view: "liste", zoom: 1 };
+    const def = { epoques: [], onglets: [], region: "", q: "", view: "liste", zoom: 1 };
     try { return Object.assign(def, JSON.parse(sessionStorage.getItem(SKEY)) || {}); } catch { return def; }
   }
   function saveUi() { try { sessionStorage.setItem(SKEY, JSON.stringify(ui)); } catch { /* indisponible */ } }
@@ -49,13 +49,20 @@ window.HistoFrise = (() => {
   // Vue compacte : la date est affichée avant le titre.
   const ariaOfPt = (ev) => `${[ev.date_affichage, ev.titre, ev.resultat].filter(Boolean).join(", ")}. ${extraOf(ev)}`;
 
+  // Recherche (V6-suite) : titre et contexte, sans tenir compte des accents ni de la casse
+  // (même règle que la recherche des Lieux). Le texte normalisé est calculé une fois par événement.
+  const norm = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const hay = new Map();
+  const haystack = (e) => hay.get(e) || (hay.set(e, norm(`${e.titre} ${e.contexte}`)), hay.get(e));
   function filtered() {
+    const q = norm(ui.q.trim());
     return DATA.evenements.filter((e) =>
       (!ui.epoques.length || ui.epoques.includes(e.epoque))
       && (!ui.onglets.length || e.onglet_source.some((o) => ui.onglets.includes(o)))
-      && (!ui.region || e.region === ui.region));
+      && (!ui.region || e.region === ui.region)
+      && (!q || haystack(e).includes(q)));
   }
-  const activeCount = () => ui.epoques.length + ui.onglets.length + (ui.region ? 1 : 0);
+  const activeCount = () => ui.epoques.length + ui.onglets.length + (ui.region ? 1 : 0) + (ui.q.trim() ? 1 : 0);
 
   /* ---------- Filtres ---------- */
   function renderFilters() {
@@ -73,6 +80,7 @@ window.HistoFrise = (() => {
       }).join("");
     }
     sel.value = ui.region;
+    if ($("#fr-q").value !== ui.q) $("#fr-q").value = ui.q;
     const n = activeCount();
     $("#fr-reset").disabled = n === 0;
     $("#fr-reset").textContent = n ? `Réinitialiser (${n})` : "Réinitialiser";
@@ -158,7 +166,7 @@ window.HistoFrise = (() => {
     const lite = list.length > FULL_UNDER;
     const rank = new Map(list.map((ev, i) => [ev, i]));
     $("#fr-list").innerHTML = groups.map(([e, l]) => `<section class="fr-era era-${e.id}" aria-labelledby="fr-h-${e.id}">
-        <h2 class="fr-era-h" id="fr-h-${e.id}">${esc(e.label)} <small>${l.length} événement${l.length > 1 ? "s" : ""}</small></h2>
+        <h2 class="fr-era-h" id="fr-h-${e.id}" tabindex="-1">${esc(e.label)} <small>${l.length} événement${l.length > 1 ? "s" : ""}</small></h2>
         <ol class="fr-items">${l.map((ev) => itemHtml(ev, lite && rank.get(ev) >= FULL_FIRST)).join("")}</ol>
       </section>`).join("");
     observe();
@@ -223,10 +231,46 @@ window.HistoFrise = (() => {
       </div>`;
   }
 
+  /* ---------- Sauter à une époque (V6-suite) ---------- */
+  // Un saut, pas un filtre : la liste reste entière, la page (ou la frise horizontale) défile
+  // jusqu'au bloc de l'époque. Une époque absente de la liste filtrée est désactivée.
+  function renderJump(list) {
+    const has = new Set(list.map((e) => e.epoque));
+    const compact = ui.view === "compacte";
+    $("#fr-jump").innerHTML = DATA.epoques.map((e) =>
+      `<button type="button" class="fr-jbtn era-${e.id}" data-fr-jump="${e.id}"${has.has(e.id) ? "" : " disabled"} aria-label="${esc(e.label)} : aller ${compact ? "au début de l'époque dans la frise horizontale" : "au début de l'époque dans la liste"}">${esc(e.label)}</button>`).join("");
+  }
+  function jump(id) {
+    const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    if (ui.view === "compacte") {
+      const pt = document.querySelector(`#fr-track .fr-pt.era-${id}`);
+      if (!pt) return;
+      const wrap = $("#fr-track-wrap");
+      wrap.scrollTo({ left: Math.max(0, pt.offsetLeft - 24), behavior: smooth });
+      pt.focus({ preventScroll: true });
+      return;
+    }
+    const h = document.getElementById("fr-h-" + id);
+    if (!h) return;
+    const sec = h.closest(".fr-era");
+    // Saut immédiat : les cartes hors écran ont une hauteur estimée (content-visibility) et
+    // prennent leur vraie hauteur en s'affichant ; on recale donc sur le bloc pendant quelques
+    // images, jusqu'à ce qu'il ne bouge plus.
+    let tries = 0;
+    const settle = () => {
+      const top = sec.getBoundingClientRect().top;
+      if (Math.abs(top) > 1) window.scrollTo(0, top + window.scrollY);
+      if (Math.abs(top) > 1 && ++tries < 12) requestAnimationFrame(settle);
+    };
+    settle();
+    h.focus({ preventScroll: true });
+  }
+
   /* ---------- Rendu ---------- */
   function render() {
     renderFilters();
     const list = filtered();
+    renderJump(list);
     const compact = ui.view === "compacte";
     $("#fr-list").hidden = compact;
     $("#fr-compact").hidden = !compact;
@@ -318,6 +362,8 @@ window.HistoFrise = (() => {
       if (d.getBoundingClientRect().bottom > window.innerHeight - 70) d.scrollIntoView({ block: "end", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
       return;
     }
+    const j = e.target.closest("[data-fr-jump]");
+    if (j) { jump(j.dataset.frJump); return; }
     const v = e.target.closest("#fr-views [data-view]");
     if (v) { ui.view = v.dataset.view; saveUi(); render(); return; }
   });
@@ -328,7 +374,9 @@ window.HistoFrise = (() => {
     for (const k of ["previousElementSibling", "nextElementSibling"]) { const n = li[k]; if (n) hydrate(n); }
   });
   $("#fr-f-region").addEventListener("change", (e) => { ui.region = e.target.value; saveUi(); render(); });
-  $("#fr-reset").addEventListener("click", () => { ui.epoques = []; ui.onglets = []; ui.region = ""; saveUi(); render(); $("#fr-count").focus(); });
+  $("#fr-q").addEventListener("input", (e) => { ui.q = e.target.value; saveUi(); render(); });
+  $("#fr-q").addEventListener("keydown", (e) => { if (e.key === "Escape" && e.target.value) { e.stopPropagation(); e.target.value = ""; ui.q = ""; saveUi(); render(); } });
+  $("#fr-reset").addEventListener("click", () => { ui.epoques = []; ui.onglets = []; ui.region = ""; ui.q = ""; saveUi(); render(); $("#fr-count").focus(); });
   function zoom(d) {
     const wrap = $("#fr-track-wrap");
     const center = (wrap.scrollLeft + wrap.clientWidth / 2) / ZOOMS[ui.zoom];

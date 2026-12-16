@@ -17,6 +17,18 @@
 .fr-select { flex: 1; min-width: 0; max-width: 300px; min-height: 36px; border: 1px solid var(--color-border); border-radius: 10px; background: var(--color-surface); color: var(--color-text); font: 500 14px var(--font-body); padding: 4px 8px; }
 .fr-reset { flex: none; min-height: 36px; }
 .fr-reset:disabled { opacity: .55; cursor: default; }
+/* V6-suite : recherche et saut à une époque */
+.fr-search { min-height: 40px; }
+.fr-search::-webkit-search-cancel-button { cursor: pointer; }
+.fr-jump { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.fr-jump-l { flex: none; font: 500 12px var(--font-mono); color: var(--color-text-2); }
+.fr-jump .fr-row { flex: 1; min-width: 0; }
+.fr-jbtn { flex: none; border: 1px solid var(--color-text-2); background: var(--color-surface); color: var(--color-text); border-radius: 8px; padding: 4px 9px 4px 7px; min-height: 32px; font: 600 12px var(--font-body); cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; }
+.fr-jbtn::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--era); border: 1px solid var(--color-text-2); }
+.fr-jbtn:disabled { opacity: .45; cursor: default; }
+.fr-jbtn:focus-visible { outline: 3px solid var(--color-text); outline-offset: 2px; }
+.fr-era-h:focus { outline: none; }
+.fr-era-h:focus-visible { outline: 3px solid var(--color-text); outline-offset: -3px; }
 .fr-count { margin: 0; font: 500 12px var(--font-mono); color: var(--color-text-2); }
 .fr-count:focus { outline: none; }
 

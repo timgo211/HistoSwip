@@ -222,6 +222,8 @@ const ctlState = (p, sel) => p.$eval(sel, (el) => el.querySelector('[data-audio-
     await p.click('#tabbar [data-tab=frise]'); await p.waitForTimeout(700); await check('Frise : liste');
     await p.click('[data-fr-open=verdun]'); await p.waitForTimeout(200); await check('Frise : choix de l\'onglet');
     await p.click('[data-fr-f=epoques][data-val=xxe]'); await p.waitForTimeout(200); await check('Frise : filtre actif');
+    await p.fill('#fr-q', 'bataille'); await p.waitForTimeout(200); await check('Frise : recherche et boutons « Aller à » désactivés');
+    await p.fill('#fr-q', ''); await p.waitForTimeout(200);
     await p.click('#fr-reset'); await p.click('#fr-views [data-view=compacte]'); await p.waitForTimeout(300);
     await p.click('[data-fr-pick=austerlitz]'); await p.waitForTimeout(300); await check('Frise : vue compacte');
     await p.click('#fr-detail [data-fr-go]'); await p.waitForTimeout(1200); await check('Fiche ouverte depuis la frise (← Frise)');
