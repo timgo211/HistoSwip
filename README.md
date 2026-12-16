@@ -134,16 +134,21 @@ La ligne du temps de toute l'app : 196 événements (147 au lot 2, plus les 31 f
 
 ### Filtres
 
-En haut de la frise, trois rangées compactes, combinables :
+En haut de la frise, un champ de recherche puis trois rangées compactes, combinables :
+- **Recherche** (lot V6-suite) : un mot ou un bout de mot cherché dans le titre et le contexte de chaque événement, sans tenir compte des accents ni des majuscules (« revolution » trouve « Révolution »), comme la recherche des Lieux. Le filtrage suit la frappe (environ 15 ms, 60 ms avec le processeur bridé ×4, mesuré par `tests/frise.js`). Échap vide le champ ;
 - **Époque** (7 boutons) et **Onglet source** (Accueil, Carte, Régions, Batailles, Personnages) : les choix d'un même groupe s'additionnent (XIXe *ou* XXe), les groupes se combinent (XXe *et* Batailles) ;
 - **Région** (menu, métropole puis outre-mer) : seuls les événements liés à cette région restent ;
-- **Réinitialiser** (avec le nombre de filtres actifs) remet tout.
+- **Réinitialiser** (avec le nombre de filtres actifs, recherche comprise) remet tout.
 
-Les filtres et la vue choisie sont gardés **pendant la session** (`sessionStorage["histoswip:frise"]`) : on les retrouve en revenant d'une fiche ou d'un autre onglet, mais la frise repart complète à la réouverture de l'app. Ce choix évite de retrouver, des jours plus tard, une frise filtrée sans comprendre pourquoi des événements manquent.
+### Aller à une époque
+
+Sous le compteur, une rangée **Aller à** propose les 7 époques (lot V6-suite). Ce n'est pas un filtre : la frise reste entière et défile jusqu'au début de l'époque choisie. Dans la vue Liste, le bloc de l'époque vient en haut de l'écran et son titre reçoit le focus (un lecteur d'écran reprend la lecture à cet endroit) ; dans la vue compacte, la frise horizontale glisse jusqu'au premier événement de l'époque, qui reçoit le focus. Une époque absente de la liste filtrée (après une recherche, par exemple) est désactivée. Les boutons sont regroupés dans un repère de navigation « Aller à une époque ».
+
+Les filtres, la recherche et la vue choisie sont gardés **pendant la session** (`sessionStorage["histoswip:frise"]`) : on les retrouve en revenant d'une fiche ou d'un autre onglet, mais la frise repart complète à la réouverture de l'app. Ce choix évite de retrouver, des jours plus tard, une frise filtrée sans comprendre pourquoi des événements manquent.
 
 ### Accessibilité et performances
 
-- Clavier : Tab parcourt filtres puis événements, Entrée ouvre la fiche (ou le sélecteur). Chaque événement a un `aria-label` du type « Bataille d'Austerlitz, 2 décembre 1805, victoire française. Révolution-Empire. Ouvrir dans Batailles. » ; listes ordonnées par époque, groupes et statut ARIA (nombre d'événements affichés).
+- Clavier : Tab parcourt la recherche, les filtres, les boutons « Aller à » puis les événements, Entrée ouvre la fiche (ou le sélecteur). Chaque événement a un `aria-label` du type « Bataille d'Austerlitz, 2 décembre 1805, victoire française. Révolution-Empire. Ouvrir dans Batailles. » ; listes ordonnées par époque, groupes et statut ARIA (nombre d'événements affichés).
 - `prefers-reduced-motion` : aucune animation ni transition, défilement instantané.
 - Mode sombre : uniquement les variables de `theme.css` ; une 7e teinte d'époque (`--color-era-prehistoire`) a été ajoutée dans les deux thèmes. Les contrastes de la frise sont audités par `tests/theme-audio.js`.
 - 300 événements au plus (plafond relevé de 150 à 200 au lot 3, puis de 200 à 300 au lot V6), en HTML et CSS simples (SVG pour l'axe de la vue compacte), sans bibliothèque.

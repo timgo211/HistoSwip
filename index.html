@@ -348,6 +348,8 @@
       <button type="button" data-view="compacte" aria-pressed="false">Vue compacte</button>
     </div>
     <div class="fr-filters" role="group" aria-label="Filtres de la frise">
+      <label class="visually-hidden" for="fr-q">Rechercher un événement par son titre ou son contexte</label>
+      <input type="search" id="fr-q" class="pe-search fr-search" placeholder="Rechercher un événement…" autocomplete="off" enterkeyhint="search">
       <div class="fr-row" id="fr-f-epoques" role="group" aria-label="Époques"></div>
       <div class="fr-row" id="fr-f-onglets" role="group" aria-label="Onglets sources"></div>
       <div class="fr-row fr-row-last">
@@ -357,6 +359,10 @@
       </div>
     </div>
     <p class="fr-count" id="fr-count" role="status" tabindex="-1"></p>
+    <nav class="fr-jump" aria-label="Aller à une époque">
+      <span class="fr-jump-l" aria-hidden="true">Aller à</span>
+      <div class="fr-row" id="fr-jump"></div>
+    </nav>
     <div id="fr-list" class="fr-list"></div>
     <div id="fr-compact" class="fr-compact" hidden>
       <div class="fr-zoom" role="group" aria-label="Zoom de la frise">

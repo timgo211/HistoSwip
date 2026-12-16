@@ -2,6 +2,13 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V6-suite — Frise : recherche et saut à une époque (16/12/2026, cache v41)
+
+- **Recherche par mot-clé** en tête des filtres de la Frise : titre et contexte, sans tenir compte des accents ni des majuscules, combinable avec les autres filtres, comptée dans « Réinitialiser », gardée pendant la session. Filtrage à la frappe en 13 ms (56 ms avec le processeur bridé ×4 ; 23 ms au pire à 300 événements factices).
+- **Aller à une époque** : 7 boutons sous le compteur, dans la vue Liste et dans la vue compacte. Un saut, pas un filtre : la frise défile jusqu'au début de l'époque, dont le titre (ou le premier événement) reçoit le focus.
+- `SOURCES.md` : la méthode de la Frise indique désormais « 300 au plus ».
+- Le filtre par siècle, proposé puis écarté par Tim, n'est pas codé.
+
 ## V6 — Frise 2.0 : plafond de 300 événements (16/12/2026, cache v40)
 
 - Plafond de la Frise relevé de 200 à 300 événements dans `tools/build-frise.mjs` (refus d'un total hors de 100-300). Les 196 événements existants ne changent pas : le plafond est une contrainte de génération, pas un objectif à remplir.
