@@ -3,6 +3,8 @@
    Écran 1 : grille de vignettes, filtres époque, type et région, recherche par nom.
    Écran 2 : fiche (photo, récit en étapes sourcées, audio, points débattus, liens croisés).
    Données : data/lieux.json (généré par tools/build-lieux.mjs). Les lieux n'entrent pas dans la frise.
+   Lot V7-suite : fiches courtes (tableau `courtes`) dans la même grille, marquées « Fiche courte » ;
+   leur fiche n'a pas de récit en étapes ni d'écoute continue (seulement le nom et les dates à l'oral).
    Couleurs : uniquement les variables de theme.css (clair et sombre). */
 window.HistoLieux = (() => {
   "use strict";
@@ -31,13 +33,17 @@ window.HistoLieux = (() => {
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((d) => { DATA = d; return d; }));
 
-  const byId = (id) => DATA.lieux.find((l) => l.id === id);
+  // Fiches complètes puis fiches courtes (V7-suite) : la grille, les filtres et l'ouverture d'une
+  // fiche les prennent toutes ; les liens croisés (batailles, personnages) et le hasard, seulement
+  // les fiches complètes (DATA.lieux).
+  const all = () => DATA.lieux.concat(DATA.courtes || []);
+  const byId = (id) => all().find((l) => l.id === id);
   const typeLabel = (id) => (DATA.types.find((t) => t.id === id) || { label: id }).label;
   const norm = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const where = (l) => (l.dept ? `${l.dept.nom} (${l.dept.code})` : l.region.nom);
   const regionsList = () => {
     const m = new Map();
-    DATA.lieux.forEach((l) => m.set(l.region.id, l.region.nom));
+    all().forEach((l) => m.set(l.region.id, l.region.nom));
     return [...m].sort((a, b) => a[1].localeCompare(b[1], "fr"));
   };
 
@@ -60,7 +66,7 @@ window.HistoLieux = (() => {
   }
   const nFilters = () => ui.epoques.length + ui.types.length + (ui.region ? 1 : 0) + (ui.q ? 1 : 0);
   function renderFilters() {
-    const count = (fn) => DATA.lieux.filter(fn).length;
+    const count = (fn) => all().filter(fn).length;
     $("#li-f-epoques").innerHTML = E().list().map((e) => {
       const n = count((l) => l.epoque === e.id);
       return `<button type="button" class="chip era-${e.id}" data-li-f="epoques" data-val="${e.id}" aria-pressed="${ui.epoques.includes(e.id)}"${n ? "" : " disabled"}>${esc(e.label)} <small>${n}</small></button>`;
@@ -69,23 +75,25 @@ window.HistoLieux = (() => {
       const n = count((l) => l.type === t.id);
       return `<button type="button" class="chip" data-li-f="types" data-val="${t.id}" aria-pressed="${ui.types.includes(t.id)}"${n ? "" : " disabled"}>${esc(t.label)} <small>${n}</small></button>`;
     }).join("");
-    $("#li-region").innerHTML = `<option value="">Toutes les régions (${DATA.lieux.length})</option>`
+    $("#li-region").innerHTML = `<option value="">Toutes les régions (${all().length})</option>`
       + regionsList().map(([id, nom]) => `<option value="${id}"${ui.region === id ? " selected" : ""}>${esc(nom)} (${count((l) => l.region.id === id)})</option>`).join("");
     $("#li-reset").hidden = !nFilters();
     $("#li-q").value = ui.q;
   }
   function renderGrid() {
-    const list = DATA.lieux.filter(matches);
-    $("#li-count").textContent = list.length === DATA.lieux.length
-      ? `${DATA.lieux.length} lieux de mémoire`
-      : `${list.length} résultat${list.length > 1 ? "s" : ""} sur ${DATA.lieux.length}`;
+    const tous = all();
+    const list = tous.filter(matches);
+    const nc = (DATA.courtes || []).length;
+    $("#li-count").textContent = list.length === tous.length
+      ? `${tous.length} lieux de mémoire${nc ? ` (dont ${nc} fiches courtes)` : ""}`
+      : `${list.length} résultat${list.length > 1 ? "s" : ""} sur ${tous.length}`;
     $("#li-empty").hidden = list.length > 0;
     $("#li-grid").innerHTML = list.map((l) => `<li>
-      <button type="button" class="li-card era-${l.epoque}" data-li="${l.id}" aria-label="${esc(`${l.nom}, ${l.commune.replace(/ \(.*\)$/, "")} · ${l.dept ? l.dept.nom : l.region.nom}, ${E().label(l.epoque)}, ${where(l)}`)}">
+      <button type="button" class="li-card era-${l.epoque}" data-li="${l.id}" aria-label="${esc(`${l.nom}, ${l.commune.replace(/ \(.*\)$/, "")} · ${l.dept ? l.dept.nom : l.region.nom}, ${E().label(l.epoque)}${l.courte ? ", fiche courte" : ""}, ${where(l)}`)}">
         <span class="li-thumb" aria-hidden="true">${photoHtml(l)}</span>
         <span class="li-name">${esc(l.nom)}</span>
         <span class="li-where">${esc(l.commune.replace(/ \(.*\)$/, ""))} · ${esc(l.dept ? l.dept.nom : l.region.nom)}</span>
-        <span class="pe-era">${esc(E().label(l.epoque))}</span>
+        <span class="pe-era">${esc(E().label(l.epoque))}</span>${l.courte ? '\n        <span class="li-short">Fiche courte</span>' : ""}
       </button></li>`).join("");
   }
   function renderBrowse() {
@@ -143,11 +151,12 @@ window.HistoLieux = (() => {
       <div class="li-id">
         <h1 id="li-name" tabindex="-1">${esc(l.nom)}</h1>
         <p class="li-loc">📍 ${esc(l.commune)}, ${esc(where(l))}, ${esc(l.region.nom)}</p>
-        <p class="pe-life">${esc(l.dates)}</p>
+        ${l.courte ? "" : `<p class="pe-life">${esc(l.dates)}${l.datesSources ? ` <span class="li-built-src">${srcRefs(l, l.datesSources)}</span>` : ""}</p>`}
         ${builtHtml(l)}
-        <p class="pe-tags"><span class="pe-tag">${esc(typeLabel(l.type))}</span></p>
+        <p class="pe-tags"><span class="pe-tag">${esc(typeLabel(l.type))}</span>${l.courte ? ' <span class="pe-tag li-short-tag">Fiche courte</span>' : ""}</p>
       </div>`;
 
+    if (l.courte) { renderCourte(l); return; }
     const steps = l.etapes.map((s, i) => `<li class="pe-step">
         <span class="pe-num" aria-hidden="true">${i + 1}</span>
         <div><h3 data-speak>${esc(s.titre)}</h3><p data-speak>${esc(s.texte)}</p>
@@ -179,6 +188,30 @@ window.HistoLieux = (() => {
     </section>`;
   }
 
+  // Lot V7-suite : fiche courte (pas de récit). « En bref » est lu par le bouton 🔊 (nom et dates) ;
+  // puis la carte d'origine, la série du département dans Régions, la notice POP et les sources.
+  function renderCourte(l) {
+    const c = l.photo, k = l.construction;
+    const say = `${l.nom}, à ${l.commune}, ${l.dept.nom}. ${k.libelle} : ${k.valeur}.`;
+    $("#li-story").innerHTML = `
+      <div class="pe-story-head"><h2 class="reg-h3">En bref</h2>${window.HistoAudio ? window.HistoAudio.button() : ""}</div>
+      <p class="li-brief" data-speak>${esc(say)}</p>
+      <p class="tip-note">Fiche courte : ce bâtiment est cité dans ${l.cartes.length > 1 ? "des cartes" : "une carte"} de l'app. Elle donne ses dates de construction et ses sources, sans récit en étapes.</p>`;
+    $("#li-story").dataset.audioKey = "lieu:" + l.id;
+    const block = (title, body) => `<div class="tip-block"><p class="tip-k">${title}</p>${body}</div>`;
+    const cites = l.cartes.map((x) => linkBtn("data-li-lien", x.lien, x.titre, `Carte d'origine · onglet ${x.onglet}`));
+    const reg = [linkBtn("data-li-lien", l.regionsLien, "Voir dans Régions", `${l.dept.nom} (${l.dept.code}), ${l.region.nom}`)];
+    $("#li-details").innerHTML = `<section class="map-tip pe-block" aria-label="Liens et sources">
+      ${block("🃏 Cité dans", `<div class="pe-links">${cites.join("")}</div>`)}
+      ${block("📍 Régions", `<div class="pe-links">${reg.join("")}</div>`)}
+      ${l.pop ? block("🏛️ Monument historique", `<p class="li-pop"><a href="${esc(l.pop.url)}" target="_blank" rel="noopener">Notice Mérimée ${esc(l.pop.id)} sur POP, la plateforme ouverte du patrimoine (ministère de la Culture)</a></p>`) : ""}
+      ${block("Sources", `<ol class="tip-list pe-sources">${Object.entries(l.sources).map(([key, s]) =>
+        `<li id="li-src-${key}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("")}</ol>
+        <p class="tip-note">Photo : ${c.statut === "svg" ? "schéma dessiné pour l'app." : `${esc(c.fichier)}, ${esc(c.auteur)}, ${esc(c.licence)}.`}</p>`)}
+    </section>`;
+  }
+  const ecouteCtl = () => document.querySelector('[data-ecoute="lieu"]');
+
   function openFiche(id, opts = {}) {
     return load().then(() => {
       const l = byId(id);
@@ -190,7 +223,12 @@ window.HistoLieux = (() => {
       $("#li-name").focus({ preventScroll: true });
       if (window.HistoAudio) window.HistoAudio.arrive($("#li-story"));
       // Écoute continue (V4.2) : « ▶️ Écouter tout » lit les étapes une à une.
-      if (window.HistoEcoute) window.HistoEcoute.attach(window.HistoEcoute.story("lieu", $("#li-story")));
+      // Fiche courte (V7-suite) : pas d'écoute continue, le bouton est masqué.
+      if (ecouteCtl()) ecouteCtl().hidden = !!l.courte;
+      if (window.HistoEcoute) {
+        if (l.courte) window.HistoEcoute.detach();
+        else window.HistoEcoute.attach(window.HistoEcoute.story("lieu", $("#li-story")));
+      }
     });
   }
   function closeFiche() {
@@ -225,7 +263,7 @@ window.HistoLieux = (() => {
       if (p) { api.openLien("personnage-" + p.dataset.liPerso, reopen()); return; }
       const l = e.target.closest("[data-li-lien]");
       if (l) { api.openLien(l.dataset.liLien, reopen()); return; }
-      const r = e.target.closest("#li-details .pe-ref, #li-story .pe-ref");
+      const r = e.target.closest("#li-details .pe-ref, #li-story .pe-ref, #li-head .pe-ref");
       if (r) {
         e.preventDefault();
         const t = document.querySelector(r.getAttribute("href"));

@@ -931,7 +931,11 @@
    },
    "epoque": "moyen-age",
    "type": "medieval",
-   "dates": "1194 – vers 1220, consacrée en 1260",
+   "dates": "1194 – vers 1225, consacrée en 1260",
+   "datesSources": [
+    "wp",
+    "c1"
+   ],
    "construction": {
     "categorie": "batiment",
     "libelle": "Construction",
@@ -1481,7 +1485,11 @@
    },
    "epoque": "moyen-age",
    "type": "medieval",
-   "dates": "Génoise à partir de 1195, française depuis 1768",
+   "dates": "Génoise à partir de 1187 (Wikipédia) ou de 1195 (CNES), française depuis 1768",
+   "datesSources": [
+    "c1",
+    "d1"
+   ],
    "construction": {
     "categorie": "batiment",
     "libelle": "Construction",
@@ -1560,6 +1568,10 @@
     "c2": {
      "label": "« Bonifacio Citadel », Chemins de mémoire, ministère des Armées",
      "url": "https://www.cheminsdememoire.gouv.fr/en/node/2975"
+    },
+    "d1": {
+     "label": "« Bonifacio, une ville-citadelle face à un détroit stratégique et à la Sardaigne », Géoimage, CNES",
+     "url": "https://cnes.fr/geoimage/bonifacio-une-ville-citadelle-face-un-detroit-strategique-et-la-sardaigne"
     }
    },
    "bibliographie": [
@@ -2078,7 +2090,11 @@
    },
    "epoque": "ancien-regime",
    "type": "chateau",
-   "dates": "1658 – 1661",
+   "dates": "1656 – 1661",
+   "datesSources": [
+    "wp",
+    "c1"
+   ],
    "construction": {
     "categorie": "batiment",
     "libelle": "Construction",
@@ -2198,7 +2214,11 @@
    },
    "epoque": "revolution-empire",
    "type": "revolutionnaire",
-   "dates": "1758 – 1790, Panthéon depuis 1791",
+   "dates": "Chantier ouvert en 1757 (Wikipédia) ou première pierre en 1764 (Fondation Napoléon) ; achevé en 1789-1790, Panthéon depuis 1791",
+   "datesSources": [
+    "wp",
+    "c1"
+   ],
    "construction": {
     "categorie": "batiment",
     "libelle": "Construction",
@@ -2555,7 +2575,11 @@
    },
    "epoque": "xixe",
    "type": "xixe",
-   "dates": "1861 – 1875",
+   "dates": "1862 – 1875",
+   "datesSources": [
+    "wp",
+    "c1"
+   ],
    "construction": {
     "categorie": "batiment",
     "libelle": "Construction",
@@ -2995,7 +3019,11 @@
    },
    "epoque": "xxe",
    "type": "memoire",
-   "dates": "1956, devenu Mémorial de la Shoah en 2005",
+   "dates": "30 octobre 1956, devenu Mémorial de la Shoah en 2005",
+   "datesSources": [
+    "c2",
+    "d1"
+   ],
    "construction": {
     "categorie": "contemporain",
     "libelle": "Inauguration",
@@ -3084,6 +3112,10 @@
     "c2": {
      "label": "« The history of the Shoah Memorial », Mémorial de la Shoah",
      "url": "https://www.memorialdelashoah.org/?p=3112"
+    },
+    "d1": {
+     "label": "Annette Wieviorka, « The Center of Contemporary Jewish Documentation and the Shoah Memorial », Encyclopédie d'histoire numérique de l'Europe (EHNE, Sorbonne Université, en anglais)",
+     "url": "https://ehne.fr/en/encyclopedia/themes/wars-and-memories/memorialization/center-contemporary-jewish-documentation-shoah-memorial"
     }
    },
    "bibliographie": [
@@ -3903,6 +3935,1270 @@
     "date": "1887-04-19",
     "affichage": "19 avril 1887"
    }
+  }
+ ],
+ "courtes": [
+  {
+   "id": "notre-dame-paris",
+   "nom": "Cathédrale Notre-Dame de Paris",
+   "commune": "Paris",
+   "dept": {
+    "code": "75",
+    "nom": "Paris"
+   },
+   "region": {
+    "id": "idf",
+    "nom": "Île-de-France"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1163 – XIVe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : travaux de 1163 à 1345 environ, chantier peut-être ouvert dès 1161"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-notre-dame-paris.webp",
+    "largeur": 296,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Notre-Dame de Paris 2013-07-24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg",
+    "auteur": "Pezi",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-07-24",
+    "alt": "Façade occidentale de Notre-Dame de Paris : deux tours carrées, la grande rose et trois portails sculptés.",
+    "legende": "La façade occidentale, Pezi, 2013 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Cathédrale Notre-Dame de Paris », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00086250, « Cathédrale Notre-Dame », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086250"
+    }
+   },
+   "regionsLien": "regions-dept-75",
+   "cartes": [
+    {
+     "lien": "accueil-emp-2",
+     "titre": "Le sacre",
+     "onglet": "Accueil"
+    }
+   ],
+   "pop": {
+    "id": "PA00086250",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086250"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "chateau-amboise",
+   "nom": "Château royal d'Amboise",
+   "commune": "Amboise",
+   "dept": {
+    "code": "37",
+    "nom": "Indre-et-Loire"
+   },
+   "region": {
+    "id": "cvl",
+    "nom": "Centre-Val de Loire"
+   },
+   "epoque": "ancien-regime",
+   "type": "chateau",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Reconstruit sous Charles VIII",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : grands travaux de 1492 à 1498 ; POP : XVIe siècle"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-chateau-amboise.webp",
+    "largeur": 400,
+    "hauteur": 305,
+    "statut": "local",
+    "fichier": "Château et tour des Minimes (Amboise).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_et_tour_des_Minimes_(Amboise).jpg",
+    "auteur": "Gzen92",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019-08-15 17:01:59",
+    "alt": "Le château royal d'Amboise au-dessus des toits de la ville, avec sa grosse tour ronde et son logis aux lucarnes sculptées.",
+    "legende": "Le château et la tour des Minimes, Gzen92, 2019 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Château d'Amboise », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Amboise"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00097503, « Château d'Amboise », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00097503"
+    }
+   },
+   "regionsLien": "regions-dept-37",
+   "cartes": [
+    {
+     "lien": "accueil-ren-2",
+     "titre": "Léonard de Vinci en France",
+     "onglet": "Accueil"
+    }
+   ],
+   "pop": {
+    "id": "PA00097503",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00097503"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "palais-papes",
+   "nom": "Palais des papes d'Avignon",
+   "commune": "Avignon",
+   "dept": {
+    "code": "84",
+    "nom": "Vaucluse"
+   },
+   "region": {
+    "id": "pac",
+    "nom": "Provence-Alpes-Côte d'Azur"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIVe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : palais vieux de Benoît XII, travaux lancés au printemps 1335, puis palais neuf de Clément VI"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-palais-papes.webp",
+    "largeur": 400,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "MK53831-32 Palais des Papes d'Avignon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MK53831-32_Palais_des_Papes_d%27Avignon.jpg",
+    "auteur": "Martin Kraft",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2016-10-02 14:26:02",
+    "alt": "Cour intérieure du palais des papes d'Avignon, hauts murs de pierre à grands arcs et tour carrée crénelée.",
+    "legende": "La cour d'honneur du palais, Martin Kraft, 2016 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Palais des papes d'Avignon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Palais_des_papes_d%27Avignon"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00081941, « Palais des Papes », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00081941"
+    }
+   },
+   "regionsLien": "regions-dept-84",
+   "cartes": [
+    {
+     "lien": "regions-d84-7",
+     "titre": "Le palais de Benoît XII",
+     "onglet": "Régions"
+    },
+    {
+     "lien": "regions-d84-13",
+     "titre": "Le palais caserne",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00081941",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00081941"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "theatre-orange",
+   "nom": "Théâtre antique d'Orange",
+   "commune": "Orange",
+   "dept": {
+    "code": "84",
+    "nom": "Vaucluse"
+   },
+   "region": {
+    "id": "pac",
+    "nom": "Provence-Alpes-Côte d'Azur"
+   },
+   "epoque": "antiquite",
+   "type": "antique",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Sous l'empereur Auguste",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "France.fr : au Ier siècle de notre ère"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-theatre-orange.webp",
+    "largeur": 400,
+    "hauteur": 200,
+    "statut": "local",
+    "fichier": "Roman Theatre in Orange 2008.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Theatre_in_Orange_2008.jpg",
+    "auteur": "Benh Lieu Song",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2008-09-05 14:19",
+    "alt": "Théâtre antique d'Orange : gradins en demi-cercle face au haut mur de scène romain, sous un toit moderne.",
+    "legende": "Le mur de scène et les gradins, Benh Lieu Song, 2008 (CC BY-SA 2.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Théâtre antique d'Orange », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_d%27Orange"
+    },
+    "c1": {
+     "label": "« Le théâtre antique et le musée d'art et d'histoire d'Orange », France.fr (Atout France)",
+     "url": "https://www.france.fr/fr/article/theatre-antique-musee-art-histoire-orange/"
+    }
+   },
+   "regionsLien": "regions-dept-84",
+   "cartes": [
+    {
+     "lien": "regions-pac-3",
+     "titre": "Le théâtre antique d'Orange",
+     "onglet": "Régions"
+    }
+   ],
+   "lot": "V7-suite"
+  },
+  {
+   "id": "cathedrale-amiens",
+   "nom": "Cathédrale Notre-Dame d'Amiens",
+   "commune": "Amiens",
+   "dept": {
+    "code": "80",
+    "nom": "Somme"
+   },
+   "region": {
+    "id": "hdf",
+    "nom": "Hauts-de-France"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir de 1220",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : travaux terminés en 1288 (flèche et charpente) ; POP : travaux de 1220 à 1270"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-cathedrale-amiens.webp",
+    "largeur": 280,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Façade Ouest Cathédrale Notre Dame - Amiens (FR80) - 2021-05-30 - 14.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_Ouest_Cath%C3%A9drale_Notre_Dame_-_Amiens_(FR80)_-_2021-05-30_-_14.jpg",
+    "auteur": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-05-30 14:39:12",
+    "alt": "Façade gothique de la cathédrale d'Amiens, avec sa rose, ses galeries et ses statues, sous un ciel bleu.",
+    "legende": "La façade occidentale, Chabe01, 2021 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Cathédrale Notre-Dame d'Amiens », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_d%27Amiens"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00116046, « Cathédrale Notre-Dame », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00116046"
+    }
+   },
+   "regionsLien": "regions-dept-80",
+   "cartes": [
+    {
+     "lien": "regions-hdf-3",
+     "titre": "La cathédrale d'Amiens",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00116046",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00116046"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "cathedrale-bourges",
+   "nom": "Cathédrale Saint-Étienne de Bourges",
+   "commune": "Bourges",
+   "dept": {
+    "code": "18",
+    "nom": "Cher"
+   },
+   "region": {
+    "id": "cvl",
+    "nom": "Centre-Val de Loire"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Fin du XIIe – XIIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : commencée en 1195, gros œuvre de la nef et de la façade de 1225 à 1230"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-cathedrale-bourges.webp",
+    "largeur": 400,
+    "hauteur": 267,
+    "statut": "local",
+    "fichier": "Bourges - Cathédrale Saint-Étienne - Extérieur - 05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bourges_-_Cath%C3%A9drale_Saint-%C3%89tienne_-_Ext%C3%A9rieur_-_05.jpg",
+    "auteur": "Benjamin Smith",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2026-04-06",
+    "alt": "Cathédrale de Bourges vue de côté : longue nef gothique soutenue par des arcs-boutants, au-dessus d'un jardin.",
+    "legende": "La cathédrale vue des jardins, Benjamin Smith, 2026 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Cathédrale Saint-Étienne de Bourges », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-%C3%89tienne_de_Bourges"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00096656, « Cathédrale Saint-Étienne », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00096656"
+    }
+   },
+   "regionsLien": "regions-dept-18",
+   "cartes": [
+    {
+     "lien": "regions-d18-1",
+     "titre": "La cathédrale de Bourges",
+     "onglet": "Régions"
+    },
+    {
+     "lien": "regions-d18-3",
+     "titre": "Les vitraux de Bourges",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00096656",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00096656"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "basilique-saint-denis",
+   "nom": "Basilique de Saint-Denis",
+   "commune": "Saint-Denis",
+   "dept": {
+    "code": "93",
+    "nom": "Seine-Saint-Denis"
+   },
+   "region": {
+    "id": "idf",
+    "nom": "Île-de-France"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIIe – XIIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : façade et chevet de l'abbé Suger, de 1135 environ à 1144 (chevet consacré le 11 juin 1144)"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-basilique-saint-denis.webp",
+    "largeur": 255,
+    "hauteur": 400,
+    "statut": "local",
+    "fichier": "Basilique St Denis façade ouest St Denis Seine St Denis 20.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilique_St_Denis_fa%C3%A7ade_ouest_St_Denis_Seine_St_Denis_20.jpg",
+    "auteur": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2020-05-26 17:31:42",
+    "alt": "Façade de la basilique de Saint-Denis en pierre claire, avec sa rose et sa tour unique.",
+    "legende": "La façade occidentale, Chabe01, 2020 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Basilique Saint-Denis », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Denis"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00079952, « Basilique Saint-Denis », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00079952"
+    }
+   },
+   "regionsLien": "regions-dept-93",
+   "cartes": [
+    {
+     "lien": "regions-idf-3",
+     "titre": "Saint-Denis, nécropole des rois",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00079952",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00079952"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "chateau-blois",
+   "nom": "Château royal de Blois",
+   "commune": "Blois",
+   "dept": {
+    "code": "41",
+    "nom": "Loir-et-Cher"
+   },
+   "region": {
+    "id": "cvl",
+    "nom": "Centre-Val de Loire"
+   },
+   "epoque": "ancien-regime",
+   "type": "chateau",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XVIe – XVIIe siècle pour l'essentiel",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : du XIIIe au XVIIe siècle (aile Louis XII entre 1498 et 1503) ; POP : XVIe et XVIIe siècles"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-chateau-blois.webp",
+    "largeur": 400,
+    "hauteur": 237,
+    "statut": "local",
+    "fichier": "Louis XII wing of the castle of Blois 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_XII_wing_of_the_castle_of_Blois_01.jpg",
+    "auteur": "Krzysztof Golik",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-07-02 09:00:55",
+    "alt": "Aile Louis XII du château de Blois, en brique rouge et pierre blanche, avec de hauts toits d'ardoise, vue depuis la cour.",
+    "legende": "L'aile Louis XII, Krzysztof Golik, 2018 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Château de Blois », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Blois"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00098337, « Château », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00098337"
+    }
+   },
+   "regionsLien": "regions-dept-41",
+   "cartes": [
+    {
+     "lien": "regions-d41-3",
+     "titre": "L'assassinat du duc de Guise",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00098337",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00098337"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "abbaye-fontevraud",
+   "nom": "Abbaye de Fontevraud",
+   "commune": "Fontevraud-l'Abbaye",
+   "dept": {
+    "code": "49",
+    "nom": "Maine-et-Loire"
+   },
+   "region": {
+    "id": "pdl",
+    "nom": "Pays de la Loire"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "fondée en 1101 (Wikipédia) ou en 1099 (POP)"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-fontevraud.webp",
+    "largeur": 400,
+    "hauteur": 266,
+    "statut": "local",
+    "fichier": "Fontevraud3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontevraud3.jpg",
+    "auteur": "Pierre Mairé, PixAile.com",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "date": "2005-10-08",
+    "alt": "Vue aérienne de l'abbaye de Fontevraud : église abbatiale, cloître et longs bâtiments aux toits d'ardoise.",
+    "legende": "L'abbaye vue du ciel, Pierre Mairé, PixAile.com, 2005 (CC BY 2.5)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye Notre-Dame de Fontevraud », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Fontevraud"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00109109, « Abbaye de Fontevraud », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00109109"
+    }
+   },
+   "regionsLien": "regions-dept-49",
+   "cartes": [
+    {
+     "lien": "regions-pdl-1",
+     "titre": "L'abbaye de Fontevraud",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00109109",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00109109"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "chateau-chantilly",
+   "nom": "Château de Chantilly",
+   "commune": "Chantilly",
+   "dept": {
+    "code": "60",
+    "nom": "Oise"
+   },
+   "region": {
+    "id": "hdf",
+    "nom": "Hauts-de-France"
+   },
+   "epoque": "ancien-regime",
+   "type": "chateau",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Grand château reconstruit à la fin du XIXe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : de 1876 à 1882 par Honoré Daumet, sur les anciennes fondations ; POP : petit château vers 1560"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-chateau-chantilly.webp",
+    "largeur": 400,
+    "hauteur": 275,
+    "statut": "local",
+    "fichier": "Château de Chantilly 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chantilly_2.jpg",
+    "auteur": "Jebulon",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2011-07-03",
+    "alt": "Château de Chantilly entouré d'eau, avec sa chapelle à flèche et ses toits d'ardoise, sous un ciel bleu.",
+    "legende": "Le château et ses douves, Jebulon, 2011 (CC0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Château de Chantilly », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chantilly"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00114578, « Château de Chantilly », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00114578"
+    }
+   },
+   "regionsLien": "regions-dept-60",
+   "cartes": [
+    {
+     "lien": "regions-d60-5",
+     "titre": "Le château de Chantilly",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00114578",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00114578"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "citadelle-besancon",
+   "nom": "Citadelle de Besançon",
+   "commune": "Besançon",
+   "dept": {
+    "code": "25",
+    "nom": "Doubs"
+   },
+   "region": {
+    "id": "bfc",
+    "nom": "Bourgogne-Franche-Comté"
+   },
+   "epoque": "ancien-regime",
+   "type": "royal",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Seconde moitié du XVIIe siècle, sur des plans de Vauban",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : première pierre le 29 septembre 1668, édification de 1668 à 1683"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-citadelle-besancon.webp",
+    "largeur": 400,
+    "hauteur": 234,
+    "statut": "local",
+    "fichier": "Aerial image of the Citadel of Besançon (view from the southwest).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Citadel_of_Besan%C3%A7on_(view_from_the_southwest).jpg",
+    "auteur": "Carsten Steger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2025-06-20 16:01:05",
+    "alt": "Vue aérienne de la citadelle de Besançon sur sa colline boisée, entourée par la boucle du Doubs et la ville.",
+    "legende": "La citadelle vue du ciel, Carsten Steger, 2025 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Citadelle de Besançon », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Besan%C3%A7on"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00101466, « Citadelle », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00101466"
+    }
+   },
+   "regionsLien": "regions-dept-25",
+   "cartes": [
+    {
+     "lien": "regions-d25-3",
+     "titre": "La citadelle de Besançon",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00101466",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00101466"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "viaduc-garabit",
+   "nom": "Viaduc de Garabit",
+   "commune": "Ruynes-en-Margeride",
+   "dept": {
+    "code": "15",
+    "nom": "Cantal"
+   },
+   "region": {
+    "id": "ara",
+    "nom": "Auvergne-Rhône-Alpes"
+   },
+   "epoque": "xixe",
+   "type": "xixe",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir de 1880",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "Wikipédia : chantier de janvier 1880 à septembre 1884, mise en service en 1888 ; POP : arc central posé en 1884, achèvement en 1888, mise en service en 1889"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-viaduc-garabit.webp",
+    "largeur": 400,
+    "hauteur": 266,
+    "statut": "local",
+    "fichier": "Garabit Viadukt (15).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Garabit_Viadukt_(15).jpg",
+    "auteur": "Johannes Reimer",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2022-08-20 12:22:04",
+    "alt": "Viaduc de Garabit : grand arc de fer rouge portant une voie ferrée au-dessus d'une rivière et de collines boisées.",
+    "legende": "Le viaduc au-dessus de la Truyère, Johannes Reimer, 2022 (CC BY 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Viaduc de Garabit », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Viaduc_de_Garabit"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00093539, « Viaduc de Garabit », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093539"
+    }
+   },
+   "regionsLien": "regions-dept-15",
+   "cartes": [
+    {
+     "lien": "regions-d15-13",
+     "titre": "Le viaduc de Garabit",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00093539",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093539"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "pont-valentre",
+   "nom": "Pont Valentré",
+   "commune": "Cahors",
+   "dept": {
+    "code": "46",
+    "nom": "Lot"
+   },
+   "region": {
+    "id": "occ",
+    "nom": "Occitanie"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Commencé en 1308",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "divergence": "achevé en 1378 (Wikipédia) ou vers 1380 (Tourisme Occitanie)"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-pont-valentre.webp",
+    "largeur": 400,
+    "hauteur": 267,
+    "statut": "local",
+    "fichier": "Cahors - Pont Valentré - 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cahors_-_Pont_Valentr%C3%A9_-_11.jpg",
+    "auteur": "Benjamin Smith",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2024-09-24",
+    "alt": "Pont Valentré à Cahors : pont de pierre à arches et trois hautes tours carrées, reflété dans le Lot.",
+    "legende": "Le pont sur le Lot, Benjamin Smith, 2024 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Pont Valentré », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Pont_Valentr%C3%A9"
+    },
+    "c1": {
+     "label": "« Le pont Valentré, Cahors », Tourisme Occitanie (comité régional du tourisme)",
+     "url": "https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/le-pont-valentre-cahors_TFOPCUMIP046V509P97/"
+    }
+   },
+   "regionsLien": "regions-dept-46",
+   "cartes": [
+    {
+     "lien": "regions-d46-9",
+     "titre": "Le pont Valentré",
+     "onglet": "Régions"
+    }
+   ],
+   "lot": "V7-suite"
+  },
+  {
+   "id": "abbaye-moissac",
+   "nom": "Abbaye Saint-Pierre de Moissac",
+   "commune": "Moissac",
+   "dept": {
+    "code": "82",
+    "nom": "Tarn-et-Garonne"
+   },
+   "region": {
+    "id": "occ",
+    "nom": "Occitanie"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Cloître vers 1100, portail vers 1135",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "POP : portail sculpté entre 1115 et 1135 ; Wikipédia : église consacrée en 1063"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-moissac.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Cloitre avec arbre moissac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cloitre_avec_arbre_moissac.jpg",
+    "auteur": "Abxbay",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2011-08-15",
+    "alt": "Cloître de l'abbaye de Moissac : galeries à arcades sur fines colonnes, un grand cèdre et le clocher au fond.",
+    "legende": "Le cloître et son cèdre, Abxbay, 2011 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye Saint-Pierre de Moissac », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Pierre_de_Moissac"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00095785, « Ancienne abbaye Saint-Pierre », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00095785"
+    }
+   },
+   "regionsLien": "regions-dept-82",
+   "cartes": [
+    {
+     "lien": "regions-d82-7",
+     "titre": "Moissac et Cluny",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00095785",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00095785"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "parlement-bretagne",
+   "nom": "Parlement de Bretagne",
+   "commune": "Rennes",
+   "dept": {
+    "code": "35",
+    "nom": "Ille-et-Vilaine"
+   },
+   "region": {
+    "id": "bre",
+    "nom": "Bretagne"
+   },
+   "epoque": "ancien-regime",
+   "type": "royal",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "1618 – 1655",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : gros œuvre achevé en 1654, décors intérieurs achevés en 1709 ; POP : nouvelle campagne en 1726"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-parlement-bretagne.webp",
+    "largeur": 400,
+    "hauteur": 225,
+    "statut": "local",
+    "fichier": "Rennes - Parlement de Bretagne.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rennes_-_Parlement_de_Bretagne.jpg",
+    "auteur": "Eusebius",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "date": "2011-03-26",
+    "alt": "Façade classique du Parlement de Bretagne à Rennes, en pierre claire sous un grand toit d'ardoise.",
+    "legende": "La façade du Parlement, Eusebius, 2011 (CC BY 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Palais du Parlement de Bretagne », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Palais_du_Parlement_de_Bretagne"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00090751, « Ancien Parlement de Bretagne », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00090751"
+    }
+   },
+   "regionsLien": "regions-dept-35",
+   "cartes": [
+    {
+     "lien": "regions-bre-9",
+     "titre": "L'incendie du parlement de Bretagne",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00090751",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00090751"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "abbaye-aux-hommes",
+   "nom": "Abbaye aux Hommes",
+   "commune": "Caen",
+   "dept": {
+    "code": "14",
+    "nom": "Calvados"
+   },
+   "region": {
+    "id": "nor",
+    "nom": "Normandie"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Seconde moitié du XIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : construite entre 1065 et 1083 ; POP : église remaniée jusqu'au XIVe siècle, bâtiments conventuels du XVIIIe siècle"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-abbaye-aux-hommes.webp",
+    "largeur": 400,
+    "hauteur": 179,
+    "statut": "local",
+    "fichier": "Mairie de Caen 7.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mairie_de_Caen_7.JPG",
+    "auteur": "Viault",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2010-09-06",
+    "alt": "Bâtiments classiques de l'abbaye aux Hommes de Caen, aujourd'hui mairie, devant les flèches de l'abbatiale Saint-Étienne.",
+    "legende": "L'abbaye et l'abbatiale Saint-Étienne, Viault, 2010 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Abbaye aux Hommes », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_aux_Hommes"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00111124, « Ancienne abbaye aux Hommes », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00111124"
+    }
+   },
+   "regionsLien": "regions-dept-14",
+   "cartes": [
+    {
+     "lien": "regions-d14-1",
+     "titre": "L'abbaye aux Hommes",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00111124",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00111124"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "palais-ducs-bourgogne",
+   "nom": "Palais des ducs et des états de Bourgogne",
+   "commune": "Dijon",
+   "dept": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   },
+   "region": {
+    "id": "bfc",
+    "nom": "Bourgogne-Franche-Comté"
+   },
+   "epoque": "moyen-age",
+   "type": "royal",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "XIVe – XVIIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : partie médiévale commencée en 1364 par Philippe le Hardi (tour Neuve en 1365)"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-palais-ducs-bourgogne.webp",
+    "largeur": 400,
+    "hauteur": 200,
+    "statut": "local",
+    "fichier": "Dijon - Palais des Ducs et des États de Bourgogne - 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dijon_-_Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_01.jpg",
+    "auteur": "Benjamin Smith",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2025-08-06",
+    "alt": "Palais des ducs et des états de Bourgogne à Dijon : façades classiques en demi-cercle et tour carrée, derrière une place pavée.",
+    "legende": "La place de la Libération et le palais, Benjamin Smith, 2025 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Palais des ducs et des états de Bourgogne », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00112427, « Ancien palais des ducs et des états de Bourgogne », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00112427"
+    }
+   },
+   "regionsLien": "regions-dept-21",
+   "cartes": [
+    {
+     "lien": "regions-d21-8",
+     "titre": "Le palais des ducs à Dijon",
+     "onglet": "Régions"
+    },
+    {
+     "lien": "regions-d21-13",
+     "titre": "Les états de Bourgogne au palais",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00112427",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00112427"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "chateau-rambouillet",
+   "nom": "Château de Rambouillet",
+   "commune": "Rambouillet",
+   "dept": {
+    "code": "78",
+    "nom": "Yvelines"
+   },
+   "region": {
+    "id": "idf",
+    "nom": "Île-de-France"
+   },
+   "epoque": "moyen-age",
+   "type": "chateau",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "À partir de 1374, remanié aux XVIIe et XVIIIe siècles",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : manoir transformé en château fort en 1374, travaux du comte de Toulouse de 1706 à 1709"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-chateau-rambouillet.webp",
+    "largeur": 400,
+    "hauteur": 261,
+    "statut": "local",
+    "fichier": "Château de Rambouillet (DSC 7006).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Rambouillet_(DSC_7006).jpg",
+    "auteur": "Trougnouf (Benoit Brummer)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-09-04 12:29:28",
+    "alt": "Château de Rambouillet, logis à tours rondes coiffées de toits pointus, derrière des massifs de fleurs.",
+    "legende": "Le château et ses jardins, Trougnouf (Benoit Brummer), 2021 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Château de Rambouillet », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Rambouillet"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00087581, « Château de Rambouillet », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00087581"
+    }
+   },
+   "regionsLien": "regions-dept-78",
+   "cartes": [
+    {
+     "lien": "regions-d78-5",
+     "titre": "Charles X abdique à Rambouillet",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00087581",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00087581"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "chateau-montsegur",
+   "nom": "Château de Montségur",
+   "commune": "Montségur",
+   "dept": {
+    "code": "09",
+    "nom": "Ariège"
+   },
+   "region": {
+    "id": "occ",
+    "nom": "Occitanie"
+   },
+   "epoque": "moyen-age",
+   "type": "medieval",
+   "courte": true,
+   "construction": {
+    "categorie": "batiment",
+    "libelle": "Construction",
+    "valeur": "Début du XIIIe siècle",
+    "sources": [
+     "wp",
+     "c1"
+    ],
+    "precision": "Wikipédia : village fortifié bâti vers 1204 sous la direction de Raymond de Péreille ; POP : remanié à la fin du XIIIe siècle"
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-chateau-montsegur.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Château de Montségur - vue aérienne.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Monts%C3%A9gur_-_vue_a%C3%A9rienne.jpg",
+    "auteur": "MDanis",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2005-03-28 12:20:14",
+    "alt": "Vue aérienne des ruines du château de Montségur au sommet d'un piton rocheux couvert de végétation.",
+    "legende": "Le château sur son pog, MDanis, 2005 (CC BY-SA 3.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Château de Montségur », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Monts%C3%A9gur"
+    },
+    "c1": {
+     "label": "Notice Mérimée PA00093892, « Château », POP, ministère de la Culture",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093892"
+    }
+   },
+   "regionsLien": "regions-dept-09",
+   "cartes": [
+    {
+     "lien": "regions-d09-1",
+     "titre": "Le bûcher de Montségur",
+     "onglet": "Régions"
+    }
+   ],
+   "pop": {
+    "id": "PA00093892",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00093892"
+   },
+   "lot": "V7-suite"
+  },
+  {
+   "id": "memorial-abolition-nantes",
+   "nom": "Mémorial de l'abolition de l'esclavage",
+   "commune": "Nantes",
+   "dept": {
+    "code": "44",
+    "nom": "Loire-Atlantique"
+   },
+   "region": {
+    "id": "pdl",
+    "nom": "Pays de la Loire"
+   },
+   "epoque": "xxe",
+   "type": "memoire",
+   "courte": true,
+   "construction": {
+    "categorie": "contemporain",
+    "libelle": "Inauguration",
+    "valeur": "Inauguré le 25 mars 2012",
+    "sources": [
+     "wp",
+     "c1"
+    ]
+   },
+   "photo": {
+    "src": "assets/images/lieux/lieu-memorial-abolition-nantes.webp",
+    "largeur": 400,
+    "hauteur": 300,
+    "statut": "local",
+    "fichier": "Mémorial Abolition Esclavage - Nantes (FR44) - 2022-09-18 - 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9morial_Abolition_Esclavage_-_Nantes_(FR44)_-_2022-09-18_-_1.jpg",
+    "auteur": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-09-18 15:04:23",
+    "alt": "Entrée du Mémorial de l'abolition de l'esclavage à Nantes : mur de béton portant une plaque rouge sombre au nom du mémorial.",
+    "legende": "L'entrée du mémorial, Chabe01, 2022 (CC BY-SA 4.0)"
+   },
+   "sources": {
+    "wp": {
+     "label": "« Mémorial de l'abolition de l'esclavage », Wikipédia (fr)",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_l%27abolition_de_l%27esclavage"
+    },
+    "c1": {
+     "label": "« Le Mémorial de l'abolition de l'esclavage, monument politique et artistique », Nantes Métropole",
+     "url": "https://metropole.nantes.fr/actualites/le-memorial-de-l-abolition-de-l-esclavage-monument-politique-et-artistique"
+    }
+   },
+   "regionsLien": "regions-dept-44",
+   "cartes": [
+    {
+     "lien": "regions-pdl-9",
+     "titre": "Nantes et la traite négrière",
+     "onglet": "Régions"
+    }
+   ],
+   "lot": "V7-suite"
   }
  ]
 }

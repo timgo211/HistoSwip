@@ -118,7 +118,7 @@ export default [
     dept: "77",
     epoque: "ancien-regime",
     type: "chateau",
-    dates: "1658 – 1661",
+    dates: "1656 – 1661",
     resume: "Construit pour le surintendant Nicolas Fouquet par Le Vau, Le Brun et Le Nôtre, Vaux-le-Vicomte inspira Versailles. La fête somptueuse du 17 août 1661 précéda de peu l'arrestation de son propriétaire.",
     etapes: [
       ["Le château du surintendant", "Nicolas Fouquet, surintendant des Finances de Louis XIV, fait construire de 1658 à 1661 un château près de Melun. Il réunit l'architecte Louis Le Vau, le peintre Charles Le Brun et le jardinier André Le Nôtre.", ["wp", "ref1"]],
@@ -144,7 +144,7 @@ export default [
     dept: "75",
     epoque: "revolution-empire",
     type: "revolutionnaire",
-    dates: "1758 – 1790, Panthéon depuis 1791",
+    dates: "Chantier ouvert en 1757 (Wikipédia) ou première pierre en 1764 (Fondation Napoléon) ; achevé en 1789-1790, Panthéon depuis 1791",
     resume: "Église Sainte-Geneviève voulue par Louis XV, transformée en 1791 par la Révolution en temple des grands hommes, le Panthéon accueille ceux que la Nation veut honorer : « Aux grands hommes la patrie reconnaissante ».",
     etapes: [
       ["Le vœu de Louis XV", "Malade à Metz en 1744, Louis XV fait le vœu de reconstruire l'église de l'abbaye Sainte-Geneviève, patronne de Paris. L'architecte Jacques-Germain Soufflot dessine un édifice néoclassique en croix grecque, surmonté d'un dôme.", ["wp", "ref1"]],
@@ -223,7 +223,7 @@ export default [
     dept: "75",
     epoque: "xixe",
     type: "xixe",
-    dates: "1861 – 1875",
+    dates: "1862 – 1875",
     resume: "Commandé sous Napoléon III et inauguré en 1875, le palais Garnier est le monument emblématique du Second Empire. Son architecte, Charles Garnier, avait 35 ans quand il remporta le concours.",
     etapes: [
       ["Un opéra pour le Second Empire", "Après l'attentat d'Orsini contre Napoléon III devant l'ancien opéra, en janvier 1858, l'empereur décide de construire une nouvelle salle, dans le Paris remodelé par Haussmann.", ["wp", "ref1"]],
@@ -327,7 +327,7 @@ export default [
     dept: "75",
     epoque: "xxe",
     type: "memoire",
-    dates: "1956, devenu Mémorial de la Shoah en 2005",
+    dates: "30 octobre 1956, devenu Mémorial de la Shoah en 2005",
     resume: "Au cœur du Marais, le Mémorial de la Shoah réunit un lieu de recueillement, le mur des Noms des 76 000 Juifs déportés de France, et un centre d'archives créé dès 1943 dans la clandestinité.",
     etapes: [
       ["Des archives dans la clandestinité", "En 1943, à Grenoble, Isaac Schneersohn fonde clandestinement le Centre de documentation juive contemporaine (CDJC) pour rassembler les preuves de la persécution des Juifs.", ["wp", "ref1"]],

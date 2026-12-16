@@ -7,6 +7,8 @@
 //  - tools/lieux/wiki.json : URL canonique des articles (node tools/fetch-portraits.mjs --lieux --wiki) ;
 //  - tools/lieux/credits.json : crédits des photos (node tools/fetch-portraits.mjs --lieux) ;
 //  - tools/lieux/legendes.mjs : titre court et texte alternatif de chaque photo ;
+//  - tools/sources/dates-v7-suite.mjs : lignes `dates` corrigées ou à deux valeurs (lot V7-suite) ;
+//  - tools/lieux/courtes-v7s.mjs : fiches courtes (lot V7-suite), tableau `courtes` de lieux.json ;
 //  - tools/sources/lieux-v31b-suite.mjs : décisions du lot V3.1b-suite (source académique
 //    qui couvre toute la fiche, ou raison du maintien sur Wikipédia, pages consultées).
 //
@@ -28,6 +30,8 @@ import * as v31bs from "./sources/lieux-v31b-suite.mjs";
 import * as v33s from "./sources/divergences-v33-suite.mjs";
 import * as v43 from "./sources/divergences-v43.mjs";
 import construction, { LIBELLES as LIB_CONSTRUCTION } from "./sources/construction-v7.mjs";
+import * as datesV7s from "./sources/dates-v7-suite.mjs";
+import courtesV7s, { deja as dejaV7s, reportes as reportesV7s } from "./lieux/courtes-v7s.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -66,6 +70,10 @@ regions.regions.forEach((r) => {
   r.cards.forEach((c) => regCards.add(c.id));
   r.depts.forEach((d) => { depts.set(d.code, { ...d, region: r }); d.cards.forEach((c) => regCards.add(c.id)); });
 });
+// Titre de chaque carte (lien de l'app → titre), pour les liens « Cité dans » des fiches courtes.
+const cardTitle = new Map();
+main.chapters.forEach((c) => c.cards.forEach((x) => cardTitle.set(`accueil-${x.id}`, x.title)));
+regions.regions.forEach((r) => { r.cards.forEach((x) => cardTitle.set(`regions-${x.id}`, x.title)); r.depts.forEach((d) => d.cards.forEach((x) => cardTitle.set(`regions-${x.id}`, x.title))); });
 function checkLien(lien) {
   const k = lien.slice(lien.indexOf("-") + 1);
   if (lien.startsWith("accueil-")) return accueil.has(k);
@@ -182,6 +190,31 @@ const out = fiches.map((l, order) => {
       ...(cv.precision ? { precision: cv.precision } : {}), ...(cv.divergence ? { divergence: cv.divergence } : {}) };
   }
 
+  // Lot V7-suite (partie A) : ligne `dates` corrigée (2 sources) ou à deux valeurs
+  // (tools/sources/dates-v7-suite.mjs). Le texte doit être exactement le texte décidé ; les
+  // sources s'ajoutent à la fin de la liste (même URL = même numéro).
+  let datesSources = null;
+  const dc = datesV7s.corrections.find((x) => x.ou === `lieux:${l.id}`);
+  if (dc) {
+    const d = datesV7s.decisions.find((x) => x.id === dc.decision);
+    if (l.dates !== dc.apres) fail(l.id, `${dc.decision} : ligne dates différente du texte décidé`);
+    if (!d || !["corrigée", "deux valeurs"].includes(d.verdict) || d.preuves.length < 2) fail(l.id, `${dc.decision} : décision absente ou à moins de 2 sources`);
+    else {
+      let n = 0;
+      datesSources = d.preuves.map(([k, passage]) => {
+        if (!passage) fail(l.id, `${dc.decision} : source sans passage lu`);
+        const src = k === "wp" ? (w && w.url ? { label: `« ${w.title} », Wikipédia (fr)`, url: w.url } : null) : datesV7s.sources[k];
+        if (!src || !src.url) { fail(l.id, `${dc.decision} : source inconnue ${k}`); return null; }
+        const deja = Object.keys(sources).find((x) => sources[x].url === src.url);
+        if (deja) return deja;
+        const key = `d${++n}`;
+        sources[key] = { label: src.label, url: src.url };
+        return key;
+      }).filter(Boolean);
+      if (new Set(datesSources).size < 2) fail(l.id, `${dc.decision} : 2 sources distinctes exigées`);
+    }
+  }
+
   const batailles = l.batailles.map(([id, role]) => {
     const b = bat.battles.find((x) => x.id === id);
     if (!b) { fail(l.id, `bataille introuvable ${id}`); return null; }
@@ -216,7 +249,7 @@ const out = fiches.map((l, order) => {
   return {
     id: l.id, nom: l.nom, commune: l.commune, dept, region: { id: region.id, nom: region.name },
     ...(deptsLies.length ? { deptsLies } : {}),
-    epoque: l.epoque, type: l.type, dates: l.dates, ...(constr ? { construction: constr } : {}), resume: l.resume,
+    epoque: l.epoque, type: l.type, dates: l.dates, ...(datesSources ? { datesSources } : {}), ...(constr ? { construction: constr } : {}), resume: l.resume,
     photo, etapes, incertitudes: l.incertitudes, sources, bibliographie,
     regionsLien, batailles, personnages, liens, ordre: order,
     ...(l.lot ? { lot: l.lot } : {}), ...(l.frise ? { frise: { date: l.frise[0], affichage: l.frise[1] } } : {}),
@@ -235,6 +268,91 @@ out.forEach((l) => {
   delete c.titre;
 });
 
+// Lot V7-suite (partie B) : fiches courtes (tools/lieux/courtes-v7s.mjs). Pas de récit : nom,
+// construction (2 sources au moins), localisation, époque, photo, notice POP, cartes d'origine.
+const courtes = courtesV7s.map((l) => {
+  const f = (msg) => errors.push(`${l.id} (fiche courte) : ${msg}`);
+  if (ids.has(l.id)) f("identifiant déjà pris par une fiche complète ou une autre fiche courte");
+  ids.add(l.id);
+  if (!/^[a-z][a-z0-9-]*$/.test(l.id)) f("identifiant invalide");
+  if (!l.nom || !l.commune) f("nom ou commune absent");
+  if (!EPOQUES.includes(l.epoque)) f(`époque inconnue ${l.epoque}`);
+  if (!TYPES.some((t) => t.id === l.type)) f(`type inconnu ${l.type}`);
+  const d = depts.get(l.dept);
+  if (!d) { f(`département inconnu ${l.dept}`); return null; }
+  const dept = { code: d.code, nom: d.name }, region = d.region;
+  const regionsLien = `regions-dept-${dept.code}`;
+  if (!checkLien(regionsLien)) f(`lien Régions introuvable ${regionsLien}`);
+  if (!(l.cartes || []).length) f("aucune carte d'origine");
+  const cartes = (l.cartes || []).map((lien) => {
+    if (!checkLien(lien) || !cardTitle.has(lien)) f(`carte d'origine introuvable ${lien}`);
+    return { lien, titre: cardTitle.get(lien) || lien, onglet: lien.startsWith("accueil-") ? "Accueil" : "Régions" };
+  });
+  if (l.pop && !/^PA\d{8}$/.test(l.pop)) f(`notice POP mal formée ${l.pop}`);
+  const pop = l.pop ? { id: l.pop, url: `https://pop.culture.gouv.fr/notice/merimee/${l.pop}` } : null;
+
+  const ph = photos.find((x) => x.id === l.id);
+  if (!ph) f("absent de tools/lieux/photos.mjs");
+  const w = wiki[l.id] && wiki[l.id].url ? wiki[l.id] : credits[l.id] && credits[l.id].wiki;
+  const sources = {};
+  if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
+  else f("URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --lieux --wiki)");
+  const cv = l.construction || {};
+  if (!LIB_CONSTRUCTION[cv.categorie]) f(`catégorie inconnue ${cv.categorie}`);
+  if (!cv.valeur) f("valeur de construction absente");
+  if ((cv.sources || []).length < 2) f("construction appuyée sur moins de 2 sources");
+  let n = 0;
+  const cles = (cv.sources || []).map((s) => {
+    const src = s.wp ? sources.wp : { label: s.label, url: s.url };
+    if (!src || !src.url) { f("source sans URL"); return null; }
+    if (!s.passage) f(`source sans passage lu : ${src.label}`);
+    const deja = Object.keys(sources).find((k) => sources[k].url === src.url);
+    if (deja) return deja;
+    const k = `c${++n}`;
+    sources[k] = { label: src.label, url: src.url };
+    return k;
+  }).filter(Boolean);
+  if (new Set(cles).size < 2) f("construction : 2 sources distinctes exigées");
+  // La notice POP est toujours listée dans les sources (lien demandé par Tim).
+  if (pop && !Object.values(sources).some((s) => s.url === pop.url)) sources.pop = { label: `Notice Mérimée ${pop.id}, POP, ministère de la Culture`, url: pop.url };
+
+  const c = credits[l.id];
+  const local = `assets/images/lieux/lieu-${l.id}.webp`;
+  let photo;
+  if (c && fs.existsSync(path.join(root, local))) photo = { src: local, largeur: c.width, hauteur: c.height, statut: "local" };
+  else if (c && c.thumb) photo = { src: c.thumb, statut: "externe" };
+  else photo = { src: null, statut: "svg" };
+  const lg = legendes[l.id] || {};
+  if (c) Object.assign(photo, {
+    fichier: c.file, page: c.page,
+    auteur: lg.auteur || (c.author && !/^https?:|provided to Wikimedia|Unknown author/i.test(c.author) ? c.author : "Auteur inconnu"),
+    licence: c.license, licenceUrl: c.licenseUrl || null, date: lg.date || c.date || null,
+  });
+  photo.alt = lg.alt || null;
+  photo.titre = lg.titre || l.nom;
+  return {
+    id: l.id, nom: l.nom, commune: l.commune, dept, region: { id: region.id, nom: region.name },
+    epoque: l.epoque, type: l.type, courte: true,
+    construction: { categorie: cv.categorie, libelle: LIB_CONSTRUCTION[cv.categorie], valeur: cv.valeur, sources: cles,
+      ...(cv.precision ? { precision: cv.precision } : {}), ...(cv.divergence ? { divergence: cv.divergence } : {}) },
+    photo, sources, regionsLien, cartes, ...(pop ? { pop } : {}), lot: "V7-suite",
+  };
+}).filter(Boolean);
+courtes.forEach((l) => {
+  const c = l.photo;
+  if (c.statut === "svg") c.legende = `${c.titre} : schéma, aucune photo sous licence libre retenue`;
+  else {
+    const d = c.date && (String(c.date).match(/\b(1\d{3}|20\d\d)\b/) || [])[0];
+    c.legende = [c.titre, c.auteur, d].filter(Boolean).join(", ") + ` (${c.licence})`;
+  }
+  if (!c.alt) errors.push(`${l.id} : texte alternatif de la photo manquant (tools/lieux/legendes.mjs)`);
+  delete c.titre;
+});
+dejaV7s.filter((id) => !out.some((l) => l.id === id)).forEach((id) => errors.push(`${id} : noté comme fiche complète existante (courtes-v7s.mjs, deja) mais introuvable`));
+reportesV7s.forEach((r) => r.cartes.forEach((lien) => { if (!checkLien(lien)) errors.push(`${r.nom} (V7-ter) : carte introuvable ${lien}`); }));
+datesV7s.corrections.filter((c) => !out.some((l) => c.ou === `lieux:${l.id}`)).forEach((c) => errors.push(`${c.ou} : correction V7-suite sans fiche`));
+const tous = [...out, ...courtes];
+
 Object.keys(construction).filter((id) => !out.some((l) => l.id === id)).forEach((id) => errors.push(`${id} : entrée V7 sans lieu (tools/sources/construction-v7.mjs)`));
 if (out.length !== VOLUME) errors.push(`volume : ${out.length} fiches (${VOLUME} attendues)`);
 const regionsCouvertes = new Set(out.map((l) => l.region.id));
@@ -251,11 +369,12 @@ const data = {
   version: 1,
   types: TYPES,
   lieux: out,
+  courtes,
 };
 fs.writeFileSync(path.join(root, "data/lieux.json"), JSON.stringify(data, null, 1) + "\n");
 
 // Section Lieux de SOURCES.md
-const st = out.reduce((m, l) => { m[l.photo.statut] = (m[l.photo.statut] || 0) + 1; return m; }, {});
+const st = tous.reduce((m, l) => { m[l.photo.statut] = (m[l.photo.statut] || 0) + 1; return m; }, {});
 const esc = (s) => String(s || "").replace(/\|/g, "\\|");
 const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   "Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu, ou depuis le lot V3.1b-suite la source institutionnelle qui couvre toute la fiche. Les références de fin de fiche (ouvrages, mentions UNESCO sans lien) sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.", "",
@@ -264,18 +383,19 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   "### Crédits photographiques / Lieux", "",
   "| Lieu | Photo (fichier Commons) | Auteur | Date | Licence | Fichier |",
   "|---|---|---|---|---|---|",
-  ...out.map((l) => {
+  ...tous.map((l) => {
     const c = l.photo;
     if (c.statut === "svg") return `| ${esc(l.nom)} | Schéma SVG, aucune photo libre retenue | — | — | — | — |`;
     return `| ${esc(l.nom)} | [${esc(c.fichier)}](${c.page}) | ${esc(c.auteur)} | ${esc(c.date || "—")} | ${c.licenceUrl ? `[${esc(c.licence)}](${c.licenceUrl})` : esc(c.licence)} | ${c.statut === "local" ? "`" + c.src + "`" : "⚠️ À VÉRIFIER : URL externe"} |`;
   }),
   "", "#### Photos alternatives (autre image que celle de l'article Wikipédia)", "",
-  ...photos.filter((x) => x.raison).map((x) => `- **${out.find((l) => l.id === x.id).nom}** : ${x.raison}`),
+  ...photos.filter((x) => x.raison).map((x) => `- **${tous.find((l) => l.id === x.id).nom}** : ${x.raison}`),
   "", "### Sources des fiches", "",
   ...out.map((l) => `- **${l.nom}** : ${Object.values(l.sources).map((s) => (s.url ? `[${s.label}](${s.url})` : s.label)).join(" ; ")}${l.sources.wp && !l.lot ? " — *Wikipédia : source secondaire, aucune source académique accessible trouvée*" : ""}${l.bibliographie.length ? `<br>*Pour aller plus loin (bibliographie indicative, non consultée)* : ${l.bibliographie.join(" ; ")}` : ""}`),
   ...bilanV31bs(),
   ...bilanV5(),
   ...bilanV7(),
+  ...bilanV7s(),
   "<!-- lieux:end -->"];
 function bilanV7() {
   const lien = (l, k) => { const s = l.sources[k]; return `[${s.label}](${s.url})`; };
@@ -286,6 +406,23 @@ function bilanV7() {
     `| Bâtiment / édifice (Construction) | ${nb("batiment")} |`, `| Site naturel ou archéologique (Période) | ${nb("site")} |`, `| Lieu de mémoire contemporain (Inauguration) | ${nb("contemporain")} |`, "",
     "| Lieu | Catégorie | Valeur affichée | Divergence | Sources |", "|---|---|---|---|---|",
     ...out.map((l) => { const c = l.construction; return `| ${esc(l.nom)} | ${c.libelle} | ${esc(c.valeur)}${c.precision ? ` (${esc(c.precision)})` : ""} | ${c.divergence ? esc(c.divergence) : "—"} | ${c.sources.map((k) => lien(l, k)).join(" ; ")} |`; })];
+}
+function bilanV7s() {
+  const lien = (l, k) => { const s = l.sources[k]; return `[${s.label}](${s.url})`; };
+  const ref = (l, k) => (datesV7s.sources[k] ? `[${datesV7s.sources[k].label}](${datesV7s.sources[k].url})` : lien(l, k));
+  return ["", "### Bilan du lot V7-suite (dates corrigées et fiches courtes, 16/12/2026)", "",
+    "**A. Lignes de dates des fiches.** Règle de Tim : une date n'est corrigée que si 2 sources indépendantes confirment la nouvelle valeur ; sinon les deux valeurs sont affichées, chacune avec sa source. Le Panthéon affiche les deux valeurs à la demande de Tim. Passages lus et décisions : `tools/sources/dates-v7-suite.mjs` ; les sources s'ajoutent à la liste de la fiche et leurs numéros s'affichent après la ligne.", "",
+    "| Lieu | Avant | Après | Décision | Sources |", "|---|---|---|---|---|",
+    ...datesV7s.corrections.map((c) => {
+      const l = out.find((x) => c.ou === `lieux:${x.id}`);
+      const d = datesV7s.decisions.find((x) => x.id === c.decision);
+      return `| ${esc(l.nom)} | ${esc(c.avant)} | ${esc(c.apres)} | ${d.verdict === "corrigée" ? "corrigée (2 sources)" : "deux valeurs affichées"} | ${(l.datesSources || []).map((k) => lien(l, k)).join(" ; ")} |`;
+    }), "",
+    `**B. Fiches courtes (${courtes.length}).** Bâtiments cités dans une carte de l'Accueil ou des Régions, sans fiche complète. Chaque fiche donne le nom, la construction (2 sources au moins, valeur commune aux sources, détail d'une seule source attribué, divergence affichée avec chaque valeur), la commune, le département et la région, l'époque, la photo (Wikimedia Commons), la notice POP quand elle existe et la carte d'origine. Pas de récit en étapes ni d'écoute continue. Données : \`tools/lieux/courtes-v7s.mjs\`.`, "",
+    "| Fiche courte | Commune | Construction | Divergence ou précision | Carte d'origine | Sources |", "|---|---|---|---|---|---|",
+    ...courtes.map((l) => { const c = l.construction; return `| ${esc(l.nom)} | ${esc(l.commune)} (${l.dept.code}) | ${esc(c.valeur)} | ${esc(c.divergence ? "⚖️ " + c.divergence : c.precision || "—")} | ${l.cartes.map((x) => `${x.onglet} : « ${esc(x.titre)} »`).join(" ; ")} | ${Object.keys(l.sources).map((k) => lien(l, k)).join(" ; ")} |`; }), "",
+    `**Déjà des fiches complètes** (pas de fiche courte en double) : ${dejaV7s.map((id) => out.find((l) => l.id === id).nom).join(", ")}.`, "",
+    `**Reportés au lot V7-ter** (${reportesV7s.length}, limite de 20 fiches retenue pour ce lot) : ${reportesV7s.map((r) => `${r.nom} (${r.cartes.join(", ")})`).join(" ; ")}.`];
 }
 function bilanV5() {
   const v5 = out.filter((l) => l.lot);
@@ -321,7 +458,7 @@ fs.writeFileSync(sp, src);
 // Service worker : photos locales dans ASSETS, photos externes dans EXTERNAL.
 const swp = path.join(root, "sw.js");
 let sw = fs.readFileSync(swp, "utf8");
-const list = (s, ind) => out.filter((l) => l.photo.statut === s).map((l) => `${ind}"${l.photo.src}",`).join("\n");
+const list = (s, ind) => tous.filter((l) => l.photo.statut === s).map((l) => `${ind}"${l.photo.src}",`).join("\n");
 sw = sw.replace(/( *)\/\/ lieux:start[^\n]*\n[\s\S]*?( *)\/\/ lieux:end/, (m, a, b2) => `${a}// lieux:start (généré par tools/build-lieux.mjs)\n${list("local", a)}${list("local", a) ? "\n" : ""}${b2}// lieux:end`);
 sw = sw.replace(/( *)\/\/ externes-lieux:start\n[\s\S]*?( *)\/\/ externes-lieux:end/, (m, a, b2) => `${a}// externes-lieux:start\n${list("externe", a)}${list("externe", a) ? "\n" : ""}${b2}// externes-lieux:end`);
 fs.writeFileSync(swp, sw);
@@ -329,9 +466,9 @@ fs.writeFileSync(swp, sw);
 // Accueil : nombre affiché sur la tuile « Explorer » (id explore-lieux-sub), calculé depuis les données.
 const ip = path.join(root, "index.html");
 const html = fs.readFileSync(ip, "utf8");
-const html2 = html.replace(/(<small id="explore-lieux-sub">)\d+ lieux/, `$1${out.length} lieux`);
-if (html2 === html && !html.includes(`<small id="explore-lieux-sub">${out.length} lieux`)) { console.error("index.html : tuile explore-lieux-sub introuvable"); process.exit(1); }
+const html2 = html.replace(/(<small id="explore-lieux-sub">)\d+ lieux/, `$1${tous.length} lieux`);
+if (html2 === html && !html.includes(`<small id="explore-lieux-sub">${tous.length} lieux`)) { console.error("index.html : tuile explore-lieux-sub introuvable"); process.exit(1); }
 fs.writeFileSync(ip, html2);
 
 const nEp = out.reduce((m, l) => { m[l.epoque] = (m[l.epoque] || 0) + 1; return m; }, {});
-console.log(`${out.length} lieux · photos ${JSON.stringify(st)} · époques ${JSON.stringify(nEp)} · ${regionsCouvertes.size} régions`);
+console.log(`${out.length} lieux + ${courtes.length} fiches courtes · photos ${JSON.stringify(st)} · époques ${JSON.stringify(nEp)} · ${regionsCouvertes.size} régions`);

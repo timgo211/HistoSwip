@@ -232,7 +232,7 @@ export default [
     dept: "28",
     epoque: "moyen-age",
     type: "medieval",
-    dates: "1194 – vers 1220, consacrée en 1260",
+    dates: "1194 – vers 1225, consacrée en 1260",
     resume: "Reconstruite en quelques décennies après l'incendie de 1194, la cathédrale Notre-Dame de Chartres a conservé l'essentiel de ses vitraux du XIIIe siècle. C'est un sommet de l'art gothique.",
     etapes: [
       ["Le voile de la Vierge", "Chartres est un grand sanctuaire marial. Selon la tradition, Charles le Chauve offre en 876 à la cathédrale le voile de la Vierge, relique qui attire les pèlerins.", ["wp"]],
@@ -367,7 +367,7 @@ export default [
     dept: "2A",
     epoque: "moyen-age",
     type: "medieval",
-    dates: "Génoise à partir de 1195, française depuis 1768",
+    dates: "Génoise à partir de 1187 (Wikipédia) ou de 1195 (CNES), française depuis 1768",
     resume: "Perchée sur des falaises de calcaire face à la Sardaigne, la citadelle de Bonifacio fut pendant près de six siècles une place forte génoise. Elle ne devient française qu'avec la Corse, en 1768.",
     etapes: [
       ["Un promontoire convoité", "Selon la tradition, la ville doit son nom à Boniface, marquis de Toscane, qui y aurait élevé un château vers 830 pour lutter contre les Sarrasins. Le promontoire commande le détroit entre la Corse et la Sardaigne.", ["wp"]],
