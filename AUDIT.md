@@ -1119,3 +1119,40 @@ La ligne de dates sous le nom (champ `dates`, antérieur au lot) n'a pas été t
 - `tools/verif-textes.mjs` : 0 texte modifié ; 131 textes ajoutés au champ `construction`, dans les 34 fiches (comptés à part).
 - Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0,0004.
 - Captures avant/après (Versailles, Chambord, Chartres, Tour Eiffel ; clair et sombre) : dossier `v7` des fichiers du projet. Notre-Dame de Paris, citée dans la demande, n'est pas un des 34 Lieux : la cathédrale Notre-Dame de Chartres la remplace.
+
+## V7-suite — Lieux : dates corrigées et fiches courtes (16/12/2026, cache v43)
+
+Demandé par Tim après validation de la V7 : (A) régler les 6 écarts entre la ligne de dates des fiches et les sources V7 (corriger seulement si 2 sources indépendantes confirment, sinon afficher les deux valeurs ; Panthéon : deux valeurs sans trancher) ; (B) ajouter des fiches courtes pour les bâtiments cités dans les cartes de l'Accueil et des Régions, avec la possibilité de se limiter à 20 et de signaler le reste.
+
+### A. Lignes de dates
+
+| Lieu | Avant | Après | Décision | Sources |
+|---|---|---|---|---|
+| Cathédrale de Chartres | 1194 – vers 1220, consacrée en 1260 | 1194 – vers 1225, consacrée en 1260 | corrigée | Wikipédia (« 1194-1225 ») ; Larousse (« entre 1194 et 1225 ») |
+| Vaux-le-Vicomte | 1658 – 1661 | 1656 – 1661 | corrigée | Wikipédia (infobox 1656-1661) ; Universalis (château 1656-1660, décors 1658-1661) |
+| Opéra Garnier | 1861 – 1875 | 1862 – 1875 | corrigée | Wikipédia (première pierre le 5 mai 1862) ; POP PA00089004 (1862 ; 1875) |
+| Mémorial de la Shoah | 1956, devenu Mémorial de la Shoah en 2005 | 30 octobre 1956, devenu Mémorial de la Shoah en 2005 | corrigée | Mémorial de la Shoah (« On October 30, 1956 ») ; EHNE, Annette Wieviorka (« October 30, 1956 ») |
+| Citadelle de Bonifacio | Génoise à partir de 1195, française depuis 1768 | Génoise à partir de 1187 (Wikipédia) ou de 1195 (CNES), française depuis 1768 | deux valeurs | Wikipédia, article de la citadelle (Génois en 1187, Pisans en 1195) ; CNES Géoimage (période génoise « à partir de 1195 ») |
+| Panthéon | 1758 – 1790, Panthéon depuis 1791 | Chantier ouvert en 1757 (Wikipédia) ou première pierre en 1764 (Fondation Napoléon) ; achevé en 1789-1790, Panthéon depuis 1791 | deux valeurs (demande de Tim) | Wikipédia (1757, 1764, 1790) ; Fondation Napoléon (1764-1789) |
+
+- **Bonifacio** : la formulation proposée par Tim (« Génois en 1187, Pisans en 1195 ») ne repose que sur Wikipédia ; le CNES fait commencer la période génoise en 1195. Faute de 2e source pour 1187, la ligne affiche les deux valeurs.
+- **Mémorial de la Shoah** : l'article Wikipédia parle d'une inauguration en 1957 ; le Mémorial et l'EHNE donnent le 30 octobre 1956 (2 sources), retenu.
+- Les sources de chaque ligne modifiée s'ajoutent à la liste de la fiche et leurs numéros s'affichent après la ligne. Décisions et passages : `tools/sources/dates-v7-suite.mjs`. `tools/build-lieux.mjs` exige le texte décidé ; `tools/verif-textes.mjs` n'accepte que ces 6 modifications.
+
+### B. Fiches courtes
+
+- **20 fiches** retenues (option de Tim) : Notre-Dame de Paris, château d'Amboise, palais des papes, théâtre antique d'Orange, cathédrales d'Amiens et de Bourges, basilique de Saint-Denis, châteaux de Blois, de Chantilly, de Rambouillet et de Montségur, abbayes de Fontevraud, de Moissac et aux Hommes, citadelle de Besançon, viaduc de Garabit, pont Valentré, Parlement de Bretagne, palais des ducs et des états de Bourgogne, Mémorial de l'abolition de l'esclavage (Nantes).
+- Critère : les monuments les plus connus de la liste, avec une notice POP ou une page officielle datée. Ils couvrent 10 régions et 5 époques (Antiquité, Moyen Âge, Ancien Régime, XIXe, XXe) ; aucun dans le Grand Est, la Nouvelle-Aquitaine ni en Corse (les bâtiments corses de la liste, à Bastia, sont reportés).
+- **8 bâtiments de la liste ont déjà une fiche complète** (Cluny, Vézelay, Chartres, Chambord, Tour Eiffel, Versailles, Mont-Saint-Michel, Carcassonne) : pas de fiche courte en double.
+- **12 reportés au lot V7-ter** (MANQUES.md, A22) : monastère royal de Brou, abbaye d'Aurillac, Cité de la gastronomie de Dijon, abbaye de Tournus, château de Valençay, citadelle et palais des Gouverneurs de Bastia, abbayes de Clairvaux, de Saint-Maur-des-Fossés (démolie), de Royaumont et de Gellone, Mémorial de Cayenne.
+- Chaque date : Wikipédia (API) et la notice Mérimée (POP) pour 17 fiches ; France.fr (Orange), Tourisme Occitanie (pont Valentré, où POP ne donne que le XVIe siècle, écarté) et Nantes Métropole (mémorial) pour les 3 autres. 6 divergences affichées (Amboise, Amiens, Blois, Fontevraud, Garabit, pont Valentré) ; aucune date introuvable.
+- Photos : 20 fichiers Wikimedia Commons sous licence libre (CC BY, CC BY-SA, CC0), WEBP 400 px ≤ 40 Ko. Abbaye aux Hommes : la photo montre les bâtiments conventuels (hôtel de ville de Caen) et l'abbatiale ; Moissac : le cloître.
+- Écarts relevés sans correction (les cartes ne sont pas modifiées) : la carte du théâtre d'Orange date l'édifice du « Ier siècle av. J.-C. », France.fr du « Ier siècle de notre ère » (Auguste règne de 27 av. J.-C. à 14 apr. J.-C.) ; la carte du viaduc de Garabit donne une mise en service en 1888 comme Wikipédia, POP dit 1889.
+
+### Vérifications
+
+- 15 suites vertes. `tests/lieux.js` : 111 contrôles (24 nouveaux : 6 lignes de dates et leurs 2 sources, 20 fiches courtes sans récit ni doublon, construction sur 2 sources, localisation, carte d'origine, notice POP, photos libres, bilan SOURCES, grille de 54 vignettes et badge « Fiche courte », renvois de la ligne de dates du Panthéon, fiche courte du viaduc de Garabit : pas de récit ni d'écoute continue, audio court, « Cité dans » vers la carte d'origine et retour, fiche complète qui retrouve son écoute).
+- axe-core : 0 violation sérieuse ou critique sur **76 écrans** × 2 thèmes (6 ajoutés : Panthéon, Bonifacio, Notre-Dame de Paris, palais des papes, viaduc de Garabit, Mémorial de l'abolition de l'esclavage). Les renvois de la ligne de dates, sur le fond coloré de l'époque, sont en texte plein et soulignés (contraste et lien distinct du texte).
+- `tools/verif-textes.mjs` : 6 lignes de dates modifiées, toutes tracées (`dates-v7-suite.mjs`) ; 20 fiches courtes comptées comme ajouts ; aucun autre texte modifié.
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0,0004 au plus.
+- Captures : avant/après des 6 fiches modifiées, 4 fiches courtes en entier et la grille, en clair et en sombre (dossier `v7-suite` des fichiers du projet).
