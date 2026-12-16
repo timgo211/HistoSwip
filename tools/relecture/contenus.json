@@ -1,6 +1,6 @@
 {
  "_comment": "Généré par tools/audit-contenu.mjs : ne pas modifier à la main.",
- "genere": "2026-12-15",
+ "genere": "2026-12-16",
  "total": 1493,
  "parOnglet": {
   "Accueil": 128,
@@ -9,7 +9,7 @@
   "Personnages": 190,
   "Lieux": 170
  },
- "avecPassage": 79,
+ "avecPassage": 88,
  "contenus": [
   {
    "id": "pre-1",
@@ -4041,7 +4041,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée) ; FranceArchives cite Rhône-et-Loire (« la Loire issue du département Rhône-et-Loire ») sans les dates 1790-1793"
   },
   {
    "id": "d69-2",
@@ -4059,7 +4059,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée) ; partition et 19 novembre 1793 absents de FranceArchives"
   },
   {
    "id": "d69-3",
@@ -4077,7 +4077,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée)"
   },
   {
    "id": "d69-4",
@@ -4088,13 +4088,13 @@
    "texte": "En 1852, Napoléon III proclame le rattachement de Vénissieux, Bron, Vaulx-en-Velin et Villeurbanne au Rhône.",
    "sources": [
     {
-     "cle": "h69",
-     "label": "« Histoire du Rhône », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Histoire_du_Rh%C3%B4ne"
+     "cle": "v31d-d69-4",
+     "label": "Page « Histoire » du journal municipal de Bron (avril 2023), Ville de Bron",
+     "url": "https://www.ville-bron.fr/sites/default/files/2023-04/BJR-AVRIL-2023_page-histoire-web.pdf"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« le 24 mars 1852, Bron change à nouveau de mains » ; « La décision, cette fois, fut prise par l'empereur Napoléon III » ; « il détacha Villeurbanne, Vaulx-en-Velin, Vénissieux et Bron du département de l'Isère » pour les « rattacher au département du Rhône »",
    "note": ""
   },
   {
@@ -4113,7 +4113,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : proposition de loi du Sénat (5 avril 1966) : scénarios de 6 communes de l'Ain et 5, 28 ou 134 de l'Isère, pas le rattachement de 1967 ni 23 communes"
   },
   {
    "id": "d69-6",
@@ -4131,7 +4131,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : journal municipal de Bron, FranceArchives « Les départements », proposition de loi du Sénat de 1966 ; aucune page d'histoire des Archives du Rhône trouvée)"
   },
   {
    "id": "d73-1",
@@ -4545,7 +4545,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires)"
   },
   {
    "id": "d21-8",
@@ -4581,7 +4581,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires)"
   },
   {
    "id": "d21-9",
@@ -4599,7 +4599,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Dijon : « tour dite \"de Bar\" » ; René d'Anjou et 1435 absents"
   },
   {
    "id": "d21-11",
@@ -4617,7 +4617,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Dijon et notices Mérimée : tour Philippe le Bon et 1460 absents"
   },
   {
    "id": "d21-12",
@@ -4635,7 +4635,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires)"
   },
   {
    "id": "d21-1",
@@ -4653,7 +4653,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires) ; Larousse Côte-d'Or : 1584 et la « côte » sur les cartes absents"
   },
   {
    "id": "d21-2",
@@ -4664,13 +4664,13 @@
    "texte": "Quelle ville est la préfecture de la Côte-d'Or ?\nA. Beaune\nB. Dijon (bonne réponse)\nC. Montbard\nD. Semur-en-Auxois\nExplication : La préfecture de la Côte-d'Or est Dijon.",
    "sources": [
     {
-     "cle": "d21",
-     "label": "« Côte-d'Or », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or"
+     "cle": "v31d-d21-2",
+     "label": "« Côte-d'Or (21) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/departement/C%C3%B4te-dOr_21/114845"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« Chef-lieu de département : Dijon » (chef-lieu de département = siège de la préfecture)",
    "note": ""
   },
   {
@@ -4689,7 +4689,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Dijon : « Le Logis du roi et les états de Bourgogne s'installèrent en 1674 dans l'ancien palais ducal » (carte : 1679) ; musée de 1787 absent"
   },
   {
    "id": "d21-3",
@@ -4707,7 +4707,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Côte-d'Or et Dijon, notices Mérimée IA21005257 et PA00112113, Banque des Territoires) ; Larousse Côte-d'Or : occupation de 1815-1818 absente"
   },
   {
    "id": "d21-14",
@@ -4725,7 +4725,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Dijon : le palais « abrite aujourd'hui le musée des Beaux-Arts et l'hôtel de ville » ; acquisition de 1831 absente"
   },
   {
    "id": "d21-4",
@@ -4743,7 +4743,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Côte-d'Or : Montbard chef-lieu d'arrondissement présent ; suppression de deux arrondissements le 10 septembre 1926 absente"
   },
   {
    "id": "d21-6",
@@ -4761,7 +4761,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Côte-d'Or : Liernais et zone euro absents ; aucune page de l'IGN trouvée par la recherche"
   },
   {
    "id": "d21-5",
@@ -4772,13 +4772,13 @@
    "texte": "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.",
    "sources": [
     {
-     "cle": "d21",
-     "label": "« Côte-d'Or », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/C%C3%B4te-d%27Or"
+     "cle": "v31d-d21-5",
+     "label": "« La Cité internationale de la gastronomie et du vin de Dijon ouvre le 6 mai 2022 », Banque des Territoires (Caisse des dépôts)",
+     "url": "https://www.banquedesterritoires.fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-ouvre-le-6-mai-2022"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« La Cité internationale de la gastronomie et du vin de Dijon (CIGV) ouvre ses portes le 6 mai 2022 »",
    "note": ""
   },
   {
@@ -6003,7 +6003,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page institutionnelle sur le siège de 1488 trouvée par la recherche (Wikipédia et Hérodote seulement)"
   },
   {
    "id": "d35-2",
@@ -6021,7 +6021,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page institutionnelle sur le siège de 1488 trouvée par la recherche"
   },
   {
    "id": "d35-3",
@@ -6039,7 +6039,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : office de tourisme : « guerre de course » jusqu'en 1815, Duguay-Trouin (Rio, 1711) et Surcouf présents ; autorisation de harceler les marines ennemies absente ; Inventaire : « cité corsaire » seulement"
   },
   {
    "id": "d35-4",
@@ -6057,7 +6057,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : office de tourisme : « Tombeau de François-René de Chateaubriand » et « Ilot du Grand Bé » listés séparément ; tombeau sur le Grand Bé, vœu et marée basse absents"
   },
   {
    "id": "d35-5",
@@ -6075,7 +6075,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Inventaire Bretagne : « La ville-close de Saint-Malo est presque entièrement détruite en 1944 », ville qui « brûle déjà depuis 4 jours » ; bombardements américains absents ; office de tourisme : « détruisent l'Intra-Muros à 80 % »"
   },
   {
    "id": "d35-6",
@@ -6093,7 +6093,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Inventaire Bretagne : « reconstruite à \"l'identique\" dans les années 1948-1960 » (carte : 1947-1960, treize ans)"
   },
   {
    "id": "d56-1",
@@ -6957,7 +6957,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Mairie d'Orléans, « Orléans au fil des siècles » (2022) : « En 848, le roi Charles le Chauve est élu puis sacré à Orléans » ; 6 juin et l'évêque Agius absents"
   },
   {
    "id": "d45-2",
@@ -6975,7 +6975,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Mairie d'Orléans : sacre de Robert le Pieux, fils d'Hugues Capet, en 987 ; 25 décembre absent"
   },
   {
    "id": "d45-3",
@@ -6993,7 +6993,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Mairie d'Orléans : sacre de Louis VI en 1108 ; 3 août et « dernier roi sacré à Orléans » absents"
   },
   {
    "id": "d45-4",
@@ -7011,7 +7011,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Mairie d'Orléans : Beaugency, 1152 et Aliénor absents"
   },
   {
    "id": "d45-5",
@@ -7029,7 +7029,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Mairie d'Orléans : 1306, Clément V et Philippe le Bel transforment les écoles en université ; bulle du 27 janvier absente ; université d'Orléans : « Founded in 1306 by Pope Clement V », sans bulle ni date"
   },
   {
    "id": "d45-6",
@@ -7047,7 +7047,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Mairie d'Orléans : Patay et Talbot absents"
   },
   {
    "id": "cor-1",
@@ -7263,7 +7263,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Fondation Napoléon : « transformée en musée national en 1967 » ; rattachement à Malmaison absent ; POP MDI051 : musée dépendant de Malmaison, 1967 absent"
   },
   {
    "id": "d2A-3",
@@ -7281,7 +7281,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Agence du tourisme de la Corse : « 189 marches » (carte : 187), légende du creusement en une nuit par les troupes du roi d'Aragon en 1420"
   },
   {
    "id": "d2A-4",
@@ -7299,7 +7299,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Agence du tourisme de la Corse : accès au « puits Saint-Barthélemy, puits d'eau douce » ; moines franciscains absents"
   },
   {
    "id": "d2A-5",
@@ -7317,7 +7317,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page institutionnelle sur Roger Grosjean et Filitosa lue (recherche non aboutie)"
   },
   {
    "id": "d2A-6",
@@ -7335,7 +7335,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page institutionnelle donnant 96 statues-menhirs et 14 menhirs-stèles trouvée"
   },
   {
    "id": "d2A-7",
@@ -7353,7 +7353,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : vie-publique.fr : « Création des deux départements de Corse-du-Sud et de Haute-Corse par la loi du 15 mai 1975 » ; collectivites-locales.gouv.fr : division le 15 mai 1975 ; FranceArchives : division « en 1976 » ; 1er janvier 1976 absent ; texte de la loi non trouvé sur Légifrance"
   },
   {
    "id": "d2B-1",
@@ -8451,7 +8451,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort)) ; Basse-Alsace absente"
   },
   {
    "id": "d67-2",
@@ -8469,7 +8469,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort))"
   },
   {
    "id": "d67-3",
@@ -8487,7 +8487,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort))"
   },
   {
    "id": "d67-4",
@@ -8505,7 +8505,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Archives d'Alsace (« Jalons historiques », sources sur l'annexion de fait), Digithèque MJP (traité de Francfort))"
   },
   {
    "id": "d67-5",
@@ -8523,7 +8523,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Digithèque MJP : texte du traité de Francfort (10 mai 1871) sans mention du Bas-Rhin ; Archives d'Alsace : « annexion par l'Allemagne en 1871 » sans le traité"
   },
   {
    "id": "d67-6",
@@ -8541,7 +8541,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Archives d'Alsace : « Annexion de fait (1940-1944) » comme titre de fonds seulement ; Moselle et Haut-Rhin absents"
   },
   {
    "id": "d67-7",
@@ -8559,7 +8559,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Digithèque MJP : article 18 du traité (ratification par l'Assemblée nationale) ; 18 mai 1871 et Versailles absents"
   },
   {
    "id": "d68-1",
@@ -9117,7 +9117,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Lille : Vauban, « reine des citadelles », « réduit Saint-Sauveur » ; fort Saint-Sauveur et zone inondable au sud-ouest absents ; parc de la Citadelle : système d'inondation sans orientation"
   },
   {
    "id": "d59-3",
@@ -9135,7 +9135,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Lille : le traité d'Utrecht rend la ville à Louis XIV ; « la région » et l'incorporation progressive absentes"
   },
   {
    "id": "d59-4",
@@ -9153,7 +9153,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Lille : 34 000 Autrichiens assiègent Lille du 26 septembre au 8 octobre 1792 ; « ont bien mérité de la patrie » absent"
   },
   {
    "id": "d59-5",
@@ -9171,7 +9171,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Lille : Lille remplace Douai comme chef-lieu en 1804 (carte : 1803)"
   },
   {
    "id": "d59-6",
@@ -9189,7 +9189,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Lille, parc de la Citadelle (Ville de Lille))"
   },
   {
    "id": "d60-1",
@@ -9765,7 +9765,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « histoire de Paris » : Clovis « fait de Paris sa capitale » ; 486, Syagrius et 508 absents ; Carnavalet : « sans doute après 508 » (résidence principale)"
   },
   {
    "id": "d75-2",
@@ -9783,7 +9783,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « histoire de Paris » et Carnavalet : 845 et 911 absents"
   },
   {
    "id": "d75-3",
@@ -9801,7 +9801,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « histoire de Paris » : Gozlin et la résistance aux Normands (885-886) ; réparation de la muraille gallo-romaine absente"
   },
   {
    "id": "d75-4",
@@ -9812,13 +9812,13 @@
    "texte": "Quel évêque entreprend la construction de Notre-Dame de Paris en 1163 ?\nA. Suger\nB. Maurice de Sully (bonne réponse)\nC. Fulbert\nD. Gozlin\nExplication : En 1163, l'évêque Maurice de Sully entreprend l'édification d'une cathédrale : Notre-Dame.",
    "sources": [
     {
-     "cle": "hParis",
-     "label": "« Histoire de Paris », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris"
+     "cle": "v31d-d75-4",
+     "label": "« Cathédrale Notre-Dame », notice Mérimée PA00086250, POP (ministère de la Culture)",
+     "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086250"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« Sa construction est due à l'évêque de Paris Maurice de Sully, qui pose la première pierre en 1163 » (le Larousse, « Maurice de Sully », met la date au conditionnel : V3.1c, idf-4)",
    "note": ""
   },
   {
@@ -9837,7 +9837,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « histoire de Paris » : Étienne Boileau, prévôt, codifie les règlements des métiers (Livre des métiers, 1268) ; « première ville d'Europe après Constantinople » se rapporte au XVe siècle"
   },
   {
    "id": "d75-6",
@@ -9855,7 +9855,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « histoire de Paris » et Carnavalet : peste de 1348 absente"
   },
   {
    "id": "d75-7",
@@ -9866,13 +9866,13 @@
    "texte": "Quel roi fixe officiellement sa résidence à Paris en 1528 ?\nA. Louis XII\nB. François Ier (bonne réponse)\nC. Henri II\nD. Charles IX\nExplication : En 1528, François Ier fixe officiellement sa résidence à Paris.",
    "sources": [
     {
-     "cle": "hParis",
-     "label": "« Histoire de Paris », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Paris"
+     "cle": "v31d-d75-7",
+     "label": "« Dossier Paris, du Moyen Âge à la Renaissance », musée Carnavalet – Histoire de Paris (Ville de Paris)",
+     "url": "https://www.carnavalet.paris.fr/sites/default/files/2023-03/paris_du_moyen_age_a_la_renaissance.pdf"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« FRANÇOIS IER FAIT DE PARIS LA CAPITALE OFFICIELLE DU ROYAUME » ; « la résidence ordinaire de la monarchie y est déclarée en mars 1528 (au Louvre) » (la même phrase poursuit sur les commissaires doublés par François Ier)",
    "note": ""
   },
   {
@@ -9891,7 +9891,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « histoire de Paris » : « entre 58 et 51 av. J.-C. » seulement ; Labienus et Camulogène absents"
   },
   {
    "id": "d77-1",
@@ -11511,7 +11511,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Seine-Maritime et FranceArchives : 4 mars 1790 absent"
   },
   {
    "id": "d76-2",
@@ -11529,7 +11529,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse : « Le département a porté jusqu'en 1955 le nom de Seine-Inférieure » ; FranceArchives : « 1955 : la Seine-Inférieure devient la Seine-Maritime » ; 18 janvier absent"
   },
   {
    "id": "d76-3",
@@ -11547,7 +11547,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Seine-Maritime : occupation britannique de 1815-1818 absente"
   },
   {
    "id": "d76-4",
@@ -11565,7 +11565,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Anciens Combattants Canada : attaque « le matin du 19 août 1942 », débarquements de flanc prévus « à l'aurore », troupes de la 2e Division d'infanterie canadienne entraînées à l'île de Wight ; débarquement de cette division à Dieppe implicite"
   },
   {
    "id": "d76-5",
@@ -11583,7 +11583,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Anciens Combattants Canada : nom de code Jubilee ; côte normande et « échec » absents (« un lourd tribut ») ; Défense nationale du Canada : idem"
   },
   {
    "id": "d76-6",
@@ -11594,13 +11594,13 @@
    "texte": "Quelle est la préfecture de la Seine-Maritime ?\nA. Le Havre\nB. Dieppe\nC. Rouen (bonne réponse)\nD. Fécamp\nExplication : La préfecture de la Seine-Maritime est Rouen.",
    "sources": [
     {
-     "cle": "d76",
-     "label": "« Seine-Maritime », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Seine-Maritime"
+     "cle": "v31d-d76-6",
+     "label": "« Seine-Maritime (76) », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/departement/Seine-Maritime/143808"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« Chef-lieu de département : Rouen » (chef-lieu de département = siège de la préfecture)",
    "note": ""
   },
   {
@@ -12357,7 +12357,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde))"
   },
   {
    "id": "d33-3",
@@ -12375,7 +12375,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse « Girondins » : « les Girondins succombent à l'assaut des sans-culottes parisiens le 2 juin 1793 » (carte : vaincus par les Montagnards)"
   },
   {
    "id": "d33-4",
@@ -12393,7 +12393,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde)) ; aucune page des Archives de la Gironde sur le Bec-d'Ambès trouvée"
   },
   {
    "id": "d33-5",
@@ -12411,7 +12411,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Girondins, retour d'expérience des incendies (préfecture de la Gironde))"
   },
   {
    "id": "d33-6",
@@ -12429,7 +12429,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : préfecture de la Gironde (RETEX, octobre 2022) : le 12 juillet 2022, « deux incendies » à Landiras et La Teste-de-Buch ; « de nombreux feux » absent"
   },
   {
    "id": "d40-1",
@@ -13797,7 +13797,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : 106 av. J.-C., Cépion et « or de Toulouse » absents"
   },
   {
    "id": "d31-8",
@@ -13815,7 +13815,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : Saturnin, premier évêque, « meurt en martyr à Toulouse vers l'an 250 » (carte : en 250)"
   },
   {
    "id": "d31-1",
@@ -13833,7 +13833,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole « Histoire de Toulouse » : 455 et Avitus absents"
   },
   {
    "id": "d31-2",
@@ -13851,7 +13851,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : 721 et Eudes absents"
   },
   {
    "id": "d31-3",
@@ -13887,7 +13887,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : Innocent III appelle en 1209 à la croisade contre les Albigeois ; meurtre de Pierre de Castelnau absent"
   },
   {
    "id": "d31-10",
@@ -13905,7 +13905,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : Simon de Montfort meurt à Toulouse en 1218 ; siège de 1211 absent"
   },
   {
    "id": "d31-11",
@@ -13923,7 +13923,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : l'Inquisition « œuvre à la lutte contre l'hérésie » ; Grégoire IX et 1233-1234 absents"
   },
   {
    "id": "d31-4",
@@ -13934,13 +13934,13 @@
    "texte": "Quand le domaine toulousain est-il intégré au domaine royal ?\nA. 1229\nB. 1249\nC. 1271 (bonne réponse)\nD. 1361\nExplication : En 1271, à la mort d'Alphonse de Poitiers et de Jeanne, le domaine toulousain est intégré au domaine royal.",
    "sources": [
     {
-     "cle": "hToulouse",
-     "label": "« Histoire de Toulouse », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Toulouse"
+     "cle": "v31d-d31-4",
+     "label": "« Histoire de Toulouse », Toulouse Métropole (Espace Patrimoine)",
+     "url": "https://metropole.toulouse.fr/sortir/patrimoine/explorer-2000-ans-dhistoire/histoire-de-toulouse"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "après le traité de Meaux (1229) et « la soumission du comté de Toulouse » : « En 1271, il est définitivement intégré au domaine royal après le décès sans héritier d'Alphonse de Poitiers, frère du roi, et de son épouse Jeanne de Toulouse »",
    "note": ""
   },
   {
@@ -13959,7 +13959,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : « En 1463, le grand incendie » détruit le cœur commerçant ; 22 mai et deux tiers de la cité absents"
   },
   {
    "id": "d31-6",
@@ -13977,7 +13977,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : bataillons de volontaires absents"
   },
   {
    "id": "d31-5",
@@ -13995,7 +13995,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : Val d'Aran absent"
   },
   {
    "id": "d31-13",
@@ -14013,7 +14013,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Toulouse Métropole : crue de 1875 absente"
   },
   {
    "id": "d32-8",
@@ -15615,7 +15615,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Nantes : Namnètes et « Condevicnum ou Condevincum » présents ; Ptolémée absent"
   },
   {
    "id": "d44-2",
@@ -15626,13 +15626,13 @@
    "texte": "Quel roi promulgue à Nantes, en 1598, l'édit qui porte le nom de la ville ?\nA. Henri III\nB. Henri IV (bonne réponse)\nC. Louis XIII\nD. Charles IX\nExplication : Après la reddition de la ville, Henri IV y promulgue l'édit de Nantes en 1598.",
    "sources": [
     {
-     "cle": "hNantes",
-     "label": "« Histoire de Nantes », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Nantes"
+     "cle": "v31d-d44-2",
+     "label": "« Nantes », Encyclopédie Larousse",
+     "url": "https://www.larousse.fr/encyclopedie/ville/wd/134719"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« À la fin de la guerre, le duc remet la ville à Henri IV, qui promulgue, le 13 avril 1598, le fameux édit accordant aux protestants la liberté de pratiquer leur religion »",
    "note": ""
   },
   {
@@ -15651,7 +15651,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Nantes, Nantes Métropole « Les incontournables du patrimoine »)"
   },
   {
    "id": "d44-4",
@@ -15669,7 +15669,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Nantes : Saint-Nazaire chef-lieu d'arrondissement ; transfert de 1868 absent"
   },
   {
    "id": "d44-5",
@@ -15687,7 +15687,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : Larousse Nantes et Nantes Métropole : vœu de 1972 absent"
   },
   {
    "id": "d44-6",
@@ -15705,7 +15705,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : aucune page locale lue ne traite ce fait (pages lues pour le département : Larousse Nantes, Nantes Métropole « Les incontournables du patrimoine »)"
   },
   {
    "id": "d49-1",
@@ -16652,13 +16652,13 @@
    "texte": "En 1720, la peste arrive à Marseille avec le Grand-Saint-Antoine, navire venu du Proche-Orient, puis gagne la Provence.",
    "sources": [
     {
-     "cle": "peste1720",
-     "label": "« Peste de Marseille (1720) », Wikipédia (fr)",
-     "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)"
+     "cle": "v31d-d13-1",
+     "label": "« La Provence malade de la peste : la grande épidémie de 1720 », FranceArchives (Archives de France)",
+     "url": "https://francearchives.gouv.fr/article/219900602"
     }
    ],
-   "statut": "Wikipédia seule",
-   "passage": "",
+   "statut": "couvert par une source académique (passage relevé)",
+   "passage": "« Le 25 mai 1720, arrive à Marseille, premier port du royaume, un navire en provenance du Levant, Le Grand-Saint-Antoine » ; « l'arrivée dans la rade du bateau infecté » ; « le terrible fléau de la peste va ravager la Provence et le Languedoc entre 1720 et 1722 »",
    "note": ""
   },
   {
@@ -16677,7 +16677,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : FranceArchives : 1 000 morts par jour au pic, « plus de 120 000 victimes » en 1722 ; 30 000-40 000 morts, 80 000-90 000 habitants et 90 000-120 000 en Provence absents"
   },
   {
    "id": "d13-3",
@@ -16695,7 +16695,7 @@
    ],
    "statut": "Wikipédia seule",
    "passage": "",
-   "note": ""
+   "note": "Restée sur Wikipédia : FranceArchives : « Mgr Belsunce, l'évêque de Marseille, parcourt inlassablement les rues encombrées de cadavres » ; secours aux malades absent (le dévouement concerne l'apothicaire Antoine Pomme)"
   },
   {
    "id": "d13-4",

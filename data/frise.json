@@ -2608,9 +2608,9 @@
    "contexte": "En 1720, la peste arrive à Marseille avec le Grand-Saint-Antoine, navire venu du Proche-Orient, puis gagne la Provence.",
    "source": {
     "fiche": "regions:d13-1",
-    "cle": "peste1720",
-    "label": "« Peste de Marseille (1720) », Wikipédia (fr)",
-    "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)"
+    "cle": "v31d-d13-1",
+    "label": "« La Provence malade de la peste : la grande épidémie de 1720 », FranceArchives (Archives de France)",
+    "url": "https://francearchives.gouv.fr/article/219900602"
    },
    "icone": "skull"
   },

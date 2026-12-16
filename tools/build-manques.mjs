@@ -12,6 +12,7 @@ const isWp = (u) => /^https:\/\/fr\.wikipedia\.org\//.test(u || "");
 const main = read("data/main.json"), bat = read("data/batailles.json"), frise = read("data/frise.json");
 const pers = read("data/personnages.json"), lieux = read("data/lieux.json"), reg = read("data/regions.json");
 const v31c = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31c.mjs")));
+const v31d = await import(pathToFileURL(path.join(root, "tools/sources/regions-v31d.mjs")));
 const v33 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33.mjs")));
 const v33s = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v33-suite.mjs")));
 const v43 = await import(pathToFileURL(path.join(root, "tools/sources/divergences-v43.mjs")));
@@ -31,17 +32,22 @@ const rc = reg.regions.flatMap((r) => [...r.cards, ...r.depts.flatMap((d) => d.c
 const rcWp = rc.filter((c) => isWp(reg.sources[c.source]?.url));
 const cibles = new Set(Object.values(v31c.cibles).flat());
 const rcCibWp = rcWp.filter((c) => cibles.has(c.id)).length;
+// Lot V3.1d-pilote : cartes Wikipédia (avant le lot) des 13 départements pilotes.
+const pilotes = new Set(Object.keys(v31d.remplacees).concat(Object.keys(v31d.conservees)));
+const rcPilWp = rcWp.filter((c) => pilotes.has(c.id)).length;
+const rcPilSeulWp = rcWp.filter((c) => pilotes.has(c.id) && !cibles.has(c.id)).length; // hors cartes déjà ciblées en V3.1c
 
 // V4.3 : MANQUES.md ne garde que ce qui n'a pas pu être traité, avec la colonne « Traitement tenté ».
 const T = "Recherche de sources carte par carte (lots V3.1, V3.1b, V3.1b-suite, V3.1c) : aucune source académique accessible ne couvre tous les faits ; liste exacte dans tools/relecture/contenus.csv.";
 const rows = [
   ["W1", `Accueil : ${accWp} cartes sur ${acc.length} sourcées par Wikipédia seule (raison pour chacune : SOURCES.md, bilan V3.1).`, "Accueil", "moyenne", "hors de portée", T],
   ["W2", `Batailles : ${stepsWp} étapes sur ${steps.length} (${bat.battles.length} batailles) sourcées par Wikipédia seule (SOURCES.md, bilan V3.1).`, "Batailles", "moyenne", "hors de portée", T],
-  ["W3", `Frise : ${evWp} événements sur ${ev.length} reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche.`, "Frise", "basse", "hors de portée", "Suit W1, W2, W4 à W7 : aucun traitement propre à la Frise."],
+  ["W3", `Frise : ${evWp} événements sur ${ev.length} reprennent une source Wikipédia ; ils suivent automatiquement la source de leur carte ou fiche.`, "Frise", "basse", "hors de portée", "Suit W1, W2, W4 à W8 : aucun traitement propre à la Frise."],
   ["W4", `Personnages : ${pWp} fiches sur ${P0.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b).${lotNote(pLot)}`, "Personnages", "moyenne", "hors de portée", T],
   ["W5", `Lieux de mémoire : ${lWp} fiches sur ${L0.length} restées sur Wikipédia (SOURCES.md, bilan V3.1b-suite).${lotNote(lLot)}`, "Lieux", "moyenne", "hors de portée", T + " V4.3 : 11 fiches comparées de nouveau pour les divergences, Lascaux comparée à la page de la DRAC (S5)."],
   ["W6", `Régions, cartes ciblées par la V3.1c : ${rcCibWp} sur ${cibles.size} restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1c »).`, "Régions", "moyenne", "hors de portée", T],
-  ["W7", `Régions, cartes non analysées : ${rcWp.length - rcCibWp} sur ${rc.length} restées sur Wikipédia (voir A5).`, "Régions", "moyenne", "hors de portée", "Jamais analysées : voir A5 (V3.1d)."],
+  ["W7", `Régions, cartes non analysées : ${rcWp.length - rcCibWp - rcPilSeulWp} sur ${rc.length} restées sur Wikipédia (voir A5).`, "Régions", "moyenne", "hors de portée", "Jamais analysées carte par carte : le pilote V3.1d (W8) n'a couvert que 9,7 % des cartes testées, sous le seuil de 10 % ; extension abandonnée (section 7)."],
+  ["W8", `Régions, pilote V3.1d (13 départements) : ${rcPilWp} cartes sur ${pilotes.size} restées sur Wikipédia (SOURCES.md, « Bilan du lot V3.1d-pilote »).`, "Régions", "basse", "hors de portée", "V3.1d-pilote, 16/12/2026 : sites de villes, POP / Mérimée, archives, sites institutionnels et Larousse lus département par département ; ce qui manque pour chaque carte est dans tools/sources/regions-v31d.mjs."],
 ];
 const table = ["| Id | Description | Onglet(s) | Priorité | Statut | Traitement tenté |", "|---|---|---|---|---|---|", ...rows.map((r) => `| ${r.join(" | ")} |`)];
 

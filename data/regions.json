@@ -1176,6 +1176,42 @@
    "label": "« édit de Nantes », Encyclopédie Larousse",
    "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9dit_de_Nantes/134720"
   },
+  "v31d-d13-1": {
+   "label": "« La Provence malade de la peste : la grande épidémie de 1720 », FranceArchives (Archives de France)",
+   "url": "https://francearchives.gouv.fr/article/219900602"
+  },
+  "v31d-d21-2": {
+   "label": "« Côte-d'Or (21) », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/departement/C%C3%B4te-dOr_21/114845"
+  },
+  "v31d-d21-5": {
+   "label": "« La Cité internationale de la gastronomie et du vin de Dijon ouvre le 6 mai 2022 », Banque des Territoires (Caisse des dépôts)",
+   "url": "https://www.banquedesterritoires.fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-ouvre-le-6-mai-2022"
+  },
+  "v31d-d31-4": {
+   "label": "« Histoire de Toulouse », Toulouse Métropole (Espace Patrimoine)",
+   "url": "https://metropole.toulouse.fr/sortir/patrimoine/explorer-2000-ans-dhistoire/histoire-de-toulouse"
+  },
+  "v31d-d44-2": {
+   "label": "« Nantes », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/ville/wd/134719"
+  },
+  "v31d-d69-4": {
+   "label": "Page « Histoire » du journal municipal de Bron (avril 2023), Ville de Bron",
+   "url": "https://www.ville-bron.fr/sites/default/files/2023-04/BJR-AVRIL-2023_page-histoire-web.pdf"
+  },
+  "v31d-d75-4": {
+   "label": "« Cathédrale Notre-Dame », notice Mérimée PA00086250, POP (ministère de la Culture)",
+   "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086250"
+  },
+  "v31d-d75-7": {
+   "label": "« Dossier Paris, du Moyen Âge à la Renaissance », musée Carnavalet – Histoire de Paris (Ville de Paris)",
+   "url": "https://www.carnavalet.paris.fr/sites/default/files/2023-03/paris_du_moyen_age_a_la_renaissance.pdf"
+  },
+  "v31d-d76-6": {
+   "label": "« Seine-Maritime (76) », Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/departement/Seine-Maritime/143808"
+  },
   "v33-pop-capitole": {
    "label": "Notice IA31133207, « Hôtel de ville appelé Capitole », Inventaire général (POP, ministère de la Culture)",
    "url": "https://pop.culture.gouv.fr/notice/merimee/IA31133207"
@@ -2574,7 +2610,7 @@
        "date": "1852",
        "title": "Villeurbanne rejoint le Rhône",
        "text": "En 1852, Napoléon III proclame le rattachement de Vénissieux, Bron, Vaulx-en-Velin et Villeurbanne au Rhône.",
-       "source": "h69"
+       "source": "v31d-d69-4"
       },
       {
        "type": "quiz",
@@ -2993,7 +3029,7 @@
        ],
        "answer": 1,
        "explanation": "La préfecture de la Côte-d'Or est Dijon.",
-       "source": "d21"
+       "source": "v31d-d21-2"
       },
       {
        "type": "recit",
@@ -3065,7 +3101,7 @@
        "date": "Mai 2022",
        "title": "La Cité de la gastronomie",
        "text": "Depuis mai 2022, Dijon accueille la Cité internationale de la gastronomie et du vin.",
-       "source": "d21"
+       "source": "v31d-d21-5"
       }
      ]
     },
@@ -6725,7 +6761,7 @@
        ],
        "answer": 1,
        "explanation": "En 1163, l'évêque Maurice de Sully entreprend l'édification d'une cathédrale : Notre-Dame.",
-       "source": "hParis"
+       "source": "v31d-d75-4"
       },
       {
        "type": "recit",
@@ -6764,7 +6800,7 @@
        ],
        "answer": 1,
        "explanation": "En 1528, François Ier fixe officiellement sa résidence à Paris.",
-       "source": "hParis"
+       "source": "v31d-d75-7"
       },
       {
        "type": "recit",
@@ -8011,7 +8047,7 @@
        ],
        "answer": 2,
        "explanation": "La préfecture de la Seine-Maritime est Rouen.",
-       "source": "d76"
+       "source": "v31d-d76-6"
       }
      ]
     }
@@ -9701,7 +9737,7 @@
        ],
        "answer": 2,
        "explanation": "En 1271, à la mort d'Alphonse de Poitiers et de Jeanne, le domaine toulousain est intégré au domaine royal.",
-       "source": "hToulouse"
+       "source": "v31d-d31-4"
       },
       {
        "type": "recit",
@@ -10906,7 +10942,7 @@
        ],
        "answer": 1,
        "explanation": "Après la reddition de la ville, Henri IV y promulgue l'édit de Nantes en 1598.",
-       "source": "hNantes"
+       "source": "v31d-d44-2"
       },
       {
        "type": "recit",
@@ -11652,7 +11688,7 @@
        "date": "1720",
        "title": "La peste de Marseille",
        "text": "En 1720, la peste arrive à Marseille avec le Grand-Saint-Antoine, navire venu du Proche-Orient, puis gagne la Provence.",
-       "source": "peste1720"
+       "source": "v31d-d13-1"
       },
       {
        "type": "quiz",
