@@ -56,4 +56,17 @@ export default {
   "chateau-rambouillet": { titre: "Le château et ses jardins", auteur: "Trougnouf (Benoit Brummer)", alt: "Château de Rambouillet, logis à tours rondes coiffées de toits pointus, derrière des massifs de fleurs." },
   "chateau-montsegur": { titre: "Le château sur son pog", alt: "Vue aérienne des ruines du château de Montségur au sommet d'un piton rocheux couvert de végétation." },
   "memorial-abolition-nantes": { titre: "L'entrée du mémorial", alt: "Entrée du Mémorial de l'abolition de l'esclavage à Nantes : mur de béton portant une plaque rouge sombre au nom du mémorial." },
+  // Lot V7-ter : fiches courtes
+  "monastere-brou": { titre: "L'église du monastère de Brou", alt: "Église gothique flamboyante de Brou en pierre blanche, avec un toit de tuiles vernissées à motifs colorés." },
+  "abbaye-aurillac": { titre: "L'abbatiale Saint-Géraud dans Aurillac", alt: "Clocher pointu et toit de l'abbatiale Saint-Géraud au milieu des maisons d'Aurillac, devant des collines vertes." },
+  "cite-gastronomie-dijon": { titre: "Le parvis de la Cité", alt: "Bâtiments modernes de la Cité de la gastronomie à Dijon : façade vitrée encadrée de métal brun, sur un grand parvis." },
+  "abbaye-tournus": { titre: "Le clocher et la façade de Saint-Philibert", alt: "Abbatiale Saint-Philibert de Tournus : façade romane crénelée en pierre et clocher de brique rose à baies géminées." },
+  "chateau-valencay": { titre: "Le château et ses jardins", alt: "Château de Valençay : longue façade Renaissance, grosse tour ronde à dôme et jardin à la française aux buis taillés." },
+  "citadelle-bastia": { titre: "La citadelle vue de la mer", auteur: "Pinpin", date: "2007", alt: "La citadelle de Bastia et ses maisons au bord de la mer, vues depuis l'eau, avec les montagnes au fond." },
+  "palais-gouverneurs-bastia": { titre: "La façade et son campanile", alt: "Façade ocre du palais des Gouverneurs de Bastia, murs épais percés de petites fenêtres et surmontés d'un clocheton." },
+  "abbaye-clairvaux": { titre: "Un bâtiment classique de l'abbaye", alt: "Bâtiment classique de l'abbaye de Clairvaux, porche en arc sous un fronton et toit d'ardoise surmonté d'un lanternon." },
+  "abbaye-saint-maur": { titre: "Tour d'enceinte de l'ancienne abbaye", alt: "Tour ronde en pierre et pan de mur, vestiges de l'enceinte de l'abbaye de Saint-Maur, dans un parc arboré." },
+  "abbaye-royaumont": { titre: "Le canal et le bâtiment des moines", alt: "Canal bordé d'arbres menant au long bâtiment des moines de l'abbaye de Royaumont, en pierre claire." },
+  "abbaye-gellone": { titre: "Le chevet de l'abbatiale", alt: "Chevet roman de l'abbaye de Gellone en pierre dorée, absides arrondies, devant les falaises du cirque de Saint-Guilhem." },
+  "memorial-cayenne": { titre: "Mémorial des libres et citoyens en 1848", alt: "Schéma d'un édifice, dessiné pour l'app : aucune photo libre du mémorial de Cayenne n'a été trouvée." },
 };

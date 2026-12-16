@@ -192,7 +192,7 @@ window.HistoLieux = (() => {
   // puis la carte d'origine, la série du département dans Régions, la notice POP et les sources.
   function renderCourte(l) {
     const c = l.photo, k = l.construction;
-    const say = `${l.nom}, à ${l.commune}, ${l.dept.nom}. ${k.libelle} : ${k.valeur}.`;
+    const say = `${l.nom}, à ${l.commune}, ${l.dept ? l.dept.nom : l.region.nom}. ${k.libelle} : ${k.valeur}.`;
     $("#li-story").innerHTML = `
       <div class="pe-story-head"><h2 class="reg-h3">En bref</h2>${window.HistoAudio ? window.HistoAudio.button() : ""}</div>
       <p class="li-brief" data-speak>${esc(say)}</p>
@@ -200,7 +200,7 @@ window.HistoLieux = (() => {
     $("#li-story").dataset.audioKey = "lieu:" + l.id;
     const block = (title, body) => `<div class="tip-block"><p class="tip-k">${title}</p>${body}</div>`;
     const cites = l.cartes.map((x) => linkBtn("data-li-lien", x.lien, x.titre, `Carte d'origine · onglet ${x.onglet}`));
-    const reg = [linkBtn("data-li-lien", l.regionsLien, "Voir dans Régions", `${l.dept.nom} (${l.dept.code}), ${l.region.nom}`)];
+    const reg = [linkBtn("data-li-lien", l.regionsLien, "Voir dans Régions", l.dept ? `${l.dept.nom} (${l.dept.code}), ${l.region.nom}` : l.region.nom)];
     $("#li-details").innerHTML = `<section class="map-tip pe-block" aria-label="Liens et sources">
       ${block("🃏 Cité dans", `<div class="pe-links">${cites.join("")}</div>`)}
       ${block("📍 Régions", `<div class="pe-links">${reg.join("")}</div>`)}

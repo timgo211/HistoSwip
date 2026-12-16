@@ -8,7 +8,8 @@
 //  - tools/lieux/credits.json : crédits des photos (node tools/fetch-portraits.mjs --lieux) ;
 //  - tools/lieux/legendes.mjs : titre court et texte alternatif de chaque photo ;
 //  - tools/sources/dates-v7-suite.mjs : lignes `dates` corrigées ou à deux valeurs (lot V7-suite) ;
-//  - tools/lieux/courtes-v7s.mjs : fiches courtes (lot V7-suite), tableau `courtes` de lieux.json ;
+//  - tools/lieux/courtes-v7s.mjs, courtes-v7t.mjs : fiches courtes (lots V7-suite et V7-ter),
+//    tableau `courtes` de lieux.json ; tools/sources/corrections-v7-ter.mjs : valeurs corrigées ;
 //  - tools/sources/lieux-v31b-suite.mjs : décisions du lot V3.1b-suite (source académique
 //    qui couvre toute la fiche, ou raison du maintien sur Wikipédia, pages consultées).
 //
@@ -32,6 +33,8 @@ import * as v43 from "./sources/divergences-v43.mjs";
 import construction, { LIBELLES as LIB_CONSTRUCTION } from "./sources/construction-v7.mjs";
 import * as datesV7s from "./sources/dates-v7-suite.mjs";
 import courtesV7s, { deja as dejaV7s, reportes as reportesV7s } from "./lieux/courtes-v7s.mjs";
+import courtesV7t from "./lieux/courtes-v7t.mjs";
+import * as corrV7t from "./sources/corrections-v7-ter.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -268,9 +271,10 @@ out.forEach((l) => {
   delete c.titre;
 });
 
+const cvHasWp = (l) => ((l.construction || {}).sources || []).some((x) => x.wp);
 // Lot V7-suite (partie B) : fiches courtes (tools/lieux/courtes-v7s.mjs). Pas de récit : nom,
 // construction (2 sources au moins), localisation, époque, photo, notice POP, cartes d'origine.
-const courtes = courtesV7s.map((l) => {
+const courtes = [...courtesV7s.map((l) => ({ ...l, lot: "V7-suite" })), ...courtesV7t.map((l) => ({ ...l, lot: "V7-ter" }))].map((l) => {
   const f = (msg) => errors.push(`${l.id} (fiche courte) : ${msg}`);
   if (ids.has(l.id)) f("identifiant déjà pris par une fiche complète ou une autre fiche courte");
   ids.add(l.id);
@@ -278,10 +282,17 @@ const courtes = courtesV7s.map((l) => {
   if (!l.nom || !l.commune) f("nom ou commune absent");
   if (!EPOQUES.includes(l.epoque)) f(`époque inconnue ${l.epoque}`);
   if (!TYPES.some((t) => t.id === l.type)) f(`type inconnu ${l.type}`);
-  const d = depts.get(l.dept);
-  if (!d) { f(`département inconnu ${l.dept}`); return null; }
-  const dept = { code: d.code, nom: d.name }, region = d.region;
-  const regionsLien = `regions-dept-${dept.code}`;
+  // Département (métropole, Corse) ou région seule (outre-mer sans département dans regions.json).
+  let dept = null, region;
+  if (l.dept) {
+    const d = depts.get(l.dept);
+    if (!d) { f(`département inconnu ${l.dept}`); return null; }
+    dept = { code: d.code, nom: d.name }; region = d.region;
+  } else {
+    region = regionById.get(l.region);
+    if (!region) { f(`région inconnue ${l.region}`); return null; }
+  }
+  const regionsLien = dept ? `regions-dept-${dept.code}` : `region-${region.id}`;
   if (!checkLien(regionsLien)) f(`lien Régions introuvable ${regionsLien}`);
   if (!(l.cartes || []).length) f("aucune carte d'origine");
   const cartes = (l.cartes || []).map((lien) => {
@@ -291,12 +302,14 @@ const courtes = courtesV7s.map((l) => {
   if (l.pop && !/^PA\d{8}$/.test(l.pop)) f(`notice POP mal formée ${l.pop}`);
   const pop = l.pop ? { id: l.pop, url: `https://pop.culture.gouv.fr/notice/merimee/${l.pop}` } : null;
 
+  // `sansWikipedia` (V7-ter, mémorial de Cayenne) : ni article ni photo Commons ; schéma SVG.
   const ph = photos.find((x) => x.id === l.id);
-  if (!ph) f("absent de tools/lieux/photos.mjs");
+  if (!ph && !l.sansWikipedia) f("absent de tools/lieux/photos.mjs");
   const w = wiki[l.id] && wiki[l.id].url ? wiki[l.id] : credits[l.id] && credits[l.id].wiki;
   const sources = {};
   if (w && w.url) sources.wp = { label: `« ${w.title} », Wikipédia (fr)`, url: w.url };
-  else f("URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --lieux --wiki)");
+  else if (!l.sansWikipedia) f("URL Wikipédia inconnue (lancer node tools/fetch-portraits.mjs --lieux --wiki)");
+  if (l.sansWikipedia && (cvHasWp(l) || ph)) f("sansWikipedia : aucune source wp ni photo attendue");
   const cv = l.construction || {};
   if (!LIB_CONSTRUCTION[cv.categorie]) f(`catégorie inconnue ${cv.categorie}`);
   if (!cv.valeur) f("valeur de construction absente");
@@ -331,11 +344,11 @@ const courtes = courtesV7s.map((l) => {
   photo.alt = lg.alt || null;
   photo.titre = lg.titre || l.nom;
   return {
-    id: l.id, nom: l.nom, commune: l.commune, dept, region: { id: region.id, nom: region.name },
+    id: l.id, nom: l.nom, commune: l.commune, ...(dept ? { dept } : {}), region: { id: region.id, nom: region.name },
     epoque: l.epoque, type: l.type, courte: true,
     construction: { categorie: cv.categorie, libelle: LIB_CONSTRUCTION[cv.categorie], valeur: cv.valeur, sources: cles,
       ...(cv.precision ? { precision: cv.precision } : {}), ...(cv.divergence ? { divergence: cv.divergence } : {}) },
-    photo, sources, regionsLien, cartes, ...(pop ? { pop } : {}), lot: "V7-suite",
+    photo, sources, regionsLien, cartes, ...(pop ? { pop } : {}), lot: l.lot,
   };
 }).filter(Boolean);
 courtes.forEach((l) => {
@@ -348,6 +361,15 @@ courtes.forEach((l) => {
   if (!c.alt) errors.push(`${l.id} : texte alternatif de la photo manquant (tools/lieux/legendes.mjs)`);
   delete c.titre;
 });
+// Lot V7-ter : valeurs des fiches courtes corrigées (tools/sources/corrections-v7-ter.mjs).
+for (const c of corrV7t.corrections.filter((x) => x.ou.startsWith("courtes:"))) {
+  const l = courtes.find((x) => `courtes:${x.id}` === c.ou);
+  const d = corrV7t.decisions.find((x) => x.id === c.decision);
+  const v = l && c.champ.split(".").reduce((o, k) => (o ? o[k] : undefined), l);
+  if (v !== c.apres) errors.push(`${c.ou} : ${c.champ} différent du texte décidé (${c.decision})`);
+  if (!d || d.preuves.length < 2) errors.push(`${c.ou} : décision ${c.decision} absente ou à moins de 2 sources`);
+}
+reportesV7s.forEach((r) => { if (!courtesV7t.some((l) => l.cartes.some((x) => r.cartes.includes(x)))) errors.push(`${r.nom} : reporté en V7-ter mais sans fiche courte (courtes-v7t.mjs)`); });
 dejaV7s.filter((id) => !out.some((l) => l.id === id)).forEach((id) => errors.push(`${id} : noté comme fiche complète existante (courtes-v7s.mjs, deja) mais introuvable`));
 reportesV7s.forEach((r) => r.cartes.forEach((lien) => { if (!checkLien(lien)) errors.push(`${r.nom} (V7-ter) : carte introuvable ${lien}`); }));
 datesV7s.corrections.filter((c) => !out.some((l) => c.ou === `lieux:${l.id}`)).forEach((c) => errors.push(`${c.ou} : correction V7-suite sans fiche`));
@@ -396,6 +418,7 @@ const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   ...bilanV5(),
   ...bilanV7(),
   ...bilanV7s(),
+  ...bilanV7t(),
   "<!-- lieux:end -->"];
 function bilanV7() {
   const lien = (l, k) => { const s = l.sources[k]; return `[${s.label}](${s.url})`; };
@@ -418,11 +441,25 @@ function bilanV7s() {
       const d = datesV7s.decisions.find((x) => x.id === c.decision);
       return `| ${esc(l.nom)} | ${esc(c.avant)} | ${esc(c.apres)} | ${d.verdict === "corrigée" ? "corrigée (2 sources)" : "deux valeurs affichées"} | ${(l.datesSources || []).map((k) => lien(l, k)).join(" ; ")} |`;
     }), "",
-    `**B. Fiches courtes (${courtes.length}).** Bâtiments cités dans une carte de l'Accueil ou des Régions, sans fiche complète. Chaque fiche donne le nom, la construction (2 sources au moins, valeur commune aux sources, détail d'une seule source attribué, divergence affichée avec chaque valeur), la commune, le département et la région, l'époque, la photo (Wikimedia Commons), la notice POP quand elle existe et la carte d'origine. Pas de récit en étapes ni d'écoute continue. Données : \`tools/lieux/courtes-v7s.mjs\`.`, "",
+    `**B. Fiches courtes (${courtes.filter((l) => l.lot === "V7-suite").length}).** Bâtiments cités dans une carte de l'Accueil ou des Régions, sans fiche complète. Chaque fiche donne le nom, la construction (2 sources au moins, valeur commune aux sources, détail d'une seule source attribué, divergence affichée avec chaque valeur), la commune, le département et la région, l'époque, la photo (Wikimedia Commons), la notice POP quand elle existe et la carte d'origine. Pas de récit en étapes ni d'écoute continue. Données : \`tools/lieux/courtes-v7s.mjs\`.`, "",
     "| Fiche courte | Commune | Construction | Divergence ou précision | Carte d'origine | Sources |", "|---|---|---|---|---|---|",
-    ...courtes.map((l) => { const c = l.construction; return `| ${esc(l.nom)} | ${esc(l.commune)} (${l.dept.code}) | ${esc(c.valeur)} | ${esc(c.divergence ? "⚖️ " + c.divergence : c.precision || "—")} | ${l.cartes.map((x) => `${x.onglet} : « ${esc(x.titre)} »`).join(" ; ")} | ${Object.keys(l.sources).map((k) => lien(l, k)).join(" ; ")} |`; }), "",
+    ...courtes.filter((l) => l.lot === "V7-suite").map((l) => { const c = l.construction; return `| ${esc(l.nom)} | ${esc(l.commune)} (${l.dept.code}) | ${esc(c.valeur)} | ${esc(c.divergence ? "⚖️ " + c.divergence : c.precision || "—")} | ${l.cartes.map((x) => `${x.onglet} : « ${esc(x.titre)} »`).join(" ; ")} | ${Object.keys(l.sources).map((k) => lien(l, k)).join(" ; ")} |`; }), "",
     `**Déjà des fiches complètes** (pas de fiche courte en double) : ${dejaV7s.map((id) => out.find((l) => l.id === id).nom).join(", ")}.`, "",
-    `**Reportés au lot V7-ter** (${reportesV7s.length}, limite de 20 fiches retenue pour ce lot) : ${reportesV7s.map((r) => `${r.nom} (${r.cartes.join(", ")})`).join(" ; ")}.`];
+    `**Reportés au lot V7-ter** (${reportesV7s.length}, limite de 20 fiches retenue pour ce lot ; ajoutés depuis, voir le bilan du lot V7-ter) : ${reportesV7s.map((r) => `${r.nom} (${r.cartes.join(", ")})`).join(" ; ")}.`];
+}
+function bilanV7t() {
+  const lien = (l, k) => { const s = l.sources[k]; return `[${s.label}](${s.url})`; };
+  const src = (k) => `[${corrV7t.sources[k].label}](${corrV7t.sources[k].url})`;
+  const t = courtes.filter((l) => l.lot === "V7-ter");
+  const V = { "corrigée": "corrigée (2 sources)", "documentée": "source discordante documentée" };
+  return ["", "### Bilan du lot V7-ter (12 fiches courtes, carte d'Orange, Garabit et pont Valentré, 16/12/2026)", "",
+    "**A et C. Textes corrigés ou complétés.** Règle de Tim : correction seulement sur 2 sources indépendantes ; sinon les deux valeurs. Passages lus et décisions : `tools/sources/corrections-v7-ter.mjs`.", "",
+    "| Où | Avant | Après | Décision | Sources lues |", "|---|---|---|---|---|",
+    ...corrV7t.corrections.map((c) => { const d = corrV7t.decisions.find((x) => x.id === c.decision); return `| ${c.ou === "regions:pac-3" ? "Carte Régions « Le théâtre antique d'Orange » (pac-3), date" : `Fiche courte ${esc(courtes.find((x) => `courtes:${x.id}` === c.ou).nom)}, ${c.champ.replace("construction.", "")}`} | ${esc(c.avant)} | ${esc(c.apres)} | ${V[d.verdict]} | ${d.preuves.map(([k]) => src(k)).join(" ; ")} |`; }), "",
+    ...corrV7t.decisions.map((d) => `- **${d.sujet}** : ${d.raison}`), "",
+    `**B. Fiches courtes ajoutées (${t.length}).** Les 12 bâtiments reportés au lot V7-suite. Même format. Cas tranchés : la Cité de la gastronomie et le mémorial de Cayenne sont des lieux contemporains (date d'inauguration) ; l'abbaye de Saint-Maur, démolie, affiche sa fondation et sa démolition (1751) ; le mémorial de Cayenne n'a ni article Wikipédia ni photo libre trouvée sur Commons (schéma SVG). Données : \`tools/lieux/courtes-v7t.mjs\`.`, "",
+    "| Fiche courte | Commune | Construction | Divergence ou précision | Carte d'origine | Sources |", "|---|---|---|---|---|---|",
+    ...t.map((l) => { const c = l.construction; return `| ${esc(l.nom)} | ${esc(l.commune)} (${l.dept ? l.dept.code : l.region.nom}) | ${c.libelle} : ${esc(c.valeur)} | ${esc(c.divergence ? "⚖️ " + c.divergence : c.precision || "—")} | ${l.cartes.map((x) => `${x.onglet} : « ${esc(x.titre)} »`).join(" ; ")} | ${Object.keys(l.sources).map((k) => lien(l, k)).join(" ; ")} |`; })];
 }
 function bilanV5() {
   const v5 = out.filter((l) => l.lot);

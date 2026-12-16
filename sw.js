@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v43";
+const CACHE = "histoswip-v44";
 const ASSETS = [
   "./",
   "index.html",
@@ -149,6 +149,17 @@ const ASSETS = [
   "assets/images/lieux/lieu-chateau-rambouillet.webp",
   "assets/images/lieux/lieu-chateau-montsegur.webp",
   "assets/images/lieux/lieu-memorial-abolition-nantes.webp",
+  "assets/images/lieux/lieu-monastere-brou.webp",
+  "assets/images/lieux/lieu-abbaye-aurillac.webp",
+  "assets/images/lieux/lieu-cite-gastronomie-dijon.webp",
+  "assets/images/lieux/lieu-abbaye-tournus.webp",
+  "assets/images/lieux/lieu-chateau-valencay.webp",
+  "assets/images/lieux/lieu-citadelle-bastia.webp",
+  "assets/images/lieux/lieu-palais-gouverneurs-bastia.webp",
+  "assets/images/lieux/lieu-abbaye-clairvaux.webp",
+  "assets/images/lieux/lieu-abbaye-saint-maur.webp",
+  "assets/images/lieux/lieu-abbaye-royaumont.webp",
+  "assets/images/lieux/lieu-abbaye-gellone.webp",
   // lieux:end
 ];
 // Portraits servis depuis Wikimedia (statut « externe ») : mis en cache à l'installation,

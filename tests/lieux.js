@@ -19,7 +19,8 @@ const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolutio
 // Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc) + lot V5-suite (2). Frise : 178 + 8 (lot V5) + 10 (lot V5-suite).
 const NB_LIEUX = 34, NB_FRISE = 196, NB_PERS = 38, NB_BAT = 28;
 // Lot V7-suite : 20 fiches courtes (tableau `courtes`), dans la même grille que les fiches complètes.
-const C = D.courtes || [], NB_COURTES = 20, NB_TOUS = NB_LIEUX + NB_COURTES, TOUS = L.concat(C);
+// Lot V7-ter : 12 fiches courtes de plus (32).
+const C = D.courtes || [], NB_COURTES = 32, NB_TOUS = NB_LIEUX + NB_COURTES, TOUS = L.concat(C);
 ok(L.length === NB_LIEUX, `${NB_LIEUX} lieux (30 + citadelle de Bonifacio + lots V5) : ${L.length}`);
 ok(EP.every((e) => L.some((l) => l.epoque === e)), 'les 7 époques sont couvertes');
 // Tuiles « Explorer » de l'Accueil : nombres écrits par les générateurs depuis les données.
@@ -54,10 +55,20 @@ ok(L.filter((l) => l.datesSources).length === 6 && L.filter((l) => l.datesSource
 ok(C.length === NB_COURTES, `V7-suite : ${NB_COURTES} fiches courtes (${C.length})`);
 ok(C.every((l) => l.courte && !l.etapes && !l.dates && !L.some((x) => x.id === l.id)), 'V7-suite : fiches courtes sans récit ni doublon avec une fiche complète');
 ok(C.every((l) => l.construction && LIB[l.construction.categorie] === l.construction.libelle && new Set(l.construction.sources).size >= 2 && l.construction.sources.every((k) => l.sources[k] && l.sources[k].url)), 'V7-suite : chaque fiche courte a sa construction appuyée sur 2 sources distinctes');
-ok(C.every((l) => l.dept && l.region && l.commune && EP.includes(l.epoque) && D.types.some((t) => t.id === l.type)), 'V7-suite : commune, département, région, époque et type');
+ok(C.every((l) => (l.dept || l.id === 'memorial-cayenne') && l.region && l.commune && EP.includes(l.epoque) && D.types.some((t) => t.id === l.type)), 'V7-suite : commune, département, région, époque et type');
 ok(C.every((l) => l.cartes.length && l.cartes.every((x) => /^(accueil|regions)-/.test(x.lien) && x.titre)), 'V7-suite : chaque fiche courte renvoie à sa carte d\'origine');
 ok(C.filter((l) => l.pop).length >= 15 && C.filter((l) => l.pop).every((l) => /^https:\/\/pop\.culture\.gouv\.fr\/notice\/merimee\/PA\d{8}$/.test(l.pop.url) && Object.values(l.sources).some((s) => s.url === l.pop.url)), `V7-suite : lien POP (${C.filter((l) => l.pop).length} fiches) listé dans les sources`);
-ok(C.every((l) => l.photo.statut === 'local' && l.photo.alt && l.photo.alt.length > 15 && /^(public domain|pd|cc0|cc[ -]by)/i.test(l.photo.licence) && fs.statSync(path.join(root, l.photo.src)).size <= 40 * 1024), 'V7-suite : photo locale libre (≤ 40 Ko) et texte alternatif');
+ok(C.every((l) => (l.photo.statut === 'local' || (l.id === 'memorial-cayenne' && l.photo.statut === 'svg')) && l.photo.alt && l.photo.alt.length > 15 && (l.photo.statut === 'svg' || (/^(public domain|pd|cc0|cc[ -]by)/i.test(l.photo.licence) && fs.statSync(path.join(root, l.photo.src)).size <= 40 * 1024))), 'V7-suite et V7-ter : photo locale libre (≤ 40 Ko) ou schéma (Cayenne), texte alternatif');
+// Lot V7-ter
+const ct = (id) => C.find((l) => l.id === id);
+ok(C.filter((l) => l.lot === 'V7-ter').length === 12 && C.filter((l) => l.lot === 'V7-suite').length === 20, 'V7-ter : 12 fiches courtes ajoutées aux 20 de la V7-suite');
+ok(ct('cite-gastronomie-dijon').construction.libelle === 'Inauguration' && ct('memorial-cayenne').construction.libelle === 'Inauguration' && /10 juin 2017/.test(ct('memorial-cayenne').construction.valeur), 'V7-ter : Cité de la gastronomie et mémorial de Cayenne en lieux contemporains');
+ok(/1751/.test(ct('abbaye-saint-maur').construction.valeur) && /démolie/.test(ct('abbaye-saint-maur').nom) && ct('abbaye-saint-maur').cartes.length === 2, 'V7-ter : Saint-Maur affiche sa démolition (1751) et ses 2 cartes');
+ok(!ct('memorial-cayenne').dept && ct('memorial-cayenne').regionsLien === 'region-gf' && !ct('memorial-cayenne').sources.wp, 'V7-ter : mémorial de Cayenne rattaché à la Guyane, sans Wikipédia');
+ok(ct('viaduc-garabit').construction.valeur === 'Construit de 1880 à 1884, mis en service en 1888' && /1889/.test(ct('viaduc-garabit').construction.divergence) && Object.keys(ct('viaduc-garabit').sources).length === 3, 'V7-ter : Garabit harmonisé sur Wikipédia et Structurae, POP en divergence');
+ok(/XVIe siècle/.test(ct('pont-valentre').construction.divergence) && Object.values(ct('pont-valentre').sources).some((x) => /PA00095027/.test(x.url)), 'V7-ter : pont Valentré, notice POP citée et documentée');
+const pac3 = R.regions.find((r) => r.id === 'pac').cards.find((c) => c.id === 'pac-3');
+ok(pac3.date === 'Ier siècle apr. J.-C.', `V7-ter : carte pac-3 (théâtre d'Orange) datée du Ier siècle apr. J.-C. (${pac3.date})`);
 ok(L.every((l) => l.photo.statut === 'svg' || (l.photo.page && l.photo.licence && l.photo.auteur)), 'chaque photo a un auteur, une licence et sa page Commons');
 ok(L.every((l) => l.photo.statut === 'svg' || /^(public domain|pd|cc0|cc[ -]by)/i.test(l.photo.licence)), 'licences libres uniquement (domaine public, CC0, CC BY, CC BY-SA)');
 ok(L.every((l) => l.photo.alt && l.photo.alt.length > 15), 'texte alternatif descriptif pour chaque photo');
@@ -75,7 +86,7 @@ ok(fs.readFileSync(path.join(root, 'data/lieux.json'), 'utf8') === before, 'data
 const sources = fs.readFileSync(path.join(root, 'SOURCES.md'), 'utf8');
 ok(/Lascaux II \(fac-similé\)/.test(by('lascaux').photo.legende), 'légende de Lascaux : « Lascaux II (fac-similé) »');
 ok(['lascaux', 'alesia', 'memorial-shoah', 'debarquement', 'centre-pompidou', 'mucem'].every((id) => new RegExp(`- \\*\\*${by(id).nom.replace(/[()]/g, '\\$&')}\\*\\* : `).test(sources.split('#### Photos alternatives')[1] || '')), 'SOURCES.md : raison du choix de chaque photo alternative');
-ok(sources.includes('### Bilan du lot V7-suite') && C.every((l) => sources.includes(l.photo.page)) && Object.values(DATES_V7S).every((d) => sources.includes(d)), 'SOURCES.md : bilan V7-suite (6 dates, fiches courtes et leurs crédits photo)');
+ok(sources.includes('### Bilan du lot V7-ter') && sources.includes('Ier siècle apr. J.-C.') && C.every((l) => l.photo.statut === 'svg' || sources.includes(l.photo.page)) && Object.values(DATES_V7S).every((d) => sources.includes(d)), 'SOURCES.md : bilan V7-suite (6 dates, fiches courtes et leurs crédits photo)');
 ok(sources.includes('### Crédits photographiques / Lieux') && L.every((l) => l.photo.statut === 'svg' || sources.includes(l.photo.page)), 'SOURCES.md : crédit de chaque photo (auteur, licence, URL)');
 // Frise : option (a), aucun lieu ; volumes inchangés
 const F = readJson('data/frise.json');
@@ -91,7 +102,7 @@ ok(nCards === 993, `cartes de l'Accueil et des Régions inchangées : 993 (128 +
 const untouched = ['data/main.json', 'data/regions.json', 'data/batailles.json', 'data/frise.json', 'data/personnages.json', 'data/map.json'];
 ok(execFileSync('git', ['status', '--porcelain', '--', ...untouched], { cwd: root }).toString().trim() === '', 'données des autres onglets non modifiées (git)');
 const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-ok(['lieux.js', 'lieux.css', 'data/lieux.json'].every((f) => sw.includes(`"${f}"`)) && local.every((l) => sw.includes(`"${l.photo.src}"`)) && C.every((l) => sw.includes(`"${l.photo.src}"`)) && !sw.includes('histoswip-v17"'), 'service worker : fichiers et photos en cache, version du cache changée');
+ok(['lieux.js', 'lieux.css', 'data/lieux.json'].every((f) => sw.includes(`"${f}"`)) && local.every((l) => sw.includes(`"${l.photo.src}"`)) && C.every((l) => l.photo.statut === 'svg' || sw.includes(`"${l.photo.src}"`)) && !sw.includes('histoswip-v17"'), 'service worker : fichiers et photos en cache, version du cache changée');
 
 /* ===== 2. Navigateur ===== */
 const FAKE_TTS = () => {
@@ -122,8 +133,8 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#open-lieux'); await p.waitForTimeout(800);
   ok((await visible(p)) === 'lieux-screen', 'Accueil → tuile Lieux de mémoire : 2 taps depuis un autre onglet');
   ok((await count(p)) === NB_TOUS, `grille : ${NB_TOUS} vignettes (${NB_LIEUX} fiches + ${NB_COURTES} fiches courtes)`);
-  ok(/54 lieux de mémoire \(dont 20 fiches courtes\)/.test(await p.textContent('#li-count')), `compteur : ${(await p.textContent('#li-count')).trim()}`);
-  ok((await p.$$eval('#li-grid .li-short', (x) => x.length)) === NB_COURTES, 'V7-suite : badge « Fiche courte » sur les 20 vignettes');
+  ok(/66 lieux de mémoire \(dont 32 fiches courtes\)/.test(await p.textContent('#li-count')), `compteur : ${(await p.textContent('#li-count')).trim()}`);
+  ok((await p.$$eval('#li-grid .li-short', (x) => x.length)) === NB_COURTES, 'V7-suite et V7-ter : badge « Fiche courte » sur les 32 vignettes');
   const labels = await p.$$eval('#li-grid .li-card', (x) => x.map((n) => n.getAttribute('aria-label')));
   // V2.2 : le nom accessible commence par le texte visible (nom, commune · département, époque).
   ok(labels.includes('Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41)'), 'aria-label « Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41) »');
@@ -210,12 +221,12 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   ok((await visible(p)) === 'lieu-screen' && (await p.textContent('#li-name')) === ga.nom, 'V7-suite : la fiche courte s\'ouvre (viaduc de Garabit)');
   ok((await p.$$eval('#li-story .pe-step', (x) => x.length)) === 0 && /Fiche courte/.test(await p.textContent('#li-head .pe-tags')), 'V7-suite : pas de récit en étapes, étiquette « Fiche courte »');
   ok(await p.evaluate(() => document.querySelector('[data-ecoute="lieu"]').hidden), 'V7-suite : pas d\'écoute continue sur une fiche courte');
-  ok(/Construction/.test(await p.textContent('.li-built-k')) && /Les sources diffèrent/.test(await p.textContent('.li-built')) && (await p.$$eval('.li-built .pe-ref', (x) => x.length)) === 2, 'V7-suite : construction, divergence et 2 sources');
+  ok(/Construction/.test(await p.textContent('.li-built-k')) && /Les sources diffèrent/.test(await p.textContent('.li-built')) && (await p.$$eval('.li-built .pe-ref', (x) => x.length)) === 3, 'V7-suite : construction, divergence et 3 sources (Structurae ajouté en V7-ter)');
   ok(/Cantal \(15\), Auvergne-Rhône-Alpes/.test(await p.textContent('.li-loc')), 'V7-suite : commune, département et région');
   ok(await p.isVisible(`#li-details a[href="${ga.pop.url}"]`), 'V7-suite : lien vers la notice POP');
   await p.evaluate(() => { window.__tts.spoken = []; });
   await p.click('#li-story .audio-btn'); await p.waitForTimeout(200);
-  ok(/Viaduc de Garabit.*Construction : À partir de 1880/.test(await p.evaluate(() => window.__tts.spoken.join(' '))), 'V7-suite : audio court (nom et dates)');
+  ok(/Viaduc de Garabit.*Construction : Construit de 1880 à 1884/.test(await p.evaluate(() => window.__tts.spoken.join(' '))), 'V7-suite : audio court (nom et dates)');
   await p.evaluate(() => window.HistoAudio && window.HistoAudio.stop());
   await p.click('[data-li-lien="regions-d15-13"]'); await p.waitForTimeout(900);
   ok((await visible(p)) === 'feed-screen' && /Garabit/.test(await p.evaluate(() => document.querySelector('#feed-screen').innerText)), 'V7-suite : « Cité dans » ouvre la carte d\'origine (Le viaduc de Garabit)');
@@ -224,6 +235,17 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#close-lieu'); await p.waitForTimeout(400);
   await p.click('[data-li=chambord]'); await p.waitForTimeout(600);
   ok(!(await p.evaluate(() => document.querySelector('[data-ecoute="lieu"]').hidden)) && (await p.$$eval('#li-story .pe-step', (x) => x.length)) > 3, 'V7-suite : une fiche complète retrouve son récit et l\'écoute continue');
+
+  // Lot V7-ter : mémorial de Cayenne (outre-mer, schéma SVG) → écran Guyane
+  await p.click('#close-lieu'); await p.waitForTimeout(400);
+  await p.click('[data-li=memorial-cayenne]'); await p.waitForTimeout(600);
+  ok(/Inauguration/.test(await p.textContent('.li-built-k')) && /10 juin 2017/.test(await p.textContent('.li-built-v')) && await p.isVisible('#li-head .li-schema'), 'V7-ter : mémorial de Cayenne, inauguration et schéma');
+  await p.click('[data-li-lien="region-gf"]'); await p.waitForTimeout(700);
+  ok((await visible(p)) === 'region-screen', 'V7-ter : mémorial de Cayenne → Régions/Guyane');
+  await p.click('#tabbar [data-tab=home]'); await p.waitForTimeout(400);
+  await p.click('#open-lieux'); await p.waitForTimeout(700);
+  await p.click('[data-li=abbaye-saint-maur]'); await p.waitForTimeout(600);
+  ok((await p.$$eval('#li-details [data-li-lien^="regions-d94-"]', (x) => x.length)) === 2 && /1751/.test(await p.textContent('.li-built-v')), 'V7-ter : Saint-Maur, démolition et 2 cartes d\'origine');
 
   // Outre-mer : Mémorial ACTe → écran Guadeloupe
   await p.click('#close-lieu'); await p.waitForTimeout(400);

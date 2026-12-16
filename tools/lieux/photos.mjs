@@ -61,4 +61,16 @@ export default [
   { id: "chateau-rambouillet", wiki: "Château de Rambouillet" },
   { id: "chateau-montsegur", wiki: "Château de Montségur" },
   { id: "memorial-abolition-nantes", wiki: "Mémorial de l'abolition de l'esclavage" },
+  // Lot V7-ter : fiches courtes (les 12 bâtiments reportés de la V7-suite).
+  { id: "monastere-brou", wiki: "Monastère royal de Brou" },
+  { id: "abbaye-aurillac", wiki: "Abbaye Saint-Géraud d'Aurillac" },
+  { id: "cite-gastronomie-dijon", wiki: "Cité internationale de la gastronomie et du vin" },
+  { id: "abbaye-tournus", wiki: "Abbaye Saint-Philibert de Tournus" },
+  { id: "chateau-valencay", wiki: "Château de Valençay" },
+  { id: "citadelle-bastia", wiki: "Citadelle de Bastia" },
+  { id: "palais-gouverneurs-bastia", wiki: "Palais des Gouverneurs (Bastia)" },
+  { id: "abbaye-clairvaux", wiki: "Abbaye de Clairvaux" },
+  { id: "abbaye-saint-maur", wiki: "Abbaye de Saint-Maur" },
+  { id: "abbaye-royaumont", wiki: "Abbaye de Royaumont" },
+  { id: "abbaye-gellone", wiki: "Abbaye de Gellone" },
 ];

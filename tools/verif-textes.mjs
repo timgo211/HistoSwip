@@ -12,6 +12,7 @@ import * as v33 from "./sources/divergences-v33.mjs";
 import * as v33s from "./sources/divergences-v33-suite.mjs";
 import * as v43 from "./sources/divergences-v43.mjs";
 import * as v7s from "./sources/dates-v7-suite.mjs";
+import * as v7t from "./sources/corrections-v7-ter.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ref = process.argv[2] || "origin/main";
@@ -28,7 +29,13 @@ function flat(x, p = "", out = {}) {
 
 const allowed = new Map([...v33.corrections, ...v33s.corrections, ...v43.corrections].map((c) => [c.avant, c]));
 const decided = new Map([...v33.decisions, ...v33s.decisions, ...v43.decisions].map((d) => [d.id, d]));
-const changes = [], errors = [], ajouts = [], ajoutsV7 = [], datesV7s = [];
+const changes = [], errors = [], ajouts = [], ajoutsV7 = [], datesV7s = [], corrV7t = [];
+// Lot V7-ter : textes corrigés ou complétés (tools/sources/corrections-v7-ter.mjs), repérés par
+// leur chemin exact ; décision à 2 sources au moins.
+const v7tOk = (k, avant, apres) => v7t.corrections.some((c) => {
+  const d = v7t.decisions.find((x) => x.id === c.decision);
+  return k === c.chemin && c.avant === avant && c.apres === apres && d && d.preuves.length >= 2;
+});
 // Lot V7-suite : lignes `dates` des fiches Lieux corrigées (2 sources) ou à deux valeurs
 // (tools/sources/dates-v7-suite.mjs) ; seules ces modifications sont permises sur ce champ.
 const v7sDecided = new Map(v7s.decisions.map((d) => [d.id, d]));
@@ -49,6 +56,7 @@ for (const f of FILES) {
     // Lot V7 : champ `construction` ajouté aux fiches Lieux (tools/sources/construction-v7.mjs).
     // Seul l'ajout est permis : un texte V7 déjà présent dans la référence et modifié reste une erreur.
     if (f === "data/lieux.json" && before[k] === undefined && /^lieux\[[^\]]+\]\.construction\./.test(k)) { ajoutsV7.push(k); continue; }
+    if (v7tOk(k, before[k], after[k])) { corrV7t.push(`${f} ${k}\n    avant : ${before[k]}\n    après : ${after[k]}`); continue; }
     if (f === "data/lieux.json" && v7sOk(k, before[k], after[k])) { datesV7s.push(`${k}\n    avant : ${before[k]}\n    après : ${after[k]}`); continue; }
     const c = allowed.get(before[k]);
     const d = c && decided.get(c.decision);
@@ -60,6 +68,7 @@ const nouveaux = [...new Set(ajouts)];
 console.log(`Contenus ajoutés (${nouveaux.length}) : ${nouveaux.join(", ") || "aucun"}`);
 console.log(`Lot V7 : textes ajoutés au champ construction des Lieux (${ajoutsV7.length}), dans ${new Set(ajoutsV7.map(itemOf)).size} fiches`);
 console.log(`Lot V7-suite : lignes de dates modifiées et tracées (${datesV7s.length}) :\n${datesV7s.map((x) => "  " + x).join("\n") || "  aucune"}`);
+console.log(`Lot V7-ter : textes corrigés ou complétés et tracés (${corrV7t.length}) :\n${corrV7t.map((x) => "  " + x).join("\n") || "  aucun"}`);
 console.log(`Textes modifiés et tracés (${changes.length}) :\n${changes.map((x) => "  " + x).join("\n") || "  aucun"}`);
 if (errors.length) { console.error(`Textes modifiés SANS correction tracée (${errors.length}) :\n${errors.map((x) => "  " + x).join("\n")}`); process.exit(1); }
 console.log("OK : aucun autre texte modifié.");
