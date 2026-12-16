@@ -102,6 +102,8 @@ const ALL_SCREENS = [
   ['Écoute · Versailles en lecture', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=versailles]'); await W(p, 600); await click(p, '[data-ecoute=lieu] .ecoute-btn'); await W(p, 900); }, { tts: true }],
   // Lot V7 : en-tête Construction / Période / Inauguration (avec et sans divergence).
   ...['chambord', 'tour-eiffel', 'chartres', 'mucem'].map((id) => [`V7 · Lieu ${id}`, async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, `[data-li=${id}]`); await W(p, 600); }]),
+  // Lot V7-suite : 2 fiches à deux valeurs de dates, 4 fiches courtes.
+  ...['pantheon', 'bonifacio', 'notre-dame-paris', 'palais-papes', 'viaduc-garabit', 'memorial-abolition-nantes'].map((id) => [`V7-suite · Lieu ${id}`, async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, `[data-li=${id}]`); await W(p, 600); }]),
 ];
 // Synthèse vocale simulée (le Chromium des tests n'a aucune voix) : pour les écrans « en lecture ».
 const FAKE_TTS = () => {

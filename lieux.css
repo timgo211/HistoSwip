@@ -40,3 +40,12 @@
 .li-built-v { font: 600 14px var(--font-mono); }
 .li-built-src { white-space: nowrap; }
 .li-built-note { margin: 4px 0 0; font-size: 12px; line-height: 1.35; color: var(--color-text-2); }
+
+/* Lot V7-suite : fiches courtes (badge de la vignette, « En bref ») */
+.li-short { align-self: flex-start; margin: 6px 10px 0; padding: 1px 8px; border-radius: 999px; border: 1px dashed var(--color-text-2); font: 600 11px/1.6 var(--font-mono); color: var(--color-text); }
+.li-short-tag { border-style: dashed; }
+.li-brief { margin: 0; font-size: 16px; line-height: 1.5; color: var(--color-text); }
+.li-pop { margin: 0; font-size: 14px; line-height: 1.4; }
+.li-pop a { color: var(--color-text); }
+/* Lot V7-suite : sources de la ligne de dates (sur le fond de l'époque : texte plein et souligné) */
+.pe-life .pe-ref { color: var(--color-text); text-decoration: underline; text-underline-offset: 2px; }

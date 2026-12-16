@@ -18,12 +18,14 @@ const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'R
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
 // Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc) + lot V5-suite (2). Frise : 178 + 8 (lot V5) + 10 (lot V5-suite).
 const NB_LIEUX = 34, NB_FRISE = 196, NB_PERS = 38, NB_BAT = 28;
+// Lot V7-suite : 20 fiches courtes (tableau `courtes`), dans la même grille que les fiches complètes.
+const C = D.courtes || [], NB_COURTES = 20, NB_TOUS = NB_LIEUX + NB_COURTES, TOUS = L.concat(C);
 ok(L.length === NB_LIEUX, `${NB_LIEUX} lieux (30 + citadelle de Bonifacio + lots V5) : ${L.length}`);
 ok(EP.every((e) => L.some((l) => l.epoque === e)), 'les 7 époques sont couvertes');
 // Tuiles « Explorer » de l'Accueil : nombres écrits par les générateurs depuis les données.
 const indexHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const nPersData = readJson('data/personnages.json').personnages.length;
-ok(indexHtml.includes(`<small id="explore-lieux-sub">${L.length} lieux,`), `Accueil : la tuile Lieux de mémoire affiche ${L.length} lieux`);
+ok(indexHtml.includes(`<small id="explore-lieux-sub">${TOUS.length} lieux,`), `Accueil : la tuile Lieux de mémoire affiche ${TOUS.length} lieux (fiches courtes comprises)`);
 ok(indexHtml.includes(`<small id="explore-pe-sub">${nPersData} fiches,`), `Accueil : la tuile Personnages affiche ${nPersData} fiches`);
 ok(D.types.length === 9 && D.types.every((t) => L.some((l) => l.type === t.id)), 'les 9 types sont utilisés');
 const R = readJson('data/regions.json');
@@ -43,6 +45,19 @@ const nCat = (c) => L.filter((l) => l.construction.categorie === c).length;
 ok(nCat('batiment') === 25 && nCat('site') === 4 && nCat('contemporain') === 5, `V7 : 25 bâtiments, 4 sites, 5 lieux contemporains (${nCat('batiment')}/${nCat('site')}/${nCat('contemporain')})`);
 ok(L.every((l) => l.etapes.every((e) => e.sources.every((k) => !/^c\d+$/.test(k)))), 'V7 : les sources ajoutées ne changent pas les sources des étapes');
 ok(L.every((l) => /^(regions-dept-|region-)/.test(l.regionsLien)), 'chaque lieu a son lien « Voir dans Régions »');
+// Lot V7-suite, partie A : 6 lignes de dates (4 corrigées, 2 à deux valeurs), chacune avec 2 sources.
+const DATES_V7S = { chartres: '1194 – vers 1225, consacrée en 1260', 'vaux-le-vicomte': '1656 – 1661', 'opera-garnier': '1862 – 1875', 'memorial-shoah': '30 octobre 1956, devenu Mémorial de la Shoah en 2005',
+  bonifacio: 'Génoise à partir de 1187 (Wikipédia) ou de 1195 (CNES), française depuis 1768', pantheon: 'Chantier ouvert en 1757 (Wikipédia) ou première pierre en 1764 (Fondation Napoléon) ; achevé en 1789-1790, Panthéon depuis 1791' };
+ok(Object.entries(DATES_V7S).every(([id, d]) => L.find((l) => l.id === id).dates === d), 'V7-suite : les 6 lignes de dates décidées');
+ok(L.filter((l) => l.datesSources).length === 6 && L.filter((l) => l.datesSources).every((l) => DATES_V7S[l.id] && new Set(l.datesSources).size >= 2 && l.datesSources.every((k) => l.sources[k] && l.sources[k].url)), 'V7-suite : chaque ligne modifiée cite 2 sources distinctes, et seulement celles-là');
+// Lot V7-suite, partie B : fiches courtes.
+ok(C.length === NB_COURTES, `V7-suite : ${NB_COURTES} fiches courtes (${C.length})`);
+ok(C.every((l) => l.courte && !l.etapes && !l.dates && !L.some((x) => x.id === l.id)), 'V7-suite : fiches courtes sans récit ni doublon avec une fiche complète');
+ok(C.every((l) => l.construction && LIB[l.construction.categorie] === l.construction.libelle && new Set(l.construction.sources).size >= 2 && l.construction.sources.every((k) => l.sources[k] && l.sources[k].url)), 'V7-suite : chaque fiche courte a sa construction appuyée sur 2 sources distinctes');
+ok(C.every((l) => l.dept && l.region && l.commune && EP.includes(l.epoque) && D.types.some((t) => t.id === l.type)), 'V7-suite : commune, département, région, époque et type');
+ok(C.every((l) => l.cartes.length && l.cartes.every((x) => /^(accueil|regions)-/.test(x.lien) && x.titre)), 'V7-suite : chaque fiche courte renvoie à sa carte d\'origine');
+ok(C.filter((l) => l.pop).length >= 15 && C.filter((l) => l.pop).every((l) => /^https:\/\/pop\.culture\.gouv\.fr\/notice\/merimee\/PA\d{8}$/.test(l.pop.url) && Object.values(l.sources).some((s) => s.url === l.pop.url)), `V7-suite : lien POP (${C.filter((l) => l.pop).length} fiches) listé dans les sources`);
+ok(C.every((l) => l.photo.statut === 'local' && l.photo.alt && l.photo.alt.length > 15 && /^(public domain|pd|cc0|cc[ -]by)/i.test(l.photo.licence) && fs.statSync(path.join(root, l.photo.src)).size <= 40 * 1024), 'V7-suite : photo locale libre (≤ 40 Ko) et texte alternatif');
 ok(L.every((l) => l.photo.statut === 'svg' || (l.photo.page && l.photo.licence && l.photo.auteur)), 'chaque photo a un auteur, une licence et sa page Commons');
 ok(L.every((l) => l.photo.statut === 'svg' || /^(public domain|pd|cc0|cc[ -]by)/i.test(l.photo.licence)), 'licences libres uniquement (domaine public, CC0, CC BY, CC BY-SA)');
 ok(L.every((l) => l.photo.alt && l.photo.alt.length > 15), 'texte alternatif descriptif pour chaque photo');
@@ -60,6 +75,7 @@ ok(fs.readFileSync(path.join(root, 'data/lieux.json'), 'utf8') === before, 'data
 const sources = fs.readFileSync(path.join(root, 'SOURCES.md'), 'utf8');
 ok(/Lascaux II \(fac-similé\)/.test(by('lascaux').photo.legende), 'légende de Lascaux : « Lascaux II (fac-similé) »');
 ok(['lascaux', 'alesia', 'memorial-shoah', 'debarquement', 'centre-pompidou', 'mucem'].every((id) => new RegExp(`- \\*\\*${by(id).nom.replace(/[()]/g, '\\$&')}\\*\\* : `).test(sources.split('#### Photos alternatives')[1] || '')), 'SOURCES.md : raison du choix de chaque photo alternative');
+ok(sources.includes('### Bilan du lot V7-suite') && C.every((l) => sources.includes(l.photo.page)) && Object.values(DATES_V7S).every((d) => sources.includes(d)), 'SOURCES.md : bilan V7-suite (6 dates, fiches courtes et leurs crédits photo)');
 ok(sources.includes('### Crédits photographiques / Lieux') && L.every((l) => l.photo.statut === 'svg' || sources.includes(l.photo.page)), 'SOURCES.md : crédit de chaque photo (auteur, licence, URL)');
 // Frise : option (a), aucun lieu ; volumes inchangés
 const F = readJson('data/frise.json');
@@ -75,7 +91,7 @@ ok(nCards === 993, `cartes de l'Accueil et des Régions inchangées : 993 (128 +
 const untouched = ['data/main.json', 'data/regions.json', 'data/batailles.json', 'data/frise.json', 'data/personnages.json', 'data/map.json'];
 ok(execFileSync('git', ['status', '--porcelain', '--', ...untouched], { cwd: root }).toString().trim() === '', 'données des autres onglets non modifiées (git)');
 const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
-ok(['lieux.js', 'lieux.css', 'data/lieux.json'].every((f) => sw.includes(`"${f}"`)) && local.every((l) => sw.includes(`"${l.photo.src}"`)) && !sw.includes('histoswip-v17"'), 'service worker : fichiers et photos en cache, version du cache changée');
+ok(['lieux.js', 'lieux.css', 'data/lieux.json'].every((f) => sw.includes(`"${f}"`)) && local.every((l) => sw.includes(`"${l.photo.src}"`)) && C.every((l) => sw.includes(`"${l.photo.src}"`)) && !sw.includes('histoswip-v17"'), 'service worker : fichiers et photos en cache, version du cache changée');
 
 /* ===== 2. Navigateur ===== */
 const FAKE_TTS = () => {
@@ -105,7 +121,9 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#tabbar [data-tab=home]'); await p.waitForTimeout(300);
   await p.click('#open-lieux'); await p.waitForTimeout(800);
   ok((await visible(p)) === 'lieux-screen', 'Accueil → tuile Lieux de mémoire : 2 taps depuis un autre onglet');
-  ok((await count(p)) === NB_LIEUX, `grille : ${NB_LIEUX} vignettes`);
+  ok((await count(p)) === NB_TOUS, `grille : ${NB_TOUS} vignettes (${NB_LIEUX} fiches + ${NB_COURTES} fiches courtes)`);
+  ok(/54 lieux de mémoire \(dont 20 fiches courtes\)/.test(await p.textContent('#li-count')), `compteur : ${(await p.textContent('#li-count')).trim()}`);
+  ok((await p.$$eval('#li-grid .li-short', (x) => x.length)) === NB_COURTES, 'V7-suite : badge « Fiche courte » sur les 20 vignettes');
   const labels = await p.$$eval('#li-grid .li-card', (x) => x.map((n) => n.getAttribute('aria-label')));
   // V2.2 : le nom accessible commence par le texte visible (nom, commune · département, époque).
   ok(labels.includes('Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41)'), 'aria-label « Château de Chambord, Chambord · Loir-et-Cher, Ancien Régime, Loir-et-Cher (41) »');
@@ -117,7 +135,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   ok(await p.$$eval('#li-grid .li-thumb', (x) => x.every((n) => n.querySelector('img, svg'))), 'chaque vignette a une photo ou un schéma SVG');
 
   // Filtres : époque, type, région, recherche
-  const n = (fn) => L.filter(fn).length;
+  const n = (fn) => TOUS.filter(fn).length;
   const tryF = async (k, v, exp, msg) => { await p.click(`[data-li-f=${k}][data-val=${v}]`); await p.waitForTimeout(150); ok((await count(p)) === exp, `${msg} : ${await count(p)}`); await p.click(`[data-li-f=${k}][data-val=${v}]`); await p.waitForTimeout(150); };
   const epLabels = await p.$$eval('#li-f-epoques .chip', (x) => x.map((e) => e.firstChild.textContent.trim()));
   ok(epLabels.join('|') === LABELS.join('|'), 'filtre époque : 7 libellés uniformes');
@@ -129,7 +147,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('[data-li-f=epoques][data-val=xixe]'); await p.waitForTimeout(150);
   ok((await count(p)) === n((l) => l.region.id === 'idf' && l.epoque === 'xixe'), `région + époque combinées : ${await count(p)}`);
   await p.click('#li-reset'); await p.waitForTimeout(150);
-  ok((await count(p)) === NB_LIEUX && (await p.inputValue('#li-region')) === '', `effacer les filtres : ${NB_LIEUX}`);
+  ok((await count(p)) === NB_TOUS && (await p.inputValue('#li-region')) === '', `effacer les filtres : ${NB_TOUS}`);
   await p.fill('#li-q', 'nimes'); await p.waitForTimeout(150);
   ok((await count(p)) === 1, 'recherche « nimes » (sans accent) : les Arènes');
   await p.fill('#li-q', ''); await p.waitForTimeout(150);
@@ -180,6 +198,33 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   ok(/Verdun/.test(await p.textContent('#bat-name')), 'Verdun → fiche de la bataille de Verdun');
   await p.click('#close-battle'); await p.waitForTimeout(500);
 
+  // Lot V7-suite : Panthéon (deux valeurs et leurs sources), puis une fiche courte.
+  await p.click('#close-lieu'); await p.waitForTimeout(400);
+  await p.click('[data-li=pantheon]'); await p.waitForTimeout(600);
+  ok((await p.textContent('#li-head .pe-life')).includes('1757 (Wikipédia) ou première pierre en 1764 (Fondation Napoléon)') && (await p.$$eval('#li-head .pe-life .pe-ref', (x) => x.length)) === 2, 'V7-suite : Panthéon affiche les deux valeurs et leurs 2 sources');
+  await p.click('#li-head .pe-life .pe-ref'); await p.waitForTimeout(400);
+  ok(await p.evaluate(() => document.querySelector('#li-details .pe-hl') !== null), 'V7-suite : le renvoi de la ligne de dates mène à la source');
+  await p.click('#close-lieu'); await p.waitForTimeout(400);
+  const ga = C.find((l) => l.id === 'viaduc-garabit');
+  await p.click('[data-li=viaduc-garabit]'); await p.waitForTimeout(700);
+  ok((await visible(p)) === 'lieu-screen' && (await p.textContent('#li-name')) === ga.nom, 'V7-suite : la fiche courte s\'ouvre (viaduc de Garabit)');
+  ok((await p.$$eval('#li-story .pe-step', (x) => x.length)) === 0 && /Fiche courte/.test(await p.textContent('#li-head .pe-tags')), 'V7-suite : pas de récit en étapes, étiquette « Fiche courte »');
+  ok(await p.evaluate(() => document.querySelector('[data-ecoute="lieu"]').hidden), 'V7-suite : pas d\'écoute continue sur une fiche courte');
+  ok(/Construction/.test(await p.textContent('.li-built-k')) && /Les sources diffèrent/.test(await p.textContent('.li-built')) && (await p.$$eval('.li-built .pe-ref', (x) => x.length)) === 2, 'V7-suite : construction, divergence et 2 sources');
+  ok(/Cantal \(15\), Auvergne-Rhône-Alpes/.test(await p.textContent('.li-loc')), 'V7-suite : commune, département et région');
+  ok(await p.isVisible(`#li-details a[href="${ga.pop.url}"]`), 'V7-suite : lien vers la notice POP');
+  await p.evaluate(() => { window.__tts.spoken = []; });
+  await p.click('#li-story .audio-btn'); await p.waitForTimeout(200);
+  ok(/Viaduc de Garabit.*Construction : À partir de 1880/.test(await p.evaluate(() => window.__tts.spoken.join(' '))), 'V7-suite : audio court (nom et dates)');
+  await p.evaluate(() => window.HistoAudio && window.HistoAudio.stop());
+  await p.click('[data-li-lien="regions-d15-13"]'); await p.waitForTimeout(900);
+  ok((await visible(p)) === 'feed-screen' && /Garabit/.test(await p.evaluate(() => document.querySelector('#feed-screen').innerText)), 'V7-suite : « Cité dans » ouvre la carte d\'origine (Le viaduc de Garabit)');
+  await p.click('#close-feed'); await p.waitForTimeout(600);
+  ok((await visible(p)) === 'lieu-screen' && (await p.textContent('#li-name')) === ga.nom, 'V7-suite : retour vers la fiche courte');
+  await p.click('#close-lieu'); await p.waitForTimeout(400);
+  await p.click('[data-li=chambord]'); await p.waitForTimeout(600);
+  ok(!(await p.evaluate(() => document.querySelector('[data-ecoute="lieu"]').hidden)) && (await p.$$eval('#li-story .pe-step', (x) => x.length)) > 3, 'V7-suite : une fiche complète retrouve son récit et l\'écoute continue');
+
   // Outre-mer : Mémorial ACTe → écran Guadeloupe
   await p.click('#close-lieu'); await p.waitForTimeout(400);
   await p.click('[data-li=memorial-acte]'); await p.waitForTimeout(600);
@@ -197,7 +242,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('#open-lieux'); await p.waitForTimeout(800);
   await scrollAll(p); await p.waitForTimeout(1000);
   const off = await p.$$eval('#li-grid img', (x) => x.filter((n) => !(n.complete && n.naturalWidth > 0)).length);
-  ok((await count(p)) === NB_LIEUX && off === 0, `hors ligne : ${NB_LIEUX} vignettes, photos affichées (${off} manquante(s))`);
+  ok((await count(p)) === NB_TOUS && off === 0, `hors ligne : ${NB_TOUS} vignettes, photos affichées (${off} manquante(s))`);
   await p.click('[data-li=mont-saint-michel]'); await p.waitForTimeout(600);
   await p.evaluate(() => { window.__tts.spoken = []; });
   await p.click('#li-story .audio-btn'); await p.waitForTimeout(200);

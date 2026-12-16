@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V7-suite — Lieux de mémoire : dates corrigées et 20 fiches courtes (16/12/2026, cache v43)
+
+- **6 lignes de dates** revues sous le nom des fiches : Chartres (1194 – vers 1225), Vaux-le-Vicomte (1656 – 1661), Opéra Garnier (1862 – 1875) et Mémorial de la Shoah (30 octobre 1956) corrigés sur 2 sources indépendantes ; citadelle de Bonifacio (1187 selon Wikipédia, 1195 selon le CNES) et Panthéon (1757 ou 1764 ; 1789-1790) affichent les deux valeurs, chacune avec sa source. Les numéros des sources s'affichent après la ligne. Décisions : `tools/sources/dates-v7-suite.mjs`.
+- **20 fiches courtes** dans la grille des Lieux (étiquette « Fiche courte ») : bâtiments cités dans des cartes de l'Accueil et des Régions (Notre-Dame de Paris, palais des papes, théâtre d'Orange, cathédrales d'Amiens et de Bourges, basilique de Saint-Denis, châteaux d'Amboise, de Blois, de Chantilly, de Rambouillet et de Montségur, abbayes de Fontevraud, de Moissac et aux Hommes, citadelle de Besançon, viaduc de Garabit, pont Valentré, Parlement de Bretagne, palais des ducs de Bourgogne, Mémorial de l'abolition de l'esclavage). Chacune : photo Commons, construction sur 2 sources (divergences affichées), commune, département et région, époque, notice POP, lien vers la carte d'origine et vers Régions, 🔊 court (nom et dates). Pas de récit ni d'écoute continue. Données : `tools/lieux/courtes-v7s.mjs`.
+- 12 autres bâtiments de la liste sont reportés au lot V7-ter (MANQUES.md, A22) ; 8 avaient déjà une fiche complète. Tuile de l'Accueil : 54 lieux. Les fiches courtes n'entrent ni dans la frise, ni dans le hasard, ni dans le Défi.
+
 ## V7 — Lieux de mémoire : dates de construction (16/12/2026, cache v42)
 
 - Chaque fiche Lieu affiche dans son en-tête, sous les dates, une ligne **Construction** (25 bâtiments et édifices), **Période** (4 sites naturels ou archéologiques : Lascaux, Carnac, Alésia, Omaha Beach) ou **Inauguration** (5 lieux contemporains : Mémorial de Verdun, Mémorial de la Shoah, Centre Pompidou, MuCEM, Mémorial ACTe), avec ses renvois de sources.

@@ -1,5 +1,5 @@
 /* HistoSwip — service worker : fonctionne hors ligne après la première visite. */
-const CACHE = "histoswip-v42";
+const CACHE = "histoswip-v43";
 const ASSETS = [
   "./",
   "index.html",
@@ -129,6 +129,26 @@ const ASSETS = [
   "assets/images/lieux/lieu-montluc.webp",
   "assets/images/lieux/lieu-fort-delgres.webp",
   "assets/images/lieux/lieu-habitation-clement.webp",
+  "assets/images/lieux/lieu-notre-dame-paris.webp",
+  "assets/images/lieux/lieu-chateau-amboise.webp",
+  "assets/images/lieux/lieu-palais-papes.webp",
+  "assets/images/lieux/lieu-theatre-orange.webp",
+  "assets/images/lieux/lieu-cathedrale-amiens.webp",
+  "assets/images/lieux/lieu-cathedrale-bourges.webp",
+  "assets/images/lieux/lieu-basilique-saint-denis.webp",
+  "assets/images/lieux/lieu-chateau-blois.webp",
+  "assets/images/lieux/lieu-abbaye-fontevraud.webp",
+  "assets/images/lieux/lieu-chateau-chantilly.webp",
+  "assets/images/lieux/lieu-citadelle-besancon.webp",
+  "assets/images/lieux/lieu-viaduc-garabit.webp",
+  "assets/images/lieux/lieu-pont-valentre.webp",
+  "assets/images/lieux/lieu-abbaye-moissac.webp",
+  "assets/images/lieux/lieu-parlement-bretagne.webp",
+  "assets/images/lieux/lieu-abbaye-aux-hommes.webp",
+  "assets/images/lieux/lieu-palais-ducs-bourgogne.webp",
+  "assets/images/lieux/lieu-chateau-rambouillet.webp",
+  "assets/images/lieux/lieu-chateau-montsegur.webp",
+  "assets/images/lieux/lieu-memorial-abolition-nantes.webp",
   // lieux:end
 ];
 // Portraits servis depuis Wikimedia (statut « externe ») : mis en cache à l'installation,
