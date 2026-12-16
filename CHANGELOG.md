@@ -2,11 +2,17 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
-## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v37)
+## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v39)
 
 - Pilote sur 13 départements (un par région) : 93 cartes sourcées par Wikipédia analysées dans les sites de villes, POP / Mérimée, archives, sites institutionnels et Larousse.
 - 9 cartes changent de source (texte inchangé) : Bron (rattachement de 1852), préfectures de la Côte-d'Or et de la Seine-Maritime, Cité de la gastronomie de Dijon, Notre-Dame de Paris (notice Mérimée), résidence de François Ier (musée Carnavalet), comté de Toulouse en 1271, édit de Nantes, peste de Marseille (FranceArchives). La Frise suit pour la peste de 1720.
 - Taux de couverture 9,7 % : sous le seuil de 10 %, l'extension aux autres cartes est abandonnée (MANQUES.md, section 7). 5 écarts de dates ou de chiffres relevés dans AUDIT.md, sans correction.
+- Cache v39 : v38 est pris par la correction des tuiles de l'Accueil, fusionnée avant ; le numéro v37 réservé à ce lot n'a pas été publié.
+
+## Accueil : nombres des tuiles Explorer (16/12/2026, cache v38)
+
+- Les tuiles « Personnages » et « Lieux de mémoire » de l'Accueil affichent 38 fiches et 34 lieux (elles indiquaient encore 31). Ces nombres sont désormais écrits par `tools/build-personnages.mjs` et `tools/build-lieux.mjs` à partir des données, et contrôlés par `tests/lieux.js`.
+- Cache v38 : v37 est réservé au lot V3.1d (sources des Régions), mené en parallèle.
 
 ## V5-suite — Enrichissement ciblé, suite (15/12/2026, cache v36)
 

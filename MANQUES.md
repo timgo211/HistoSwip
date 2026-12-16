@@ -87,7 +87,7 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 
 ## 7. V3.1d (abandonné)
 
-Lot pilote du 16/12/2026 (cache v37 ou suivant). Objectif : savoir si les sources locales (sites de villes, POP / Mérimée, archives départementales, sites institutionnels, Larousse en dernier recours) couvrent plus de 15 % des cartes Régions encore sourcées par Wikipédia, avant d'étendre la recherche aux 716 cartes restantes.
+Lot pilote du 16/12/2026 (cache v39). Objectif : savoir si les sources locales (sites de villes, POP / Mérimée, archives départementales, sites institutionnels, Larousse en dernier recours) couvrent plus de 15 % des cartes Régions encore sourcées par Wikipédia, avant d'étendre la recherche aux 716 cartes restantes.
 
 - **Périmètre** : 13 départements, un par région (Rhône, Côte-d'Or, Ille-et-Vilaine, Loiret, Corse-du-Sud, Bas-Rhin, Nord, Paris, Seine-Maritime, Gironde, Haute-Garonne, Loire-Atlantique, Bouches-du-Rhône) ; 98 cartes, dont 93 sourcées par Wikipédia et analysées.
 - **Résultat** : 9 cartes remplacées, 84 restées sur Wikipédia. **Taux de couverture : 9,7 %**, sous le seuil de 10 % fixé par Tim : la recherche n'est pas étendue (pas de lot V3.1e).

@@ -947,7 +947,7 @@ Lot V5-suite : 4 batailles (Ivry, Chesapeake, Isly, Sedan), 4 personnages (Angé
 - Pages non lisibles d'ici : Cairn, HAL, Universalis (Bugeaud, Sedan), Digithèque MJP (texte du traité de Tanger).
 - Sources en anglais citées : Encyclopedia of the Modern Middle East and North Africa (traité de Tanger), JSTOR Daily (Angélique du Coudray), muséum d'Oxford et Malacological Society (Jeanne Villepreux-Power), CNRS News (Marthe Gautier).
 
-## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v37)
+## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v39)
 
 Test d'une stratégie « archives + villes + monuments » avant de décider d'étendre la recherche de sources aux cartes Régions encore sur Wikipédia. Décisions et passages : `tools/sources/regions-v31d.mjs` ; détail carte par carte : SOURCES.md, « Bilan du lot V3.1d-pilote ». Aucun texte modifié (`node tools/verif-textes.mjs`).
 

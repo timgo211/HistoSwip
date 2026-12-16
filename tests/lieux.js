@@ -16,10 +16,15 @@ const D = readJson('data/lieux.json');
 const L = D.lieux;
 const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'Révolution-Empire', 'XIXe', 'XXe-XXIe'];
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
-// Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc). Frise : 178 + 8 (lot V5).
+// Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc) + lot V5-suite (2). Frise : 178 + 8 (lot V5) + 10 (lot V5-suite).
 const NB_LIEUX = 34, NB_FRISE = 196, NB_PERS = 38, NB_BAT = 28;
 ok(L.length === NB_LIEUX, `${NB_LIEUX} lieux (30 + citadelle de Bonifacio + lots V5) : ${L.length}`);
 ok(EP.every((e) => L.some((l) => l.epoque === e)), 'les 7 époques sont couvertes');
+// Tuiles « Explorer » de l'Accueil : nombres écrits par les générateurs depuis les données.
+const indexHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const nPersData = readJson('data/personnages.json').personnages.length;
+ok(indexHtml.includes(`<small id="explore-lieux-sub">${L.length} lieux,`), `Accueil : la tuile Lieux de mémoire affiche ${L.length} lieux`);
+ok(indexHtml.includes(`<small id="explore-pe-sub">${nPersData} fiches,`), `Accueil : la tuile Personnages affiche ${nPersData} fiches`);
 ok(D.types.length === 9 && D.types.every((t) => L.some((l) => l.type === t.id)), 'les 9 types sont utilisés');
 const R = readJson('data/regions.json');
 const metro = R.regions.filter((r) => r.depts.length).map((r) => r.id);
