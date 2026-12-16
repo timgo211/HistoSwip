@@ -1,10 +1,10 @@
 # Suivi des manques
 
 <!-- resume:start -->
-**Résumé (mis à jour le 16/12/2026, lot V3.1d-pilote)**
+**Résumé (mis à jour le 16/12/2026, lot V6)**
 
 - **37 éléments restants** : 3 priorité haute, 13 moyenne, 21 basse.
-- Statuts : 8 à faire par Tim, 26 hors de portée, 3 acceptés tels quels (pas de consensus).
+- Statuts : 9 à faire par Tim, 25 hors de portée, 3 acceptés tels quels (pas de consensus).
 - Le lot V4.3 a traité les 82 éléments suivis jusqu'ici : 46 sont résolus ou contournés et sortent de ce fichier (détail par élément : AUDIT.md, « V4.3 — Items de MANQUES.md traités ») ; ceux qui restent ci-dessous n'ont pas pu l'être, chacun avec ce qui a été tenté.
 - Plus gros poste restant : les cartes et fiches sourcées par Wikipédia seule (section 4). Le pilote V3.1d (16/12/2026) a montré qu'une recherche carte par carte dans les sources locales ne couvre que 9,7 % des cartes Régions : extension abandonnée (section 7).
 - Ce qui ne dépend que de Tim : tests sur appareils réels et lecteurs d'écran (protocole : README, « Tests sur appareil réel »), relecture par un historien (outils : README, « Relecture humaine »), bascule étape par étape.
@@ -78,7 +78,7 @@ Wikipédia reste une source secondaire : ces cartes et fiches ne sont couvertes 
 | A6 | Bascule étape par étape des fiches partiellement couvertes (9 étapes Personnages, 8 étapes Lieux). | Personnages, Lieux | basse | à faire par Tim | Les passages qui couvrent ces étapes sont exportés dans tools/relecture/contenus.csv (statut « étape couverte ») : décision de Tim. |
 | A8 | Notifications de série (rappel quotidien). | Accueil | basse | hors de portée | Sans serveur, une PWA ne peut pas programmer de rappel fiable : l'API Notification Triggers a été abandonnée par Chrome, et iOS n'autorise que le Web Push (serveur requis). |
 | A9 | Départements à couverture mince : 78 départements sur 96 n'ont que 6 ou 7 cartes. | Régions | basse | hors de portée | Étoffer demande d'écrire et de sourcer de nouvelles cartes (règle des sources de Tim) : hors du périmètre d'un lot de corrections. |
-| A11 | Frise en vue liste : 56 à 59 images/s avec le CPU bridé ×6 (environ 57,5 en moyenne sur 10 passages), contre 60 ailleurs. | Frise | basse | hors de portée | V4.3 : à-coup de 60 à 100 ms supprimé (boutons audio mis à jour par lots) ; 6 variantes CSS mesurées (sans ombre, contain, en-têtes non collants, contenu toujours rendu…) : aucun gain mesurable, bruit de mesure de ±1 image/s sans interface. Les images restantes de 40 à 50 ms viennent du premier rendu des événements (content-visibility). |
+| A11 | Frise en vue liste : 60 images/s en médiane mais 47 à 50 au 95e centile avec le CPU bridé ×6, à 196 comme à 300 événements (plancher de la machine : 56). | Frise | basse | à faire par Tim | V4.3 : à-coup de 60 à 100 ms supprimé (boutons audio mis à jour par lots). V6 : rendu à la demande (IntersectionObserver) : filtre −30 %, DOM −39 %, mais 95e centile inchangé en mesure alternée ; 8 variantes CSS sans gain. Les images restantes de 20 à 25 ms viennent de la peinture sans GPU : à mesurer sur un téléphone Android (AUDIT.md, « V6 »). |
 | A13 | Défi : les batailles ne sont pas tirées (pas de quiz). | Défi, Batailles | basse | à faire par Tim | Des questions pourraient être générées à partir des données sourcées (année, lieu, issue), mais cela change l'équilibre Accueil / Régions du Défi : à décider par Tim. |
 | A15 | Défi : révision, historique et record restent dans le navigateur, sans synchronisation entre appareils. | Défi | basse | hors de portée | Synchroniser demande un compte et un serveur, absents par choix (app statique, RGPD). |
 | A17 | Au hasard : les batailles s'affichent en résumé, sans leur schéma animé. | Au hasard, Batailles | basse | hors de portée | Le schéma est visible dans la fiche (« Voir la fiche ») ; l'animer dans le flux alourdirait la fenêtre de 30 cartes. |

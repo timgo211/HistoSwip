@@ -1,6 +1,6 @@
 // Tests de l'onglet Frise (lot 2). Usage : python3 -m http.server 8000, puis node tests/frise.js
 // Vérifie :
-//  - données : 100 à 200 événements (personnages compris), de -50 000 à 2026, triés ; champs obligatoires ; titre ≤ 60 ;
+//  - données : 100 à 300 événements (plafond du lot V6) (personnages compris), de -50 000 à 2026, triés ; champs obligatoires ; titre ≤ 60 ;
 //    chaque lien_fiche pointe vers une fiche existante (carte de l'accueil, carte ou département
 //    des Régions, bataille, tracé de la Carte) ; titre, contexte et source repris de la fiche ;
 //    data/frise.json à jour avec tools/build-frise.mjs ;
@@ -12,7 +12,9 @@
 //  - vue compacte : points, zoom, détail, ouverture ;
 //  - audio (synthèse simulée) : titre + date + contexte, jamais la source ;
 //  - mode sombre, prefers-reduced-motion, barre à 5 onglets à 320 px, hors ligne ;
-//  - fluidité du défilement avec le processeur bridé ×6 (mesure indicative en headless).
+//  - fluidité du défilement avec le processeur bridé ×6 (mesure indicative en headless) ;
+//  - V6 : rendu à la demande (cartes légères complétées à l'approche de l'écran), avec 196 puis
+//    300 événements (frise factice servie par page.route, jamais écrite sur disque).
 const { chromium, devices } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -26,7 +28,9 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
 /* ===== 1. Données ===== */
 const F = read('data/frise.json'), M = read('data/main.json'), R = read('data/regions.json'), B = read('data/batailles.json'), C = read('data/map.json'), PE = read('data/personnages.json'), LI = read('data/lieux.json');
 const EV = F.evenements;
-ok(EV.length >= 100 && EV.length <= 200, `${EV.length} événements (100 à 200)`);
+ok(EV.length >= 100 && EV.length <= 300, `${EV.length} événements (100 à 300)`);
+const BF = fs.readFileSync(path.join(root, 'tools/build-frise.mjs'), 'utf8');
+ok(/const PLANCHER = 100, PLAFOND = 300;/.test(BF) && /out\.length < PLANCHER \|\| out\.length > PLAFOND/.test(BF), 'tools/build-frise.mjs refuse un total hors de 100-300 (lot V6)');
 ok(EV.every((e) => e.date.annee >= -50000 && e.date.annee <= 2026), 'toutes les dates entre -50 000 et 2026');
 const key = (e) => e.date.annee * 10000 + (e.date.mois || 0) * 100 + (e.date.jour || 0);
 ok(EV.every((e, i) => i === 0 || e.date.annee >= EV[i - 1].date.annee), 'événements triés du plus ancien au plus récent');
@@ -164,7 +168,7 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
         const r = await p.evaluate(([id, i]) => new Promise((res) => {
           const ev = window.HistoFrise._data().evenements.find((x) => x.id === id);
           const btn = ev.onglet_source.length > 1 ? null : document.querySelector(`[data-fr-open="${id}"]`);
-          if (btn) btn.click(); else { if (document.getElementById(`fr-ch-${id}`).hidden) document.querySelector(`[data-fr-open="${id}"]`).click(); document.querySelector(`#fr-ch-${id} [data-i="${i}"]`).click(); }
+          if (btn) btn.click(); else { const ch = document.getElementById(`fr-ch-${id}`); if (!ch || ch.hidden) document.querySelector(`[data-fr-open="${id}"]`).click(); document.querySelector(`#fr-ch-${id} [data-i="${i}"]`).click(); }
           setTimeout(() => res([...document.querySelectorAll('.screen')].find((s) => !s.hidden).id), 450);
         }), [e.id, i]);
         const want = { accueil: 'feed-screen', regions: 'feed-screen', batailles: 'battle-screen', carte: 'map-screen', personnages: 'personnage-screen', lieux: 'lieu-screen' }[e.onglet_source[i]];
@@ -272,7 +276,8 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     await p.keyboard.press('Enter'); await p.waitForTimeout(700);
     ok(await visible(p) === 'feed-screen', 'Entrée : ouvre la fiche');
     await back(p, 'feed-screen');
-    // Audio
+    // Audio (V6 : le bouton apparaît quand la carte approche de l'écran)
+    await p.locator('#fr-austerlitz').scrollIntoViewIfNeeded(); await p.waitForTimeout(150);
     await p.click('#fr-austerlitz .audio-btn'); await p.waitForTimeout(100);
     ok(await p.$eval('#fr-austerlitz [data-audio-ctl]', (c) => c.dataset.state) === 'playing', 'pendant la lecture : bouton en pause (⏸)');
     for (let i = 0; i < 6; i++) await p.evaluate(() => window.__tts.finish());
@@ -282,12 +287,15 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     ok(said.startsWith(ev.titre) && said.includes(ev.date_affichage) && said.includes(ev.contexte.slice(0, 40)), `🔊 Écouter : titre, date, contexte (« ${said.slice(0, 70)}… »)`);
     ok(!said.includes(ev.source.label) && !said.includes('BATAILLES'), 'source et badges jamais lus');
     ok(await p.getAttribute('#fr-austerlitz .audio-btn', 'aria-label') !== null, 'bouton audio avec aria-label');
+    await p.locator('#fr-code-civil').scrollIntoViewIfNeeded(); await p.waitForTimeout(150);
     await p.click('#fr-code-civil .audio-btn'); await p.waitForTimeout(100);
     await p.click('[data-fr-open=code-civil]'); await p.waitForTimeout(600);
     ok(await p.evaluate(() => !window.__tts.cur), 'ouvrir une fiche arrête la lecture');
     await back(p, 'feed-screen');
+    const full = await p.$$eval('.fr-item:not(.fr-lite)', (l) => l.every((x) => x.querySelectorAll('.audio-btn').length === 1));
+    await p.evaluate(() => window.HistoFrise._hydrateAll());
     const all = await p.$$eval('.fr-item .audio-btn', (l) => l.length);
-    ok(all === EV.length, `un bouton audio par événement (${all})`);
+    ok(full && all === EV.length, `un bouton audio par événement (${all}, une fois les cartes complétées)`);
     // Sombre
     ok(await p.evaluate(() => getComputedStyle(document.querySelector('.fr-card')).backgroundColor) === 'rgb(36, 33, 28)', 'mode sombre : cartes de la frise sur la surface sombre');
     const eraBg = await p.$$eval('.fr-era-h', (l) => [...new Set(l.map((h) => getComputedStyle(h).backgroundColor))].length);
@@ -345,6 +353,96 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     ok(med <= 20, `défilement CPU ×6 : image médiane ${med.toFixed(1)} ms (≤ 20 ms, mesure headless indicative)`);
     const cv = await p.$eval('.fr-item', (e) => getComputedStyle(e).contentVisibility);
     ok(cv === 'auto', 'événements hors écran non rendus (content-visibility: auto)');
+    await ctx.close();
+  }
+
+  /* ===== 8. V6 : rendu à la demande (196 événements, puis 300 factices) ===== */
+  {
+    const { ctx, p } = await newPage(b);
+    await openFrise(p);
+    const st = () => p.evaluate(() => {
+      const items = [...document.querySelectorAll('#fr-list .fr-item')];
+      const lite = items.filter((x) => x.classList.contains('fr-lite'));
+      const inView = items.filter((x) => { const r = x.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; });
+      return { n: items.length, lite: lite.length, firstFull: !items[0].classList.contains('fr-lite'), viewFull: inView.every((x) => !x.classList.contains('fr-lite')), last: items[items.length - 1].classList.contains('fr-lite'), first: items[0].classList.contains('fr-lite') };
+    });
+    let s = await st();
+    ok(s.n === EV.length && s.lite > 0 && s.firstFull && s.viewFull, `V6 : ${s.n} cartes dans la page, dont ${s.lite} légères ; celles à l'écran sont complètes`);
+    const lite = await p.evaluate(() => { const li = document.querySelector('#fr-list .fr-lite'); const ev = window.HistoFrise._data().evenements.find((e) => 'fr-' + e.id === li.id);
+      const b = li.querySelector('.fr-open');
+      return { text: li.textContent.includes(ev.titre) && li.textContent.includes(ev.date_affichage) && li.textContent.includes(ev.contexte), label: b.getAttribute('aria-label').startsWith(ev.titre), ctrl: !b.hasAttribute('aria-controls'), audio: !li.querySelector('.audio-btn'), cv: getComputedStyle(li).contentVisibility };
+    });
+    ok(lite.text && lite.label, 'carte légère : titre, date et contexte présents (recherche dans la page), même nom accessible');
+    ok(lite.ctrl && lite.audio && lite.cv === 'auto', 'carte légère : ni bouton audio ni aria-controls vers un sélecteur absent ; content-visibility: auto');
+    ok(await p.evaluate(() => [...document.querySelectorAll('#fr-list [aria-controls]')].every((b) => document.getElementById(b.getAttribute('aria-controls')))), 'chaque aria-controls de la liste désigne un sélecteur présent');
+    // Même hauteur, légère ou complète
+    const id = await p.evaluate(() => document.querySelectorAll('#fr-list .fr-item')[60].id);
+    await p.locator('#' + id).scrollIntoViewIfNeeded(); await p.waitForTimeout(250);
+    const hFull = await p.$eval('#' + id, (li) => ({ h: li.getBoundingClientRect().height, lite: li.classList.contains('fr-lite') }));
+    await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); await p.waitForTimeout(400);
+    const hLite = await p.$eval('#' + id, (li) => { li.style.contentVisibility = 'visible'; const r = { h: li.getBoundingClientRect().height, lite: li.classList.contains('fr-lite') }; li.style.contentVisibility = ''; return r; });
+    ok(!hFull.lite && hLite.lite && Math.abs(hFull.h - hLite.h) < 0.5, `même hauteur complète (${hFull.h.toFixed(1)} px) et légère (${hLite.h.toFixed(1)} px) : pas de saut au défilement`);
+    s = await st();
+    ok(!s.last && s.first && s.viewFull, 'en bas de la frise : les dernières cartes sont complètes, les premières sont redevenues légères');
+    // Focus clavier sur une carte légère : elle est complétée avec ses voisines
+    await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300);
+    const far = await p.evaluate(() => { const l = [...document.querySelectorAll('#fr-list .fr-lite')]; return l[Math.floor(l.length / 2)].id; });
+    await p.focus(`#${far} .fr-open`); await p.waitForTimeout(100);
+    ok(await p.$eval('#' + far, (li) => !li.classList.contains('fr-lite') && !!li.querySelector('.audio-btn') && !li.nextElementSibling?.classList.contains('fr-lite')), 'focus sur une carte légère : complétée aussitôt (bouton 🔊 dans l\'ordre de tabulation), voisine comprise');
+    await p.keyboard.press('Tab');
+    ok(await p.evaluate((far) => document.activeElement.closest('.fr-item')?.id === far && document.activeElement.classList.contains('audio-btn'), far), 'Tab suivant : le bouton 🔊 de la même carte');
+    // Retour « ← Frise » sur un événement lointain : même position, même focus
+    const farEv = EV.filter((e) => e.onglet_source.length === 1 && e.onglet_source[0] === 'batailles').slice(-1)[0];
+    await p.locator('#fr-' + farEv.id).scrollIntoViewIfNeeded(); await p.waitForTimeout(250);
+    const y0 = await p.evaluate(() => scrollY);
+    await p.click(`[data-fr-open="${farEv.id}"]`); await p.waitForTimeout(1000);
+    await back(p, 'battle-screen');
+    ok(Math.abs(await p.evaluate(() => scrollY) - y0) < 2 && await p.evaluate((id) => document.activeElement === document.querySelector(`#fr-${id} .fr-open`), farEv.id), `← Frise depuis ${farEv.id} : même position (${y0} px) et focus sur l'événement`);
+    // Liste filtrée courte : complète d'emblée
+    await p.click('[data-fr-f=epoques][data-val=revolution-empire]'); await p.waitForTimeout(200);
+    const fl = await p.evaluate(() => ({ n: document.querySelectorAll('#fr-list .fr-item').length, lite: document.querySelectorAll('#fr-list .fr-lite').length }));
+    ok(fl.n > 0 && fl.n <= 60 && fl.lite === 0, `liste filtrée de ${fl.n} événements : toutes les cartes complètes d'emblée`);
+    await p.click('#fr-reset');
+    ok(p.errs.length === 0, `V6 : aucune erreur JS ${p.errs.join(' ')}`);
+    await ctx.close();
+  }
+  {
+    // 300 événements : copies factices des événements réels, servies à la place de data/frise.json.
+    const big = JSON.parse(JSON.stringify(F)); const extra = [];
+    for (let i = 0; extra.length < 300 - EV.length; i++) { const e = JSON.parse(JSON.stringify(EV[(i * 7) % EV.length])); e.id += '-fx' + i; extra.push(e); }
+    const pos = new Map(EV.map((e, i) => [e.id, i]));
+    big.evenements = [...EV, ...extra].sort((a, c) => pos.get(a.id.replace(/-fx\d+$/, '')) - pos.get(c.id.replace(/-fx\d+$/, '')));
+    const { ctx, p } = await newPage(b, { serviceWorkers: 'block' });
+    await ctx.route('**/data/frise.json', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(big) }));
+    await p.reload(); await p.waitForTimeout(900);
+    await openFrise(p);
+    const n = await p.$$eval('#fr-list .fr-item', (l) => l.length);
+    const full0 = await p.$$eval('#fr-list .fr-item:not(.fr-lite)', (l) => l.length);
+    ok(n === 300 && full0 < 40, `300 événements : 300 cartes dans la page, ${full0} complètes au premier affichage`);
+    const cdp = await ctx.newCDPSession(p);
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 6 });
+    const r = await p.evaluate(() => new Promise((res) => {
+      const frames = []; let last = performance.now(); const end = last + 4000;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const step = () => { const now = performance.now(); frames.push(now - last); last = now; window.scrollBy(0, 14); if (now < end && scrollY < max) requestAnimationFrame(step); else res(frames.slice(2)); };
+      requestAnimationFrame(step);
+    }));
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+    const sorted = [...r].sort((a, c) => a - c);
+    const med = sorted[Math.floor(sorted.length / 2)], p95 = sorted[Math.floor(sorted.length * 0.95)];
+    console.log(`INFO 300 événements, défilement CPU ×6 : ${r.length} images, médiane ${med.toFixed(1)} ms (${(1000 / med).toFixed(0)} i/s), 95e centile ${p95.toFixed(1)} ms (${(1000 / p95).toFixed(0)} i/s)`);
+    ok(med <= 20, `300 événements : image médiane ${med.toFixed(1)} ms au défilement (≤ 20 ms, mesure headless indicative)`);
+    const fullN = await p.$$eval('#fr-list .fr-item:not(.fr-lite)', (l) => l.length);
+    ok(fullN < 60, `300 événements : après défilement, ${fullN} cartes complètes seulement (les autres sont redevenues légères)`);
+    await p.click('#fr-views [data-view=compacte]'); await p.waitForTimeout(300);
+    while (await p.isEnabled('#fr-zoom-out')) { await p.click('#fr-zoom-out'); await p.waitForTimeout(150); }
+    for (let z = 0; z < 4; z++) {
+      if (z) { await p.click('#fr-zoom-in'); await p.waitForTimeout(200); }
+      const ov = await p.evaluate(() => { const ls = [...document.querySelectorAll('.fr-pt-l')].map((e) => e.getBoundingClientRect()); let o = 0;
+        for (let i = 0; i < ls.length; i++) for (let j = i + 1; j < Math.min(ls.length, i + 12); j++) { const a = ls[i], c = ls[j]; if (a.left < c.right - 0.5 && c.left < a.right - 0.5 && a.top < c.bottom - 0.5 && c.top < a.bottom - 0.5) o++; } return [ls.length, o]; });
+      ok(ov[0] === 300 && ov[1] === 0, `vue compacte à 300 points, zoom ${z + 1}/4 : aucune étiquette ne se chevauche`);
+    }
+    ok(p.errs.length === 0, `300 événements : aucune erreur JS ${p.errs.join(' ')}`);
     await ctx.close();
   }
 

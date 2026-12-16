@@ -2,6 +2,15 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V6 — Frise 2.0 : plafond de 300 événements (16/12/2026, cache v40)
+
+- Plafond de la Frise relevé de 200 à 300 événements dans `tools/build-frise.mjs` (refus d'un total hors de 100-300). Les 196 événements existants ne changent pas : le plafond est une contrainte de génération, pas un objectif à remplir.
+- Performance mesurée avant de coder, avec une frise factice de 300 événements (jamais enregistrée) et le processeur bridé ×6 : 60 images/s en médiane, mais 47 à 49 au 95e centile, sous le seuil de 50 fixé pour le lot. Rendu à la demande ajouté dans la vue Liste : cartes « légères » complétées à l'approche de l'écran (`IntersectionObserver`) et allégées quand elles s'en éloignent. Mesures avant/après dans AUDIT.md (« V6 »).
+- Recherche dans la page, ordre de tabulation, retour « ← Frise » au même endroit, 🔊 Écouter et sélecteur d'onglets inchangés pour l'utilisateur ; une carte qui reçoit le focus est complétée aussitôt.
+- Écoute : un bouton 🔊 inséré après coup ne relance plus la mise à jour de tous les boutons de la page (seul le nouveau est réglé).
+- Vue compacte : vérifiée à 300 points, aucune étiquette ne se chevauche aux 4 niveaux de zoom ; inchangée.
+- `tests/frise.js` : contrôles du rendu à la demande, à 196 puis à 300 événements.
+
 ## V3.1d-pilote — Sources locales des Régions (16/12/2026, cache v39)
 
 - Pilote sur 13 départements (un par région) : 93 cartes sourcées par Wikipédia analysées dans les sites de villes, POP / Mérimée, archives, sites institutionnels et Larousse.

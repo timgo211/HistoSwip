@@ -38,7 +38,7 @@ ok(fs.readFileSync(path.join(root, 'data/personnages.json'), 'utf8') === before,
 const sources = fs.readFileSync(path.join(root, 'SOURCES.md'), 'utf8');
 ok(sources.includes('### Crédits photographiques / Personnages') && P.every((p) => p.portrait.statut === 'svg' || sources.includes(p.portrait.page)), 'SOURCES.md : crédit de chaque portrait (auteur, licence, URL)');
 const F = JSON.parse(fs.readFileSync(path.join(root, 'data/frise.json'), 'utf8'));
-ok(F.evenements.length <= 200 && P.every((p) => F.evenements.some((e) => e.id === 'pe-' + p.id && e.lien_fiche[0] === 'personnage-' + p.id)), `frise : les ${NB} personnages y figurent (${F.evenements.length} événements, plafond 200)`);
+ok(F.evenements.length <= 300 && P.every((p) => F.evenements.some((e) => e.id === 'pe-' + p.id && e.lien_fiche[0] === 'personnage-' + p.id)), `frise : les ${NB} personnages y figurent (${F.evenements.length} événements, plafond 300)`);
 ok(F.epoques.map((e) => e.label).join('|') === LABELS.join('|'), 'frise : 7 libellés uniformes');
 const BJ = JSON.parse(fs.readFileSync(path.join(root, 'data/batailles.json'), 'utf8'));
 ok(BJ.epoques.map((e) => e.label).join('|') === LABELS.join('|'), 'batailles : 7 libellés uniformes');

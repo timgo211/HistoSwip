@@ -146,7 +146,9 @@ Les filtres et la vue choisie sont gardés **pendant la session** (`sessionStora
 - Clavier : Tab parcourt filtres puis événements, Entrée ouvre la fiche (ou le sélecteur). Chaque événement a un `aria-label` du type « Bataille d'Austerlitz, 2 décembre 1805, victoire française. Révolution-Empire. Ouvrir dans Batailles. » ; listes ordonnées par époque, groupes et statut ARIA (nombre d'événements affichés).
 - `prefers-reduced-motion` : aucune animation ni transition, défilement instantané.
 - Mode sombre : uniquement les variables de `theme.css` ; une 7e teinte d'époque (`--color-era-prehistoire`) a été ajoutée dans les deux thèmes. Les contrastes de la frise sont audités par `tests/theme-audio.js`.
-- 200 événements au plus (plafond relevé de 150 à 200 au lot 3), en HTML et CSS simples (SVG pour l'axe de la vue compacte), sans bibliothèque. Les cartes hors écran ne sont pas rendues (`content-visibility: auto`), ce qui tient lieu de virtualisation sans fausser le défilement ni la recherche dans la page.
+- 300 événements au plus (plafond relevé de 150 à 200 au lot 3, puis de 200 à 300 au lot V6), en HTML et CSS simples (SVG pour l'axe de la vue compacte), sans bibliothèque.
+- **Rendu à la demande (lot V6)** : dans la vue Liste, chaque événement est d'abord une carte « légère » (même bouton, même nom accessible, mêmes titre, date, contexte et badges, donc même hauteur). L'icône, le bouton 🔊 Écouter et le sélecteur d'onglets ne sont ajoutés que lorsque la carte approche de l'écran (à moins de 1 000 px, `IntersectionObserver`), et retirés quand elle s'en éloigne, sauf si elle a le focus, un sélecteur ouvert ou une lecture en cours. Les 12 premières cartes, et toute liste filtrée de 60 événements au plus, sont complètes d'emblée. En plus, une carte hors écran n'est toujours pas rendue (`content-visibility: auto`, comme avant). Le défilement, la position de retour « ← Frise », la recherche dans la page (Ctrl+F trouve titres, dates et contextes) et l'ordre de tabulation sont inchangés : une carte qui reçoit le focus est complétée aussitôt, avec ses voisines.
+- Mesures à 300 événements (CPU bridé ×6, sans interface) : voir AUDIT.md, section « V6 ».
 
 ### Barre à 5 onglets
 
@@ -154,7 +156,7 @@ Cinq onglets tiennent sur un téléphone : à 320 px de large, chaque bouton fai
 
 ### Données (`data/frise.json`)
 
-- Généré par `node tools/build-frise.mjs` à partir de `tools/frise/selection.mjs` (une ligne par événement : identifiant, date de tri, date affichée, fiches liées, titre court facultatif ; puis la liste des événements écartés et leur raison). Le script lit titre, contexte, source et icône dans les fiches, refuse une fiche introuvable, un titre de plus de 60 caractères, un identifiant en double ou un total hors de 100-200, et régénère la section « Onglet Frise » de `SOURCES.md`. Ne modifiez pas `frise.json` à la main.
+- Généré par `node tools/build-frise.mjs` à partir de `tools/frise/selection.mjs` (une ligne par événement : identifiant, date de tri, date affichée, fiches liées, titre court facultatif ; puis la liste des événements écartés et leur raison). Le script lit titre, contexte, source et icône dans les fiches, refuse une fiche introuvable, un titre de plus de 60 caractères, un identifiant en double ou un total hors de 100-300 (plafond du lot V6 : une contrainte de génération, pas un objectif à remplir), et régénère la section « Onglet Frise » de `SOURCES.md`. Ne modifiez pas `frise.json` à la main.
 - Structure : `epoques[]` (`id`, `label`, `from`, `to`), `onglets[]`, `regions[]` (celles qui ont au moins un événement), `evenements[]` :
 
 ```jsonc
@@ -682,7 +684,7 @@ npm install playwright   # une fois
 node tests/qa.js         # ou HISTOSWIP_URL=http://localhost:8765/ node tests/qa.js
 node tests/batailles.js  # onglet Batailles : données, carte, fiche, animations, filtres, lien Régions, hors ligne, mouvement réduit
 node tests/theme-audio.js  # thème clair/sombre/auto, contrastes AA de tous les écrans, mode audio (synthèse vocale simulée)
-node tests/frise.js        # frise : données, ouverture de chaque fiche, filtres, vue compacte, audio, sombre, 320 px, hors ligne, défilement CPU ×6
+node tests/frise.js        # frise : données, ouverture de chaque fiche, filtres, vue compacte, audio, sombre, 320 px, hors ligne, défilement CPU ×6 ; V6 : rendu à la demande, 300 événements factices
 node tests/personnages.js  # personnages : données, grille, filtres, fiche, audio, liens croisés, frise, 7 époques dans tous les onglets, hors ligne
 node tests/lieux.js        # lieux de mémoire : données, crédits, grille, filtres, fiche, audio, liens croisés, frise inchangée, hors ligne
 node tests/parcours.js     # audit : focus des fiches au clavier, injection HTML, 320-1920 px, mémoire sur 2 tours
@@ -761,7 +763,7 @@ Limites assumées de l'app ; le détail et les mesures sont dans [AUDIT.md](AUDI
 - **Audio** : la voix dépend de la synthèse vocale installée sur l'appareil ; l'écoute réelle n'est vérifiée que sur Android. L'écoute continue (V4.2) n'est testée qu'avec une synthèse simulée.
 - **Carte** : les tracés sont faits à la maille des départements actuels, donc approximatifs ; les infobulles se calculent à la date exacte.
 - **Schémas de bataille** : reconstitutions pédagogiques, pas à l'échelle.
-- **Frise** : 56 à 59 images/s en vue liste avec le processeur bridé ×6 (moyenne d'environ 57,5 sur 10 passages, mesure sans interface, indicative) ; l'à-coup de 60 à 100 ms dû à la mise à jour des 178 boutons audio est supprimé en V4.3.
+- **Frise** : 60 images/s en médiane en vue liste avec le processeur bridé ×6, 47 à 50 au 95e centile, à 196 comme à 300 événements (mesure sans interface, indicative ; détail et protocole dans AUDIT.md, « V6 ») ; l'à-coup de 60 à 100 ms dû à la mise à jour des 178 boutons audio est supprimé en V4.3.
 
 ## Structure
 

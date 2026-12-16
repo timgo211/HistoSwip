@@ -255,10 +255,16 @@ window.HistoAudio = (() => {
     };
     if (rest.length) batchJob = requestAnimationFrame(run);
   }
-  // Les boutons insérés après le chargement des voix prennent l'état courant.
+  // Les boutons insérés après le chargement des voix prennent l'état courant. Un bouton qui
+  // vient d'être inséré est forcément au repos : seuls les nouveaux sont mis à jour (V6 : la
+  // Frise insère ses boutons au fil du défilement ; tout reprendre coûtait des images).
   const mo = new MutationObserver((records) => {
     if (!UNAVAILABLE[status]) return;
-    if (records.some((r) => [...r.addedNodes].some((n) => n.nodeType === 1 && (n.matches("[data-audio-ctl]") || n.querySelector("[data-audio-ctl]"))))) updateAllButtons();
+    records.forEach((r) => r.addedNodes.forEach((n) => {
+      if (n.nodeType !== 1) return;
+      if (n.matches("[data-audio-ctl]")) setCtl(n, "idle");
+      else n.querySelectorAll("[data-audio-ctl]").forEach((c) => setCtl(c, "idle"));
+    }));
   });
   mo.observe(document.documentElement, { childList: true, subtree: true });
 

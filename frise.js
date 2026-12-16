@@ -32,7 +32,8 @@ window.HistoFrise = (() => {
 
   const epoque = (id) => DATA.epoques.find((e) => e.id === id);
   const ongletLabel = (id) => DATA.onglets.find((o) => o.id === id).label;
-  const evById = (id) => DATA.evenements.find((e) => e.id === id);
+  let BY_ID = null;
+  const evById = (id) => (BY_ID || (BY_ID = new Map(DATA.evenements.map((e) => [e.id, e])))).get(id);
   const iconOf = (ev) => (ev.icone === "carte" ? MAP_ICON : icon(ev.icone));
   const linkLabel = (ev, i) => {
     const tab = ev.onglet_source[i];
@@ -79,14 +80,23 @@ window.HistoFrise = (() => {
   }
 
   /* ---------- Vue liste (verticale) ---------- */
-  function itemHtml(ev) {
+  // V6 (Frise 2.0) : rendu à la demande. Chaque événement est d'abord une carte « légère »
+  // (classe fr-lite) : même bouton, même nom accessible, même titre, date, contexte et badges,
+  // donc même hauteur, recherche dans la page (Ctrl+F) et ordre de tabulation intacts. Seuls
+  // l'icône SVG, le bouton 🔊 Écouter et le sélecteur d'onglets sont ajoutés quand la carte
+  // approche de l'écran (IntersectionObserver), puis retirés quand elle s'en éloigne.
+  const NEAR = "1000px 0px";   // marge d'approche (au-dessus et au-dessous de l'écran)
+  const FULL_UNDER = 60;       // une liste filtrée plus courte est rendue complète d'emblée
+  const FULL_FIRST = 12;       // les premières cartes sont complètes dès le premier affichage
+  let io = null;
+  function itemHtml(ev, lite) {
     const multi = ev.onglet_source.length > 1;
     const tabs = ev.onglet_source.map((t) => `<span class="fr-tab">${esc(ongletLabel(t))}</span>`).join(" "); // espace : « Régions Accueil » et non « RégionsAccueil » pour les aides techniques
-    return `<li class="fr-item era-${ev.epoque}" id="fr-${ev.id}" data-audio-scope data-audio-key="frise:${ev.id}">
+    return `<li class="fr-item era-${ev.epoque}${lite ? " fr-lite" : ""}" id="fr-${ev.id}" data-audio-scope data-audio-key="frise:${ev.id}">
       <span class="fr-dot" aria-hidden="true"></span>
       <div class="fr-card"><div class="fr-main">
-        <button type="button" class="fr-open" data-fr-open="${ev.id}" aria-label="${esc(ariaOf(ev))}"${multi ? ` aria-expanded="false" aria-controls="fr-ch-${ev.id}"` : ""}>
-          <span class="fr-ico">${iconOf(ev)}</span>
+        <button type="button" class="fr-open" data-fr-open="${ev.id}" aria-label="${esc(ariaOf(ev))}"${multi ? ` aria-expanded="false"${lite ? "" : ` aria-controls="fr-ch-${ev.id}"`}` : ""}>
+          <span class="fr-ico">${lite ? "" : iconOf(ev)}</span>
           <span class="fr-body">
             <span class="fr-title" data-speak>${esc(ev.titre)}</span>
             <span class="fr-date" data-speak data-speak-prefix="${ev.date.precision === "periode" ? "Période :" : ""}">${esc(ev.date_affichage)}</span>
@@ -96,10 +106,46 @@ window.HistoFrise = (() => {
           <span class="fr-ctx" data-speak>${esc(ev.contexte)}</span>
           <span class="fr-tabs">${tabs}${multi ? '<span class="fr-more" aria-hidden="true">▾</span>' : ""}</span>
         </div>
-        <div class="fr-side">${window.HistoAudio ? window.HistoAudio.button() : ""}</div></div>
-        ${multi ? chooserHtml(ev, `fr-ch-${ev.id}`, true) : ""}
+        <div class="fr-side">${!lite && window.HistoAudio ? window.HistoAudio.button() : ""}</div></div>
+        ${multi && !lite ? chooserHtml(ev, `fr-ch-${ev.id}`, true) : ""}
       </div>
     </li>`;
+  }
+  // Complète une carte légère (sans toucher au bouton : le focus reste en place).
+  function hydrate(li) {
+    if (!li || !li.classList.contains("fr-lite")) return li;
+    const ev = evById(li.id.slice(3));
+    li.querySelector(".fr-ico").innerHTML = iconOf(ev);
+    li.querySelector(".fr-side").innerHTML = window.HistoAudio ? window.HistoAudio.button() : "";
+    if (ev.onglet_source.length > 1) {
+      li.querySelector(".fr-card").insertAdjacentHTML("beforeend", chooserHtml(ev, `fr-ch-${ev.id}`, true));
+      li.querySelector(".fr-open").setAttribute("aria-controls", `fr-ch-${ev.id}`);
+    }
+    li.classList.remove("fr-lite");
+    return li;
+  }
+  // Allège une carte éloignée, sauf si elle a le focus, un sélecteur ouvert ou une lecture en cours.
+  function dehydrate(li) {
+    if (li.classList.contains("fr-lite") || li.contains(document.activeElement)) return;
+    const ch = li.querySelector(".fr-choose");
+    const ctl = li.querySelector("[data-audio-ctl]");
+    if ((ch && !ch.hidden) || (ctl && ctl.dataset.state !== "idle")) return;
+    li.querySelector(".fr-ico").innerHTML = "";
+    li.querySelector(".fr-side").innerHTML = "";
+    if (ch) { ch.remove(); li.querySelector(".fr-open").removeAttribute("aria-controls"); }
+    li.classList.add("fr-lite");
+  }
+  const ensure = (id) => hydrate(document.getElementById("fr-" + id));
+  function observe() {
+    if (io) io.disconnect();
+    io = null;
+    const lites = document.querySelectorAll("#fr-list .fr-item");
+    if (!document.querySelector("#fr-list .fr-lite") || !("IntersectionObserver" in window)) {
+      document.querySelectorAll("#fr-list .fr-lite").forEach(hydrate); // navigateur sans IntersectionObserver : tout complet
+      return;
+    }
+    io = new IntersectionObserver((entries) => entries.forEach((en) => (en.isIntersecting ? hydrate(en.target) : dehydrate(en.target))), { rootMargin: NEAR });
+    lites.forEach((li) => io.observe(li));
   }
   function chooserHtml(ev, id, hidden) {
     return `<div class="fr-choose" id="${id}" role="group" aria-label="Ouvrir ${esc(ev.titre)} dans"${hidden ? " hidden" : ""}>
@@ -109,10 +155,13 @@ window.HistoFrise = (() => {
 
   function renderList(list) {
     const groups = DATA.epoques.map((e) => [e, list.filter((x) => x.epoque === e.id)]).filter(([, l]) => l.length);
+    const lite = list.length > FULL_UNDER;
+    const rank = new Map(list.map((ev, i) => [ev, i]));
     $("#fr-list").innerHTML = groups.map(([e, l]) => `<section class="fr-era era-${e.id}" aria-labelledby="fr-h-${e.id}">
         <h2 class="fr-era-h" id="fr-h-${e.id}">${esc(e.label)} <small>${l.length} événement${l.length > 1 ? "s" : ""}</small></h2>
-        <ol class="fr-items">${l.map(itemHtml).join("")}</ol>
+        <ol class="fr-items">${l.map((ev) => itemHtml(ev, lite && rank.get(ev) >= FULL_FIRST)).join("")}</ol>
       </section>`).join("");
+    observe();
   }
 
   /* ---------- Vue compacte (horizontale, zoomable) ---------- */
@@ -184,7 +233,7 @@ window.HistoFrise = (() => {
     $("#fr-empty").hidden = list.length > 0;
     $("#fr-count").textContent = `${list.length} événement${list.length > 1 ? "s" : ""} sur ${DATA.evenements.length}`;
     if (window.HistoAudio) window.HistoAudio.stop();
-    if (compact) { $("#fr-list").innerHTML = ""; renderCompact(list); }
+    if (compact) { if (io) io.disconnect(); io = null; $("#fr-list").innerHTML = ""; renderCompact(list); }
     else { $("#fr-track").innerHTML = ""; renderList(list); }
   }
 
@@ -211,7 +260,7 @@ window.HistoFrise = (() => {
       if (focus || !opts.restore || !$("#fr-list").innerHTML && !$("#fr-track").innerHTML) render();
       api.show("frise-screen");
       if (focus) {
-        const li = $("#fr-" + focus.id);
+        const li = ensure(focus.id);
         if (li) {
           document.querySelectorAll(".fr-focus").forEach((x) => x.classList.remove("fr-focus"));
           li.classList.add("fr-focus");
@@ -222,6 +271,7 @@ window.HistoFrise = (() => {
       }
       if (opts.restore && returnTo) {
         const r = returnTo;
+        if (ui.view !== "compacte") ensure(r.id);
         window.scrollTo(0, r.y);
         $("#fr-track-wrap").scrollLeft = r.x;
         const target = ui.view === "compacte"
@@ -248,6 +298,7 @@ window.HistoFrise = (() => {
     if (o) {
       const ev = evById(o.dataset.frOpen);
       if (ev.onglet_source.length === 1) { go(ev, 0); return; }
+      ensure(ev.id);
       const ch = document.getElementById("fr-ch-" + ev.id);
       const opened = ch.hidden;
       ch.hidden = !opened;
@@ -269,6 +320,12 @@ window.HistoFrise = (() => {
     }
     const v = e.target.closest("#fr-views [data-view]");
     if (v) { ui.view = v.dataset.view; saveUi(); render(); return; }
+  });
+  document.addEventListener("focusin", (e) => {
+    const li = e.target.closest && e.target.closest("#fr-list .fr-lite");
+    if (!li) return;
+    hydrate(li);
+    for (const k of ["previousElementSibling", "nextElementSibling"]) { const n = li[k]; if (n) hydrate(n); }
   });
   $("#fr-f-region").addEventListener("change", (e) => { ui.region = e.target.value; saveUi(); render(); });
   $("#fr-reset").addEventListener("click", () => { ui.epoques = []; ui.onglets = []; ui.region = ""; saveUi(); render(); $("#fr-count").focus(); });
@@ -294,5 +351,5 @@ window.HistoFrise = (() => {
     }, { passive: true });
   })();
 
-  return { open, _data: () => DATA, _ui: () => ui };
+  return { open, _data: () => DATA, _ui: () => ui, _hydrateAll: () => document.querySelectorAll("#fr-list .fr-lite").forEach(hydrate) };
 })();
