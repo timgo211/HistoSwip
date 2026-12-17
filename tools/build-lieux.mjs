@@ -36,6 +36,15 @@ import * as datesV7s from "./sources/dates-v7-suite.mjs";
 import courtesV7s, { deja as dejaV7s, reportes as reportesV7s } from "./lieux/courtes-v7s.mjs";
 import courtesV7t from "./lieux/courtes-v7t.mjs";
 import * as corrV7t from "./sources/corrections-v7-ter.mjs";
+import { lieuxFrise } from "./frise/lieux-v7q.mjs";
+// Lot V7-quinquies : chaque fiche complète renvoie à son événement de la frise (lots V5 : champ frise ;
+// lot V7-quater : tools/frise/lieux-v7q.mjs). Les fiches courtes n'en ont pas.
+const friseLienOf = (l) => {
+  if (l.frise) return { id: `li-${l.id}`, affichage: l.frise[1] };
+  const x = lieuxFrise.find(([id]) => id === l.id);
+  if (!x) throw new Error(`V7-quinquies : ${l.id} n'a pas d'événement dans la frise`);
+  return { id: `li-${l.id}`, affichage: x[2] };
+};
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f, dflt) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f), "utf8")) : dflt);
@@ -257,6 +266,8 @@ const out = fiches.map((l, order) => {
     photo, etapes, incertitudes: l.incertitudes, sources, bibliographie,
     regionsLien, batailles, personnages, liens, ordre: order,
     ...(l.lot ? { lot: l.lot } : {}), ...(l.frise ? { frise: { date: l.frise[0], affichage: l.frise[1] } } : {}),
+    // Lot V7-quinquies : bouton « Voir dans la frise » (événement li-<id>, date affichée dans la frise).
+    friseLien: friseLienOf(l),
   };
 }).filter(Boolean);
 

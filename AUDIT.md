@@ -1234,7 +1234,7 @@ Demandé par Tim après la V7-ter : faire entrer dans la frise les 31 fiches Lie
 
 - Le filtre « Lieux » existait depuis le lot V5 (6e onglet source) : il affiche maintenant 34 événements.
 - **Bogue corrigé** : une fiche Lieu ouverte depuis la frise n'affichait pas le bouton « ← Frise » (l'écran manquait dans la liste des fiches de la frise, `app.js`, depuis le lot V5). Les tests ouvraient la fiche et revenaient par un clic en JavaScript, qui ne voit pas qu'un bouton est caché.
-- La fiche Lieu n'a pas de bouton « Voir dans la frise » (les fiches Personnages en ont un) : non demandé, non ajouté.
+- La fiche Lieu n'a pas de bouton « Voir dans la frise » (les fiches Personnages en ont un) : non demandé, non ajouté. Ajouté au lot V7-quinquies.
 
 ### Vérifications
 
@@ -1250,3 +1250,28 @@ Demandé par Tim après la V7-ter : faire entrer dans la frise les 31 fiches Lie
   - l'événement Versailles dans la frise ;
   - la fiche Versailles ouverte depuis la frise, avec « ← Frise » ;
   - la fiche Montluc ouverte depuis la frise avant la correction, sans le bouton.
+
+## V7-quinquies — Lieux : bouton « Voir dans la frise » (17/12/2026, cache v46)
+
+Demandé par Tim pour clore la V7 : donner aux fiches Lieux le bouton « Voir dans la frise » des fiches Personnages.
+
+- **34 fiches complètes** : un bloc « 🕰️ Frise » avec le bouton « Voir dans la frise », sous la date de l'événement dans la frise. Le bloc reprend le libellé, la classe (`pe-link`) et la place (après les liens croisés, avant les points incertains) des fiches Personnages.
+- Le bouton ouvre la frise sur l'événement du lieu, mis en évidence et avec le focus dessus. Le bouton « ← Frise » de la fiche rouverte depuis la frise fonctionne (testé sur la tour Eiffel).
+- **32 fiches courtes** : pas de bouton (elles ne sont pas dans la frise).
+- Donnée : nouveau champ `friseLien` ({ id, affichage }) des fiches dans `data/lieux.json`, recopié par `tools/build-lieux.mjs` depuis le champ `frise` (lots V5) ou depuis `tools/frise/lieux-v7q.mjs` (lot V7-quater). Le script refuse une fiche complète sans événement. `tools/verif-textes.mjs` accepte seulement ces 68 champs ajoutés, et seulement s'ils sont identiques à l'événement de la frise. Aucun texte modifié ; `data/frise.json` est inchangé (227 événements).
+- **Correction trouvée aux captures** : la frise ouverte sur un événement (depuis une fiche Lieu ou Personnage) le plaçait en bas de l'écran, à moitié visible (Versailles : 747 à 885 px pour un écran de 839 px). La cause : les cartes au-dessus n'ont qu'une hauteur estimée (content-visibility). La frise recentre maintenant l'événement pendant quelques images, comme « Aller à » le fait déjà (`frise.js`) ; résultat : 350 à 488 px.
+- MANQUES.md : aucune ligne ne portait sur ce bouton, rien à retirer.
+
+### Vérifications
+
+- 15 suites vertes. `tests/lieux.js` : 141 contrôles, dont 8 nouveaux :
+  - 34 fiches liées à leur événement, avec la même date ;
+  - aucune fiche courte liée ;
+  - même bouton et même bloc que les fiches Personnages ;
+  - Versailles, Mont-Saint-Michel et tour Eiffel ouvrent la frise sur leur événement, centré et avec le focus ;
+  - retour « ← Frise » ;
+  - fiche courte de Garabit sans bouton.
+- axe-core : 0 violation sérieuse ou critique sur **83 écrans** × 2 thèmes, dont « Versailles → frise », ajouté.
+- `tools/verif-textes.mjs` : 0 texte modifié, 68 champs `friseLien` ajoutés et conformes à la frise.
+- Lighthouse 13 mobile, Accueil, 4 passages : 98 / 100 / 100 / 100, CLS ≤ 0,0004.
+- Captures avant/après des fiches Versailles, Mont-Saint-Michel et tour Eiffel, ainsi que la frise ouverte sur Versailles, en clair et en sombre (dossier `v7-quinquies` des fichiers du projet).

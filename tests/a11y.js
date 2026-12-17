@@ -53,6 +53,8 @@ const ALL_SCREENS = [
   // Lot V7-quater : filtre Lieux, et fiche Lieu ouverte depuis la frise (bouton « ← Frise »).
   ['V7-quater · Frise · filtre Lieux', async (p) => { await tab(p, 'frise'); await click(p, '[data-fr-f=onglets][data-val=lieux]'); await W(p, 300); }],
   ['V7-quater · Frise → Versailles', async (p) => { await tab(p, 'frise'); await W(p, 400); await p.evaluate(() => { window.HistoFrise._hydrateAll(); document.querySelector('[data-fr-open="li-versailles"]').click(); }); await W(p, 800); }],
+  // Lot V7-quinquies : fiche Lieu → « Voir dans la frise ».
+  ['V7-quinquies · Versailles → frise', async (p) => { await click(p, '#open-lieux'); await W(p, 500); await click(p, '[data-li=versailles]'); await W(p, 600); await click(p, '[data-li-frise="li-versailles"]'); await W(p, 900); }],
   ['Frise → Code civil', async (p) => { await tab(p, 'frise'); await W(p, 400); await p.evaluate(() => document.querySelector('[data-fr-open*="code-civil"]').click()); await W(p, 800); }],
   ['Personnages · grille', async (p) => { await click(p, '#open-personnages'); await W(p, 500); }],
   ['Personnages · Napoléon', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=napoleon]'); await W(p, 600); }],

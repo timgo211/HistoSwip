@@ -308,7 +308,15 @@ window.HistoFrise = (() => {
         if (li) {
           document.querySelectorAll(".fr-focus").forEach((x) => x.classList.remove("fr-focus"));
           li.classList.add("fr-focus");
-          li.scrollIntoView({ block: "center" });
+          // Comme pour « Aller à » : les cartes au-dessus ont une hauteur estimée (content-visibility),
+          // on recentre l'événement pendant quelques images, jusqu'à ce qu'il ne bouge plus (V7-quinquies).
+          let tries = 0;
+          const settle = () => {
+            const r = li.getBoundingClientRect(), d = r.top + r.height / 2 - window.innerHeight / 2;
+            if (Math.abs(d) > 1) window.scrollTo(0, window.scrollY + d);
+            if (Math.abs(d) > 1 && ++tries < 12) requestAnimationFrame(settle);
+          };
+          settle();
           const btn = li.querySelector(".fr-open");
           if (btn) btn.focus({ preventScroll: true });
         }

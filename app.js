@@ -621,6 +621,7 @@
     goHome,
     openBattle: (id, back) => window.HistoBatailles.openBattle(id, { from: "personnages", back }),
     openLien: (lien, back) => openLien(lien, back),
+    openFrise: (id) => window.HistoFrise.open(friseApi, { focus: id }),
   });
   $("#open-lieux").addEventListener("click", () => window.HistoLieux.open());
 
