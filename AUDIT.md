@@ -1201,3 +1201,52 @@ Demandé par Tim après validation de la V7-suite : (A) corriger la date de la c
 - `tools/verif-textes.mjs` : 4 textes modifiés, tous tracés (`corrections-v7-ter.mjs` : carte pac-3, 2 champs de Garabit, divergence du pont Valentré) ; 12 fiches courtes comptées comme ajouts ; aucun autre texte modifié. Export de relecture (`tools/relecture/`) régénéré pour la carte pac-3.
 - Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS 0.
 - Captures : carte pac-3 avant/après, fiches de Brou, de la Cité de la gastronomie, de Saint-Maur, de Cayenne et du viaduc de Garabit, en clair et en sombre (dossier `v7-ter` des fichiers du projet).
+
+## V7-quater — Frise : les 34 lieux de mémoire (16/12/2026, cache v45)
+
+Demandé par Tim après la V7-ter : faire entrer dans la frise les 31 fiches Lieux complètes qui n'y étaient pas (option a du lot 4), les 32 fiches courtes restant dehors.
+
+### Événements
+
+- **196 → 227 événements** (plafond 300). Les 31 nouveaux sont nommés « li-<id> », comme les 3 lieux des lots V5 (Montluc 1943, fort Delgrès 1802, habitation Clément 1887). Ces 3 lieux gardent leur date, qui vient de leur fiche (événement marquant validé au lot V5) ; les 196 événements existants sont identiques octet pour octet.
+- Date : début de construction (bâtiment), période d'occupation (site), inauguration (lieu contemporain), toujours tirée de la fiche Lieu (ligne de dates ou champ Construction), sans rien y changer. Données et justification ligne par ligne : `tools/frise/lieux-v7q.mjs`. Tableau : SOURCES.md, section Frise, « Bilan du lot V7-quater ».
+- Titre : nom du lieu ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche (même règle que les 3 lieux des lots V5) ; région et département de la fiche.
+- Par époque : Préhistoire 2, Antiquité 5 (dont Carcassonne, IIIe siècle), Moyen Âge 7, Ancien Régime 6 (dont le Panthéon, 1764), Révolution-Empire 2, XIXe 5, XXe-XXIe 7. Lieux par onglet source : 34.
+- `tools/build-frise.mjs` refuse désormais : un lieu complet absent de la frise, un lieu placé deux fois, une fiche courte dans la frise, une date sans origine.
+
+### Cas ambigus (date retenue pour la frise)
+
+- **Lascaux** : « il y a environ 21 000 ans » est rangé en -19 000 (convention de la frise pour les dates « il y a », comme Chauvet et la carte Lascaux de l'Accueil), et non -21 000.
+- **Cluny** : 910 (ligne de dates de la fiche), avec « 909 ou 910 » affiché ; la demande proposait 909.
+- **Familistère de Guise** : 1859, comme la ligne de dates et le récit de la fiche ; la demande proposait 1858 (Wikipédia), qui reste affiché sur la fiche avec 1849 (Mérimée).
+- **Panthéon** : 1764 (première pierre, valeur du champ Construction), 1757 affiché ; les deux années tombent dans l'Ancien Régime.
+- **Mémorial de la Shoah** : 30 octobre 1956, création du lieu (Mémorial du martyr juif inconnu), « Mémorial de la Shoah en 2005 » affiché.
+- **Carcassonne** : IIIe siècle (premiers remparts, Wikipédia), qui place l'événement dans le bloc Antiquité ; la date de 1130 de la demande n'est pas dans la fiche.
+- **Château des ducs de Bretagne** : 1207 (premier château, Wikipédia) plutôt que la reconstruction de 1466.
+- **Mont-Saint-Michel** : 966 (abbaye bénédictine) plutôt que le VIIIe siècle de la ligne de dates.
+- **Fontainebleau** : 1528 (« grands travaux à partir de 1528 », ligne de dates) au lieu de « XVIe siècle ».
+- **Théâtre antique de Lyon** : rangé en -15 (Office du tourisme de Lyon), affiché « Sous Auguste ».
+- **MuCEM** : juin 2013 (le jour diverge, 7 ou 4 juin).
+- Doublons de date avec un événement existant, voulus : Alésia (siège, Accueil/Batailles), plages du Débarquement (6 juin 1944), Lascaux et Carnac (cartes de l'Accueil, à une autre date pour Lascaux), tour Eiffel (événement Régions daté de 1889, fin du chantier).
+- MANQUES.md, **D30** : ces choix, « accepté tel quel (pas de consensus) » ; changer un choix ne demande qu'une ligne dans `lieux-v7q.mjs`.
+
+### Filtre « Lieux » et liens
+
+- Le filtre « Lieux » existait depuis le lot V5 (6e onglet source) : il affiche maintenant 34 événements.
+- **Bogue corrigé** : une fiche Lieu ouverte depuis la frise n'affichait pas le bouton « ← Frise » (l'écran manquait dans la liste des fiches de la frise, `app.js`, depuis le lot V5). Les tests ouvraient la fiche et revenaient par un clic en JavaScript, qui ne voit pas qu'un bouton est caché.
+- La fiche Lieu n'a pas de bouton « Voir dans la frise » (les fiches Personnages en ont un) : non demandé, non ajouté.
+
+### Vérifications
+
+- 15 suites vertes :
+  - `tests/lieux.js` : 133 contrôles, dont 12 nouveaux. Ils couvrent les 34 lieux présents une fois chacun, les fiches courtes absentes de la frise, les dates des 3 lieux V5, les dates de début, de site et d'inauguration, les époques, le filtre Lieux (34), la recherche « Versailles », « Tour Eiffel » et « Lascaux », et l'ouverture de Versailles depuis la frise avec un bouton « ← Frise » visible qui ramène à la frise.
+  - `tests/frise.js` : 125 contrôles ; les 261 liens ouvrent la bonne fiche.
+  - Le contrôle « même position au retour » relève désormais la position au moment du clic : les cartes hors écran ont une hauteur estimée, et le clic de Playwright peut faire défiler la page avant d'ouvrir la fiche.
+- axe-core : 0 violation sérieuse ou critique sur **82 écrans** × 2 thèmes. Les 2 écrans ajoutés sont « Frise · filtre Lieux » et « Frise → Versailles ».
+- `tools/verif-textes.mjs` : 31 contenus ajoutés (les événements li-*), aucun texte existant modifié.
+- Lighthouse 13 mobile, Accueil, 3 passages : 98 / 100 / 100 / 100, CLS ≤ 0,0004.
+- Captures avant/après dans le dossier `v7-quater` des fichiers du projet, en clair et en sombre :
+  - le filtre Lieux : 3 événements avant, 34 après ;
+  - l'événement Versailles dans la frise ;
+  - la fiche Versailles ouverte depuis la frise, avec « ← Frise » ;
+  - la fiche Montluc ouverte depuis la frise avant la correction, sans le bouton.

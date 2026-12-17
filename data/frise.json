@@ -245,6 +245,33 @@
    "icone": "bison"
   },
   {
+   "id": "li-lascaux",
+   "date": {
+    "annee": -19000,
+    "precision": "environ"
+   },
+   "date_affichage": "Il y a environ 21 000 ans",
+   "titre": "Grotte de Lascaux",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-lascaux"
+   ],
+   "region": "naq",
+   "region_nom": "Nouvelle-Aquitaine",
+   "contexte": "Découverte en 1940 en Dordogne, la grotte de Lascaux conserve près de 2 000 figures peintes et gravées par des Homo sapiens du Paléolithique supérieur. Fermée au public depuis 1963, elle se visite à travers ses répliques.",
+   "source": {
+    "fiche": "lieux:lascaux",
+    "cle": "wp",
+    "label": "« Grotte de Lascaux », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux"
+   },
+   "icone": "tower",
+   "departement": "Dordogne (24)"
+  },
+  {
    "id": "lascaux",
    "date": {
     "annee": -15000,
@@ -351,6 +378,33 @@
     "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
    },
    "icone": "menhir"
+  },
+  {
+   "id": "li-carnac",
+   "date": {
+    "annee": -4500,
+    "precision": "environ"
+   },
+   "date_affichage": "Vers 4500 av. J.-C.",
+   "titre": "Alignements de Carnac",
+   "epoque": "prehistoire",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-carnac"
+   ],
+   "region": "bre",
+   "region_nom": "Bretagne",
+   "contexte": "Près de 3 000 menhirs alignés sur quatre kilomètres : les alignements de Carnac, dressés au Néolithique, forment l'un des plus grands ensembles mégalithiques du monde.",
+   "source": {
+    "fiche": "lieux:carnac",
+    "cle": "wp",
+    "label": "« Alignements de Carnac », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac"
+   },
+   "icone": "tower",
+   "departement": "Morbihan (56)"
   },
   {
    "id": "filitosa",
@@ -544,6 +598,33 @@
    "icone": "person"
   },
   {
+   "id": "li-alesia",
+   "date": {
+    "annee": -52,
+    "precision": "annee"
+   },
+   "date_affichage": "52 av. J.-C.",
+   "titre": "Site d'Alésia",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-alesia"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Sur le mont Auxois, en Côte-d'Or, César assiège Vercingétorix en 52 av. J.-C. Fouillé sous Napoléon III puis dans les années 1990, le site accueille aujourd'hui le MuséoParc Alésia.",
+   "source": {
+    "fiche": "lieux:alesia",
+    "cle": "wp",
+    "label": "« Alésia », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Al%C3%A9sia"
+   },
+   "icone": "tower",
+   "departement": "Côte-d'Or (21)"
+  },
+  {
    "id": "uxellodunum",
    "date": {
     "annee": -51,
@@ -700,6 +781,114 @@
     "url": "https://fr.wikipedia.org/wiki/Sa%C3%B4ne-et-Loire"
    },
    "icone": "column"
+  },
+  {
+   "id": "li-fourviere",
+   "date": {
+    "annee": -15,
+    "precision": "environ"
+   },
+   "date_affichage": "Sous Auguste (début de l'Empire)",
+   "titre": "Théâtre antique de Lyon (Fourvière)",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-fourviere"
+   ],
+   "region": "ara",
+   "region_nom": "Auvergne-Rhône-Alpes",
+   "contexte": "Sur la colline de Fourvière, le grand théâtre de Lugdunum, capitale des Gaules, pouvait accueillir 10 000 spectateurs. Dégagé à partir de 1933, il accueille chaque été le festival des Nuits de Fourvière.",
+   "source": {
+    "fiche": "lieux:fourviere",
+    "cle": "wp",
+    "label": "« Théâtre antique de Lyon », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_antique_de_Lyon"
+   },
+   "icone": "tower",
+   "departement": "Rhône (69)"
+  },
+  {
+   "id": "li-pont-du-gard",
+   "date": {
+    "annee": 40,
+    "precision": "environ"
+   },
+   "date_affichage": "Ier siècle apr. J.-C.",
+   "titre": "Pont du Gard",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-pont-du-gard"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Pont-aqueduc à trois niveaux haut de près de 49 mètres, le pont du Gard portait l'eau d'Uzès jusqu'à Nîmes. C'est le pont-aqueduc romain le plus haut conservé.",
+   "source": {
+    "fiche": "lieux:pont-du-gard",
+    "cle": "wp",
+    "label": "« Pont du Gard », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Pont_du_Gard"
+   },
+   "icone": "tower",
+   "departement": "Gard (30)"
+  },
+  {
+   "id": "li-arenes-nimes",
+   "date": {
+    "annee": 90,
+    "precision": "environ"
+   },
+   "date_affichage": "Fin du Ier siècle apr. J.-C.",
+   "titre": "Arènes de Nîmes",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-arenes-nimes"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Construit vers la fin du Ier siècle, l'amphithéâtre de Nîmes accueillait plus de 20 000 spectateurs. Transformé en village fortifié au Moyen Âge, il est l'un des amphithéâtres romains les mieux conservés.",
+   "source": {
+    "fiche": "lieux:arenes-nimes",
+    "cle": "wp",
+    "label": "« Arènes de Nîmes », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ar%C3%A8nes_de_N%C3%AEmes"
+   },
+   "icone": "tower",
+   "departement": "Gard (30)"
+  },
+  {
+   "id": "li-carcassonne",
+   "date": {
+    "annee": 201,
+    "precision": "periode"
+   },
+   "date_affichage": "IIIe siècle (premiers remparts)",
+   "titre": "Cité de Carcassonne",
+   "epoque": "antiquite",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-carcassonne"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Double enceinte de trois kilomètres et 52 tours : la Cité de Carcassonne est une forteresse médiévale, prise pendant la croisade des Albigeois, puis sauvée de la démolition et restaurée par Viollet-le-Duc.",
+   "source": {
+    "fiche": "lieux:carcassonne",
+    "cle": "wp",
+    "label": "« Cité de Carcassonne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
+   },
+   "icone": "tower",
+   "departement": "Aude (11)"
   },
   {
    "id": "saturnin",
@@ -1018,6 +1207,33 @@
    "icone": "crown"
   },
   {
+   "id": "li-bonifacio",
+   "date": {
+    "annee": 830,
+    "precision": "annee"
+   },
+   "date_affichage": "À partir de 830",
+   "titre": "Citadelle de Bonifacio",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-bonifacio"
+   ],
+   "region": "cor",
+   "region_nom": "Corse",
+   "contexte": "Perchée sur des falaises de calcaire face à la Sardaigne, la citadelle de Bonifacio fut pendant près de six siècles une place forte génoise. Elle ne devient française qu'avec la Corse, en 1768.",
+   "source": {
+    "fiche": "lieux:bonifacio",
+    "cle": "wp",
+    "label": "« Bonifacio », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Bonifacio"
+   },
+   "icone": "tower",
+   "departement": "Corse-du-Sud (2A)"
+  },
+  {
    "id": "verdun-843",
    "date": {
     "annee": 843,
@@ -1068,6 +1284,60 @@
     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
    },
    "icone": "bell"
+  },
+  {
+   "id": "li-cluny",
+   "date": {
+    "annee": 910,
+    "precision": "annee"
+   },
+   "date_affichage": "Fondée en 909 ou 910",
+   "titre": "Abbaye de Cluny",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-cluny"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Fondée en 910, l'abbaye de Cluny fut la tête d'un immense réseau de monastères. Sa grande église resta la plus vaste de la chrétienté jusqu'au XVIe siècle, avant d'être presque entièrement détruite après la Révolution.",
+   "source": {
+    "fiche": "lieux:cluny",
+    "cle": "wp",
+    "label": "« Abbaye de Cluny », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
+   },
+   "icone": "tower",
+   "departement": "Saône-et-Loire (71)"
+  },
+  {
+   "id": "li-mont-saint-michel",
+   "date": {
+    "annee": 966,
+    "precision": "annee"
+   },
+   "date_affichage": "966 (abbaye bénédictine)",
+   "titre": "Mont-Saint-Michel",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-mont-saint-michel"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Abbaye bâtie sur un îlot rocheux au milieu d'une baie aux grandes marées, le Mont-Saint-Michel fut un grand pèlerinage, une forteresse jamais prise par les Anglais, puis une prison.",
+   "source": {
+    "fiche": "lieux:mont-saint-michel",
+    "cle": "wp",
+    "label": "« Le Mont-Saint-Michel », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel"
+   },
+   "icone": "tower",
+   "departement": "Manche (50)"
   },
   {
    "id": "hugues-capet",
@@ -1124,6 +1394,33 @@
    "icone": "sword"
   },
   {
+   "id": "li-saint-sernin",
+   "date": {
+    "annee": 1080,
+    "precision": "environ"
+   },
+   "date_affichage": "Vers 1080",
+   "titre": "Basilique Saint-Sernin de Toulouse",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-saint-sernin"
+   ],
+   "region": "occ",
+   "region_nom": "Occitanie",
+   "contexte": "Bâtie sur le tombeau de saint Saturnin, premier évêque de Toulouse, la basilique Saint-Sernin est l'une des plus grandes églises romanes conservées en Europe. C'était une étape du pèlerinage vers Compostelle.",
+   "source": {
+    "fiche": "lieux:saint-sernin",
+    "cle": "wp",
+    "label": "« Basilique Saint-Sernin de Toulouse », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Sernin_de_Toulouse"
+   },
+   "icone": "tower",
+   "departement": "Haute-Garonne (31)"
+  },
+  {
    "id": "croisade",
    "date": {
     "annee": 1095,
@@ -1148,6 +1445,33 @@
     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Haute-Vienne"
    },
    "icone": "bell"
+  },
+  {
+   "id": "li-vezelay",
+   "date": {
+    "annee": 1120,
+    "precision": "annee"
+   },
+   "date_affichage": "1120 – vers 1150",
+   "titre": "Basilique de Vézelay",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-vezelay"
+   ],
+   "region": "bfc",
+   "region_nom": "Bourgogne-Franche-Comté",
+   "contexte": "Sur sa colline de Bourgogne, la basilique Sainte-Marie-Madeleine, chef-d'œuvre de l'art roman, attirait les pèlerins venus vénérer Marie-Madeleine. Saint Bernard y prêcha la deuxième croisade en 1146.",
+   "source": {
+    "fiche": "lieux:vezelay",
+    "cle": "wp",
+    "label": "« Basilique Sainte-Marie-Madeleine de Vézelay », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Basilique_Sainte-Marie-Madeleine_de_V%C3%A9zelay"
+   },
+   "icone": "tower",
+   "departement": "Yonne (89)"
   },
   {
    "id": "suger",
@@ -1228,6 +1552,33 @@
    "icone": "person"
   },
   {
+   "id": "li-chartres",
+   "date": {
+    "annee": 1194,
+    "precision": "annee"
+   },
+   "date_affichage": "1194 – vers 1225",
+   "titre": "Cathédrale de Chartres",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-chartres"
+   ],
+   "region": "cvl",
+   "region_nom": "Centre-Val de Loire",
+   "contexte": "Reconstruite en quelques décennies après l'incendie de 1194, la cathédrale Notre-Dame de Chartres a conservé l'essentiel de ses vitraux du XIIIe siècle. C'est un sommet de l'art gothique.",
+   "source": {
+    "fiche": "lieux:chartres",
+    "cle": "wp",
+    "label": "« Cathédrale Notre-Dame de Chartres », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres"
+   },
+   "icone": "tower",
+   "departement": "Eure-et-Loir (28)"
+  },
+  {
    "id": "chateau-gaillard",
    "date": {
     "annee": 1196,
@@ -1252,6 +1603,33 @@
     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_(Les_Andelys)"
    },
    "icone": "tower"
+  },
+  {
+   "id": "li-chateau-ducs-bretagne",
+   "date": {
+    "annee": 1207,
+    "precision": "annee"
+   },
+   "date_affichage": "1207 (château du XIIIe siècle)",
+   "titre": "Château des ducs de Bretagne",
+   "epoque": "moyen-age",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-chateau-ducs-bretagne"
+   ],
+   "region": "pdl",
+   "region_nom": "Pays de la Loire",
+   "contexte": "Résidence des derniers ducs de Bretagne, reconstruit par François II puis Anne de Bretagne, le château de Nantes a vu l'union de la Bretagne à la France et la signature de l'édit de Nantes. Il abrite le musée d'histoire de la ville.",
+   "source": {
+    "fiche": "lieux:chateau-ducs-bretagne",
+    "cle": "wp",
+    "label": "« Château des ducs de Bretagne », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_ducs_de_Bretagne"
+   },
+   "icone": "tower",
+   "departement": "Loire-Atlantique (44)"
   },
   {
    "id": "albigeois",
@@ -1788,6 +2166,33 @@
    "resultat": "victoire française"
   },
   {
+   "id": "li-chenonceau",
+   "date": {
+    "annee": 1513,
+    "precision": "annee"
+   },
+   "date_affichage": "1513 – 1521",
+   "titre": "Château de Chenonceau",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-chenonceau"
+   ],
+   "region": "cvl",
+   "region_nom": "Centre-Val de Loire",
+   "contexte": "Bâti à partir de 1513 et prolongé par une galerie enjambant le Cher, Chenonceau est surnommé le « château des Dames » : Katherine Briçonnet, Diane de Poitiers, Catherine de Médicis et Louise Dupin l'ont façonné.",
+   "source": {
+    "fiche": "lieux:chenonceau",
+    "cle": "wp",
+    "label": "« Château de Chenonceau », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau"
+   },
+   "icone": "tower",
+   "departement": "Indre-et-Loire (37)"
+  },
+  {
    "id": "pe-francois-ier",
    "date": {
     "annee": 1515,
@@ -1871,6 +2276,60 @@
     "url": "https://www.larousse.fr/encyclopedie/personnage/L%C3%A9onard_de_Vinci/129493"
    },
    "icone": "quill"
+  },
+  {
+   "id": "li-chambord",
+   "date": {
+    "annee": 1519,
+    "precision": "annee"
+   },
+   "date_affichage": "1519",
+   "titre": "Château de Chambord",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-chambord"
+   ],
+   "region": "cvl",
+   "region_nom": "Centre-Val de Loire",
+   "contexte": "Voulu par François Ier dès 1519, Chambord est le plus vaste château de la Renaissance française, célèbre pour son escalier à double révolution et son immense domaine clos.",
+   "source": {
+    "fiche": "lieux:chambord",
+    "cle": "wp",
+    "label": "« Château de Chambord », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+   },
+   "icone": "tower",
+   "departement": "Loir-et-Cher (41)"
+  },
+  {
+   "id": "li-fontainebleau",
+   "date": {
+    "annee": 1528,
+    "precision": "annee"
+   },
+   "date_affichage": "Grands travaux à partir de 1528",
+   "titre": "Château de Fontainebleau",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-fontainebleau"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Habité par les souverains pendant sept siècles, de Louis VII à Napoléon III, Fontainebleau a été transformé par François Ier en palais de la Renaissance. Napoléon y fit ses adieux à la Garde en 1814.",
+   "source": {
+    "fiche": "lieux:fontainebleau",
+    "cle": "wp",
+    "label": "« Château de Fontainebleau », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Fontainebleau"
+   },
+   "icone": "tower",
+   "departement": "Seine-et-Marne (77)"
   },
   {
    "id": "union-bretagne",
@@ -2289,6 +2748,33 @@
    "icone": "boat"
   },
   {
+   "id": "li-vaux-le-vicomte",
+   "date": {
+    "annee": 1656,
+    "precision": "annee"
+   },
+   "date_affichage": "1656 – 1661",
+   "titre": "Château de Vaux-le-Vicomte",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-vaux-le-vicomte"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Construit pour le surintendant Nicolas Fouquet par Le Vau, Le Brun et Le Nôtre, Vaux-le-Vicomte inspira Versailles. La fête somptueuse du 17 août 1661 précéda de peu l'arrestation de son propriétaire.",
+   "source": {
+    "fiche": "lieux:vaux-le-vicomte",
+    "cle": "wp",
+    "label": "« Château de Vaux-le-Vicomte », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Vaux-le-Vicomte"
+   },
+   "icone": "tower",
+   "departement": "Seine-et-Marne (77)"
+  },
+  {
    "id": "pe-moliere",
    "date": {
     "annee": 1658,
@@ -2341,6 +2827,33 @@
     "url": "https://fr.wikipedia.org/wiki/Formation_territoriale_de_la_France"
    },
    "icone": "carte"
+  },
+  {
+   "id": "li-versailles",
+   "date": {
+    "annee": 1661,
+    "precision": "annee"
+   },
+   "date_affichage": "1661 – 1710",
+   "titre": "Château de Versailles",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-versailles"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "D'un pavillon de chasse de Louis XIII, Louis XIV fait le palais de la monarchie absolue, où la cour s'installe en 1682. Versailles reste un lieu majeur de l'histoire de France, de 1789 au traité de 1919.",
+   "source": {
+    "fiche": "lieux:versailles",
+    "cle": "wp",
+    "label": "« Château de Versailles », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles"
+   },
+   "icone": "tower",
+   "departement": "Yvelines (78)"
   },
   {
    "id": "pe-louis-xiv",
@@ -2720,6 +3233,33 @@
     "url": "https://fr.wikipedia.org/wiki/Voltaire"
    },
    "icone": "person"
+  },
+  {
+   "id": "li-pantheon",
+   "date": {
+    "annee": 1764,
+    "precision": "annee"
+   },
+   "date_affichage": "1764 (chantier ouvert en 1757 selon Wikipédia)",
+   "titre": "Panthéon",
+   "epoque": "ancien-regime",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-pantheon"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Église Sainte-Geneviève voulue par Louis XV, transformée en 1791 par la Révolution en temple des grands hommes, le Panthéon accueille ceux que la Nation veut honorer : « Aux grands hommes la patrie reconnaissante ».",
+   "source": {
+    "fiche": "lieux:pantheon",
+    "cle": "wp",
+    "label": "« Panthéon (Paris) », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris)"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
   },
   {
    "id": "gevaudan",
@@ -3586,6 +4126,35 @@
    "resultat": "victoire française"
   },
   {
+   "id": "li-arc-de-triomphe",
+   "date": {
+    "annee": 1806,
+    "mois": 8,
+    "jour": 15,
+    "precision": "jour"
+   },
+   "date_affichage": "1806 – 1836",
+   "titre": "Arc de triomphe de l'Étoile",
+   "epoque": "revolution-empire",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-arc-de-triomphe"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Décidé par Napoléon après Austerlitz pour glorifier ses armées, achevé sous Louis-Philippe, l'Arc de triomphe abrite depuis 1921 la tombe du Soldat inconnu et sa flamme, ravivée chaque soir.",
+   "source": {
+    "fiche": "lieux:arc-de-triomphe",
+    "cle": "wp",
+    "label": "« Arc de triomphe de l'Étoile », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l%27%C3%89toile"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
+  },
+  {
    "id": "iena",
    "date": {
     "annee": 1806,
@@ -4050,6 +4619,33 @@
    "icone": "bell"
   },
   {
+   "id": "li-familistere-guise",
+   "date": {
+    "annee": 1859,
+    "precision": "annee"
+   },
+   "date_affichage": "1859 – 1884",
+   "titre": "Familistère de Guise",
+   "epoque": "xixe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-familistere-guise"
+   ],
+   "region": "hdf",
+   "region_nom": "Hauts-de-France",
+   "contexte": "À Guise, l'industriel Jean-Baptiste André Godin construit pour ses ouvriers un « palais social » doté d'écoles, d'un théâtre et d'une piscine. Gérée en coopérative jusqu'en 1968, la cité est aujourd'hui un musée.",
+   "source": {
+    "fiche": "lieux:familistere-guise",
+    "cle": "wp",
+    "label": "« Familistère de Guise », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Familist%C3%A8re_de_Guise"
+   },
+   "icone": "tower",
+   "departement": "Aisne (02)"
+  },
+  {
    "id": "solferino",
    "date": {
     "annee": 1859,
@@ -4131,6 +4727,35 @@
     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
    },
    "icone": "person"
+  },
+  {
+   "id": "li-opera-garnier",
+   "date": {
+    "annee": 1862,
+    "mois": 5,
+    "jour": 5,
+    "precision": "jour"
+   },
+   "date_affichage": "1862 – 1875",
+   "titre": "Opéra Garnier",
+   "epoque": "xixe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-opera-garnier"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Commandé sous Napoléon III et inauguré en 1875, le palais Garnier est le monument emblématique du Second Empire. Son architecte, Charles Garnier, avait 35 ans quand il remporta le concours.",
+   "source": {
+    "fiche": "lieux:opera-garnier",
+    "cle": "wp",
+    "label": "« Opéra Garnier », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
   },
   {
    "id": "belfort",
@@ -4273,6 +4898,33 @@
    "icone": "sun"
   },
   {
+   "id": "li-sacre-coeur",
+   "date": {
+    "annee": 1875,
+    "precision": "annee"
+   },
+   "date_affichage": "1875 – 1923",
+   "titre": "Basilique du Sacré-Cœur",
+   "epoque": "xixe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-sacre-coeur"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Élevée au sommet de Montmartre après la défaite de 1870, la basilique du Sacré-Cœur est née d'un « vœu national » catholique. Sa construction, longue et coûteuse, a toujours été politiquement discutée.",
+   "source": {
+    "fiche": "lieux:sacre-coeur",
+    "cle": "wp",
+    "label": "« Basilique du Sacré-Cœur de Montmartre », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
+  },
+  {
    "id": "pe-jules-ferry",
    "date": {
     "annee": 1879,
@@ -4352,6 +5004,35 @@
     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
    },
    "icone": "person"
+  },
+  {
+   "id": "li-tour-eiffel",
+   "date": {
+    "annee": 1887,
+    "mois": 1,
+    "jour": 28,
+    "precision": "jour"
+   },
+   "date_affichage": "1887 – 1889",
+   "titre": "Tour Eiffel",
+   "epoque": "xixe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-tour-eiffel"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Construite en deux ans pour l'Exposition universelle de 1889, la « tour de 300 mètres » de Gustave Eiffel resta le plus haut monument du monde pendant quarante ans. Contestée à sa naissance, elle est devenue le symbole de Paris.",
+   "source": {
+    "fiche": "lieux:tour-eiffel",
+    "cle": "wp",
+    "label": "« Tour Eiffel », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
   },
   {
    "id": "li-habitation-clement",
@@ -5054,6 +5735,35 @@
    "resultat": "victoire française"
   },
   {
+   "id": "li-debarquement",
+   "date": {
+    "annee": 1944,
+    "mois": 6,
+    "jour": 6,
+    "precision": "jour"
+   },
+   "date_affichage": "6 juin 1944",
+   "titre": "Plages du Débarquement",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-debarquement"
+   ],
+   "region": "nor",
+   "region_nom": "Normandie",
+   "contexte": "Le 6 juin 1944, les Alliés débarquent sur cinq plages de Normandie. Omaha Beach, où les Américains subissent les plus lourdes pertes, est devenue l'un des grands lieux de mémoire de la Seconde Guerre mondiale.",
+   "source": {
+    "fiche": "lieux:debarquement",
+    "cle": "wp",
+    "label": "« Omaha Beach », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Omaha_Beach"
+   },
+   "icone": "tower",
+   "departement": "Calvados (14)"
+  },
+  {
    "id": "oradour",
    "date": {
     "annee": 1944,
@@ -5193,6 +5903,35 @@
    "resultat": "défaite française"
   },
   {
+   "id": "li-memorial-shoah",
+   "date": {
+    "annee": 1956,
+    "mois": 10,
+    "jour": 30,
+    "precision": "jour"
+   },
+   "date_affichage": "30 octobre 1956 (Mémorial de la Shoah en 2005)",
+   "titre": "Mémorial de la Shoah",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-memorial-shoah"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Au cœur du Marais, le Mémorial de la Shoah réunit un lieu de recueillement, le mur des Noms des 76 000 Juifs déportés de France, et un centre d'archives créé dès 1943 dans la clandestinité.",
+   "source": {
+    "fiche": "lieux:memorial-shoah",
+    "cle": "wp",
+    "label": "« Mémorial de la Shoah », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_la_Shoah"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
+  },
+  {
    "id": "constitution-1958",
    "date": {
     "annee": 1958,
@@ -5325,6 +6064,35 @@
    "icone": "radio"
   },
   {
+   "id": "li-verdun",
+   "date": {
+    "annee": 1967,
+    "mois": 9,
+    "jour": 17,
+    "precision": "jour"
+   },
+   "date_affichage": "17 septembre 1967",
+   "titre": "Mémorial de Verdun",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-verdun"
+   ],
+   "region": "ges",
+   "region_nom": "Grand Est",
+   "contexte": "Construit sur l'emplacement d'un village détruit pendant la bataille de 1916, le Mémorial de Verdun raconte la vie et la mort des soldats français et allemands. Il fait face à l'ossuaire de Douaumont.",
+   "source": {
+    "fiche": "lieux:verdun",
+    "cle": "wp",
+    "label": "« Mémorial de Verdun », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_Verdun"
+   },
+   "icone": "tower",
+   "departement": "Meuse (55)"
+  },
+  {
    "id": "pe-simone-veil",
    "date": {
     "annee": 1974,
@@ -5378,6 +6146,35 @@
     "url": "https://www.outre-mer.gouv.fr/territoires/mayotte"
    },
    "icone": "ballot"
+  },
+  {
+   "id": "li-centre-pompidou",
+   "date": {
+    "annee": 1977,
+    "mois": 1,
+    "jour": 31,
+    "precision": "jour"
+   },
+   "date_affichage": "31 janvier 1977",
+   "titre": "Centre Pompidou",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-centre-pompidou"
+   ],
+   "region": "idf",
+   "region_nom": "Île-de-France",
+   "contexte": "Voulu par le président Georges Pompidou, dessiné par Renzo Piano et Richard Rogers, le Centre Pompidou a bouleversé l'architecture des musées en 1977. Il abrite le Musée national d'art moderne.",
+   "source": {
+    "fiche": "lieux:centre-pompidou",
+    "cle": "wp",
+    "label": "« Centre national d'art et de culture Georges-Pompidou », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Centre_national_d%27art_et_de_culture_Georges-Pompidou"
+   },
+   "icone": "tower",
+   "departement": "Paris (75)"
   },
   {
    "id": "peine-de-mort",
@@ -5458,6 +6255,62 @@
     "url": "https://fr.wikipedia.org/wiki/Euro_en_France"
    },
    "icone": "coin"
+  },
+  {
+   "id": "li-mucem",
+   "date": {
+    "annee": 2013,
+    "mois": 6,
+    "precision": "mois"
+   },
+   "date_affichage": "Juin 2013",
+   "titre": "MuCEM",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-mucem"
+   ],
+   "region": "pac",
+   "region_nom": "Provence-Alpes-Côte d'Azur",
+   "contexte": "Ouvert en 2013 à l'entrée du Vieux-Port de Marseille, le musée des Civilisations de l'Europe et de la Méditerranée relie un bâtiment contemporain de Rudy Ricciotti au fort Saint-Jean par une passerelle.",
+   "source": {
+    "fiche": "lieux:mucem",
+    "cle": "wp",
+    "label": "« Musée des civilisations de l'Europe et de la Méditerranée », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_civilisations_de_l%27Europe_et_de_la_M%C3%A9diterran%C3%A9e"
+   },
+   "icone": "tower",
+   "departement": "Bouches-du-Rhône (13)"
+  },
+  {
+   "id": "li-memorial-acte",
+   "date": {
+    "annee": 2015,
+    "mois": 5,
+    "jour": 10,
+    "precision": "jour"
+   },
+   "date_affichage": "10 mai 2015",
+   "titre": "Mémorial ACTe",
+   "epoque": "xxe",
+   "onglet_source": [
+    "lieux"
+   ],
+   "lien_fiche": [
+    "lieu-memorial-acte"
+   ],
+   "region": "gp",
+   "region_nom": "Guadeloupe",
+   "contexte": "À Pointe-à-Pitre, le Mémorial ACTe est un centre caribéen consacré à la mémoire de la traite et de l'esclavage. Il est bâti sur le site de l'ancienne habitation Darboussier.",
+   "source": {
+    "fiche": "lieux:memorial-acte",
+    "cle": "wp",
+    "label": "« Mémorial ACTe », Wikipédia (fr)",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_ACTe"
+   },
+   "icone": "tower"
   },
   {
    "id": "guyane-2015",

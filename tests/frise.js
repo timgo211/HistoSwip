@@ -54,7 +54,7 @@ EV.forEach((e) => e.lien_fiche.forEach((l, i) => {
   else if (kind === 'bataille') found = tab === 'batailles' && B.battles.some((b) => b.id === k);
   else if (kind === 'carte') found = tab === 'carte' && C.snapshots.some((s) => String(s.from) === k);
   else if (kind === 'personnage') found = tab === 'personnages' && PE.personnages.some((x) => x.id === k);
-  else if (kind === 'lieu') found = tab === 'lieux' && LI.lieux.some((x) => x.id === k && x.frise); // lot V5 : seuls les lieux à champ `frise`
+  else if (kind === 'lieu') found = tab === 'lieux' && LI.lieux.some((x) => x.id === k) && !(LI.courtes || []).some((x) => x.id === k); // lots V5 et V7-quater : les 34 fiches complètes, jamais une fiche courte
   if (!found) bad.push(`${e.id} → ${l}`);
 }));
 ok(bad.length === 0, `chaque lien_fiche pointe vers une fiche existante${bad.length ? ' : ' + bad.join(', ') : ''}`);
@@ -395,8 +395,11 @@ const back = async (p, scr) => { await p.click(`#${scr} [data-frise-back]`); awa
     // Retour « ← Frise » sur un événement lointain : même position, même focus
     const farEv = EV.filter((e) => e.onglet_source.length === 1 && e.onglet_source[0] === 'batailles').slice(-1)[0];
     await p.locator('#fr-' + farEv.id).scrollIntoViewIfNeeded(); await p.waitForTimeout(250);
-    const y0 = await p.evaluate(() => scrollY);
+    // Position relevée au moment même du clic : les cartes hors écran ont une hauteur estimée
+    // (content-visibility) et le clic de Playwright peut d'abord faire défiler la page (V7-quater).
+    await p.evaluate(() => document.addEventListener('click', () => { window.__yClick = scrollY; }, { capture: true, once: true }));
     await p.click(`[data-fr-open="${farEv.id}"]`); await p.waitForTimeout(1000);
+    const y0 = await p.evaluate(() => window.__yClick);
     await back(p, 'battle-screen');
     ok(Math.abs(await p.evaluate(() => scrollY) - y0) < 2 && await p.evaluate((id) => document.activeElement === document.querySelector(`#fr-${id} .fr-open`), farEv.id), `← Frise depuis ${farEv.id} : même position (${y0} px) et focus sur l'événement`);
     // Liste filtrée courte : complète d'emblée

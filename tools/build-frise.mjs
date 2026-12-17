@@ -14,6 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import selection, { ecartes } from "./frise/selection.mjs";
+import { lieuxFrise } from "./frise/lieux-v7q.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), "utf8"));
@@ -118,7 +119,8 @@ function resolve(id, ref) {
     };
   }
   if (tab === "lieux") {
-    // Lots V5 : un lieu de mémoire qui a un champ frise (les 31 lieux du lot 4 n'en ont pas).
+    // Lots V5 : un lieu de mémoire qui a un champ frise ; lot V7-quater : les 31 lieux du lot 4
+    // (tools/frise/lieux-v7q.mjs). Les fiches courtes (lieux.courtes) n'entrent jamais dans la frise.
     const l = lieux.lieux.find((x) => x.id === key);
     if (!l) return fail(id, `lieu introuvable ${ref}`);
     const cle = l.sources.wp ? "wp" : Object.keys(l.sources)[0];
@@ -160,7 +162,22 @@ function parseDate(id, s) {
 // Les personnages s'ajoutent à la sélection éditoriale.
 const allSel = selection.concat(pers.personnages.map((p) => [`pe-${p.id}`, p.frise.date, p.frise.affichage, [`personnages:${p.id}`]]))
   // Lots V5 : les lieux de mémoire qui ont un champ frise ajoutent un événement « li-<id> ».
-  .concat(lieux.lieux.filter((l) => l.frise).map((l) => [`li-${l.id}`, l.frise.date, l.frise.affichage, [`lieux:${l.id}`]]));
+  .concat(lieux.lieux.filter((l) => l.frise).map((l) => [`li-${l.id}`, l.frise.date, l.frise.affichage, [`lieux:${l.id}`]]))
+  // Lot V7-quater : les 31 autres lieux, à la date tirée de leur fiche.
+  .concat(lieuxFrise.map(([id, date, affichage]) => [`li-${id}`, date, affichage, [`lieux:${id}`]]));
+
+// Lot V7-quater : chaque fiche Lieu complète a exactement un événement, aucune fiche courte n'en a.
+{
+  const ids = lieuxFrise.map((x) => x[0]);
+  const avecFrise = lieux.lieux.filter((l) => l.frise).map((l) => l.id);
+  ids.forEach((id) => {
+    if (!lieux.lieux.some((l) => l.id === id)) fail(`li-${id}`, "V7-quater : fiche Lieu complète introuvable");
+    if (avecFrise.includes(id)) fail(`li-${id}`, "V7-quater : lieu déjà placé par son champ frise (doublon)");
+    if ((lieux.courtes || []).some((c) => c.id === id)) fail(`li-${id}`, "V7-quater : une fiche courte n'entre pas dans la frise");
+  });
+  lieux.lieux.forEach((l) => { if (!avecFrise.includes(l.id) && !ids.includes(l.id)) fail(`li-${l.id}`, "V7-quater : lieu absent de la frise"); });
+  lieuxFrise.forEach(([id, , , origine]) => { if (!origine) fail(`li-${id}`, "V7-quater : origine de la date absente"); });
+}
 const seen = new Set();
 const events = [];
 allSel.forEach(([id, when, affichage, refs, titreCourt], order) => {
@@ -252,7 +269,13 @@ const md = ["<!-- frise:start -->", "## Onglet Frise", "",
   "4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.",
   `5. **Plafond** : ${PLAFOND} au plus (relevé de 150 à 200 au lot 3 pour les personnages, puis à 300 au lot V6 pour les futurs ajouts), ${PLANCHER} au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.`,
   `6. **Personnages** (lot 3, complété aux lots V5) : chacune des ${pers.personnages.length} fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : la source principale de la fiche (l'article de Wikipédia, ou à défaut la première source consultée).`,
-  "7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche ; les 31 lieux du lot 4 restent hors de la frise (option a).", "",
+  "7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche.",
+  `8. **Lot V7-quater** : les ${lieuxFrise.length} lieux du lot 4, restés hors de la frise jusque-là (option a), y entrent à leur tour (« li-<id> », \`tools/frise/lieux-v7q.mjs\`) : début de construction pour un bâtiment, période d'occupation pour un site, inauguration pour un lieu contemporain. Chaque date vient de la fiche Lieu (ligne de dates ou champ Construction), sans rien y changer ; les cas ambigus sont listés ci-dessous. Les ${(lieux.courtes || []).length} fiches courtes restent hors de la frise. Titre : nom du lieu ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche.`, "",
+  "### Bilan du lot V7-quater (lieux dans la frise)", "",
+  "| Lieu | Date affichée | Époque | D'où vient la date |", "|---|---|---|---|",
+  ...lieuxFrise.map(([id, , aff, origine]) => `| ${lieux.lieux.find((l) => l.id === id).nom} | ${aff} | ${EPOQUES.find((e) => e.id === (out.find((x) => x.id === `li-${id}`) || {}).epoque).label} | ${origine} |`), "",
+  "**Cas ambigus**", "",
+  ...lieuxFrise.filter((x) => x[4]).map(([id, , , , amb]) => `- ${lieux.lieux.find((l) => l.id === id).nom} : ${amb}`), "",
   "### Volume", "",
   "| Époque | Événements |", "|---|---:|",
   ...EPOQUES.map((e) => `| ${e.label} (${e.from < 0 ? -e.from + " av. J.-C." : e.from} – ${e.to < 0 ? -e.to + " av. J.-C." : e.to}) | ${nEp[e.id] || 0} |`),

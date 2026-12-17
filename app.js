@@ -70,7 +70,7 @@
   // Onglet actif de la barre du bas pour chaque écran (null = barre masquée).
   const TAB_OF = { home: "home", "sources-screen": "home", "settings-screen": "home", "map-screen": "map", "regions-screen": "regions", "region-screen": "regions", "battles-screen": "batailles", "battle-screen": "batailles", "frise-screen": "frise", "personnages-screen": "home", "personnage-screen": "home", "lieux-screen": "home", "lieu-screen": "home" };
   // Fiches ouvertes depuis la frise : elles affichent « ← Frise » tant qu'on y reste.
-  const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen", "personnage-screen"];
+  const FICHE_SCREENS = ["feed-screen", "end-screen", "battle-screen", "map-screen", "personnage-screen", "lieu-screen"];
   let fromFrise = false;
   // Fiches qu'Échap ferme, et élément qui les a ouvertes (le focus y revient à la fermeture).
   const CLOSE_OF = { "battle-screen": "#close-battle", "personnage-screen": "#close-personnage", "lieu-screen": "#close-lieu" };

@@ -2,7 +2,7 @@
    (la barre du bas reste à 5 onglets), liens croisés depuis les batailles et les personnages.
    Écran 1 : grille de vignettes, filtres époque, type et région, recherche par nom.
    Écran 2 : fiche (photo, récit en étapes sourcées, audio, points débattus, liens croisés).
-   Données : data/lieux.json (généré par tools/build-lieux.mjs). Les lieux n'entrent pas dans la frise.
+   Données : data/lieux.json (généré par tools/build-lieux.mjs). Les 34 lieux complets sont dans la frise (lots V5 et V7-quater) ; les fiches courtes n'y sont pas.
    Lot V7-suite : fiches courtes (tableau `courtes`) dans la même grille, marquées « Fiche courte » ;
    leur fiche n'a pas de récit en étapes ni d'écoute continue (seulement le nom et les dates à l'oral).
    Couleurs : uniquement les variables de theme.css (clair et sombre). */
