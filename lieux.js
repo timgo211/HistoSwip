@@ -2,7 +2,7 @@
    (la barre du bas reste à 5 onglets), liens croisés depuis les batailles et les personnages.
    Écran 1 : grille de vignettes, filtres époque, type et région, recherche par nom.
    Écran 2 : fiche (photo, récit en étapes sourcées, audio, points débattus, liens croisés).
-   Données : data/lieux.json (généré par tools/build-lieux.mjs). Les 34 lieux complets sont dans la frise (lots V5 et V7-quater) ; les fiches courtes n'y sont pas.
+   Données : data/lieux.json (généré par tools/build-lieux.mjs). Les 34 lieux complets sont dans la frise (lots V5 et V7-quater), avec un bouton « Voir dans la frise » (V7-quinquies) ; les fiches courtes n'y sont pas.
    Lot V7-suite : fiches courtes (tableau `courtes`) dans la même grille, marquées « Fiche courte » ;
    leur fiche n'a pas de récit en étapes ni d'écoute continue (seulement le nom et les dates à l'oral).
    Couleurs : uniquement les variables de theme.css (clair et sombre). */
@@ -177,6 +177,8 @@ window.HistoLieux = (() => {
       linkBtn("data-li-battle", b.id, b.nom, `${b.date} · ${b.role}`)).join("")}</div>`));
     if (l.personnages.length) links.push(block("👤 Personnages", `<div class="pe-links">${l.personnages.map((p) =>
       linkBtn("data-li-perso", p.id, p.nom, p.role)).join("")}</div>`));
+    // Lot V7-quinquies : comme sur les fiches Personnages, un bouton ouvre la frise sur l'événement du lieu.
+    if (l.friseLien) links.push(block("🕰️ Frise", `<div class="pe-links"><button type="button" class="pe-link" data-li-frise="${l.friseLien.id}"><b>Voir dans la frise</b><small>${esc(l.friseLien.affichage)}</small></button></div>`));
 
     $("#li-details").innerHTML = `<section class="map-tip pe-block" aria-label="Liens et sources">
       ${links.join("")}
@@ -263,6 +265,8 @@ window.HistoLieux = (() => {
       if (p) { api.openLien("personnage-" + p.dataset.liPerso, reopen()); return; }
       const l = e.target.closest("[data-li-lien]");
       if (l) { api.openLien(l.dataset.liLien, reopen()); return; }
+      const fr = e.target.closest("[data-li-frise]");
+      if (fr) { api.openFrise(fr.dataset.liFrise); return; }
       const r = e.target.closest("#li-details .pe-ref, #li-story .pe-ref, #li-head .pe-ref");
       if (r) {
         e.preventDefault();

@@ -145,7 +145,11 @@
      "label": "Le Périgord de Cro-Magnon (Dordogne)"
     }
    ],
-   "ordre": 0
+   "ordre": 0,
+   "friseLien": {
+    "id": "li-lascaux",
+    "affichage": "Il y a environ 21 000 ans"
+   }
   },
   {
    "id": "carnac",
@@ -246,7 +250,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 1
+   "ordre": 1,
+   "friseLien": {
+    "id": "li-carnac",
+    "affichage": "Vers 4500 av. J.-C."
+   }
   },
   {
    "id": "pont-du-gard",
@@ -347,7 +355,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 2
+   "ordre": 2,
+   "friseLien": {
+    "id": "li-pont-du-gard",
+    "affichage": "Ier siècle apr. J.-C."
+   }
   },
   {
    "id": "arenes-nimes",
@@ -452,7 +464,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 3
+   "ordre": 3,
+   "friseLien": {
+    "id": "li-arenes-nimes",
+    "affichage": "Fin du Ier siècle apr. J.-C."
+   }
   },
   {
    "id": "fourviere",
@@ -562,7 +578,11 @@
      "label": "Lugdunum, capitale des Gaules (Auvergne-Rhône-Alpes)"
     }
    ],
-   "ordre": 4
+   "ordre": 4,
+   "friseLien": {
+    "id": "li-fourviere",
+    "affichage": "Sous Auguste (début de l'Empire)"
+   }
   },
   {
    "id": "alesia",
@@ -693,7 +713,11 @@
      "label": "Accueil : Alésia"
     }
    ],
-   "ordre": 5
+   "ordre": 5,
+   "friseLien": {
+    "id": "li-alesia",
+    "affichage": "52 av. J.-C."
+   }
   },
   {
    "id": "vezelay",
@@ -815,7 +839,11 @@
      "label": "La fondation de Vézelay (Yonne)"
     }
    ],
-   "ordre": 6
+   "ordre": 6,
+   "friseLien": {
+    "id": "li-vezelay",
+    "affichage": "1120 – vers 1150"
+   }
   },
   {
    "id": "cluny",
@@ -915,7 +943,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 7
+   "ordre": 7,
+   "friseLien": {
+    "id": "li-cluny",
+    "affichage": "Fondée en 909 ou 910"
+   }
   },
   {
    "id": "chartres",
@@ -1035,7 +1067,11 @@
      "label": "Le voile de la Vierge (Eure-et-Loir)"
     }
    ],
-   "ordre": 8
+   "ordre": 8,
+   "friseLien": {
+    "id": "li-chartres",
+    "affichage": "1194 – vers 1225"
+   }
   },
   {
    "id": "carcassonne",
@@ -1140,7 +1176,11 @@
      "label": "La chute de Carcassonne en 1209 (Aude)"
     }
    ],
-   "ordre": 9
+   "ordre": 9,
+   "friseLien": {
+    "id": "li-carcassonne",
+    "affichage": "IIIe siècle (premiers remparts)"
+   }
   },
   {
    "id": "mont-saint-michel",
@@ -1250,7 +1290,11 @@
      "label": "Le Mont-Saint-Michel (Normandie)"
     }
    ],
-   "ordre": 10
+   "ordre": 10,
+   "friseLien": {
+    "id": "li-mont-saint-michel",
+    "affichage": "966 (abbaye bénédictine)"
+   }
   },
   {
    "id": "saint-sernin",
@@ -1355,7 +1399,11 @@
      "label": "Saint Saturnin (Haute-Garonne)"
     }
    ],
-   "ordre": 11
+   "ordre": 11,
+   "friseLien": {
+    "id": "li-saint-sernin",
+    "affichage": "Vers 1080"
+   }
   },
   {
    "id": "chateau-ducs-bretagne",
@@ -1469,7 +1517,11 @@
      "label": "Nantes et la traite négrière (Pays de la Loire)"
     }
    ],
-   "ordre": 12
+   "ordre": 12,
+   "friseLien": {
+    "id": "li-chateau-ducs-bretagne",
+    "affichage": "1207 (château du XIIIe siècle)"
+   }
   },
   {
    "id": "bonifacio",
@@ -1592,7 +1644,11 @@
      "label": "L'escalier du roi d'Aragon (Corse-du-Sud)"
     }
    ],
-   "ordre": 13
+   "ordre": 13,
+   "friseLien": {
+    "id": "li-bonifacio",
+    "affichage": "À partir de 830"
+   }
   },
   {
    "id": "chambord",
@@ -1721,7 +1777,11 @@
     }
    ],
    "liens": [],
-   "ordre": 14
+   "ordre": 14,
+   "friseLien": {
+    "id": "li-chambord",
+    "affichage": "1519"
+   }
   },
   {
    "id": "chenonceau",
@@ -1833,7 +1893,11 @@
      "label": "L'âge d'or de la Touraine (Indre-et-Loire)"
     }
    ],
-   "ordre": 15
+   "ordre": 15,
+   "friseLien": {
+    "id": "li-chenonceau",
+    "affichage": "1513 – 1521"
+   }
   },
   {
    "id": "fontainebleau",
@@ -1949,7 +2013,11 @@
     }
    ],
    "liens": [],
-   "ordre": 16
+   "ordre": 16,
+   "friseLien": {
+    "id": "li-fontainebleau",
+    "affichage": "Grands travaux à partir de 1528"
+   }
   },
   {
    "id": "versailles",
@@ -2074,7 +2142,11 @@
      "label": "L'Empire allemand proclamé à Versailles (Yvelines)"
     }
    ],
-   "ordre": 17
+   "ordre": 17,
+   "friseLien": {
+    "id": "li-versailles",
+    "affichage": "1661 – 1710"
+   }
   },
   {
    "id": "vaux-le-vicomte",
@@ -2198,7 +2270,11 @@
     }
    ],
    "liens": [],
-   "ordre": 18
+   "ordre": 18,
+   "friseLien": {
+    "id": "li-vaux-le-vicomte",
+    "affichage": "1656 – 1661"
+   }
   },
   {
    "id": "pantheon",
@@ -2332,7 +2408,11 @@
     }
    ],
    "liens": [],
-   "ordre": 19
+   "ordre": 19,
+   "friseLien": {
+    "id": "li-pantheon",
+    "affichage": "1764 (chantier ouvert en 1757 selon Wikipédia)"
+   }
   },
   {
    "id": "arc-de-triomphe",
@@ -2454,7 +2534,11 @@
     }
    ],
    "liens": [],
-   "ordre": 20
+   "ordre": 20,
+   "friseLien": {
+    "id": "li-arc-de-triomphe",
+    "affichage": "1806 – 1836"
+   }
   },
   {
    "id": "tour-eiffel",
@@ -2559,7 +2643,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 21
+   "ordre": 21,
+   "friseLien": {
+    "id": "li-tour-eiffel",
+    "affichage": "1887 – 1889"
+   }
   },
   {
    "id": "opera-garnier",
@@ -2678,7 +2766,11 @@
     }
    ],
    "liens": [],
-   "ordre": 22
+   "ordre": 22,
+   "friseLien": {
+    "id": "li-opera-garnier",
+    "affichage": "1862 – 1875"
+   }
   },
   {
    "id": "sacre-coeur",
@@ -2777,7 +2869,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 23
+   "ordre": 23,
+   "friseLien": {
+    "id": "li-sacre-coeur",
+    "affichage": "1875 – 1923"
+   }
   },
   {
    "id": "familistere-guise",
@@ -2876,7 +2972,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 24
+   "ordre": 24,
+   "friseLien": {
+    "id": "li-familistere-guise",
+    "affichage": "1859 – 1884"
+   }
   },
   {
    "id": "verdun",
@@ -3003,7 +3103,11 @@
      "label": "Désobuser la zone rouge (Meuse)"
     }
    ],
-   "ordre": 25
+   "ordre": 25,
+   "friseLien": {
+    "id": "li-verdun",
+    "affichage": "17 septembre 1967"
+   }
   },
   {
    "id": "memorial-shoah",
@@ -3131,7 +3235,11 @@
     }
    ],
    "liens": [],
-   "ordre": 26
+   "ordre": 26,
+   "friseLien": {
+    "id": "li-memorial-shoah",
+    "affichage": "30 octobre 1956 (Mémorial de la Shoah en 2005)"
+   }
   },
   {
    "id": "debarquement",
@@ -3249,7 +3357,11 @@
     }
    ],
    "liens": [],
-   "ordre": 27
+   "ordre": 27,
+   "friseLien": {
+    "id": "li-debarquement",
+    "affichage": "6 juin 1944"
+   }
   },
   {
    "id": "centre-pompidou",
@@ -3347,7 +3459,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 28
+   "ordre": 28,
+   "friseLien": {
+    "id": "li-centre-pompidou",
+    "affichage": "31 janvier 1977"
+   }
   },
   {
    "id": "mucem",
@@ -3446,7 +3562,11 @@
    "batailles": [],
    "personnages": [],
    "liens": [],
-   "ordre": 29
+   "ordre": 29,
+   "friseLien": {
+    "id": "li-mucem",
+    "affichage": "Juin 2013"
+   }
   },
   {
    "id": "memorial-acte",
@@ -3566,7 +3686,11 @@
      "label": "Une abolition avancée (Guadeloupe)"
     }
    ],
-   "ordre": 30
+   "ordre": 30,
+   "friseLien": {
+    "id": "li-memorial-acte",
+    "affichage": "10 mai 2015"
+   }
   },
   {
    "id": "montluc",
@@ -3689,6 +3813,10 @@
    "lot": "V5",
    "frise": {
     "date": "1943-02-17",
+    "affichage": "17 février 1943 - 24 août 1944"
+   },
+   "friseLien": {
+    "id": "li-montluc",
     "affichage": "17 février 1943 - 24 août 1944"
    }
   },
@@ -3820,6 +3948,10 @@
    "frise": {
     "date": "1802-05-20",
     "affichage": "20-22 mai 1802"
+   },
+   "friseLien": {
+    "id": "li-fort-delgres",
+    "affichage": "20-22 mai 1802"
    }
   },
   {
@@ -3933,6 +4065,10 @@
    "lot": "V5-suite",
    "frise": {
     "date": "1887-04-19",
+    "affichage": "19 avril 1887"
+   },
+   "friseLien": {
+    "id": "li-habitation-clement",
     "affichage": "19 avril 1887"
    }
   }

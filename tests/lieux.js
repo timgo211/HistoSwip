@@ -96,6 +96,7 @@ const liEv = F.evenements.filter((e) => e.lien_fiche.some((x) => /^lieu-/.test(x
 ok(liEv.length === NB_LIEUX && L.every((l) => liEv.filter((e) => e.lien_fiche.includes('lieu-' + l.id)).length === 1 && liEv.some((e) => e.id === 'li-' + l.id)), `V7-quater : les ${NB_LIEUX} lieux sont dans la frise, une fois chacun (${liEv.length})`);
 ok(liEv.every((e) => e.onglet_source.join() === 'lieux' && e.titre === L.find((l) => 'lieu-' + l.id === e.lien_fiche[0]).nom && e.region), 'V7-quater : onglet Lieux, titre = nom du lieu, région renseignée');
 ok(C.every((c) => !F.evenements.some((e) => e.lien_fiche.includes('lieu-' + c.id) || e.id === 'li-' + c.id)), `V7-quater : les ${C.length} fiches courtes restent hors de la frise`);
+ok(L.every((l) => l.friseLien && l.friseLien.id === 'li-' + l.id && F.evenements.find((e) => e.id === l.friseLien.id).date_affichage === l.friseLien.affichage) && C.every((c) => !c.friseLien), `V7-quinquies : les ${NB_LIEUX} fiches renvoient à leur événement de la frise (même date affichée), aucune fiche courte`);
 {
   const ev = (id) => F.evenements.find((e) => e.id === 'li-' + id) || {};
   ok(ev('montluc').date.annee === 1943 && ev('fort-delgres').date.annee === 1802 && ev('habitation-clement').date.annee === 1887, 'V7-quater : les 3 lieux des lots V5 gardent leur date');
@@ -214,7 +215,9 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('[data-li=verdun]'); await p.waitForTimeout(600);
   ok(await p.isVisible('[data-li-lien="regions-dept-55"]') && await p.isVisible('[data-li-battle=verdun]'), 'Verdun → Régions/Meuse + Batailles/Verdun');
   ok(/Inauguration/.test(await p.textContent('.li-built-k')) && /17 septembre 1967/.test(await p.textContent('.li-built-v')), 'V7 : Verdun affiche « Inauguration » (17 septembre 1967)');
-  ok(!(await p.$('#lieu-screen [data-pe-frise], #lieu-screen [data-li-frise]')), 'fiche lieu : pas de bouton vers la frise (la frise ouvre la fiche)');
+  // Lot V7-quinquies : bouton « Voir dans la frise », comme sur les fiches Personnages.
+  ok(await p.isVisible('#lieu-screen [data-li-frise="li-verdun"]') && /^Voir dans la frise/.test(await p.textContent('#lieu-screen [data-li-frise] b')) && /17 septembre 1967/.test(await p.textContent('#lieu-screen [data-li-frise] small')), 'V7-quinquies : fiche Verdun, bouton « Voir dans la frise » (17 septembre 1967)');
+  ok(await p.$eval('#lieu-screen [data-li-frise]', (b) => b.className) === await p.evaluate(() => 'pe-link') && await p.$eval('#lieu-screen [data-li-frise]', (b) => b.closest('.tip-block').querySelector('.tip-k').textContent) === '🕰️ Frise', 'V7-quinquies : même bouton et même bloc « 🕰️ Frise » que les fiches Personnages');
   await p.click('[data-li-battle=verdun]'); await p.waitForTimeout(1200);
   ok(/Verdun/.test(await p.textContent('#bat-name')), 'Verdun → fiche de la bataille de Verdun');
   await p.click('#close-battle'); await p.waitForTimeout(500);
@@ -282,6 +285,23 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   ok(await p.isVisible('#lieu-screen [data-frise-back]'), 'V7-quater : la fiche ouverte depuis la frise affiche « ← Frise »');
   await p.click('#lieu-screen [data-frise-back]'); await p.waitForTimeout(800);
   ok((await visible(p)) === 'frise-screen', 'V7-quater : « ← Frise » ramène à la frise');
+  // Lot V7-quinquies : fiche Lieu → « Voir dans la frise » → événement mis en évidence → fiche avec « ← Frise »
+  for (const id of ['versailles', 'mont-saint-michel', 'tour-eiffel']) {
+    await p.click('#tabbar [data-tab=home]'); await p.waitForTimeout(400);
+    await p.click('#open-lieux'); await p.waitForTimeout(500);
+    await p.click(`[data-li=${id}]`); await p.waitForTimeout(600);
+    await p.click(`[data-li-frise="li-${id}"]`); await p.waitForTimeout(900);
+    ok((await visible(p)) === 'frise-screen' && await p.evaluate((id) => document.querySelector('#fr-li-' + id).classList.contains('fr-focus') && document.activeElement === document.querySelector(`#fr-li-${id} .fr-open`) && (() => { const r = document.querySelector('#fr-li-' + id).getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight && Math.abs(r.top + r.height / 2 - innerHeight / 2) < 40; })(), id), `V7-quinquies : ${id} → frise, événement mis en évidence, centré à l'écran et focus dessus`);
+  }
+  await p.click('#fr-li-tour-eiffel .fr-open'); await p.waitForTimeout(800);
+  ok((await visible(p)) === 'lieu-screen' && /Tour Eiffel/i.test(await p.textContent('#li-name')) && await p.isVisible('#lieu-screen .frise-back'), 'V7-quinquies : frise → fiche Tour Eiffel, avec « ← Frise »');
+  await p.click('#lieu-screen .frise-back'); await p.waitForTimeout(700);
+  ok((await visible(p)) === 'frise-screen', 'V7-quinquies : « ← Frise » ramène à la frise');
+  // Fiche courte : pas de bouton
+  await p.click('#tabbar [data-tab=home]'); await p.waitForTimeout(400);
+  await p.click('#open-lieux'); await p.waitForTimeout(500);
+  await p.click('[data-li=viaduc-garabit]'); await p.waitForTimeout(600);
+  ok((await visible(p)) === 'lieu-screen' && !(await p.$('#lieu-screen [data-li-frise], #lieu-screen [data-pe-frise]')), 'V7-quinquies : fiche courte (Garabit) sans bouton « Voir dans la frise »');
   ok(errs.length === 0, `aucune erreur JS ${errs.join(' ')}`);
 
   // Mode avion : photos, fiches et audio hors ligne

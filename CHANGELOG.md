@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V7-quinquies — Lieux : bouton « Voir dans la frise » (17/12/2026, cache v46)
+
+- Les 34 fiches Lieux complètes ont, comme les fiches Personnages, un bloc « 🕰️ Frise » avec le bouton « Voir dans la frise » et la date de l'événement. Le bouton ouvre la frise sur l'événement du lieu (mis en évidence, focus dessus) ; « ← Frise » fonctionne depuis la fiche rouverte. Les 32 fiches courtes, hors de la frise, n'ont pas ce bouton.
+- Frise ouverte sur un événement (depuis une fiche Lieu ou Personnage) : l'événement est maintenant bien centré à l'écran. Il arrivait en bas, à moitié visible, parce que les cartes au-dessus n'ont qu'une hauteur estimée tant qu'elles ne sont pas affichées ; la frise recentre l'événement pendant quelques images, comme pour « Aller à » (`frise.js`).
+- Donnée : champ `friseLien` des fiches de `data/lieux.json`, recopié de la frise par `tools/build-lieux.mjs` (contrôlé par `tools/verif-textes.mjs`). La frise et les textes des fiches ne changent pas.
+
 ## V7-quater — Frise : les 34 lieux de mémoire (16/12/2026, cache v45)
 
 - **31 lieux ajoutés à la frise** (196 → 227 événements) : tous les lieux complets y sont désormais, avec les 3 des lots V5. Date : début de construction (Versailles 1661, Chambord 1519), période d'occupation (Lascaux, il y a environ 21 000 ans ; Alésia, 52 av. J.-C.) ou inauguration (Centre Pompidou, 31 janvier 1977), toujours tirée de la fiche, sans la modifier. Titre : nom du lieu ; contexte : résumé ; source : article de Wikipédia de la fiche. Données : `tools/frise/lieux-v7q.mjs` ; choix et cas ambigus : SOURCES.md, « Bilan du lot V7-quater ».

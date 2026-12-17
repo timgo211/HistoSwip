@@ -29,7 +29,12 @@ function flat(x, p = "", out = {}) {
 
 const allowed = new Map([...v33.corrections, ...v33s.corrections, ...v43.corrections].map((c) => [c.avant, c]));
 const decided = new Map([...v33.decisions, ...v33s.decisions, ...v43.decisions].map((d) => [d.id, d]));
-const changes = [], errors = [], ajouts = [], ajoutsV7 = [], datesV7s = [], corrV7t = [];
+const changes = [], errors = [], ajouts = [], ajoutsV7 = [], datesV7s = [], corrV7t = [], ajoutsV7q = [];
+const FRISE_EV = JSON.parse(fs.readFileSync(path.join(root, "data/frise.json"), "utf8")).evenements;
+const friseOk = (k, v) => {
+  const id = k.match(/^lieux\[([^\]]+)\]/)[1], ev = FRISE_EV.find((e) => e.id === `li-${id}`);
+  return !!ev && (k.endsWith(".id") ? v === ev.id : v === ev.date_affichage);
+};
 // Lot V7-ter : textes corrigés ou complétés (tools/sources/corrections-v7-ter.mjs), repérés par
 // leur chemin exact ; décision à 2 sources au moins.
 const v7tOk = (k, avant, apres) => v7t.corrections.some((c) => {
@@ -56,6 +61,8 @@ for (const f of FILES) {
     // Lot V7 : champ `construction` ajouté aux fiches Lieux (tools/sources/construction-v7.mjs).
     // Seul l'ajout est permis : un texte V7 déjà présent dans la référence et modifié reste une erreur.
     if (f === "data/lieux.json" && before[k] === undefined && /^lieux\[[^\]]+\]\.construction\./.test(k)) { ajoutsV7.push(k); continue; }
+    // Lot V7-quinquies : champ friseLien ajouté aux fiches Lieux, recopié de l'événement de la frise.
+    if (f === "data/lieux.json" && before[k] === undefined && /^lieux\[[^\]]+\]\.friseLien\.(id|affichage)$/.test(k) && friseOk(k, after[k])) { ajoutsV7q.push(k); continue; }
     if (v7tOk(k, before[k], after[k])) { corrV7t.push(`${f} ${k}\n    avant : ${before[k]}\n    après : ${after[k]}`); continue; }
     if (f === "data/lieux.json" && v7sOk(k, before[k], after[k])) { datesV7s.push(`${k}\n    avant : ${before[k]}\n    après : ${after[k]}`); continue; }
     const c = allowed.get(before[k]);
@@ -66,6 +73,7 @@ for (const f of FILES) {
 }
 const nouveaux = [...new Set(ajouts)];
 console.log(`Contenus ajoutés (${nouveaux.length}) : ${nouveaux.join(", ") || "aucun"}`);
+console.log(`Lot V7-quinquies : liens « Voir dans la frise » ajoutés aux fiches Lieux, recopiés de la frise (${ajoutsV7q.length} champs, ${new Set(ajoutsV7q.map(itemOf)).size} fiches)`);
 console.log(`Lot V7 : textes ajoutés au champ construction des Lieux (${ajoutsV7.length}), dans ${new Set(ajoutsV7.map(itemOf)).size} fiches`);
 console.log(`Lot V7-suite : lignes de dates modifiées et tracées (${datesV7s.length}) :\n${datesV7s.map((x) => "  " + x).join("\n") || "  aucune"}`);
 console.log(`Lot V7-ter : textes corrigés ou complétés et tracés (${corrV7t.length}) :\n${corrV7t.map((x) => "  " + x).join("\n") || "  aucun"}`);
