@@ -16,7 +16,8 @@
 // Le script refuse : un identifiant en double, une époque, un type, un département ou une
 // région inconnus, moins de 4 ou plus de 6 étapes, une étape sans source, une clé de source
 // inconnue, une bataille, un personnage ou une fiche liée introuvables, une photo sans texte
-// alternatif. Les lieux n'entrent pas dans la frise (décision du lot 4, option a).
+// alternatif. Frise : les lots V5 y placent leurs lieux (champ frise) ; depuis le lot V7-quater, les 31 lieux
+// du lot 4 y entrent aussi (tools/frise/lieux-v7q.mjs, lu par build-frise). Les fiches courtes restent hors frise.
 // Photo : fichier local s'il existe (assets/images/lieux/lieu-<id>.webp), sinon l'URL
 // Wikimedia (signalée « à vérifier »), sinon un schéma SVG.
 import fs from "node:fs";
@@ -400,7 +401,7 @@ const st = tous.reduce((m, l) => { m[l.photo.statut] = (m[l.photo.statut] || 0) 
 const esc = (s) => String(s || "").replace(/\|/g, "\\|");
 const md = ["<!-- lieux:start -->", "## Lieux de mémoire", "",
   "Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu, ou depuis le lot V3.1b-suite la source institutionnelle qui couvre toute la fiche. Les références de fin de fiche (ouvrages, mentions UNESCO sans lien) sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.", "",
-  "**Frise** : les 31 lieux du lot 4 n'entrent pas dans la frise (décision du lot 4, option a). Depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`).", "",
+  "**Frise** : depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`). Depuis le lot V7-quater, les 31 lieux du lot 4 y entrent aussi (début de construction, période d'occupation ou inauguration, date tirée de la fiche : voir « Bilan du lot V7-quater » dans la section Frise). Les fiches courtes restent hors de la frise.", "",
   `**Photos** : ${st.local || 0} téléchargées (WEBP dans \`assets/images/lieux/\`), ${st.externe || 0} servies depuis Wikimedia Commons (⚠️ à vérifier), ${st.svg || 0} schémas SVG. Aucune image générée par IA.`, "",
   "### Crédits photographiques / Lieux", "",
   "| Lieu | Photo (fichier Commons) | Auteur | Date | Licence | Fichier |",

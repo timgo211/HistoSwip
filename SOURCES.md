@@ -14,7 +14,7 @@ Chaque carte de l'app affiche sa source avec un lien. Ce fichier regroupe les so
 | **Régions, total** | **865** | **447** | **323** |
 | **Total des cartes** | **993** | **531** | |
 | Batailles (lots 1 à 3) : 28 batailles, 140 étapes | — | — | 75 |
-| Frise : 196 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
+| Frise : 227 événements, liens vers les fiches ci-dessus | — | — | 0 (aucune source nouvelle) |
 
 ### Accueil, par période
 
@@ -2362,20 +2362,78 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 4. **Date** : la date affichée est celle de la fiche. Quand la fiche ne donne qu'une période (« Néolithique », « Fin du Ve siècle »), un nombre sert uniquement à ranger l'événement (`date.precision` = `periode`) et n'est jamais affiché. Les fiches sans date exploitable sont écartées.
 5. **Plafond** : 300 au plus (relevé de 150 à 200 au lot 3 pour les personnages, puis à 300 au lot V6 pour les futurs ajouts), 100 au moins ; le script refuse de générer la frise hors de ces bornes. Répartition visée : 10 à 30 événements par époque, selon la densité des fiches.
 6. **Personnages** (lot 3, complété aux lots V5) : chacune des 38 fiches de l'onglet Personnages ajoute un événement, placé à la date de son fait marquant (choisie dans la fiche). Titre : nom et dates de vie ; contexte : résumé de la fiche ; source : la source principale de la fiche (l'article de Wikipédia, ou à défaut la première source consultée).
-7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche ; les 31 lieux du lot 4 restent hors de la frise (option a).
+7. **Lots V5** : les batailles ajoutées entrent dans la sélection (avec le département dans l'onglet Régions quand elles sont en France). Les lieux de mémoire ajoutés à la demande de Tim ajoutent un événement « li-<id> » à la date choisie dans la fiche.
+8. **Lot V7-quater** : les 31 lieux du lot 4, restés hors de la frise jusque-là (option a), y entrent à leur tour (« li-<id> », `tools/frise/lieux-v7q.mjs`) : début de construction pour un bâtiment, période d'occupation pour un site, inauguration pour un lieu contemporain. Chaque date vient de la fiche Lieu (ligne de dates ou champ Construction), sans rien y changer ; les cas ambigus sont listés ci-dessous. Les 32 fiches courtes restent hors de la frise. Titre : nom du lieu ; contexte : résumé de la fiche ; source : l'article de Wikipédia de la fiche.
+
+### Bilan du lot V7-quater (lieux dans la frise)
+
+| Lieu | Date affichée | Époque | D'où vient la date |
+|---|---|---|---|
+| Grotte de Lascaux | Il y a environ 21 000 ans | Préhistoire | Construction : « Ornée il y a environ 21 000 ans » |
+| Alignements de Carnac | Vers 4500 av. J.-C. | Préhistoire | Construction : « Érigés au Néolithique, vers 4500 av. J.-C. » |
+| Pont du Gard | Ier siècle apr. J.-C. | Antiquité | Construction : « Ier siècle apr. J.-C. » ; précision Wikipédia : entre 40 et 50 |
+| Arènes de Nîmes | Fin du Ier siècle apr. J.-C. | Antiquité | Construction : « Fin du Ier siècle apr. J.-C. » ; précision Wikipédia : début des travaux vers 90 |
+| Théâtre antique de Lyon (Fourvière) | Sous Auguste (début de l'Empire) | Antiquité | Construction : « Sous Auguste (début de l'Empire) » ; divergence : Office du tourisme de Lyon, construit en 15 av. J.-C. |
+| Site d'Alésia | 52 av. J.-C. | Antiquité | Ligne de dates : « Siège de 52 av. J.-C. » |
+| Basilique de Vézelay | 1120 – vers 1150 | Moyen Âge | Construction : « 1120 – vers 1150 (nef et avant-nef romanes) » |
+| Abbaye de Cluny | Fondée en 909 ou 910 | Moyen Âge | Ligne de dates : « Fondée en 910 » ; précision : « abbaye fondée en 909 ou 910 » |
+| Cathédrale de Chartres | 1194 – vers 1225 | Moyen Âge | Construction : « 1194 – vers 1225 (gros œuvre), consacrée en 1260 » |
+| Cité de Carcassonne | IIIe siècle (premiers remparts) | Antiquité | Divergence : Wikipédia, premiers remparts à partir du IIIe siècle ; Mérimée : Ve, XIe et XIIe siècles |
+| Mont-Saint-Michel | 966 (abbaye bénédictine) | Moyen Âge | Construction : « abbaye bénédictine depuis 966 » |
+| Basilique Saint-Sernin de Toulouse | Vers 1080 | Moyen Âge | Construction : « Chantier lancé vers 1080, consacrée en 1096 » |
+| Château des ducs de Bretagne | 1207 (château du XIIIe siècle) | Moyen Âge | Divergence : Wikipédia, travaux de 1207 ; ligne de dates : « XIIIe siècle, reconstruit à partir de 1466 » |
+| Citadelle de Bonifacio | À partir de 830 | Moyen Âge | Construction : « À partir de 830, agrandie et modifiée ensuite » |
+| Château de Chambord | 1519 | Ancien Régime | Construction : « À partir de 1519 » |
+| Château de Chenonceau | 1513 – 1521 | Ancien Régime | Construction : « 1513 – 1521 » |
+| Château de Fontainebleau | Grands travaux à partir de 1528 | Ancien Régime | Ligne de dates : « XIIe – XIXe siècle, grands travaux à partir de 1528 » |
+| Château de Versailles | 1661 – 1710 | Ancien Régime | Ligne de dates : « 1661 – 1710 (règne de Louis XIV) » |
+| Château de Vaux-le-Vicomte | 1656 – 1661 | Ancien Régime | Construction : « 1656 – 1661 » |
+| Panthéon | 1764 (chantier ouvert en 1757 selon Wikipédia) | Ancien Régime | Construction : « Première pierre en 1764 » ; divergence : Wikipédia, chantier ouvert en 1757 |
+| Arc de triomphe de l'Étoile | 1806 – 1836 | Révolution-Empire | Construction : « 1806 – 1836 » ; précision Fondation Napoléon : première pierre le 15 août 1806 |
+| Tour Eiffel | 1887 – 1889 | XIXe | Construction : « 1887 – 1889 » ; précision Larousse : fondations commencées le 28 janvier 1887 |
+| Opéra Garnier | 1862 – 1875 | XIXe | Construction : « 1862 – 1875 » ; précision Wikipédia : première pierre le 5 mai 1862 |
+| Basilique du Sacré-Cœur | 1875 – 1923 | XIXe | Ligne de dates : « 1875 – 1923, consacrée en 1919 » ; divergence : Mérimée, 1874 – 1919 |
+| Familistère de Guise | 1859 – 1884 | XIXe | Ligne de dates : « 1859 – 1884 » ; récit : « À partir de 1859, Godin fait construire » ; divergence : 1858 (Wikipédia), 1849 (Mérimée) |
+| Mémorial de Verdun | 17 septembre 1967 | XXe-XXIe | Construction : « Inauguré le 17 septembre 1967, rouvert le 21 février 2016 » |
+| Mémorial de la Shoah | 30 octobre 1956 (Mémorial de la Shoah en 2005) | XXe-XXIe | Ligne de dates : « 30 octobre 1956, devenu Mémorial de la Shoah en 2005 » |
+| Plages du Débarquement | 6 juin 1944 | XXe-XXIe | Ligne de dates : « 6 juin 1944 » |
+| Centre Pompidou | 31 janvier 1977 | XXe-XXIe | Construction : « Inauguré le 31 janvier 1977 » |
+| MuCEM | Juin 2013 | XXe-XXIe | Construction : « Inauguré en juin 2013 » ; divergence : 7 juin (Wikipédia) ou 4 juin (Élysée) |
+| Mémorial ACTe | 10 mai 2015 | XXe-XXIe | Construction : « Inauguré le 10 mai 2015 » |
+
+**Cas ambigus**
+
+- Grotte de Lascaux : Il y a 21 000 ans correspond à environ 19 000 av. J.-C. : la frise convertit les dates « il y a » comme pour Chauvet, Cosquer et la carte Lascaux de l'Accueil (« il y a environ 17 000 ans » → -15 000). La fiche donne 17 000 à 21 000 ans : la date la plus ancienne (début de l'occupation ornée) est retenue.
+- Pont du Gard : La fiche ne donne qu'un siècle ; l'année de tri 40 vient de la précision (Wikipédia : entre 40 et 50 apr. J.-C.).
+- Théâtre antique de Lyon (Fourvière) : Wikipédia dit seulement « peut-être sous Auguste » ; l'année de tri -15 vient de l'Office du tourisme de Lyon. La date affichée reste celle de la fiche.
+- Site d'Alésia : Site occupé au Ier siècle av. J.-C. : la frise retient le siège de 52 av. J.-C., comme demandé. L'événement « Siège d'Alésia » (Accueil) est à la même date.
+- Basilique de Vézelay : La ligne de dates de la fiche commence au IXe siècle (premier monastère) ; la basilique actuelle date de 1120.
+- Abbaye de Cluny : Tim proposait 909 ; la ligne de dates de la fiche dit 910 et le champ Construction « 909 ou 910 ». Tri en 910, les deux années affichées.
+- Cité de Carcassonne : Le IIIe siècle place l'événement dans le bloc Antiquité (la fiche est classée Moyen Âge). La date de 1130 citée dans la demande n'est pas dans la fiche : non retenue.
+- Mont-Saint-Michel : La ligne de dates de la fiche commence au VIIIe siècle (premier sanctuaire) ; la frise retient la fondation de l'abbaye en 966, comme demandé.
+- Château des ducs de Bretagne : Le château actuel date de la reconstruction de 1466 ; la frise retient le début du premier château (1207, Wikipédia), comme demandé.
+- Citadelle de Bonifacio : Les dates génoises (1187 selon Wikipédia, 1195 selon le CNES) restent affichées sur la fiche ; la frise retient le premier ouvrage (830).
+- Château de Fontainebleau : La demande disait « XVIe siècle » : la fiche donne l'année (1528). Les premières traces du XIIe siècle ne sont pas retenues.
+- Château de Versailles : Le premier château de Louis XIII (1623 ou 1624) n'est pas retenu : la frise suit la ligne de dates de la fiche.
+- Panthéon : Deux dates de début : 1757 (ouverture du chantier, Wikipédia) et 1764 (première pierre, Fondation Napoléon). Tri en 1764, valeur du champ Construction ; les deux années sont affichées. L'une ou l'autre place l'événement dans le bloc Ancien Régime.
+- Tour Eiffel : L'événement « La tour Eiffel » (Régions, 1889) reste à part : il date l'achèvement.
+- Familistère de Guise : Tim proposait 1858 ; la ligne de dates et le récit de la fiche disent 1859. Pour ne pas contredire la fiche, la frise retient 1859 ; 1858 et 1849 restent affichées en divergence sur la fiche.
+- Mémorial de la Shoah : Deux dates : 1956 (Mémorial du martyr juif inconnu) et 2005 (Mémorial de la Shoah). La frise retient 1956, création du lieu, comme la ligne de dates de la fiche ; 2005 est affiché.
+- Plages du Débarquement : L'événement « Débarquement de Normandie » (Accueil) est à la même date.
+- MuCEM : Le jour diverge (7 juin selon Wikipédia, discours du 4 juin selon l'Élysée) : la frise affiche le mois, comme la fiche.
 
 ### Volume
 
 | Époque | Événements |
 |---|---:|
-| Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 8 |
-| Antiquité (800 av. J.-C. – 475) | 15 |
-| Moyen Âge (476 – 1491) | 36 |
-| Ancien Régime (1492 – 1788) | 39 |
-| Révolution-Empire (1789 – 1815) | 31 |
-| XIXe (1816 – 1913) | 32 |
-| XXe-XXIe (1914 – 2026) | 35 |
-| **Total** | **196** |
+| Préhistoire (50000 av. J.-C. – 801 av. J.-C.) | 10 |
+| Antiquité (800 av. J.-C. – 475) | 20 |
+| Moyen Âge (476 – 1491) | 43 |
+| Ancien Régime (1492 – 1788) | 45 |
+| Révolution-Empire (1789 – 1815) | 32 |
+| XIXe (1816 – 1913) | 36 |
+| XXe-XXIe (1914 – 2026) | 41 |
+| **Total** | **227** |
 
 | Onglet source | Événements qui y renvoient |
 |---|---:|
@@ -2384,9 +2442,9 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 | Régions | 100 |
 | Batailles | 28 |
 | Personnages | 38 |
-| Lieux | 3 |
+| Lieux | 34 |
 
-40 événements renvoient à plusieurs onglets ; 141 sont liés à une région (filtre Région).
+40 événements renvoient à plusieurs onglets ; 172 sont liés à une région (filtre Région).
 
 ### Événements et fiches liées
 
@@ -2395,10 +2453,12 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Il y a environ 36 000 ans : Les fresques de la grotte Chauvet → Régions › ara-1 ; Accueil › pre-1
 - Il y a environ 28 000 ans : L'homme de Cro-Magnon (Il y a environ 28 000 ans) → Personnages › L'homme de Cro-Magnon
 - Il y a 27 000 puis 19 000 ans : La grotte Cosquer → Régions › pac-1
+- Il y a environ 21 000 ans : Grotte de Lascaux → Lieux de mémoire › Grotte de Lascaux
 - Il y a environ 17 000 ans : La grotte de Lascaux → Régions › naq-1 ; Accueil › pre-2
 - Vers 12 000 av. J.-C. : Les Magdaléniens de Saint-Mihiel → Régions › d55-1
 - Il y a environ 12 300 ans : Les chasseurs de Pincevent → Régions › d77-1
 - Néolithique : Les alignements de Carnac → Accueil › pre-3 ; Régions › bre-1
+- Vers 4500 av. J.-C. : Alignements de Carnac → Lieux de mémoire › Alignements de Carnac
 - Âge du bronze : Les statues-menhirs de Filitosa → Régions › cor-1
 
 **Antiquité**
@@ -2409,12 +2469,17 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - Printemps 52 av. J.-C. : Siège de Gergovie → Batailles › Siège de Gergovie ; Régions › Puy-de-Dôme (63)
 - 52 av. J.-C. : Siège d'Alésia → Batailles › Siège d'Alésia ; Accueil › gau-1 ; Régions › bfc-1
 - 52 av. J.-C. : Vercingétorix (Vers 82 – 46 av. J.-C.) → Personnages › Vercingétorix
+- 52 av. J.-C. : Site d'Alésia → Lieux de mémoire › Site d'Alésia
 - 51 av. J.-C. : Le siège d'Uxellodunum → Régions › d46-2
 - 51 av. J.-C. : Gaule conquise par César → Carte › tracé de 51 av. J.-C.
 - 43 av. J.-C. : Lugdunum, capitale des Gaules → Accueil › gau-2 ; Régions › ara-3
 - 35 av. J.-C. : La colonie d'Orange → Régions › d84-4
 - 27 av. J.-C. : Les provinces de la Gaule romaine → Carte › tracé de 27 av. J.-C.
 - Vers 16 av. J.-C. : Autun, la ville d'Auguste → Régions › d71-1
+- Sous Auguste (début de l'Empire) : Théâtre antique de Lyon (Fourvière) → Lieux de mémoire › Théâtre antique de Lyon (Fourvière)
+- Ier siècle apr. J.-C. : Pont du Gard → Lieux de mémoire › Pont du Gard
+- Fin du Ier siècle apr. J.-C. : Arènes de Nîmes → Lieux de mémoire › Arènes de Nîmes
+- IIIe siècle (premiers remparts) : Cité de Carcassonne → Lieux de mémoire › Cité de Carcassonne
 - 250 : Saint Saturnin, martyr à Toulouse → Régions › d31-8
 - Milieu du Ve siècle : Face à Attila → Régions › d51-3
 - 9 juillet 455 : Un empereur proclamé à Toulouse → Régions › d31-1
@@ -2430,15 +2495,22 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 732 : La bataille de Poitiers → Accueil › fra-2
 - 768 : Charlemagne (742-748 (débattu) – 814) → Personnages › Charlemagne
 - 800 : Charlemagne empereur → Accueil › fra-3
+- À partir de 830 : Citadelle de Bonifacio → Lieux de mémoire › Citadelle de Bonifacio
 - 843 : Traité de Verdun : l'Empire partagé → Carte › tracé de 843
 - 909 ou 910 : La fondation de Cluny → Régions › bfc-3
+- Fondée en 909 ou 910 : Abbaye de Cluny → Lieux de mémoire › Abbaye de Cluny
+- 966 (abbaye bénédictine) : Mont-Saint-Michel → Lieux de mémoire › Mont-Saint-Michel
 - 987 : Hugues Capet → Accueil › cap-1 ; Carte › tracé de 987
 - 1066 : Guillaume conquiert l'Angleterre → Régions › nor-3
+- Vers 1080 : Basilique Saint-Sernin de Toulouse → Lieux de mémoire › Basilique Saint-Sernin de Toulouse
 - 1095 : La croisade prêchée à Limoges → Régions › d87-1
+- 1120 – vers 1150 : Basilique de Vézelay → Lieux de mémoire › Basilique de Vézelay
 - 1140 : Saint-Denis, naissance du gothique → Régions › d93-3
 - 1152 : Aliénor d'Aquitaine (Vers 1122-1124 – 1204) → Personnages › Aliénor d'Aquitaine
 - 1180 : Philippe Auguste (1165 – 1223) → Personnages › Philippe Auguste
+- 1194 – vers 1225 : Cathédrale de Chartres → Lieux de mémoire › Cathédrale de Chartres
 - 1196-1198 : Château-Gaillard → Régions › d27-1
+- 1207 (château du XIIIe siècle) : Château des ducs de Bretagne → Lieux de mémoire › Château des ducs de Bretagne
 - 1209 : La croisade des Albigeois → Régions › d31-9
 - 27 juillet 1214 : Bataille de Bouvines → Batailles › Bataille de Bouvines ; Accueil › cap-2 ; Régions › Nord (59)
 - 1226 : Saint Louis (1214 – 1270) → Personnages › Saint Louis
@@ -2461,9 +2533,12 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 **Ancien Régime**
 
 - 14 mai 1509 : Bataille d'Agnadel → Batailles › Bataille d'Agnadel
+- 1513 – 1521 : Château de Chenonceau → Lieux de mémoire › Château de Chenonceau
 - 1er janvier 1515 : François Ier (1494 – 1547) → Personnages › François Ier
 - 13 et 14 septembre 1515 : Bataille de Marignan → Batailles › Bataille de Marignan ; Accueil › ren-1
 - 1519 : Léonard de Vinci en France → Accueil › ren-2
+- 1519 : Château de Chambord → Lieux de mémoire › Château de Chambord
+- Grands travaux à partir de 1528 : Château de Fontainebleau → Lieux de mémoire › Château de Fontainebleau
 - 1532 : L'union de la Bretagne à la France → Régions › bre-3 ; Carte › tracé de 1532
 - 1534 : Jacques Cartier (1491 – 1557) → Personnages › Jacques Cartier
 - Août 1539 : L'ordonnance de Villers-Cotterêts → Accueil › ren-3 ; Régions › d02-3
@@ -2479,8 +2554,10 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1643 – 1715 : Louis XIV, le plus long règne → Accueil › lxiv-1
 - 19 mai 1643 : Bataille de Rocroi → Batailles › Bataille de Rocroi ; Régions › Ardennes (08)
 - 1649 : L'Isle Bourbon (La Réunion) → Régions › re-1
+- 1656 – 1661 : Château de Vaux-le-Vicomte → Lieux de mémoire › Château de Vaux-le-Vicomte
 - 1658 : Molière (1622 – 1673) → Personnages › Molière
 - 1659 : Traité des Pyrénées → Carte › tracé de 1659 ; Régions › d62-5
+- 1661 – 1710 : Château de Versailles → Lieux de mémoire › Château de Versailles
 - 9 mars 1661 : Louis XIV (1638 – 1715) → Personnages › Louis XIV
 - 1665 : Colbert (1619 – 1683) → Personnages › Colbert
 - 1675 : La révolte des Bonnets rouges → Régions › bre-5
@@ -2495,6 +2572,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 1751 – 1772 : L'Encyclopédie → Accueil › lum-2
 - 1759 : Angélique du Coudray (1712 ou 1714 – 1794) → Personnages › Angélique du Coudray
 - 1763 : Voltaire (1694 – 1778) → Personnages › Voltaire
+- 1764 (chantier ouvert en 1757 selon Wikipédia) : Panthéon → Lieux de mémoire › Panthéon
 - 30 juin 1764 : La Bête du Gévaudan → Régions › d48-1
 - 1766 : Réunion de la Lorraine → Carte › tracé de 1766 ; Régions › d88-1
 - 1769 : La Corse devient française → Carte › tracé de 1769 ; Régions › cor-5
@@ -2529,6 +2607,7 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 2 décembre 1804 : Le sacre de Napoléon → Accueil › emp-2
 - 21 octobre 1805 : Bataille de Trafalgar → Batailles › Bataille de Trafalgar
 - 2 décembre 1805 : Bataille d'Austerlitz → Batailles › Bataille d'Austerlitz
+- 1806 – 1836 : Arc de triomphe de l'Étoile → Lieux de mémoire › Arc de triomphe de l'Étoile
 - 14 octobre 1806 : Bataille d'Iéna → Batailles › Bataille d'Iéna
 - 1814 : La campagne de France → Régions › d51-5
 - 18 juin 1815 : Bataille de Waterloo → Batailles › Bataille de Waterloo ; Accueil › emp-3
@@ -2549,17 +2628,21 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 10 décembre 1848 : Napoléon III (1808 – 1873) → Personnages › Napoléon III
 - 2 décembre 1851 : Le soulèvement de 1851 → Régions › d83-3
 - 1858 : Les apparitions de Lourdes → Régions › occ-7
+- 1859 – 1884 : Familistère de Guise → Lieux de mémoire › Familistère de Guise
 - 24 juin 1859 : Bataille de Solférino → Batailles › Bataille de Solférino
 - 1860 : Nice et la Savoie deviennent françaises → Carte › tracé de 1860 ; Régions › pac-7
 - 1862 : Victor Hugo (1802 – 1885) → Personnages › Victor Hugo
+- 1862 – 1875 : Opéra Garnier → Lieux de mémoire › Opéra Garnier
 - 1870-1871 : Denfert-Rochereau tient Belfort → Régions › d90-3
 - 1er septembre 1870 : Bataille de Sedan → Batailles › Bataille de Sedan ; Régions › Ardennes (08)
 - 18 janvier 1871 : L'Empire allemand proclamé à Versailles → Régions › d78-8
 - 1871 : Traité de Francfort : l'Alsace-Moselle annexée → Carte › tracé de 1871 ; Régions › ges-7
 - 1872 : Impression, soleil levant → Régions › nor-7
+- 1875 – 1923 : Basilique du Sacré-Cœur → Lieux de mémoire › Basilique du Sacré-Cœur
 - Février 1879 : Jules Ferry (1832 – 1893) → Personnages › Jules Ferry
 - 1881 – 1882 : L'école de Jules Ferry → Accueil › xix-3
 - 6 juillet 1885 : Louis Pasteur (1822 – 1895) → Personnages › Louis Pasteur
+- 1887 – 1889 : Tour Eiffel → Lieux de mémoire › Tour Eiffel
 - 19 avril 1887 : Habitation Clément → Lieux de mémoire › Habitation Clément
 - 1889 : La tour Eiffel → Régions › idf-9
 - 1898 : Marie Curie (1867 – 1934) → Personnages › Marie Curie
@@ -2588,21 +2671,27 @@ Généré par `tools/build-frise.mjs` à partir de `tools/frise/selection.mjs`. 
 - 17 février 1943 - 24 août 1944 : Mémorial national de la prison de Montluc → Lieux de mémoire › Mémorial national de la prison de Montluc
 - 21 avril 1944 : Le vote des femmes → Accueil › sgm-3
 - 6 juin 1944 : Débarquement de Normandie → Batailles › Débarquement de Normandie ; Accueil › sgm-2 ; Régions › Calvados (14)
+- 6 juin 1944 : Plages du Débarquement → Lieux de mémoire › Plages du Débarquement
 - 10 juin 1944 : Le massacre d'Oradour-sur-Glane → Régions › naq-9
 - 15 août 1944 : Le débarquement de Provence → Régions › pac-9
 - 1944 : La Libération → Carte › tracé de 1944
 - 19 mars 1946 : Guyane, Antilles, Réunion : départements → Régions › gf-7
 - 13 mars – 7 mai 1954 : Bataille de Diên Biên Phu → Batailles › Bataille de Diên Biên Phu
+- 30 octobre 1956 (Mémorial de la Shoah en 2005) : Mémorial de la Shoah → Lieux de mémoire › Mémorial de la Shoah
 - 1958 : La Constitution de la Ve République → Accueil › ve-1
 - 1958 : Marthe Gautier (1925 – 2022) → Personnages › Marthe Gautier
 - 8 janvier 1959 : Charles de Gaulle (1890 – 1970) → Personnages › Charles de Gaulle
 - 1960 : 21 circonscriptions d'action régionale → Carte › tracé de 1960
 - 1966 : L'usine marémotrice de la Rance → Régions › bre-7
+- 17 septembre 1967 : Mémorial de Verdun → Lieux de mémoire › Mémorial de Verdun
 - 26 novembre 1974 : Simone Veil (1927 – 2017) → Personnages › Simone Veil
 - Février 1976 : Mayotte confirme son choix → Régions › yt-3
+- 31 janvier 1977 : Centre Pompidou → Lieux de mémoire › Centre Pompidou
 - 1981 : L'abolition de la peine de mort → Accueil › ve-2
 - 10 mai 1981 : François Mitterrand (1916 – 1996) → Personnages › François Mitterrand
 - 2002 : Le passage à l'euro → Accueil › ve-3
+- Juin 2013 : MuCEM → Lieux de mémoire › MuCEM
+- 10 mai 2015 : Mémorial ACTe → Lieux de mémoire › Mémorial ACTe
 - Décembre 2015 : Guyane : une collectivité unique → Régions › gf-6
 - 2016 : 13 régions métropolitaines → Carte › tracé de 2016
 - Été 2022 : Les feux de forêt de 2022 en Gironde → Régions › d33-6
@@ -2826,7 +2915,7 @@ Ces fiches n'ont pas de décision V3.1b : elles sont sourcées dès leur créati
 
 Généré par `tools/build-lieux.mjs`. Chaque fiche cite, étape par étape, l'article de Wikipédia (fr) du lieu, ou depuis le lot V3.1b-suite la source institutionnelle qui couvre toute la fiche. Les références de fin de fiche (ouvrages, mentions UNESCO sans lien) sont une bibliographie indicative, non consultée (« Pour aller plus loin »), séparée des sources. Les points incertains ou débattus sont signalés sur la fiche.
 
-**Frise** : les 31 lieux du lot 4 n'entrent pas dans la frise (décision du lot 4, option a). Depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`).
+**Frise** : depuis le lot V5, les lieux ajoutés à la demande de Tim y entrent, à la date choisie dans la fiche (champ `frise`). Depuis le lot V7-quater, les 31 lieux du lot 4 y entrent aussi (début de construction, période d'occupation ou inauguration, date tirée de la fiche : voir « Bilan du lot V7-quater » dans la section Frise). Les fiches courtes restent hors de la frise.
 
 **Photos** : 65 téléchargées (WEBP dans `assets/images/lieux/`), 0 servies depuis Wikimedia Commons (⚠️ à vérifier), 1 schémas SVG. Aucune image générée par IA.
 

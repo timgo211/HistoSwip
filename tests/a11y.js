@@ -50,6 +50,9 @@ const ALL_SCREENS = [
   ['Frise · recherche', async (p) => { await tab(p, 'frise'); await p.fill('#fr-q', 'revolution'); await W(p, 300); }],
   ['Frise · aller au XIXe', async (p) => { await tab(p, 'frise'); await click(p, '[data-fr-jump=xixe]'); await W(p, 400); }],
   ['Frise → Austerlitz', async (p) => { await tab(p, 'frise'); await W(p, 400); await p.evaluate(() => document.querySelector('[data-fr-open="bataille-austerlitz"], [data-fr-open*="austerlitz"]').click()); await W(p, 800); }],
+  // Lot V7-quater : filtre Lieux, et fiche Lieu ouverte depuis la frise (bouton « ← Frise »).
+  ['V7-quater · Frise · filtre Lieux', async (p) => { await tab(p, 'frise'); await click(p, '[data-fr-f=onglets][data-val=lieux]'); await W(p, 300); }],
+  ['V7-quater · Frise → Versailles', async (p) => { await tab(p, 'frise'); await W(p, 400); await p.evaluate(() => { window.HistoFrise._hydrateAll(); document.querySelector('[data-fr-open="li-versailles"]').click(); }); await W(p, 800); }],
   ['Frise → Code civil', async (p) => { await tab(p, 'frise'); await W(p, 400); await p.evaluate(() => document.querySelector('[data-fr-open*="code-civil"]').click()); await W(p, 800); }],
   ['Personnages · grille', async (p) => { await click(p, '#open-personnages'); await W(p, 500); }],
   ['Personnages · Napoléon', async (p) => { await click(p, '#open-personnages'); await W(p, 500); await click(p, '[data-pe=napoleon]'); await W(p, 600); }],

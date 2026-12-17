@@ -17,7 +17,7 @@ const L = D.lieux;
 const LABELS = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Ancien Régime', 'Révolution-Empire', 'XIXe', 'XXe-XXIe'];
 const EP = ['prehistoire', 'antiquite', 'moyen-age', 'ancien-regime', 'revolution-empire', 'xixe', 'xxe'];
 // Volumes attendus : lot 4 (31 lieux) + lot V5 (Montluc) + lot V5-suite (2). Frise : 178 + 8 (lot V5) + 10 (lot V5-suite).
-const NB_LIEUX = 34, NB_FRISE = 196, NB_PERS = 38, NB_BAT = 28;
+const NB_LIEUX = 34, NB_FRISE = 227, NB_PERS = 38, NB_BAT = 28;
 // Lot V7-suite : 20 fiches courtes (tableau `courtes`), dans la même grille que les fiches complètes.
 // Lot V7-ter : 12 fiches courtes de plus (32).
 const C = D.courtes || [], NB_COURTES = 32, NB_TOUS = NB_LIEUX + NB_COURTES, TOUS = L.concat(C);
@@ -91,7 +91,17 @@ ok(sources.includes('### Crédits photographiques / Lieux') && L.every((l) => l.
 // Frise : option (a), aucun lieu ; volumes inchangés
 const F = readJson('data/frise.json');
 ok(F.evenements.length === NB_FRISE, `frise : ${NB_FRISE} événements (${F.evenements.length})`);
-ok(F.evenements.filter((e) => e.lien_fiche.some((x) => /^lieu-/.test(x))).every((e) => L.find((l) => 'lieu-' + l.id === e.lien_fiche[0] && l.lot && l.frise)) && L.filter((l) => l.lot && l.frise).every((l) => F.evenements.some((e) => e.id === 'li-' + l.id)), 'frise : seuls les lieux des lots V5 y figurent (option a pour les 31 du lot 4)');
+// Lot V7-quater : les 34 fiches Lieux complètes sont dans la frise (un événement chacune), aucune fiche courte.
+const liEv = F.evenements.filter((e) => e.lien_fiche.some((x) => /^lieu-/.test(x)));
+ok(liEv.length === NB_LIEUX && L.every((l) => liEv.filter((e) => e.lien_fiche.includes('lieu-' + l.id)).length === 1 && liEv.some((e) => e.id === 'li-' + l.id)), `V7-quater : les ${NB_LIEUX} lieux sont dans la frise, une fois chacun (${liEv.length})`);
+ok(liEv.every((e) => e.onglet_source.join() === 'lieux' && e.titre === L.find((l) => 'lieu-' + l.id === e.lien_fiche[0]).nom && e.region), 'V7-quater : onglet Lieux, titre = nom du lieu, région renseignée');
+ok(C.every((c) => !F.evenements.some((e) => e.lien_fiche.includes('lieu-' + c.id) || e.id === 'li-' + c.id)), `V7-quater : les ${C.length} fiches courtes restent hors de la frise`);
+{
+  const ev = (id) => F.evenements.find((e) => e.id === 'li-' + id) || {};
+  ok(ev('montluc').date.annee === 1943 && ev('fort-delgres').date.annee === 1802 && ev('habitation-clement').date.annee === 1887, 'V7-quater : les 3 lieux des lots V5 gardent leur date');
+  ok(ev('versailles').date.annee === 1661 && ev('chambord').date.annee === 1519 && ev('lascaux').date.annee === -19000 && ev('alesia').date.annee === -52 && ev('centre-pompidou').date_affichage === '31 janvier 1977' && ev('memorial-shoah').date.annee === 1956 && ev('pantheon').date.annee === 1764, 'V7-quater : dates de début (Versailles 1661, Chambord 1519), de site (Lascaux, Alésia) et d\'inauguration (Pompidou, Shoah 1956), Panthéon 1764');
+  ok(ev('lascaux').epoque === 'prehistoire' && ev('carcassonne').epoque === 'antiquite' && ev('mont-saint-michel').epoque === 'moyen-age' && ev('pantheon').epoque === 'ancien-regime' && ev('mucem').epoque === 'xxe', 'V7-quater : époques calculées sur la date (Carcassonne en Antiquité, Panthéon en Ancien Régime)');
+}
 const P = readJson('data/personnages.json');
 ok(P.personnages.length === NB_PERS, `${NB_PERS} personnages`);
 const B = readJson('data/batailles.json');
@@ -204,7 +214,7 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   await p.click('[data-li=verdun]'); await p.waitForTimeout(600);
   ok(await p.isVisible('[data-li-lien="regions-dept-55"]') && await p.isVisible('[data-li-battle=verdun]'), 'Verdun → Régions/Meuse + Batailles/Verdun');
   ok(/Inauguration/.test(await p.textContent('.li-built-k')) && /17 septembre 1967/.test(await p.textContent('.li-built-v')), 'V7 : Verdun affiche « Inauguration » (17 septembre 1967)');
-  ok(!(await p.$('#lieu-screen [data-pe-frise], #lieu-screen [data-li-frise]')), 'fiche lieu : aucun lien vers la frise (option a)');
+  ok(!(await p.$('#lieu-screen [data-pe-frise], #lieu-screen [data-li-frise]')), 'fiche lieu : pas de bouton vers la frise (la frise ouvre la fiche)');
   await p.click('[data-li-battle=verdun]'); await p.waitForTimeout(1200);
   ok(/Verdun/.test(await p.textContent('#bat-name')), 'Verdun → fiche de la bataille de Verdun');
   await p.click('#close-battle'); await p.waitForTimeout(500);
@@ -256,6 +266,22 @@ const scrollAll = (p) => p.evaluate(async () => { for (let y = 0; y < document.b
   // Frise : NB_FRISE événements à l'écran
   await p.click('#tabbar [data-tab=frise]'); await p.waitForTimeout(900);
   ok(new RegExp(String(NB_FRISE)).test(await p.textContent('#fr-count')), `frise : ${NB_FRISE} événements (${(await p.textContent('#fr-count')).trim()})`);
+  // Lot V7-quater : filtre Lieux, recherche, ouverture d'une fiche et retour « ← Frise »
+  await p.click('[data-fr-f=onglets][data-val=lieux]'); await p.waitForTimeout(200);
+  ok((await p.$$eval('.fr-item', (l) => l.length)) === NB_LIEUX, `V7-quater : filtre Lieux → ${NB_LIEUX} événements`);
+  await p.click('#fr-reset'); await p.waitForTimeout(200);
+  for (const [q, id] of [['Versailles', 'versailles'], ['Tour Eiffel', 'tour-eiffel'], ['Lascaux', 'lascaux']]) {
+    await p.fill('#fr-q', q); await p.waitForTimeout(200);
+    ok((await p.$$eval('.fr-item', (l) => l.map((x) => x.id))).includes('fr-li-' + id), `V7-quater : la recherche « ${q} » trouve le lieu`);
+  }
+  await p.fill('#fr-q', ''); await p.waitForTimeout(200);
+  await p.click('[data-fr-jump=ancien-regime]'); await p.waitForTimeout(600);
+  await p.$eval('#fr-li-versailles', (x) => x.scrollIntoView({ block: 'center' })); await p.waitForTimeout(400);
+  await p.click('#fr-li-versailles [data-fr-open]'); await p.waitForTimeout(800);
+  ok((await visible(p)) === 'lieu-screen' && /Versailles/.test(await p.textContent('#li-name')), 'V7-quater : l\'événement Versailles ouvre la fiche Lieu');
+  ok(await p.isVisible('#lieu-screen [data-frise-back]'), 'V7-quater : la fiche ouverte depuis la frise affiche « ← Frise »');
+  await p.click('#lieu-screen [data-frise-back]'); await p.waitForTimeout(800);
+  ok((await visible(p)) === 'frise-screen', 'V7-quater : « ← Frise » ramène à la frise');
   ok(errs.length === 0, `aucune erreur JS ${errs.join(' ')}`);
 
   // Mode avion : photos, fiches et audio hors ligne

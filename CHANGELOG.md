@@ -2,6 +2,12 @@
 
 Les grandes étapes de HistoSwip, de la plus récente à la plus ancienne. Le détail de chaque étape est dans la pull request indiquée. Le numéro de cache est celui du service worker (`sw.js`) : il change à chaque version pour que les appareils installés reçoivent la mise à jour.
 
+## V7-quater — Frise : les 34 lieux de mémoire (16/12/2026, cache v45)
+
+- **31 lieux ajoutés à la frise** (196 → 227 événements) : tous les lieux complets y sont désormais, avec les 3 des lots V5. Date : début de construction (Versailles 1661, Chambord 1519), période d'occupation (Lascaux, il y a environ 21 000 ans ; Alésia, 52 av. J.-C.) ou inauguration (Centre Pompidou, 31 janvier 1977), toujours tirée de la fiche, sans la modifier. Titre : nom du lieu ; contexte : résumé ; source : article de Wikipédia de la fiche. Données : `tools/frise/lieux-v7q.mjs` ; choix et cas ambigus : SOURCES.md, « Bilan du lot V7-quater ».
+- Le filtre « Lieux » de la frise affiche les 34 événements. Les 32 fiches courtes restent hors de la frise ; les 196 événements existants ne changent pas.
+- **« ← Frise » sur les fiches Lieux** : le bouton restait caché sur une fiche Lieu ouverte depuis la frise (écran absent de la liste des fiches de la frise depuis le lot V5). Corrigé dans `app.js`.
+
 ## V7-ter — Lieux de mémoire : 12 fiches courtes de plus et 3 dates revues (16/12/2026, cache v44)
 
 - **12 fiches courtes** ajoutées, les bâtiments reportés de la V7-suite : monastère de Brou, abbayes d'Aurillac, de Tournus, de Clairvaux, de Saint-Maur-des-Fossés (démolie en 1751), de Royaumont et de Gellone, Cité de la gastronomie de Dijon, château de Valençay, citadelle et palais des Gouverneurs de Bastia, mémorial des libres et citoyens de Cayenne. La grille passe à 66 lieux (34 fiches + 32 fiches courtes). Le mémorial de Cayenne, sans photo libre, a un schéma et renvoie à l'écran de la Guyane. Données : `tools/lieux/courtes-v7t.mjs`.
